@@ -70,6 +70,7 @@ import SiteKit
          .processor(LangPickerDataProcessor())
          .processor(LiveSceneScriptProcessor())
          .processor(RegionPriceScriptProcessor())
+         .processor(PartnerVisitScriptProcessor())
          .processor(PhoneFigureProcessor())
          .processor(LocalizedLinksProcessor())
          .processor(AssetMinifier())
