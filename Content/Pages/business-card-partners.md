@@ -59,7 +59,7 @@ Recommend NFC.cool for Teams to the businesses you work with, and earn from ever
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>1. Bring a business</h3><p>Share your link, or set up the client's team yourself and hand it over. They pay at once or start with a trial.</p></article>
-<article class="page-card"><h3>2. They pay on the web</h3><p>The team starts with a free trial, then pays per person. Every payment counts, as long as they stay.</p></article>
+<article class="page-card"><h3>2. They pay on the web</h3><p>The team pays per person, after a free trial if it is still available. Every payment counts, as long as they stay.</p></article>
 <article class="page-card"><h3>3. Creem pays you</h3><p>Our payment partner Creem pays your share on the 1st and 15th of each month. No invoices to write.</p></article>
 </div>
 

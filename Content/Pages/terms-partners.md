@@ -197,7 +197,7 @@ You set up the team for your client and hand it over. See the next section.
 <li>When it is ready, you make a take-over link and send it to your client. Only you can make it. It works once, for 7 days. A new link cancels the one before.</li>
 <li>You cannot use the take-over link yourself.</li>
 <li>When your client takes the team over, they become its only owner and you leave the team. Everything set up while you ran it stops reaching it: other owners and admins become members (your client can promote them again), webhooks stop, other people's access tokens stop working, open invitations and ownership offers are cancelled, and HubSpot and Salesforce are disconnected.</li>
-<li>The take-over link comes in two kinds: Pay now, where your client pays at once with no trial, and Start with a trial. With either, you set the seats, monthly or yearly billing and the billing country you agreed with your client, and after taking the team over your client goes straight to Creem's checkout with them. Whether the team gets a free trial follows the Business Card terms.</li>
+<li>The take-over link comes in two kinds: Pay now, where your client pays at once with no trial, and Start with a trial. With either, you set the seats, monthly or yearly billing and the billing country you agreed with your client, and after taking the team over your client goes straight to Creem's checkout with them, or to the team's billing page when that checkout cannot open. Whether the team gets a free trial follows the Business Card terms.</li>
 <li>A team is handed over once. After that it is never yours to hand over again, and it stays credited to you.</li>
 </ul>
 
