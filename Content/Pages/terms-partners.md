@@ -32,7 +32,7 @@ The agreement between you and NFC.cool when you join the partner programme and b
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>What you earn</h3><p>20% of every payment a team you bring makes on the web, through Creem, for as long as it pays. The programme's founding deals, 100 places to start with, earn 40%, for as long as the team pays.</p></article>
-<article class="page-card"><h3>When a team is yours</h3><p>The business buys within 30 days of opening your link, in the same browser, or takes over a team you set up for it. A team you belong to when it first buys is never yours.</p></article>
+<article class="page-card"><h3>When a team is yours</h3><p>The business signs up or signs in from your link and buys within 30 days, or takes over a team you set up for it. A team you belong to when it first buys is never yours.</p></article>
 <article class="page-card"><h3>What you tick</h3><p>No spam. No ads on our name. No false claims. Never pose as NFC.cool. Say that you earn from your link. You are 18 or older. You accept these terms. You tick each one when you join.</p></article>
 <article class="page-card"><h3>How you get paid</h3><p>Creem sells the teams you bring and pays your commission, under its own rules. Today it pays on the 1st and 15th of the month, once you have at least 50 USD or 50 EUR. We do not pay commission ourselves.</p></article>
 </div>
@@ -111,7 +111,7 @@ You accept these terms when you join the programme. Your NFC.cool account itself
 <li>We ask Creem to invite you to its affiliate programme. Creem's invite goes by email to your account's confirmed email address. Accept it. Before it pays you, Creem checks your identity. Today it does so through its provider Sumsub, with a government ID and a selfie, which takes about 1 to 2 working days.</li>
 </ol>
 
-Until you have accepted Creem's invite, nothing you do can be credited to you, so your partner area waits for it. Your link, Set up a team and the demo address with your code are shown once Creem has linked you to our programme. Until then your link opens the Teams page, but it remembers no one. The guides, the share kit texts and the plain demo are yours to read at once.
+Until you have accepted Creem's invite, nothing you do can be credited to you, so your partner area waits for it. Your link, Set up a team and the demo address with your code are shown once Creem has linked you to our programme. Until then your link opens the Teams page, but credits no one. The guides, the share kit texts and the plain demo are yours to read at once.
 
 After you join, we send you an email with the version of these terms you accepted, when, and the rules you ticked.
 
@@ -178,12 +178,13 @@ A team is credited to you in one of two ways, and each team is credited to one p
 Your link is nfc.cool/business-card/teams/?p= followed by your code. It opens the Teams page on NFC.cool, in the visitor's language. Two more links are yours too: business.nfc.cool/partners/r/ followed by your code, which opens the same page, and the link on your Creem dashboard, which opens our team sign-up. What follows applies to all three.
 
 <ul>
-<li>Opening it remembers you in that browser for 30 days from the last time it was opened. If the business then starts a team there and buys it within those 30 days, the team is credited to you.</li>
+<li>Your code travels in the address of the pages the business opens from your link, up to our team sign-up and sign-in. When the business signs up or signs in from your link, we keep your code with its account for 30 days from the time it opened the link. If it then buys a team within those 30 days, the team is credited to you.</li>
+<li>This includes an account that has no team paying yet: its team that is not paying yet, and a team it starts, are credited to you. A team that already pays or is in a trial stays as it is.</li>
+<li>A business that leaves and comes back later without your link is not credited to you. Send it your link again, on the device where it signs up.</li>
 <li>If the business opens another partner's link later, the last link opened counts.</li>
 <li>One opening of your link credits one purchase. For a second team, the business opens your link again.</li>
-<li>Your link is remembered by the browser, in a cookie or in the site's storage. If the business buys in another browser or on another device, or after clearing or blocking cookies or site data, the team cannot be credited to you.</li>
 <li>A team that is already credited to a partner stays with that partner.</li>
-<li>The demo address in your partner area carries your code, and remembers you in the same way when it is opened.</li>
+<li>The demo address in your partner area carries your code through the demo and the tour, and credits you in the same way.</li>
 </ul>
 
 ### Setting up a team and handing it over

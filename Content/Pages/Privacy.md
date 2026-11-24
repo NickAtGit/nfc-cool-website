@@ -455,10 +455,11 @@ You must be at least 16 to use the app. If you are under 18, you need a parent's
 <ul>
 <li><strong>theme:</strong> light or dark. On your first visit it stores your device's setting, and it changes when you switch the theme;</li>
 <li><strong>preferredLang:</strong> the language you picked in the language menu, if you picked one;</li>
-<li><strong>nfc_partner_visit:</strong> kept only when you open the Teams page through a partner's link. It holds that partner's link code and when you opened it, so the Start a team buttons take you through the partner's link on business.nfc.cool, which credits a team you then start to that partner (see the nfc_partner cookie in the [Business Card privacy policy](/privacy/business-card/#cookies)). It is used for 30 days, and opening another partner's link replaces it.</li>
 </ul>
 
-On your first visit, the website can also take you to the version in your browser's language. The theme and language stay in your browser until you clear them, and neither is sent to us. They only show the website the way your device or your choice set it. The partner link code reaches business.nfc.cool only when you press Start a team. None of these needs consent: each does only what you asked for, the page you opened or the link you followed.
+On your first visit, the website can also take you to the version in your browser's language. The theme and language stay in your browser until you clear them, and neither is sent to us. They only show the website the way your device or your choice set it. None of these needs consent: each does only what you asked for, the page you opened or the link you followed.
+
+<strong>A partner's link:</strong> when you open a partner's link, the partner's code travels in the page address. The website adds it to the links you follow from there, including Start a team and Log in. Nothing about it is stored in your browser. If you then sign up or sign in at business.nfc.cool, NFC.cool keeps that code with your account for 30 days, so the partner who sent you is credited (see the [Business Card privacy policy](/privacy/business-card/#partners)).
 
 <strong>Keel's pages</strong> at keel.nfc.cool, for NFC.cool Business, set only the cookies they need to work: one that protects their forms against forgery, one that keeps you signed in to a licence page for up to 12 hours, and one that holds a new join link for two minutes so the page can show it to you once. They need no consent.
 

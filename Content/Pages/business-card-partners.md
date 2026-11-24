@@ -89,7 +89,7 @@ Each partner gets a sales guide written for the way they work.
 ## Everything You Need to Sell
 
 <div class="page-cards-grid">
-<article class="page-card"><h3>Your own link</h3><p>Anyone who opens it and starts a team within 30 days is yours. The link on your Creem dashboard works too.</p></article>
+<article class="page-card"><h3>Your own link</h3><p>Anyone who signs up or signs in from it and buys a team within 30 days is yours. The link on your Creem dashboard works too.</p></article>
 <article class="page-card"><h3>Set up and hand over</h3><p>Build the client's team for them, then send a Pay now or a trial link: they become the owner and pay.</p></article>
 <article class="page-card"><h3>A live demo</h3><p>A real team dashboard to click through with a client, cards, leads and all.</p></article>
 <article class="page-card"><h3>A share kit</h3><p>Logos, screenshots and ready posts in 13 languages, with your link already in.</p></article>
@@ -121,7 +121,7 @@ Each partner gets a sales guide written for the way they work.
 
 <details class="faq-item">
 <summary>How long does my link count?</summary>
-<p>30 days after it is opened. If someone opens another partner's link later, the last link counts.</p>
+<p>30 days after a business opens it and signs up or signs in from it. If they open another partner's link later, the last link counts.</p>
 </details>
 
 <details class="faq-item">
