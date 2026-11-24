@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
   countryFromLanguage, tierFor, currencyFor, priceFor, formatPrice, visitorCountry, applyRegionPrices,
-  COUNTRY_URL, COUNTRY_WAIT_MS,
+  COUNTRY_URL, COUNTRY_WAIT_MS, isTeamProduct,
 } from '../../../Content/StaticFiles/prices/prices.mjs';
 
 // The table is copied by hand from the service (web/page_plan/tiers.py). These tests pin it to
@@ -163,4 +163,12 @@ test('applyRegionPrices writes the country\'s price, in Creem\'s currency for a 
   assert.deepEqual(root.els.map(e => e.textContent), ['€10', '€50']);
   applyRegionPrices(root, data, null);
   assert.deepEqual(root.els.map(e => e.textContent), ['$10', '$50']);
+});
+
+test('Creem currency only on team products: a Page plan on the same page stays as Stripe charges it', () => {
+  for (const p of ['seat', 'team_page', 'team_page_pro', 'team_page_ordering']) assert.equal(isTeamProduct(p), true, p);
+  for (const p of ['page', 'page_pro', 'page_ordering']) assert.equal(isTeamProduct(p), false, p);
+  const root = fakeRoot([['seat', 'month'], ['team_page', 'month'], ['page', 'month']]);
+  applyRegionPrices(root, data, 'GB', { creem: true });
+  assert.deepEqual(root.els.map(e => e.textContent), ['€5', '€3.99', '£4.99']);
 });

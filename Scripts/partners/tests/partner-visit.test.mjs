@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  KEY, codeFrom, rememberPartner, partnerCode, rewriteStartLinks, isPartnerVisit, startUrl,
+  KEY, codeFrom, visitCode, rememberPartner, partnerCode, rewriteStartLinks, isPartnerVisit, startUrl,
 } from '../../../Content/StaticFiles/partners/partner-visit.mjs';
 
 // The nfc.cool share link (service spec 2026-11-24, "5. nfc.cool share link"):
@@ -98,4 +98,15 @@ test('rewriteStartLinks sends only the [data-team-start] buttons through the par
   assert.equal(other.getAttribute('href'), 'https://business.nfc.cool/partners/join/');
   assert.equal(rewriteStartLinks(root, '<bad>'), 0, 'never a code that is not one');
   assert.equal(rewriteStartLinks(root, null), 0);
+});
+
+test('visitCode: a fresh p counts even where the browser keeps nothing', () => {
+  assert.equal(visitCode('?p=abc123', throwing, t), 'abc123');
+  assert.equal(visitCode('?p=abc123', null, t), 'abc123');
+  assert.equal(visitCode('', throwing, t), null);
+  const mem = memory();
+  rememberPartner('?p=kept-one', mem, t);
+  assert.equal(visitCode('', mem, t + DAY), 'kept-one');
+  assert.equal(visitCode('?p=newer1', mem, t + DAY), 'newer1');
+  assert.equal(visitCode('?p=<bad>', mem, t + DAY), 'kept-one');
 });

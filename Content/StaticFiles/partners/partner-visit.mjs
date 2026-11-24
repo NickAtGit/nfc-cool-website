@@ -58,6 +58,12 @@ export function partnerCode(storage = defaultStorage(), now = Date.now()) {
   }
 }
 
+// The partner this page is visited for: a fresh valid `p` in `search` (even where the browser
+// keeps nothing), else the code kept within 30 days.
+export function visitCode(search, storage = defaultStorage(), now = Date.now()) {
+  return codeFrom(search) || partnerCode(storage, now);
+}
+
 export function isPartnerVisit(storage = defaultStorage(), now = Date.now()) {
   return partnerCode(storage, now) !== null;
 }
@@ -80,9 +86,7 @@ export function rewriteStartLinks(root, code) {
 
 if (typeof document !== 'undefined' && typeof location !== 'undefined') {
   const storage = defaultStorage();
-  // This page follows a fresh code even where the browser keeps nothing.
-  const fresh = codeFrom(location.search);
-  if (fresh) rememberPartner(location.search, storage);
-  const code = fresh || partnerCode(storage);
+  rememberPartner(location.search, storage);
+  const code = visitCode(location.search, storage);
   if (code) rewriteStartLinks(document, code);
 }

@@ -4,9 +4,9 @@
 // country the service reads from the visitor's IP (business.nfc.cool/prices/country/, DB-IP Lite,
 // neither logged nor stored there), else the browser's language region; the tier and currency
 // from /prices/prices.json, which mirrors the service (web/page_plan/tiers.py), so the page shows
-// what Checkout will charge. A partner's visitor (partner-visit.mjs) buys on Creem, so sees
-// Creem's currency. No cookies, no tracking; without JS the built default stays.
-import { isPartnerVisit } from '../partners/partner-visit.mjs';
+// what Checkout will charge. A partner's visitor (partner-visit.mjs) buys a team on Creem, so sees
+// Creem's currency on team prices. No cookies, no tracking; without JS the built default stays.
+import { visitCode } from '../partners/partner-visit.mjs';
 
 export const COUNTRY_URL = 'https://business.nfc.cool/prices/country/';
 export const COUNTRY_WAIT_MS = 1500;
@@ -73,6 +73,13 @@ export function formatPrice(data, amount, currency, locale) {
   return format.after.includes(currency) ? `${number}\u00A0${symbol}` : `${symbol}${number}`;
 }
 
+// What a partner's buyer pays on Creem: a team's seats and team pages. A Page plan of one's own
+// stays on Stripe, so in Stripe's currency, on the same page too.
+export function isTeamProduct(product) {
+  return product === 'seat' || String(product).startsWith('team_');
+}
+
+// `options.creem`: a partner's visit; it changes only the team products' currency.
 export function applyRegionPrices(root, data, country, options = {}) {
   const locale = root.documentElement.lang || 'en';
   root.querySelectorAll('[data-price]').forEach(el => {
@@ -80,7 +87,8 @@ export function applyRegionPrices(root, data, country, options = {}) {
     const interval = el.getAttribute('data-interval');
     if (!data.amounts[product] || !['month', 'year', 'saving'].includes(interval)) return;
     const quantity = Number(el.getAttribute('data-quantity') || 1);
-    const { amount, currency } = priceFor(data, product, interval, country, quantity, options);
+    const creem = Boolean(options.creem) && isTeamProduct(product);
+    const { amount, currency } = priceFor(data, product, interval, country, quantity, { creem });
     el.textContent = formatPrice(data, amount, currency, locale);
   });
 }
@@ -90,6 +98,6 @@ if (typeof document !== 'undefined') {
     fetch('/prices/prices.json').then(r => (r.ok ? r.json() : Promise.reject(r.status))),
     visitorCountry(globalThis.fetch.bind(globalThis), navigator.language),
   ])
-    .then(([data, country]) => applyRegionPrices(document, data, country, { creem: isPartnerVisit() }))
+    .then(([data, country]) => applyRegionPrices(document, data, country, { creem: visitCode(location.search) !== null }))
     .catch(() => { /* the built default stays */ });
 }
