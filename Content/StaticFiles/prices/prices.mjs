@@ -4,9 +4,9 @@
 // country the service reads from the visitor's IP (business.nfc.cool/prices/country/, DB-IP Lite,
 // neither logged nor stored there), else the browser's language region; the tier and currency
 // from /prices/prices.json, which mirrors the service (web/page_plan/tiers.py), so the page shows
-// what Checkout will charge. A partner's visitor (partner-visit.mjs) buys a team on Creem, so sees
+// what Checkout will charge. A partner's visitor (an address with ?p, partner-visit.mjs) buys a team on Creem, so sees
 // Creem's currency on team prices. No cookies, no tracking; without JS the built default stays.
-import { visitCode } from '../partners/partner-visit.mjs';
+import { isPartnerVisit } from '../partners/partner-visit.mjs';
 
 export const COUNTRY_URL = 'https://business.nfc.cool/prices/country/';
 export const COUNTRY_WAIT_MS = 1500;
@@ -98,6 +98,6 @@ if (typeof document !== 'undefined') {
     fetch('/prices/prices.json').then(r => (r.ok ? r.json() : Promise.reject(r.status))),
     visitorCountry(globalThis.fetch.bind(globalThis), navigator.language),
   ])
-    .then(([data, country]) => applyRegionPrices(document, data, country, { creem: visitCode(location.search) !== null }))
+    .then(([data, country]) => applyRegionPrices(document, data, country, { creem: isPartnerVisit(location.search) }))
     .catch(() => { /* the built default stays */ });
 }

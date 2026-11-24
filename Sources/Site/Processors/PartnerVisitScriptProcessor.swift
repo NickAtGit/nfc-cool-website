@@ -1,10 +1,12 @@
 import Foundation
 import SiteKit
 
-/// Loads `/partners/partner-visit.mjs` on every page with a "Start a team" button (`data-team-start`,
-/// written by `TeamButton`): a partner's share link (`/business-card/teams/?p=<code>`) keeps the
-/// code for 30 days, and the script sends those buttons through the partner's link on
-/// business.nfc.cool. Pages without such a button never load it (`prices.mjs` imports it itself).
+/// Loads `/partners/partner-visit.mjs` on every page: a partner's share link
+/// (`/business-card/teams/?p=<code>`) keeps its code only in the address, so whichever page the
+/// visitor goes on to (Teams, Pricing, Features, another language) must pass `p` on to its links
+/// and to the "Start a team" and "Log in" links on business.nfc.cool. A module script is deferred,
+/// and without a `p` in the address it changes nothing. Standalone pages (`<head data-standalone>`)
+/// are left alone.
 struct PartnerVisitScriptProcessor: OutputProcessor {
    private let tag = "<script type=\"module\" src=\"/partners/partner-visit.mjs\"></script>"
 
@@ -12,7 +14,7 @@ struct PartnerVisitScriptProcessor: OutputProcessor {
       guard let enumerator = FileManager.default.enumerator(at: outputDirectory, includingPropertiesForKeys: nil) else { return }
       for case let url as URL in enumerator where url.pathExtension == "html" {
          guard var html = try? String(contentsOf: url, encoding: .utf8) else { continue }
-         guard html.contains(" data-team-start"), !html.contains("/partners/partner-visit.mjs") else { continue }
+         guard !html.contains("<head data-standalone"), !html.contains("/partners/partner-visit.mjs") else { continue }
          guard let bodyEnd = html.range(of: "</body>", options: .backwards) else { continue }
          html.insert(contentsOf: self.tag, at: bodyEnd.lowerBound)
          try? html.write(to: url, atomically: true, encoding: .utf8)

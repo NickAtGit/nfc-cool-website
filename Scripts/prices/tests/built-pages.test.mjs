@@ -92,10 +92,18 @@ test('the Pages page is built, unlisted and priced', { skip: !built }, () => {
   assert.ok(!html.includes('Page Ordering'), 'legacy plan name');
 });
 
-test('the Teams page loads partner-visit.mjs once, and its Start a team buttons carry data-team-start', { skip: !built }, () => {
+test('every page loads partner-visit.mjs once (a partner\'s ?p goes on to every page), standalone ones never', { skip: !built }, () => {
+  for (const path of htmlFiles()) {
+    const html = readFileSync(path, 'utf8');
+    if (!html.includes('</body>')) continue;
+    const count = html.split('/partners/partner-visit.mjs').length - 1;
+    assert.equal(count, html.includes('<head data-standalone') ? 0 : 1, `${path} loads partner-visit.mjs ${count} times`);
+  }
+});
+
+test('the Teams page\'s Start a team buttons carry data-team-start', { skip: !built }, () => {
   for (const path of ['business-card/teams/index.html', 'de/business-card/teams/index.html', 'business-card/index.html']) {
     const html = read(path);
-    assert.equal(html.split('/partners/partner-visit.mjs').length - 1, 1, `${path} must load partner-visit.mjs once`);
     const starts = [...html.matchAll(/<a href="https:\/\/business\.nfc\.cool\/org\/start\/"([^>]*)>/g)];
     assert.ok(starts.length > 0, `${path} has no Start a team button`);
     for (const [, rest] of starts) assert.match(rest, /data-team-start/, `${path}: a Start a team link without data-team-start`);

@@ -14,7 +14,7 @@ import SiteKit
 /// - `{{TEAM_BUTTON}}`: "Start a team" (`teamButtonKicker`, `teamButtonLabel`),
 ///   in the `/business-card/teams/` hero and the closing call to action of both
 ///   `/business-card/` and `/business-card/teams/`. It carries `data-team-start`,
-///   which a partner's share link rewrites (`partners/partner-visit.mjs`). The `/business-card/` hero
+///   to which a partner's share link adds its `?p` (`partners/partner-visit.mjs`). The `/business-card/` hero
 ///   keeps its own copy in the markdown, because its kicker reads "For companies".
 /// - `{{PARTNER_BUTTON}}`: "Become a partner" (`partnerButtonKicker`,
 ///   `partnerButtonLabel`), on `/business-card/partners/`.
@@ -38,8 +38,8 @@ enum TeamButton {
       token: "{{TEAM_BUTTON}}", href: "https://business.nfc.cool/org/start/", modifier: "",
       icon: ##"<svg viewBox="0 0 26 24" width="35" height="32" aria-hidden="true"><g fill="currentColor"><circle cx="18" cy="8" r="3.9"/><path d="M11 21.500c0-4.700 3-7.800 7-7.800s7 3.100 7 7.800c0 .6-.4 1-1 1H12c-.6 0-1-.4-1-1z"/></g><g fill="currentColor" stroke="#fff" stroke-width="1.700" paint-order="stroke"><circle cx="9.500" cy="7" r="4.800"/><path d="M1 21c0-5.400 3.700-8.500 8.500-8.500S18 15.600 18 21c0 .9-.6 1.500-1.500 1.500h-14C1.600 22.500 1 21.900 1 21z"/></g></svg>"##,
       kicker: .teamButtonKicker, label: .teamButtonLabel,
-      // A partner's visitor (`?p=<code>`, `/partners/partner-visit.mjs`) goes through the
-      // partner's link instead; `PartnerVisitScriptProcessor` loads that script where this is.
+      // A partner's visitor (`?p=<code>` in the address, `/partners/partner-visit.mjs`, loaded on
+      // every page by `PartnerVisitScriptProcessor`) opens /org/start/?p=<code>.
       attributes: " data-team-start")
 
    /// A person with a plus: joining the programme.
