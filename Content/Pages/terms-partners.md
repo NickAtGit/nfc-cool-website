@@ -175,13 +175,13 @@ A team is credited to you in one of two ways, and each team is credited to one p
 
 ### Your link
 
-Your link is business.nfc.cool/partners/r/ followed by your code. It opens the Teams page on NFC.cool, in the visitor's language.
+Your link is nfc.cool/business-card/teams/?p= followed by your code. It opens the Teams page on NFC.cool, in the visitor's language. Two more links are yours too: business.nfc.cool/partners/r/ followed by your code, which opens the same page, and the link on your Creem dashboard, which opens our team sign-up. What follows applies to all three.
 
 <ul>
 <li>Opening it remembers you in that browser for 30 days from the last time it was opened. If the business then starts a team there and buys it within those 30 days, the team is credited to you.</li>
 <li>If the business opens another partner's link later, the last link opened counts.</li>
 <li>One opening of your link credits one purchase. For a second team, the business opens your link again.</li>
-<li>Your link is remembered by a cookie in the browser. If the business buys in another browser or on another device, or after clearing or blocking cookies, the team cannot be credited to you.</li>
+<li>Your link is remembered by the browser, in a cookie or in the site's storage. If the business buys in another browser or on another device, or after clearing or blocking cookies or site data, the team cannot be credited to you.</li>
 <li>A team that is already credited to a partner stays with that partner.</li>
 <li>The demo address in your partner area carries your code, and remembers you in the same way when it is opened.</li>
 </ul>
@@ -197,7 +197,7 @@ You set up the team for your client and hand it over. See the next section.
 <li>When it is ready, you make a take-over link and send it to your client. Only you can make it. It works once, for 7 days. A new link cancels the one before.</li>
 <li>You cannot use the take-over link yourself.</li>
 <li>When your client takes the team over, they become its only owner and you leave the team. Everything set up while you ran it stops reaching it: other owners and admins become members (your client can promote them again), webhooks stop, other people's access tokens stop working, open invitations and ownership offers are cancelled, and HubSpot and Salesforce are disconnected.</li>
-<li>Your client then chooses the seats and pays on Creem. Whether the team gets a free trial first follows the Business Card terms.</li>
+<li>The take-over link comes in two kinds: Pay now, where your client pays at once with no trial, and Start with a trial. With either, you set the seats, monthly or yearly billing and the billing country you agreed with your client, and after taking the team over your client goes straight to Creem's checkout with them. Whether the team gets a free trial follows the Business Card terms.</li>
 <li>A team is handed over once. After that it is never yours to hand over again, and it stays credited to you.</li>
 </ul>
 
@@ -207,7 +207,7 @@ You set up the team for your client and hand it over. See the next section.
 <li>Purchases in the App Store or Google Play.</li>
 <li>Payments a team makes in any other way than on Creem.</li>
 <li>Anything other than a team's subscription to NFC.cool Business Card for Teams.</li>
-<li>Your own purchases, and purchases made in a browser where you are signed in as yourself.</li>
+<li>Your own purchases, and purchases made in a browser where you are signed in as yourself. Buying through your own link, signed in or not, is never credited.</li>
 <li>A team you belong to when it first buys. If you join a team later to help it, what you earn on it does not change.</li>
 <li>A team bought before you accepted Creem's invite.</li>
 <li>A team that is already credited to another partner.</li>
