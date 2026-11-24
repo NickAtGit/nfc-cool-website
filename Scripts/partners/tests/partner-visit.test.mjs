@@ -78,10 +78,17 @@ test('Start a team and Log in on business.nfc.cool get p, straight to the page',
   assert.equal(withCode('https://business.nfc.cool/org/login/', 'abc123', PAGE), 'https://business.nfc.cool/org/login/?p=abc123');
 });
 
+test('the demo on business.nfc.cool gets p: its teams and the guided tour', () => {
+  assert.equal(withCode('https://business.nfc.cool/demo/', 'abc123', PAGE), 'https://business.nfc.cool/demo/?p=abc123');
+  assert.equal(withCode('https://business.nfc.cool/demo/tour/', 'abc123', PAGE), 'https://business.nfc.cool/demo/tour/?p=abc123');
+  assert.equal(withCode('https://business.nfc.cool/demo/estate/?x=1#top', 'abc123', PAGE), 'https://business.nfc.cool/demo/estate/?x=1&p=abc123#top');
+  assert.equal(withCode('https://business.nfc.cool/demo', 'abc123', PAGE), 'https://business.nfc.cool/demo?p=abc123');
+});
+
 test('other sites, other business.nfc.cool pages, mailto, tel, anchors and files keep their address', () => {
   for (const href of [
     'https://apps.apple.com/app/id123', 'https://example.com/', 'http://nfc.cool.evil.com/',
-    'https://business.nfc.cool/partners/join/', 'https://business.nfc.cool/demo/tour/',
+    'https://business.nfc.cool/partners/join/', 'https://business.nfc.cool/demonstration/',
     'https://business.nfc.cool/org/start/page/', 'https://business.nfc.cool/org/',
     'mailto:hello@nfc.cool', 'tel:+351000000', 'javascript:void(0)', '#pricing', '', '   ',
     '/files/brochure.pdf', '/images/logo.png', '/downloads/kit.zip', '/card.vcf', 'https://nfc.cool/kit/Logo.SVG',

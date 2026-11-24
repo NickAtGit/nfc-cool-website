@@ -2,8 +2,8 @@
 // partners.link.share_url_for). The code travels only in the address: this browser stores nothing
 // about it (no cookie, no storage). While the page's own address carries a valid `p`, every link
 // to another nfc.cool page (Pricing, Features, the language menu, links opened in a new tab) and
-// every link to business.nfc.cool's /org/start/ and /org/login/ gets the same `p`, so the code
-// reaches the team sign-up or sign-in, where the server keeps it with the account. "Start a team"
+// every link to business.nfc.cool's /org/start/, /org/login/ and the demo (/demo/...) gets the same
+// `p`, so the code reaches the team sign-up or sign-in, where the server keeps it with the account. "Start a team"
 // (`data-team-start`, written by TeamButton.swift) thus opens /org/start/?p=<code> directly.
 // prices.mjs asks isPartnerVisit() to show Creem's currency on team prices, as the partner's buyer
 // pays on Creem. A page opened without a valid `p` changes nothing. Nothing is sent anywhere by
@@ -13,6 +13,8 @@ const CODE = /^[A-Za-z0-9_-]{4,40}$/;
 const SITE_ORIGINS = ['https://nfc.cool', 'https://www.nfc.cool'];
 const BUSINESS_ORIGIN = 'https://business.nfc.cool';
 const BUSINESS_PATHS = ['/org/start/', '/org/login/'];
+// The demo (its teams and the guided tour), which carries p onward itself.
+const DEMO = /^\/demo(\/|$)/;
 // Files, not pages: a download keeps its plain address.
 const FILE = /\.(pdf|png|jpe?g|gif|webp|avif|svg|ico|zip|vcf|ics|pkpass|json|xml|txt|csv|mp4|webm|mov|mp3|glb|js|mjs|css|woff2?|ttf)$/i;
 
@@ -48,7 +50,7 @@ export function withCode(href, code, base) {
   }
   if (url.protocol !== 'https:' && url.protocol !== 'http:') return null;
   const onSite = url.origin === here.origin || SITE_ORIGINS.includes(url.origin);
-  const toSignUp = url.origin === BUSINESS_ORIGIN && BUSINESS_PATHS.includes(url.pathname);
+  const toSignUp = url.origin === BUSINESS_ORIGIN && (BUSINESS_PATHS.includes(url.pathname) || DEMO.test(url.pathname));
   if (onSite ? FILE.test(url.pathname) : !toSignUp) return null;
   url.searchParams.set('p', code);
   // A link written relative to this page stays relative.
