@@ -1,6 +1,7 @@
 ---
 title: "Бесплатная цифровая визитка с NFC и QR-кодом"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "Создай бесплатную цифровую визитку в телефоне. Делись касанием NFC, QR-кодом, через App Clip или Apple Wallet, а собеседник сохранит тебя одним нажатием."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

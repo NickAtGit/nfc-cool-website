@@ -103,6 +103,7 @@ struct TagListingRenderer: Renderer {
       <p class="tag-page-back"><a href="\(context.router.tagsIndexPath())">\(context.s(.tagsBackAll).htmlEscaped)</a></p>
       \(renderTitleWithBrandTail(displayName, tagName: "h1", classAttr: "blog-index-title"))
       <p class="blog-index-subtitle">\(description.htmlEscaped)</p>
+      \(Self.productLink(for: tag, context: context))
       """
       let heroHTML = renderPageHero(
          modifier: "blog-index-hero",
@@ -276,6 +277,19 @@ struct TagListingRenderer: Renderer {
    /// taking `UIStrings` rather than a `BuildContext`.
    static func displayName(for slug: String, strings: UIStrings) -> String {
       strings.string(forRawKey: "tagName_\(slug)") ?? slug
+   }
+
+   /// Tags that have a product page of their own, and the path of that page
+   /// under the locale's home. The link text is the `tagProduct_<slug>` key.
+   private static let productPages: [String: String] = ["business-cards": "business-card/"]
+
+   /// The hero's link from a tag to its product page, styled like the blog
+   /// index's feed link. Empty for tags without a product page.
+   private static func productLink(for slug: String, context: BuildContext) -> String {
+      guard let path = self.productPages[slug],
+            let label = context.uiStrings.string(forRawKey: "tagProduct_\(slug)")
+      else { return "" }
+      return "<a class=\"blog-index-rss\" href=\"\(context.router.homePath())\(path)\">\(label.htmlEscaped) <span class=\"tag-product-arrow\" aria-hidden=\"true\">&rarr;</span></a>"
    }
 
    /// One-sentence tag summary from the `tagDesc_<slug>` catalog key, used for

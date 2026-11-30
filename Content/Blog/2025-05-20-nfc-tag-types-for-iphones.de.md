@@ -56,7 +56,7 @@ Die Modelle NTAG213, NTAG215 und NTAG216 sind die beliebtesten dieser Serie und 
 
 Noch ein Tipp aus der Praxis, der mir viel Frust erspart hat: Je größer der Tag und seine Antenne, desto zuverlässiger erkennt ihn ein NFC-Reader. Von den ganz billigen, hauchdünnen Stickern würde ich die Finger lassen, wenn es bei deinem Projekt auf Zuverlässigkeit ankommt. Die paar Cent Ersparnis sind es nicht wert, wenn der Tag erst beim dritten Anlauf gelesen wird.
 
-Hauptsächlich lesen iPhones per NFC sogenannte NDEF-Nachrichten (NFC Data Exchange Format): URLs, reinen Text oder vCards, also digitale Visitenkarten. Jeder Tag, der NDEF unterstützt, und das tun die meisten NTAG-Tags, ist für iPhone-Nutzer eine solide Wahl. Und wenn du dann tatsächlich etwas auf einen Tag schreiben willst: Dafür habe ich eine Schritt-für-Schritt-Anleitung [zum Beschreiben von NFC-Tags mit dem iPhone](/de/blog/write-nfc-tags-iphone/) geschrieben.
+Hauptsächlich lesen iPhones per NFC sogenannte NDEF-Nachrichten (NFC Data Exchange Format): URLs, reinen Text oder vCards, also [digitale Visitenkarten](/de/business-card/). Jeder Tag, der NDEF unterstützt, und das tun die meisten NTAG-Tags, ist für iPhone-Nutzer eine solide Wahl. Und wenn du dann tatsächlich etwas auf einen Tag schreiben willst: Dafür habe ich eine Schritt-für-Schritt-Anleitung [zum Beschreiben von NFC-Tags mit dem iPhone](/de/blog/write-nfc-tags-iphone/) geschrieben.
 
 ---
 

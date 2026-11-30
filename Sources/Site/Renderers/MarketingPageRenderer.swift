@@ -204,7 +204,8 @@ struct MarketingPageRenderer: Renderer {
       let withTables = try PricingTableRenderer.resolvePricingTokens(in: page.htmlContent, locale: page.locale, context: context)
       let withButton = TeamButton.resolveTokens(in: withTables, context: context)
       // `{{PRICE:…}}` last, so tokens inside pricing-table cells are resolved too.
-      let body = try PriceToken.resolveTokens(in: withButton, locale: page.locale, context: context)
+      let priced = try PriceToken.resolveTokens(in: withButton, locale: page.locale, context: context)
+      let body = Self.insertingRelatedPosts(into: priced, page: page, context: context)
       // Nested slugs (`apps/qr-code-scanner`) carry a `/`, which is not valid
       // inside a CSS class name - flatten it for the styling hooks.
       let cssSlug = page.slug.replacingOccurrences(of: "/", with: "-")
@@ -223,6 +224,59 @@ struct MarketingPageRenderer: Renderer {
          .appendingPathComponent("index.html")
 
       return OutputFile(outputPath: outputPath, content: html)
+   }
+
+   /// A page's `relatedPosts:` frontmatter (a one-line list of blog post slugs, e.g.
+   /// `nfc-business-card-vs-qr-code`) becomes a grid of post cards placed just
+   /// before the page's closing `.landing-final-cta`, or at the end if it has
+   /// none. Product pages otherwise link to almost none of the posts written
+   /// about them. Titles and summaries come from the post in the page's own
+   /// language, so every locale lists the same slugs untranslated. A slug with
+   /// no emitted post in this locale is skipped rather than linked to a 404.
+   private static func insertingRelatedPosts(into body: String, page: Page, context: BuildContext) -> String {
+      let slugs = Self.relatedPostSlugs(of: page)
+      guard !slugs.isEmpty else { return body }
+      let defaultLang = context.config.effectiveDefaultLanguage
+      let dateFormatter = BlogPostRenderer.dateFormatter(for: context.uiStrings.locale)
+      var postsBySlug: [String: (Page, ContentSection)] = [:]
+      for section in context.sections {
+         for post in section.pages where LocalizedContent.isEmitted(post, defaultLanguage: defaultLang) {
+            postsBySlug[post.slug] = (post, section)
+         }
+      }
+      let cards = slugs.compactMap { slug -> String? in
+         guard let (post, section) = postsBySlug[slug] else { return nil }
+         return BlogPostRenderer.card(for: post, href: context.router.pagePath(for: post, in: section.config), dateFormatter: dateFormatter)
+      }.joined()
+      guard !cards.isEmpty else { return body }
+      let html = """
+      <section class="blog-post-related">
+         <div class="landing-container">
+            <h2 class="landing-section-title">\(context.s(.blogRelated).htmlEscaped)</h2>
+            <div class="blog-card-grid">\(cards)</div>
+         </div>
+      </section>
+      """
+      let marker = "<section class=\"landing-final-cta\">"
+      guard let range = body.range(of: marker) else { return body + html }
+      return body.replacingCharacters(in: range, with: html + marker)
+   }
+
+   /// SiteKit's `StaticPageLoader` keeps no custom frontmatter (`page.extensions`
+   /// is empty for static pages), so the one-line flow list
+   /// `relatedPosts: ["a", "b"]` is read from the source file's frontmatter.
+   private static func relatedPostSlugs(of page: Page) -> [String] {
+      guard let source = try? String(contentsOf: page.sourcePath, encoding: .utf8),
+            source.hasPrefix("---"),
+            let end = source.range(of: "\n---", range: source.index(source.startIndex, offsetBy: 3)..<source.endIndex)
+      else { return [] }
+      let frontmatter = source[..<end.lowerBound]
+      guard let line = frontmatter.split(separator: "\n").first(where: { $0.hasPrefix("relatedPosts:") }) else { return [] }
+      return line.dropFirst("relatedPosts:".count)
+         .trimmingCharacters(in: CharacterSet(charactersIn: " []"))
+         .split(separator: ",")
+         .map { $0.trimmingCharacters(in: CharacterSet(charactersIn: " \"'")) }
+         .filter { !$0.isEmpty }
    }
 
    /// Emits a tiny meta-refresh redirect for a fallback page (e.g.

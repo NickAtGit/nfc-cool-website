@@ -1,6 +1,7 @@
 ---
 title: "Digitale Visitenkarten für Teams: eine Marke, ein Lead-Postfach"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Digitale Visitenkarten für Teams: ab zwei Plätzen, mit 14-tägigem Test. Eine einheitliche Marke, ein gemeinsames Lead-Postfach, HubSpot und Webhooks."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

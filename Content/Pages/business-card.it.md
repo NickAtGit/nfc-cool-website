@@ -1,6 +1,7 @@
 ---
 title: "Biglietto da visita digitale gratis: app NFC e QR"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "Crea gratis un biglietto da visita digitale sul telefono. Condividilo via NFC, codice QR, App Clip o Apple Wallet e chi lo riceve ti salva con un tocco."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

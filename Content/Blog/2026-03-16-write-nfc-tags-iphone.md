@@ -99,7 +99,7 @@ The most common use, and the one I reach for most. Write any web address, and ta
 
 **Practical uses:**
 - Restaurant menu link on a table tag
-- Portfolio or LinkedIn profile on a business card
+- Portfolio or LinkedIn profile on a [business card](/business-card/)
 - Product page link on retail shelf tags
 - Feedback form link at reception
 

@@ -99,7 +99,7 @@ Penggunaan paling umum, dan yang paling sering saya gunakan. Tulis alamat web ap
 
 **Penggunaan praktis:**
 - Tautan menu restoran di tag meja
-- Portofolio atau profil LinkedIn di kartu nama
+- Portofolio atau profil LinkedIn di [kartu nama](/id/business-card/)
 - Tautan halaman produk di tag rak ritel
 - Tautan formulir umpan balik di resepsionis
 

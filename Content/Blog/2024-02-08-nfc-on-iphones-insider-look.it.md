@@ -61,7 +61,7 @@ Vale la pena citare due livelli di difesa, gli stessi che mi ritrovo a spiegare 
 - **La distanza.** Pochi centimetri sono difficili da intercettare senza un'antenna che si nota subito: è il modello di minaccia attorno a cui l'NFC è stato progettato fin dall'inizio.
 - **La tokenizzazione.** Apple Pay non trasmette mai il numero reale della carta. Ogni transazione usa un Device Account Number più un crittogramma monouso, generato dentro il Secure Element. Nemmeno un terminale compromesso riesce a riutilizzarlo.
 
-Con la lettura dei tag la superficie di attacco cambia: la fiducia si sposta sul tag stesso. Se controlli tu quello che c'è sopra, come nelle automazioni di casa tua o nel tuo biglietto da visita, non c'è problema. Se invece avvicini il telefono a un tag qualsiasi trovato in giro, iOS ti mostra comunque una richiesta di conferma prima che accada qualcosa. Quando ho bisogno che sia il tag a custodire un segreto, e non solo a indicarne uno, ricorro ai tag crittografici: ne ho parlato in [come conservare segreti cifrati sui tag NFC](/it/blog/nfc-safe-encrypted-secrets/).
+Con la lettura dei tag la superficie di attacco cambia: la fiducia si sposta sul tag stesso. Se controlli tu quello che c'è sopra, come nelle automazioni di casa tua o nel [tuo biglietto da visita](/it/business-card/), non c'è problema. Se invece avvicini il telefono a un tag qualsiasi trovato in giro, iOS ti mostra comunque una richiesta di conferma prima che accada qualcosa. Quando ho bisogno che sia il tag a custodire un segreto, e non solo a indicarne uno, ricorro ai tag crittografici: ne ho parlato in [come conservare segreti cifrati sui tag NFC](/it/blog/nfc-safe-encrypted-secrets/).
 
 ---
 

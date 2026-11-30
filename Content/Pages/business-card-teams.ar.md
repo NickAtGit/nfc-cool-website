@@ -1,6 +1,7 @@
 ---
 title: "بطاقات العمل الرقمية للفرق: علامة تجارية واحدة وصندوق واحد للعملاء المحتملين"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "بطاقات العمل الرقمية للفرق: بدءًا من مقعدين، مع تجربة لمدة ١٤ يومًا. علامة تجارية واحدة مقفلة، وصندوق وارد مشترك للعملاء المحتملين، وHubSpot وwebhooks."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

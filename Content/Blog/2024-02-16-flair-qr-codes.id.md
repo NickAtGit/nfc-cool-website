@@ -60,7 +60,7 @@ QR Studio mengekspor PNG tajam hingga 4096×4096 piksel, sehingga Anda tidak per
 
 ## Di mana kepribadian benar-benar terbayar
 
-Kode QR yang dikustomisasi bukan hanya soal estetika - mereka mudah dikenali. Kode QR bermerek di museum, menu restoran, label produk, atau kartu nama memberitahu pemirsa "ini konten yang dikurasi, bukan spam". 0,5 detik kepercayaan yang diperoleh adalah perbedaan antara pemindaian dan penolakan.
+Kode QR yang dikustomisasi bukan hanya soal estetika - mereka mudah dikenali. Kode QR bermerek di museum, menu restoran, label produk, atau [kartu nama](/id/business-card/) memberitahu pemirsa "ini konten yang dikurasi, bukan spam". 0,5 detik kepercayaan yang diperoleh adalah perbedaan antara pemindaian dan penolakan.
 
 Itulah yang QR Studio dibangun untuk: kode yang menarik dan tetap bisa dipindai, siap untuk ditempatkan dalam desain apa pun.
 

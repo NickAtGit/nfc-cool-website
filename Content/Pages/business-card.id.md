@@ -1,6 +1,7 @@
 ---
 title: "Aplikasi kartu nama digital gratis, NFC & QR"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "Buat kartu nama digital gratis di ponsel. Bagikan lewat NFC, kode QR, App Clip, atau Apple Wallet, dan penerima menyimpan kontak Anda sekali ketuk."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

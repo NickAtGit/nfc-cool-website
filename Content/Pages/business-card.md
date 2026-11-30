@@ -1,6 +1,7 @@
 ---
 title: "Free Digital Business Card App with NFC & QR"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "Make a free digital business card on your phone. Share it with an NFC tap, a QR code, App Clip or Apple Wallet, and they save you in one tap."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

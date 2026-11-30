@@ -101,7 +101,7 @@ Der meiste Speicher in der NTAG-Reihe für Endkunden, und der Tag, zu dem ich gr
 | Anwendungsfall | Empfohlener Tag | Warum |
 |---|---|---|
 | Website-URL | NTAG213 | Wenig Daten, am günstigsten |
-| Digitale Visitenkarte | NTAG213 oder NTAG215 | Der Link braucht etwa 100 Zeichen |
+| [Digitale Visitenkarte](/de/business-card/) | NTAG213 oder NTAG215 | Der Link braucht etwa 100 Zeichen |
 | WLAN teilen | NTAG215 | Zugangsdaten können lang werden |
 | Komplette vCard auf dem Tag | NTAG216 | Braucht mehr Speicher |
 | Smart-Home-Auslöser | NTAG213 | Braucht nur eine eindeutige ID |

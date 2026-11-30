@@ -1,6 +1,7 @@
 ---
 title: "免费电子名片 App，支持 NFC 和二维码"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "在手机上免费制作电子名片。通过 NFC 轻触、二维码、App Clip 或 Apple Wallet 分享，对方一点就能保存你的联系方式。"
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

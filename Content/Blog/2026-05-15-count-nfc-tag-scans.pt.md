@@ -53,7 +53,7 @@ Uma tag que se conta a si própria parece um truque engenhoso até que a associa
 
 **Limitar o acesso gratuito.** Como a contagem viaja em cada toque, pode agir sobre ela. Faça uma promoção em que as primeiras cem leituras recebem a versão de demonstração e as leituras posteriores são redirecionadas para outro lado. Uma tiragem limitada pode entregar a recompensa completa até o contador ultrapassar um limiar que escolheu. A tag aplica o "primeiro a chegar, primeiro a ser servido" sem um sistema de inscrição por trás.
 
-**Acompanhar a interação.** Cole uma tag num cartão de visita, num cartaz, numa caixa de produto ou numa montra, e o contador torna-se uma métrica de interação discreta. Consegue ver se um cartão foi tocado duas vezes ou duzentas, sem ter de construir uma infraestrutura de análise para isso.
+**Acompanhar a interação.** Cole uma tag num [cartão de visita](/pt/business-card/), num cartaz, numa caixa de produto ou numa montra, e o contador torna-se uma métrica de interação discreta. Consegue ver se um cartão foi tocado duas vezes ou duzentas, sem ter de construir uma infraestrutura de análise para isso.
 
 **Provar a autenticidade.** O contador só sobe - não pode ser revertido. Um número que só pode aumentar é difícil de falsificar de forma convincente, e é por isso que acho que merece o seu lugar em artigos de edição limitada e verificações antifalsificação. Uma tag genuína tem um histórico plausível e crescente; uma clonada não. Se esse lado do NFC lhe interessa, aprofundei-o em [como o NFC mantém segredos encriptados em segurança](/pt/blog/nfc-safe-encrypted-secrets/).
 

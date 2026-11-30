@@ -61,7 +61,7 @@ Two layers of defence are worth mentioning, and they're the two I find myself ex
 - **Range.** A few centimetres is hard to intercept without a noticeable antenna - this is the original threat model NFC was designed around.
 - **Tokenisation.** Apple Pay never transmits your real card number. Each transaction uses a Device Account Number plus a one-time cryptogram, generated inside the Secure Element. Even a compromised terminal can't replay it.
 
-For tag reading, the threat surface is different - the tag itself is the thing being trusted. If you control what's on the tag (your own home automations, your business card), you're fine. If you tap a random tag in a public space, you should still see a confirmation prompt in iOS before anything happens. When I do need a tag to actually hold a secret rather than just point at one, I reach for cryptographic tags, and I covered that in [storing safe, encrypted secrets on NFC tags](/blog/nfc-safe-encrypted-secrets/).
+For tag reading, the threat surface is different - the tag itself is the thing being trusted. If you control what's on the tag (your own home automations, [your business card](/business-card/)), you're fine. If you tap a random tag in a public space, you should still see a confirmation prompt in iOS before anything happens. When I do need a tag to actually hold a secret rather than just point at one, I reach for cryptographic tags, and I covered that in [storing safe, encrypted secrets on NFC tags](/blog/nfc-safe-encrypted-secrets/).
 
 ---
 

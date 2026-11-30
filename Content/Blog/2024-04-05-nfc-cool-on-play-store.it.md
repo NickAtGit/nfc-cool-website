@@ -10,7 +10,7 @@ ogTitle: "NFC.cool ora è sul Play Store"
 ogDescription: "NFC.cool Tools è su Google Play: scansione NFC e scrittura dei tag su Android."
 image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
 ---
-> **Aggiornamento, agosto 2026:** NFC.cool Business Card ora è un'app dedicata anche su Android - [scaricala da Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-it). I biglietti già creati dentro NFC.cool Tools continuano a funzionare, i nuovi nascono nell'app dedicata.
+> **Aggiornamento, agosto 2026:** [NFC.cool Business Card](/it/business-card/) ora è un'app dedicata anche su Android - [scaricala da Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-it). I biglietti già creati dentro NFC.cool Tools continuano a funzionare, i nuovi nascono nell'app dedicata.
 
 **NFC.cool Tools** ora è disponibile sul [Google Play Store](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-it). Dopo anni su iOS è arrivata anche la versione Android, con NFC.cool Business Card già integrata.
 

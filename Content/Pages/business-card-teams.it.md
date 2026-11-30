@@ -1,6 +1,7 @@
 ---
 title: "Biglietti da visita digitali per i team: un solo brand, tutti i lead in un posto"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Biglietti da visita digitali per i team: da due posti, con 14 giorni di prova. Un solo brand bloccato, una casella condivisa dei lead, HubSpot e webhook."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

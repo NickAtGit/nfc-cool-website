@@ -99,7 +99,7 @@ O uso mais comum, e aquele a que mais recorro. Grave qualquer endereço web, e t
 
 **Usos práticos:**
 - Ligação para o menu do restaurante numa tag na mesa
-- Portefólio ou perfil de LinkedIn num cartão de visita
+- Portefólio ou perfil de LinkedIn num [cartão de visita](/pt/business-card/)
 - Ligação para a página do produto em tags nas prateleiras das lojas
 - Ligação para o formulário de feedback na receção
 

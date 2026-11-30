@@ -178,6 +178,8 @@ faq:
 
 relatedReadingTitle: "Okumaya devam et"
 relatedReading:
+  - title: "Dijital Kartvizit Uygulaması"
+    url: "/business-card/"
   - title: "NFC tag'leri tarayıcında çevrimiçi oku"
     url: "/online-nfc-reader/"
   - title: "NFC tag nedir: sıfırdan başlayanlar için tam rehber"

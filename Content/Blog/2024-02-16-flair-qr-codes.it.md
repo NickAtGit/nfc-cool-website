@@ -60,7 +60,7 @@ Lo Studio QR esporta PNG nitidi fino a 4096×4096 pixel, quindi della sgranatura
 
 ## Perché un codice curato rende di più
 
-Un codice QR personalizzato non è solo una questione estetica: è riconoscibile. Un codice con i colori di un marchio dentro un museo, sul menù di un ristorante, sull'etichetta di un prodotto o su un biglietto da visita dice a chi lo guarda "questo è contenuto curato, non spam". Quel mezzo secondo di fiducia è la differenza tra una scansione e una scrollata di spalle.
+Un codice QR personalizzato non è solo una questione estetica: è riconoscibile. Un codice con i colori di un marchio dentro un museo, sul menù di un ristorante, sull'etichetta di un prodotto o su un [biglietto da visita](/it/business-card/) dice a chi lo guarda "questo è contenuto curato, non spam". Quel mezzo secondo di fiducia è la differenza tra una scansione e una scrollata di spalle.
 
 È esattamente questo lo scopo dello Studio QR: codici belli da vedere che si leggono lo stesso, pronti da inserire in qualsiasi grafica.
 

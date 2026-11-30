@@ -1,6 +1,7 @@
 ---
 title: "チーム向けデジタル名刺：ブランドを統一し、リードを一元管理"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "チーム向けのデジタル名刺。2シートから始められ、14日間のトライアルも付いています。すべてのカードでブランドをロックし、リードは共有受信箱に集約。HubSpotとWebhookにも対応しています。トライアル終了前に解約すれば料金はかかりません。"
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

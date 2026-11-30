@@ -10,7 +10,7 @@ ogTitle: "NFC.cool ist jetzt im Play Store"
 ogDescription: "NFC.cool Tools ist jetzt bei Google Play - NFC-Tags scannen und beschreiben auf Android."
 image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
 ---
-> **Update, August 2026:** NFC.cool Business Card gibt es inzwischen auch auf Android als eigenständige App - [hier bei Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-de). Bestehende Karten in NFC.cool Tools funktionieren weiter, neue legst du in der eigenständigen App an.
+> **Update, August 2026:** [NFC.cool Business Card](/de/business-card/) gibt es inzwischen auch auf Android als eigenständige App - [hier bei Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-de). Bestehende Karten in NFC.cool Tools funktionieren weiter, neue legst du in der eigenständigen App an.
 
 **NFC.cool Tools** gibt es ab sofort im [Google Play Store](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-de). Nach Jahren auf iOS ist die Android-Version da - und die NFC.cool Business Card ist direkt mit eingebaut.
 

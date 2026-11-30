@@ -10,7 +10,7 @@ ogTitle: "NFC.cool artık Play Store'da"
 ogDescription: "NFC.cool Tools Google Play'de yayında: Android'de NFC okuma ve tag yazma."
 image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
 ---
-> **Güncelleme, Ağustos 2026:** NFC.cool Business Card artık Android'de de ayrı bir uygulama, [Google Play'den edinebilirsin](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-tr). NFC.cool Tools içindeki mevcut kartlar çalışmayı sürdürüyor; yeniler ayrı uygulamada başlıyor.
+> **Güncelleme, Ağustos 2026:** [NFC.cool Business Card](/tr/business-card/) artık Android'de de ayrı bir uygulama, [Google Play'den edinebilirsin](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-tr). NFC.cool Tools içindeki mevcut kartlar çalışmayı sürdürüyor; yeniler ayrı uygulamada başlıyor.
 
 **NFC.cool Tools** artık [Google Play Store'da](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-tr). Yıllarca iOS'ta kaldıktan sonra Android sürümü yayında ve içinde gömülü NFC.cool Business Card ile birlikte geliyor.
 

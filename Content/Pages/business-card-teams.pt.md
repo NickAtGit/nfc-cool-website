@@ -1,6 +1,7 @@
 ---
 title: "Cartões de visita digitais para equipas: uma marca, todos os leads num só lugar"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Cartões de visita digitais para equipas: a partir de dois lugares, com 14 dias de teste. Uma marca bloqueada, uma caixa de entrada de leads partilhada, HubSpot e webhooks."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

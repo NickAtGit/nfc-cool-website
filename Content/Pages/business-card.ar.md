@@ -1,6 +1,7 @@
 ---
 title: "تطبيق مجاني لبطاقة العمل الرقمية عبر NFC وQR"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "أنشئ بطاقة عمل رقمية مجانية على هاتفك. شاركها بلمسة NFC أو برمز QR أو عبر App Clip أو Apple Wallet، ويحفظك الآخرون بلمسة واحدة."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

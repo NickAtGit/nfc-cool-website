@@ -53,7 +53,7 @@ Una etiqueta que se cuenta a sí misma suena a truco ingenioso hasta que lo comb
 
 **Limitar el acceso gratuito.** Como el recuento viaja con cada toque, puedes actuar sobre él. Haz una promoción donde los primeros cien escaneos reciben la versión de demostración y los escaneos posteriores se redirigen a otro sitio. Una tirada limitada puede entregar la recompensa completa hasta que el contador supere un umbral que hayas elegido. La etiqueta aplica el "primero en llegar, primero en ser servido" sin necesidad de un sistema de registro detrás.
 
-**Hacer seguimiento de interacciones.** Pega una etiqueta en una tarjeta de visita, un cartel, una caja de producto o un escaparate, y el contador se convierte en una métrica de interacción discreta. Puedes ver si una tarjeta ha recibido dos toques o doscientos sin montar una infraestructura de analíticas para ello.
+**Hacer seguimiento de interacciones.** Pega una etiqueta en una [tarjeta de visita](/es/business-card/), un cartel, una caja de producto o un escaparate, y el contador se convierte en una métrica de interacción discreta. Puedes ver si una tarjeta ha recibido dos toques o doscientos sin montar una infraestructura de analíticas para ello.
 
 **Demostrar autenticidad.** El contador solo sube - no se puede revertir. Un número que solo puede aumentar es difícil de falsificar de forma convincente, por eso creo que tiene su lugar en artículos de edición limitada y verificaciones anti-falsificación. Una etiqueta genuina tiene un historial plausible y creciente; una clonada no. Si ese lado del NFC te interesa, lo desarrollé más en [cómo NFC mantiene secretos cifrados a salvo](/es/blog/nfc-safe-encrypted-secrets/).
 

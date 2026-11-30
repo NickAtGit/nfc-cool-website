@@ -101,7 +101,7 @@ The most memory in the consumer NTAG line, and the tag I'd pick if you only buy 
 | Use Case | Recommended Tag | Why |
 |---|---|---|
 | Website URL | NTAG213 | Minimal data, cheapest |
-| Digital business card | NTAG213 or NTAG215 | URL link needs ~100 chars |
+| [Digital business card](/business-card/) | NTAG213 or NTAG215 | URL link needs ~100 chars |
 | Wi-Fi sharing | NTAG215 | Credentials can get long |
 | Full vCard stored on tag | NTAG216 | Needs more memory |
 | Smart home trigger | NTAG213 | Just needs a unique ID |

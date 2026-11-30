@@ -178,6 +178,8 @@ faq:
 
 relatedReadingTitle: "Continue a Ler"
 relatedReading:
+  - title: "App de cartão de visita digital"
+    url: "/business-card/"
   - title: "Ler Tags NFC Online no Seu Navegador"
     url: "/online-nfc-reader/"
   - title: "Tags NFC Explicadas: Um Guia Completo para Principiantes"

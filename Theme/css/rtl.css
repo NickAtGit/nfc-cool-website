@@ -110,6 +110,9 @@ html[lang="ar"] .sk-lang-current {
 [dir="rtl"] .blog-post-nav-older .blog-post-nav-label::before { content: "\2192 "; }
 [dir="rtl"] .blog-post-nav-newer .blog-post-nav-label::after { content: " \2190"; }
 
+/* The tag page's link to its product page points the reading way. */
+[dir="rtl"] .tag-product-arrow { display: inline-block; transform: scaleX(-1); }
+
 /* ============================================================
    Landing (landing.css)
    ============================================================ */

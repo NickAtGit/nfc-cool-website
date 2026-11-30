@@ -60,7 +60,7 @@ QR Studio exports sharp PNG at up to 4096×4096 pixels, so you don't have to wor
 
 ## Where personality actually pays off
 
-Customised QR codes aren't just aesthetic - they're recognisable. A branded QR code in a museum, a restaurant menu, a product label, or a business card tells the viewer "this is curated content, not spam". The 0.5 seconds of trust that buys is the difference between a scan and a pass.
+Customised QR codes aren't just aesthetic - they're recognisable. A branded QR code in a museum, a restaurant menu, a product label, or a [business card](/business-card/) tells the viewer "this is curated content, not spam". The 0.5 seconds of trust that buys is the difference between a scan and a pass.
 
 That's what QR Studio is built for: pretty codes that still scan, ready to drop into any design.
 

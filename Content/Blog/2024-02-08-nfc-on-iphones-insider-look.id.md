@@ -61,7 +61,7 @@ Dua lapisan pertahanan layak disebutkan, dan keduanya adalah yang paling sering 
 - **Jangkauan.** Beberapa sentimeter sulit untuk disadap tanpa antena yang mencolok - ini adalah model ancaman asli yang menjadi dasar desain NFC.
 - **Tokenisasi.** Apple Pay tidak pernah mengirimkan nomor kartu nyata Anda. Setiap transaksi menggunakan Nomor Akun Perangkat ditambah satu kriptogram sekali pakai, yang dihasilkan di dalam Elemen Aman. Bahkan terminal yang dikompromikan pun tidak bisa memutarnya kembali.
 
-Untuk pembacaan tag, permukaan ancaman berbeda - tag itu sendiri adalah hal yang dipercaya. Jika Anda mengontrol apa yang ada di tag (otomasi rumah Anda sendiri, kartu nama Anda), Anda baik-baik saja. Jika Anda mengetuk tag acak di ruang publik, Anda masih harus melihat prompt konfirmasi di iOS sebelum apa pun terjadi. Ketika saya benar-benar memerlukan tag untuk menyimpan rahasia daripada sekadar menunjuk ke salah satunya, saya menggunakan tag kriptografis, dan saya membahasnya di [menyimpan rahasia yang aman dan terenkripsi di tag NFC](/id/blog/nfc-safe-encrypted-secrets/).
+Untuk pembacaan tag, permukaan ancaman berbeda - tag itu sendiri adalah hal yang dipercaya. Jika Anda mengontrol apa yang ada di tag (otomasi rumah Anda sendiri, [kartu nama Anda](/id/business-card/)), Anda baik-baik saja. Jika Anda mengetuk tag acak di ruang publik, Anda masih harus melihat prompt konfirmasi di iOS sebelum apa pun terjadi. Ketika saya benar-benar memerlukan tag untuk menyimpan rahasia daripada sekadar menunjuk ke salah satunya, saya menggunakan tag kriptografis, dan saya membahasnya di [menyimpan rahasia yang aman dan terenkripsi di tag NFC](/id/blog/nfc-safe-encrypted-secrets/).
 
 ---
 

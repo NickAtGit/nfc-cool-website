@@ -60,7 +60,7 @@ QR Studio exporte des PNG nets jusqu'à 4096×4096 pixels, vous n'avez donc pas 
 
 ## Là où la personnalité paie vraiment
 
-Les QR codes personnalisés ne sont pas qu'esthétiques - ils sont reconnaissables. Un QR code aux couleurs d'une marque, dans un musée, sur un menu de restaurant, une étiquette de produit ou une carte de visite, dit au passant « c'est du contenu soigné, pas du spam ». Ces 0,5 seconde de confiance gagnée font la différence entre un scan et un simple coup d'œil qui passe son chemin.
+Les QR codes personnalisés ne sont pas qu'esthétiques - ils sont reconnaissables. Un QR code aux couleurs d'une marque, dans un musée, sur un menu de restaurant, une étiquette de produit ou une [carte de visite](/fr/business-card/), dit au passant « c'est du contenu soigné, pas du spam ». Ces 0,5 seconde de confiance gagnée font la différence entre un scan et un simple coup d'œil qui passe son chemin.
 
 C'est exactement ce pour quoi QR Studio est fait : de jolis codes qui se scannent toujours, prêts à glisser dans n'importe quel design.
 

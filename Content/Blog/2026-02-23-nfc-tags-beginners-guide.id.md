@@ -101,7 +101,7 @@ Memori terbesar dalam lini NTAG konsumen, dan tag yang akan saya pilih jika Anda
 | Kasus Penggunaan | Tag yang Direkomendasikan | Alasan |
 |---|---|---|
 | URL situs web | NTAG213 | Data minimal, termurah |
-| Kartu nama digital | NTAG213 atau NTAG215 | Tautan URL membutuhkan ~100 karakter |
+| [Kartu nama digital](/id/business-card/) | NTAG213 atau NTAG215 | Tautan URL membutuhkan ~100 karakter |
 | Berbagi Wi-Fi | NTAG215 | Kredensial bisa cukup panjang |
 | vCard lengkap tersimpan di tag | NTAG216 | Membutuhkan lebih banyak memori |
 | Pemicu rumah pintar | NTAG213 | Hanya membutuhkan ID unik |

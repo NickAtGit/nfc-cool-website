@@ -1,6 +1,7 @@
 ---
 title: "Цифрові візитівки для команд: єдиний бренд і всі ліди в одному місці"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Цифрові візитівки для команд: від двох місць, із 14-денним пробним періодом. Один закріплений бренд, спільна скринька лідів, HubSpot і вебхуки."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

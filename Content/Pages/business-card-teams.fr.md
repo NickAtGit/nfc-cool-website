@@ -1,6 +1,7 @@
 ---
 title: "Cartes de visite numériques pour les équipes : une marque, tous les prospects réunis"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Cartes de visite numériques pour les équipes : à partir de deux places, avec 14 jours d'essai. Une marque verrouillée, une boîte de réception partagée pour les prospects, HubSpot et les webhooks."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

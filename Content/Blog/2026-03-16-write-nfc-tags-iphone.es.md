@@ -99,7 +99,7 @@ El uso más común, y al que más recurro. Graba cualquier dirección web, y toc
 
 **Usos prácticos:**
 - Enlace al menú del restaurante en una etiqueta de mesa
-- Portfolio o perfil de LinkedIn en una tarjeta de visita
+- Portfolio o perfil de LinkedIn en una [tarjeta de visita](/es/business-card/)
 - Enlace a la página del producto en etiquetas de estantería en tiendas
 - Enlace al formulario de valoración en la recepción
 

@@ -1,6 +1,7 @@
 ---
 title: "Carte de visite numérique gratuite avec NFC et QR"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "Créez gratuitement votre carte de visite numérique sur mobile. Partagez-la par NFC, QR code, App Clip ou Apple Wallet, et l'on vous enregistre d'un geste."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

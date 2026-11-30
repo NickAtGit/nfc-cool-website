@@ -56,7 +56,7 @@ Os modelos NTAG213, NTAG215 e NTAG216 são os mais populares dessa série, e fun
 
 Uma nota prática que me poupou muita frustração: quanto maior a tag e a sua antena, mais fiável é a leitura por um leitor NFC. Eu evitaria os autocolantes extremamente baratos e frágeis se a fiabilidade for importante para o seu projeto - os poucos cêntimos que poupa não compensam uma tag que só lê ao terceiro toque.
 
-O principal que os iPhones fazem com NFC é ler mensagens no formato NFC Data Exchange Format (NDEF) - URLs, texto simples ou vCards (cartões de visita digitais). Qualquer tag que suporte NDEF, e a maioria das tags da série NTAG suporta, é uma escolha sólida para utilizadores de iPhone. Quando estiver pronto para colocar de facto dados numa, escrevi um guia passo a passo sobre [como gravar tags NFC no iPhone](/pt/blog/write-nfc-tags-iphone/).
+O principal que os iPhones fazem com NFC é ler mensagens no formato NFC Data Exchange Format (NDEF) - URLs, texto simples ou vCards ([cartões de visita digitais](/pt/business-card/)). Qualquer tag que suporte NDEF, e a maioria das tags da série NTAG suporta, é uma escolha sólida para utilizadores de iPhone. Quando estiver pronto para colocar de facto dados numa, escrevi um guia passo a passo sobre [como gravar tags NFC no iPhone](/pt/blog/write-nfc-tags-iphone/).
 
 ---
 

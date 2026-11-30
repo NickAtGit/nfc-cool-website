@@ -99,7 +99,7 @@ NFC 标签使用一种叫 **NDEF**（NFC 数据交换格式，NFC Data Exchange 
 
 **实用用途：**
 - 餐桌标签上的餐厅菜单链接
-- 名片上的作品集或 LinkedIn 资料
+- [名片](/zh/business-card/)上的作品集或 LinkedIn 资料
 - 零售货架标签上的产品页链接
 - 前台的反馈表单链接
 

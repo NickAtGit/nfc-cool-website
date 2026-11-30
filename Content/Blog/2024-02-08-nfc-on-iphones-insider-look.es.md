@@ -61,7 +61,7 @@ Vale la pena mencionar dos capas de defensa, y son las dos que más me encuentro
 - **Alcance.** Unos pocos centímetros son difíciles de interceptar sin una antena perceptible - este es el modelo de amenaza original alrededor del cual se diseñó NFC.
 - **Tokenización.** Apple Pay nunca transmite el número real de tu tarjeta. Cada transacción usa un Device Account Number más un criptograma de un solo uso, generado dentro del Secure Element. Ni siquiera un terminal comprometido puede reproducirlo.
 
-Para la lectura de etiquetas, la superficie de amenaza es diferente - la propia etiqueta es lo que se está confiando. Si controlas lo que hay en la etiqueta (tus propias automatizaciones del hogar, tu tarjeta de visita), no hay problema. Si tocas una etiqueta aleatoria en un espacio público, deberías ver igualmente un diálogo de confirmación en iOS antes de que ocurra nada. Cuando realmente necesito que una etiqueta guarde un secreto en lugar de simplemente apuntar a uno, recurro a etiquetas criptográficas, y lo traté en [guardar secretos seguros y cifrados en etiquetas NFC](/es/blog/nfc-safe-encrypted-secrets/).
+Para la lectura de etiquetas, la superficie de amenaza es diferente - la propia etiqueta es lo que se está confiando. Si controlas lo que hay en la etiqueta (tus propias automatizaciones del hogar, [tu tarjeta de visita](/es/business-card/)), no hay problema. Si tocas una etiqueta aleatoria en un espacio público, deberías ver igualmente un diálogo de confirmación en iOS antes de que ocurra nada. Cuando realmente necesito que una etiqueta guarde un secreto en lugar de simplemente apuntar a uno, recurro a etiquetas criptográficas, y lo traté en [guardar secretos seguros y cifrados en etiquetas NFC](/es/blog/nfc-safe-encrypted-secrets/).
 
 ---
 

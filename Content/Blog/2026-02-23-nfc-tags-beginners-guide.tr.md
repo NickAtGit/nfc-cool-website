@@ -101,7 +101,7 @@ Tüketici NTAG hattındaki en yüksek bellek ve tek bir tag alacaksan seçeceği
 | Kullanım | Önerilen tag | Neden |
 |---|---|---|
 | Web adresi | NTAG213 | Az veri, en ucuzu |
-| Dijital kartvizit | NTAG213 ya da NTAG215 | Adres bağlantısı yaklaşık 100 karakter istiyor |
+| [Dijital kartvizit](/tr/business-card/) | NTAG213 ya da NTAG215 | Adres bağlantısı yaklaşık 100 karakter istiyor |
 | Wi-Fi paylaşımı | NTAG215 | Bilgiler uzayabiliyor |
 | Tag'de saklanan tam vCard | NTAG216 | Daha çok bellek gerekiyor |
 | Akıllı ev tetikleyicisi | NTAG213 | Yalnızca benzersiz kimlik yeterli |

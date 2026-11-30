@@ -61,7 +61,7 @@ Abro la pestaña Networking en NFC.cool Business Card y veo: a quién conocí y 
 
 La pestaña Networking parte de los contactos de tu móvil, así que da igual cómo haya llegado alguien a tu agenda: con un toque en su tarjeta, con un código QR en una conferencia ruidosa o con una tarjeta de papel que tecleaste tú mismo.
 
-Free y Personal incluyen una tarjeta, Pro hasta 10 (roles distintos, eventos distintos, versiones distintas de ti) y un equipo hasta 10 por persona. El contexto se queda con el contacto, así que lo conservas sea cual sea la tarjeta que compartiste.
+Free y Personal incluyen una tarjeta, Pro hasta 10 (roles distintos, eventos distintos, versiones distintas de ti) y [un equipo](/es/business-card/teams/) hasta 10 por persona. El contexto se queda con el contacto, así que lo conservas sea cual sea la tarjeta que compartiste.
 
 ---
 

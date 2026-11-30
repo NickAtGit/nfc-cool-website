@@ -61,7 +61,7 @@ Anmaya değer iki savunma katmanı var ve bunlar en sık anlatmak zorunda kaldı
 - **Menzil.** Birkaç santimetreyi gözle görülür bir anten olmadan araya girip dinlemek zor; NFC'nin tasarlandığı özgün tehdit modeli bu.
 - **Simgeleştirme.** Apple Pay gerçek kart numaranı hiç göndermiyor. Her işlem, Güvenli Öğe'nin içinde üretilen bir Cihaz Hesap Numarası ile tek kullanımlık bir kriptogram kullanıyor. Ele geçirilmiş bir terminal bile bunu yeniden oynatamıyor.
 
-Tag okumada tehdit yüzeyi başka: güvenilen şey tag'in kendisi. Tag'in üstündekini sen denetliyorsan (kendi ev otomasyonların, kendi kartvizitin) sorun yok. Halka açık bir yerde rastgele bir tag okutuyorsan bir şey olmadan önce iOS'ta yine de onay istemi görmelisin. Bir tag'in bir sırra yalnızca işaret etmesini değil, sırrı gerçekten taşımasını istediğimde kriptografik tag'lere uzanıyorum ve bunu [NFC tag'lerde güvenli, şifreli sırlar saklamak](/tr/blog/nfc-safe-encrypted-secrets/) yazısında anlattım.
+Tag okumada tehdit yüzeyi başka: güvenilen şey tag'in kendisi. Tag'in üstündekini sen denetliyorsan (kendi ev otomasyonların, [kendi kartvizitin](/tr/business-card/)) sorun yok. Halka açık bir yerde rastgele bir tag okutuyorsan bir şey olmadan önce iOS'ta yine de onay istemi görmelisin. Bir tag'in bir sırra yalnızca işaret etmesini değil, sırrı gerçekten taşımasını istediğimde kriptografik tag'lere uzanıyorum ve bunu [NFC tag'lerde güvenli, şifreli sırlar saklamak](/tr/blog/nfc-safe-encrypted-secrets/) yazısında anlattım.
 
 ---
 

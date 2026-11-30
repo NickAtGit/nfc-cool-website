@@ -56,7 +56,7 @@ O serideki NTAG213, NTAG215 ve NTAG216 modelleri en yaygın olanlar ve iPhone'la
 
 Bana çok sinir kaybı kazandıran pratik bir not: tag ve anteni büyüdükçe NFC okuyucu onu daha güvenilir yakalıyor. Projende güvenilirlik önemliyse aşırı ucuz, cılız etiketlerden uzak dururdum; kazandığın birkaç kuruş, ancak üçüncü denemede okunan bir tag'e değmiyor.
 
-iPhone'ların NFC ile yaptığı asıl iş, NFC Veri Alışverişi Biçimi (NDEF) mesajlarını okumak: adresler, düz metin ya da vCard'lar (dijital kartvizitler). NDEF destekleyen her tag, ki NTAG serisinin çoğu destekliyor, iPhone kullananlar için sağlam bir seçim. Gerçekten veri yazmaya hazır olduğunda [iPhone'da NFC tag nasıl yazılır](/tr/blog/write-nfc-tags-iphone/) yazısında adım adım anlattım.
+iPhone'ların NFC ile yaptığı asıl iş, NFC Veri Alışverişi Biçimi (NDEF) mesajlarını okumak: adresler, düz metin ya da vCard'lar ([dijital kartvizitler](/tr/business-card/)). NDEF destekleyen her tag, ki NTAG serisinin çoğu destekliyor, iPhone kullananlar için sağlam bir seçim. Gerçekten veri yazmaya hazır olduğunda [iPhone'da NFC tag nasıl yazılır](/tr/blog/write-nfc-tags-iphone/) yazısında adım adım anlattım.
 
 ---
 

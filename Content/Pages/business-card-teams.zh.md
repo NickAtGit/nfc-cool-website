@@ -1,6 +1,7 @@
 ---
 title: "团队电子名片：统一品牌，线索集中管理"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "团队电子名片：两个席位起，可试用 14 天。所有名片统一锁定公司品牌，线索汇入同一个共享收件箱，可以同步到 HubSpot，也可以通过 Webhook 发送到你指定的地方，整个团队都在网页端管理。试用结束前取消则无需付费。"
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

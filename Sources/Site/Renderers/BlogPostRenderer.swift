@@ -103,18 +103,7 @@ struct BlogPostRenderer: Renderer {
          }
          .prefix(3)
       let relatedCards: String = related.map { other in
-         let href = context.router.pagePath(for: other, in: section.config)
-         let otherDate = other.date.map { dateFormatter.string(from: $0) } ?? ""
-         let summary = (other.summary ?? "").htmlEscaped
-         return """
-         <a class="blog-card" href="\(href)">
-            <div class="blog-card-body">
-               <p class="blog-card-meta">\(otherDate.htmlEscaped)</p>
-               <h3 class="blog-card-title">\(other.title.htmlEscaped)</h3>
-               \(summary.isEmpty ? "" : "<p class=\"blog-card-summary\">\(summary)</p>")
-            </div>
-         </a>
-         """
+         Self.card(for: other, href: context.router.pagePath(for: other, in: section.config), dateFormatter: dateFormatter)
       }.joined()
 
       let ogImageAbsolute: String? = page.image.map { path in
@@ -264,7 +253,24 @@ struct BlogPostRenderer: Renderer {
 
    // MARK: - Date formatting
 
-   private static func dateFormatter(for locale: String) -> DateFormatter {
+   /// One text-only post card (date, title, summary). Shared with
+   /// `MarketingPageRenderer`, whose `relatedPosts` frontmatter shows the
+   /// same cards on product pages.
+   static func card(for post: Page, href: String, dateFormatter: DateFormatter) -> String {
+      let date = post.date.map { dateFormatter.string(from: $0) } ?? ""
+      let summary = (post.summary ?? "").htmlEscaped
+      return """
+      <a class="blog-card" href="\(href)">
+         <div class="blog-card-body">
+            <p class="blog-card-meta">\(date.htmlEscaped)</p>
+            <h3 class="blog-card-title">\(post.title.htmlEscaped)</h3>
+            \(summary.isEmpty ? "" : "<p class=\"blog-card-summary\">\(summary)</p>")
+         </div>
+      </a>
+      """
+   }
+
+   static func dateFormatter(for locale: String) -> DateFormatter {
       let df = DateFormatter()
       df.dateStyle = .long
       df.timeStyle = .none

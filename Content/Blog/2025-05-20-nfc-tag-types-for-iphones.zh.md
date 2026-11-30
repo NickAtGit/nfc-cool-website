@@ -56,7 +56,7 @@ NTAG213、NTAG215 和 NTAG216 这几款是该系列里最受欢迎的，它们�
 
 还有一条让我省去不少烦恼的实用建议：标签及其天线越大，NFC 读取设备就越能稳定地识别它。如果可靠性对你的项目很重要，我会避开那些极其便宜、做工单薄的贴纸：省下的那几分钱，不值得换一张要轻触第三次才读得到的标签。
 
-iPhone 用 NFC 主要做的事情，就是读取 NFC 数据交换格式（NDEF）消息：网址、纯文本，或者 vCard（电子名片）。任何支持 NDEF 的标签（大多数 NTAG 系列标签都支持）对 iPhone 用户来说都是稳妥之选。等你真要往标签里写数据时，我写过一篇分步教程：[如何在 iPhone 上写入 NFC 标签](/zh/blog/write-nfc-tags-iphone/)。
+iPhone 用 NFC 主要做的事情，就是读取 NFC 数据交换格式（NDEF）消息：网址、纯文本，或者 vCard（[电子名片](/zh/business-card/)）。任何支持 NDEF 的标签（大多数 NTAG 系列标签都支持）对 iPhone 用户来说都是稳妥之选。等你真要往标签里写数据时，我写过一篇分步教程：[如何在 iPhone 上写入 NFC 标签](/zh/blog/write-nfc-tags-iphone/)。
 
 ---
 

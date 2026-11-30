@@ -178,6 +178,8 @@ faq:
 
 relatedReadingTitle: "继续阅读"
 relatedReading:
+  - title: "电子名片 App"
+    url: "/business-card/"
   - title: "在浏览器中在线读取 NFC 标签"
     url: "/online-nfc-reader/"
   - title: "NFC 标签详解：完整新手指南"

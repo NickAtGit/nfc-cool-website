@@ -92,7 +92,7 @@ Für alle, die deine NFC.cool-Visitenkarte bekommen, gilt:
 
 - **Keine Werbung:** Die Profilseite zeigt keine Anzeigen von Dritten. Auf einer Free-Karte steht unten eine kleine Zeile „Made with NFC.cool“, in den Bezahlplänen fällt sie weg
 - **Keine Tracking-Umleitungen:** Deine Links sind deine echten Links, nicht in Analytics-URLs verpackt
-- **Kein Marketing von NFC.cool:** NFC.cool schickt den Leuten, die deine Karte ansehen, kein Marketing. Im Team-Plan kann dein Team Follow-up-E-Mails an Leute schicken, die über dein Lead-Formular ihre Daten hinterlassen
+- **Kein Marketing von NFC.cool:** NFC.cool schickt den Leuten, die deine Karte ansehen, kein Marketing. Im [Team-Plan](/de/business-card/teams/) kann dein Team Follow-up-E-Mails an Leute schicken, die über dein Lead-Formular ihre Daten hinterlassen
 - **Kein Datenverkauf:** NFC.cool verkauft weder deine Daten noch die der Leute, die deine Karte ansehen
 
 Das ist wichtiger, als viele denken. Deine Visitenkarte ist oft der erste Eindruck, den jemand von dir bekommt. Wenn ein Scan deiner Karte auf einer vollgestopften Seite mit Bannerwerbung landet oder der Empfänger am nächsten Tag Spam im Postfach hat, fällt das auf dich zurück, nicht nur auf die App.

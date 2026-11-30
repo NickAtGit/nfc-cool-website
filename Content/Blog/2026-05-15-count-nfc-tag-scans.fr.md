@@ -53,7 +53,7 @@ Un tag qui se compte lui-même a l'air d'un joli tour jusqu'à ce que vous le co
 
 **Limiter l'accès gratuit.** Comme le compteur voyage avec chaque scan, vous pouvez agir dessus. Lancez une promotion où les cent premiers scans obtiennent la version démo et où les scans suivants sont redirigés ailleurs. Un tirage limité peut distribuer la récompense complète jusqu'à ce que le compteur dépasse un seuil que vous avez choisi. Le tag applique le principe du « premier arrivé, premier servi » sans système d'inscription derrière.
 
-**Suivre l'engagement.** Collez un tag sur une carte de visite, une affiche, une boîte de produit ou une vitrine, et le compteur devient une mesure d'engagement discrète. Vous pouvez voir si une carte a été scannée deux fois ou deux cents fois sans construire de pipeline d'analyse pour ça.
+**Suivre l'engagement.** Collez un tag sur une [carte de visite](/fr/business-card/), une affiche, une boîte de produit ou une vitrine, et le compteur devient une mesure d'engagement discrète. Vous pouvez voir si une carte a été scannée deux fois ou deux cents fois sans construire de pipeline d'analyse pour ça.
 
 **Prouver l'authenticité.** Le compteur ne fait que monter - impossible de le faire revenir en arrière. Un nombre qui ne peut qu'augmenter est difficile à falsifier de façon crédible, et c'est pour ça qu'il a selon moi toute sa place dans les objets en édition limitée et les contrôles anti-contrefaçon. Un tag authentique a un historique plausible et croissant ; un tag cloné, non. Si ce versant du NFC vous intéresse, je suis allé plus loin dans [comment le NFC protège des secrets chiffrés](/fr/blog/nfc-safe-encrypted-secrets/).
 

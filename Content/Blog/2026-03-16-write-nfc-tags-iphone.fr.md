@@ -99,7 +99,7 @@ L'usage le plus courant, et celui vers lequel je me tourne le plus. Écrivez n'i
 
 **Usages pratiques :**
 - Lien vers le menu d'un restaurant sur un tag posé sur la table
-- Portfolio ou profil LinkedIn sur une carte de visite
+- Portfolio ou profil LinkedIn sur une [carte de visite](/fr/business-card/)
 - Lien vers une fiche produit sur les tags des rayons en magasin
 - Lien vers un formulaire d'avis à l'accueil
 

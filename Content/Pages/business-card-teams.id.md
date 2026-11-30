@@ -1,6 +1,7 @@
 ---
 title: "Kartu nama digital untuk tim: satu merek, satu kotak masuk prospek"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Kartu nama digital untuk tim: mulai dua kursi, dengan uji coba 14 hari. Satu merek yang terkunci, kotak masuk prospek bersama, HubSpot, dan webhook."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

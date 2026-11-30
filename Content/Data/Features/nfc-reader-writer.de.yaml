@@ -175,3 +175,8 @@ faq:
     answer: "Ja. Das Format ist interoperabel. Auf einer Plattform verschlüsseln, auf der anderen entschlüsseln - gleiche Passphrase, gleiche Payload."
   - question: "Verliert ein Sonicare-Bürstenkopf durch den Reset etwas?"
     answer: "Es setzt den Nutzungs-Zähler im Tag zurück, sodass der Griff aufhört zu mahnen. Der Bürstenkopf selbst weiß nichts vom Reset; er putzt einfach weiter. Wann die Borsten wirklich ausgetauscht werden müssen, entscheidest du."
+
+relatedReadingTitle: "Weiterlesen"
+relatedReading:
+  - title: "Digitale Visitenkarten-App"
+    url: "/business-card/"

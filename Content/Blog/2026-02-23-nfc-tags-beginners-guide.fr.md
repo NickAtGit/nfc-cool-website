@@ -101,7 +101,7 @@ La plus grande mémoire de la gamme NTAG grand public, et le tag que je choisira
 | Cas d'usage | Tag recommandé | Pourquoi |
 |---|---|---|
 | URL de site web | NTAG213 | Peu de données, le moins cher |
-| Carte de visite numérique | NTAG213 ou NTAG215 | Le lien URL a besoin d'environ 100 caractères |
+| [Carte de visite numérique](/fr/business-card/) | NTAG213 ou NTAG215 | Le lien URL a besoin d'environ 100 caractères |
 | Partage Wi-Fi | NTAG215 | Les identifiants peuvent devenir longs |
 | vCard complète stockée sur le tag | NTAG216 | Il faut plus de mémoire |
 | Déclencheur domotique | NTAG213 | Il suffit d'un identifiant unique |

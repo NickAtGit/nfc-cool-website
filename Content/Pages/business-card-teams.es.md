@@ -1,6 +1,7 @@
 ---
 title: "Tarjetas de visita digitales para equipos: una marca, una bandeja de leads"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Tarjetas de visita digitales para equipos: desde dos plazas, con 14 días de prueba. Una marca bloqueada, una bandeja de leads compartida, HubSpot y webhooks."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

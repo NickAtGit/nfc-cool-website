@@ -93,7 +93,7 @@ Biri NFC.cool kartvizitini aldığında:
 
 - **Reklam yok:** profil sayfası üçüncü taraf reklamı göstermiyor. Free kartın altında küçük bir "Made with NFC.cool" satırı var, ücretli planlarda bu satır yok
 - **Takip yönlendirmesi yok:** bağlantıların gerçek bağlantıların, analitik adreslerine sarılmış değil
-- **NFC.cool'dan pazarlama yok:** NFC.cool kartına bakanlara pazarlama göndermiyor. Team planında ekibin, müşteri adayı formundan bilgi bırakan kişilere takip e-postası gönderebilir
+- **NFC.cool'dan pazarlama yok:** NFC.cool kartına bakanlara pazarlama göndermiyor. [Team planında](/tr/business-card/teams/) ekibin, müşteri adayı formundan bilgi bırakan kişilere takip e-postası gönderebilir
 - **Veri satışı yok:** NFC.cool ne senin verini ne de kartına bakanların verisini satıyor
 
 Bu, çoğu kişinin fark ettiğinden daha önemli. Kartvizitin çoğu zaman senin hakkındaki ilk izlenim. Kartını okutmak reklam kuşaklı, dağınık bir sayfaya çıkıyorsa ya da alıcıya ertesi gün spam gidiyorsa bu yalnızca uygulamaya değil, sana yansır.

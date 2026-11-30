@@ -178,6 +178,8 @@ faq:
 
 relatedReadingTitle: "تابع القراءة"
 relatedReading:
+  - title: "تطبيق بطاقة العمل الرقمية"
+    url: "/business-card/"
   - title: "اقرأ وسوم NFC عبر الإنترنت في متصفّحك"
     url: "/online-nfc-reader/"
   - title: "شرح وسوم NFC: دليل كامل للمبتدئين"

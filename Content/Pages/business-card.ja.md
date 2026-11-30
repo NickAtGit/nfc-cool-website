@@ -1,6 +1,7 @@
 ---
 title: "NFC・QR対応の無料デジタル名刺アプリ"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "スマホで無料のデジタル名刺を作成。NFCタッチ、QRコード、App Clip、Apple Walletで渡せて、相手はワンタップであなたを保存できます。"
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

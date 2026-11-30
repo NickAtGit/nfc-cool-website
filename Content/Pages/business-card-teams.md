@@ -1,6 +1,7 @@
 ---
 title: "Digital Business Cards for Teams: One Brand, One Leads Inbox"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Digital business cards for teams, from two seats, with a 14-day trial. One locked brand, a shared leads inbox, HubSpot and webhooks."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

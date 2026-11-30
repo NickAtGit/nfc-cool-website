@@ -99,7 +99,7 @@ En yaygın kullanım ve en çok uzandığım tür. Herhangi bir web adresi yaz, 
 
 **Pratik kullanımlar:**
 - Masadaki tag'de restoran menüsü bağlantısı
-- Kartvizitte portföy ya da LinkedIn profili
+- [Kartvizitte](/tr/business-card/) portföy ya da LinkedIn profili
 - Raf tag'lerinde ürün sayfası bağlantısı
 - Resepsiyonda geri bildirim formu bağlantısı
 

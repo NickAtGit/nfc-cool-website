@@ -178,6 +178,8 @@ faq:
 
 relatedReadingTitle: "Lanjutkan membaca"
 relatedReading:
+  - title: "Aplikasi kartu nama digital"
+    url: "/business-card/"
   - title: "Baca tag NFC secara online di browser Anda"
     url: "/online-nfc-reader/"
   - title: "Tag NFC dijelaskan: panduan lengkap untuk pemula"

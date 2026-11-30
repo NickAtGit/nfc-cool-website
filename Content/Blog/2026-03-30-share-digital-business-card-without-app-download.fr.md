@@ -92,7 +92,7 @@ Lorsque quelqu'un reçoit votre carte de visite NFC.cool :
 
 - **Aucune publicité :** la page de profil n'affiche aucune publicité de tiers. Une carte Free porte une petite mention « Made with NFC.cool » en bas, que les forfaits payants retirent
 - **Aucune redirection de pistage :** vos liens sont vos vrais liens, pas emballés dans des URL de suivi analytique
-- **Aucun marketing de la part de NFC.cool :** NFC.cool n'envoie pas de marketing aux personnes qui consultent votre carte. Avec le forfait Team, votre équipe peut envoyer des e-mails de relance aux personnes qui laissent leurs coordonnées via votre formulaire de prospects
+- **Aucun marketing de la part de NFC.cool :** NFC.cool n'envoie pas de marketing aux personnes qui consultent votre carte. Avec le [forfait Team](/fr/business-card/teams/), votre équipe peut envoyer des e-mails de relance aux personnes qui laissent leurs coordonnées via votre formulaire de prospects
 - **Aucune vente de données :** NFC.cool ne vend ni vos données ni celles des personnes qui consultent votre carte
 
 Cela compte plus que la plupart des gens ne le pensent. Votre carte de visite est souvent la première impression que quelqu'un se fait de vous. Si le fait d'approcher le téléphone de votre carte mène à une page encombrée de bannières publicitaires ou envoie au destinataire des e-mails indésirables le lendemain, cela rejaillit sur vous, pas seulement sur l'app.

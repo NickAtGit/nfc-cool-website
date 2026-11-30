@@ -60,7 +60,7 @@ QR Stüdyosu 4096×4096 piksele kadar keskin PNG üretiyor, yani pikselleşmeyi 
 
 ## Kişilik gerçekte nerede işe yarıyor
 
-Özelleştirilmiş QR kodlar yalnızca estetik değil, tanınabilir. Müzedeki, restoran menüsündeki, ürün etiketindeki ya da kartvizitteki markalı bir QR kod bakan kişiye "bu özenle hazırlanmış içerik, spam değil" der. O yarım saniyelik güven, okutmakla geçip gitmek arasındaki farktır.
+Özelleştirilmiş QR kodlar yalnızca estetik değil, tanınabilir. Müzedeki, restoran menüsündeki, ürün etiketindeki ya da [kartvizitteki](/tr/business-card/) markalı bir QR kod bakan kişiye "bu özenle hazırlanmış içerik, spam değil" der. O yarım saniyelik güven, okutmakla geçip gitmek arasındaki farktır.
 
 QR Stüdyosu bunun için var: hem güzel hem hâlâ okunan, her tasarıma girmeye hazır kodlar.
 

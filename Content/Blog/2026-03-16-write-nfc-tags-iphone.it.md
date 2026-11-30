@@ -99,7 +99,7 @@ I tag NFC usano un formato chiamato **NDEF** (NFC Data Exchange Format), che def
 
 **Usi concreti:**
 - Il link al menu su un tag al tavolo del ristorante
-- Il portfolio o il profilo LinkedIn su un biglietto da visita
+- Il portfolio o il profilo LinkedIn su un [biglietto da visita](/it/business-card/)
 - Il link alla scheda prodotto sui tag degli scaffali
 - Il link al modulo per i commenti alla reception
 

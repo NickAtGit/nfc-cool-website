@@ -53,7 +53,7 @@ Tag yang bisa menghitung diri sendiri terdengar seperti trik yang menarik sampai
 
 **Batasi akses gratis.** Karena jumlah berjalan bersama setiap ketukan, Anda dapat menggunakannya. Jalankan promosi di mana seratus pemindaian pertama mendapatkan versi demo dan pemindaian berikutnya dialihkan ke tempat lain. Cetakan edisi terbatas dapat memberikan hadiah penuh sampai counter melewati ambang yang Anda tentukan. Tag menegakkan "siapa cepat dia beruntung" tanpa sistem pendaftaran di baliknya.
 
-**Lacak keterlibatan.** Tempelkan tag pada kartu nama, poster, kotak produk, atau etalase toko, dan counter menjadi metrik keterlibatan yang diam. Anda bisa melihat apakah sebuah kartu telah diketuk dua kali atau dua ratus kali tanpa membangun pipeline analitik untuk itu.
+**Lacak keterlibatan.** Tempelkan tag pada [kartu nama](/id/business-card/), poster, kotak produk, atau etalase toko, dan counter menjadi metrik keterlibatan yang diam. Anda bisa melihat apakah sebuah kartu telah diketuk dua kali atau dua ratus kali tanpa membangun pipeline analitik untuk itu.
 
 **Buktikan keaslian.** Counter hanya bisa naik - tidak bisa diputar kembali. Angka yang hanya bisa meningkat sulit dipalsukan secara meyakinkan, itulah mengapa menurut saya ia mendapat tempat pada barang edisi terbatas dan pemeriksaan anti-pemalsuan. Tag asli memiliki riwayat yang masuk akal dan terus meningkat; klonan tidak. Jika sisi NFC itu menarik bagi Anda, saya membahasnya lebih jauh di [cara NFC menjaga rahasia terenkripsi tetap aman](/id/blog/nfc-safe-encrypted-secrets/).
 

@@ -53,7 +53,7 @@ A self-counting tag sounds like a neat trick until you match it to a real proble
 
 **Limit free access.** Because the count travels with every tap, you can act on it. Run a promotion where the first hundred scans get the demo version and later scans get redirected somewhere else. A limited print run can hand out the full reward until the counter passes a threshold you picked. The tag enforces "first come, first served" without a signup system behind it.
 
-**Track engagement.** Stick a tag on a business card, a poster, a product box, or a shop window, and the counter becomes a quiet engagement metric. You can see whether a card has been tapped twice or two hundred times without building an analytics pipeline for it.
+**Track engagement.** Stick a tag on a [business card](/business-card/), a poster, a product box, or a shop window, and the counter becomes a quiet engagement metric. You can see whether a card has been tapped twice or two hundred times without building an analytics pipeline for it.
 
 **Prove authenticity.** The counter only ever goes up - it cannot be wound back. A number that can only increase is hard to fake convincingly, which is why I think it earns its place in limited-edition items and anti-counterfeit checks. A genuine tag has a plausible, climbing history; a cloned one does not. If that side of NFC interests you, I went further into it in [how NFC keeps encrypted secrets safe](/blog/nfc-safe-encrypted-secrets/).
 

@@ -101,7 +101,7 @@ Una solida via di mezzo: spazio a sufficienza per URL lunghi e vCard con più ca
 | Caso d'uso | Tag consigliato | Perché |
 |---|---|---|
 | URL di un sito | NTAG213 | Pochi dati, il più economico |
-| Biglietto da visita digitale | NTAG213 o NTAG215 | Il link occupa ~100 caratteri |
+| [Biglietto da visita digitale](/it/business-card/) | NTAG213 o NTAG215 | Il link occupa ~100 caratteri |
 | Condivisione del Wi-Fi | NTAG215 | Le credenziali possono essere lunghe |
 | vCard completa salvata sul tag | NTAG216 | Serve più memoria |
 | Comando per la casa intelligente | NTAG213 | Basta un ID univoco |

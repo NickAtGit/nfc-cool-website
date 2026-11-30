@@ -53,7 +53,7 @@ Ein Tag, der sich selbst zählt, klingt erst mal nach Spielerei, bis man ihn auf
 
 **Gratis-Zugang begrenzen.** Weil der Zählerstand bei jedem Scan mitkommt, kannst du darauf reagieren. Zum Beispiel eine Aktion, bei der die ersten hundert Scans die Demo-Version bekommen und alle späteren woandershin umgeleitet werden. Eine limitierte Auflage kann die volle Belohnung herausgeben, bis der Zähler eine Schwelle überschreitet, die du festgelegt hast. Der Tag setzt „wer zuerst kommt, mahlt zuerst“ durch, ohne dass dahinter irgendein Anmeldesystem stehen muss.
 
-**Resonanz messen.** Kleb einen Tag auf eine Visitenkarte, ein Poster, eine Produktverpackung oder ins Schaufenster, und der Zähler wird nebenbei zu einer stillen Kennzahl dafür, wie viel Interesse da war. Du siehst, ob eine Karte zweimal oder zweihundertmal gescannt wurde, ohne dafür eine Analytics-Pipeline hochzuziehen.
+**Resonanz messen.** Kleb einen Tag auf eine [Visitenkarte](/de/business-card/), ein Poster, eine Produktverpackung oder ins Schaufenster, und der Zähler wird nebenbei zu einer stillen Kennzahl dafür, wie viel Interesse da war. Du siehst, ob eine Karte zweimal oder zweihundertmal gescannt wurde, ohne dafür eine Analytics-Pipeline hochzuziehen.
 
 **Echtheit belegen.** Der Zähler kennt nur eine Richtung: nach oben. Zurückdrehen geht nicht. Eine Zahl, die nur steigen kann, lässt sich schwer glaubwürdig fälschen, und deshalb hat sie meiner Meinung nach ihren Platz bei limitierten Auflagen und Echtheitsprüfungen. Ein echter Tag hat eine plausible, wachsende Historie, eine Kopie nicht. Wenn dich diese Seite von NFC interessiert: In [wie NFC verschlüsselte Geheimnisse sicher hält](/de/blog/nfc-safe-encrypted-secrets/) bin ich dem genauer nachgegangen.
 

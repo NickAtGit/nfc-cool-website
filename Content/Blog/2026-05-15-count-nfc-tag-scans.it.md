@@ -53,7 +53,7 @@ Un tag che si conta da solo sembra un bel gioco finché non lo abbini a un probl
 
 **Mettere un limite agli accessi gratuiti.** Il conteggio viaggia insieme a ogni avvicinamento, quindi ci si può costruire sopra qualcosa. Fai una promozione in cui le prime cento scansioni ricevono la versione dimostrativa e tutte le altre vengono mandate altrove. Una tiratura limitata può distribuire il premio pieno finché il contatore non supera la soglia che hai scelto. È il tag a far rispettare il "chi primo arriva, meglio alloggia", senza nessun sistema di registrazione dietro.
 
-**Misurare l'interesse.** Attacca un tag su un biglietto da visita, un manifesto, la scatola di un prodotto o la vetrina di un negozio e il contatore diventa una misura discreta dell'interesse. Sapere se un biglietto è stato avvicinato due volte o duecento non richiede di costruirci intorno un impianto di analisi.
+**Misurare l'interesse.** Attacca un tag su un [biglietto da visita](/it/business-card/), un manifesto, la scatola di un prodotto o la vetrina di un negozio e il contatore diventa una misura discreta dell'interesse. Sapere se un biglietto è stato avvicinato due volte o duecento non richiede di costruirci intorno un impianto di analisi.
 
 **Dimostrare l'autenticità.** Il contatore può solo salire e non si può riportare indietro. Un numero che cresce e basta è difficile da falsificare in modo credibile, ed è per questo che secondo me si guadagna un posto nelle edizioni limitate e nei controlli anticontraffazione. Un tag autentico ha una storia plausibile, che sale nel tempo; una copia no. Se questo lato dell'NFC ti interessa, l'ho approfondito in [come l'NFC custodisce i segreti cifrati](/it/blog/nfc-safe-encrypted-secrets/).
 

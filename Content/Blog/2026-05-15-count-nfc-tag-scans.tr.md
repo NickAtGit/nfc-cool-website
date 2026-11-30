@@ -53,7 +53,7 @@ Kendini sayan bir tag, gerçek bir sorunla eşleşene kadar hoş bir numara gibi
 
 **Ücretsiz erişimi sınırla.** Sayı her okutmayla birlikte geldiği için ona göre davranabilirsin. İlk yüz okumanın demo sürümünü, sonrakilerin başka bir yeri gördüğü bir kampanya yürüt. Sınırlı bir üretim, sayaç senin belirlediğin eşiği geçene kadar tam ödülü dağıtabilir. Tag, arkasında bir kayıt sistemi olmadan "ilk gelen alır" kuralını uyguluyor.
 
-**İlgiyi ölç.** Tag'i kartvizite, afişe, ürün kutusuna ya da vitrine yapıştır, sayaç sessiz bir ilgi ölçütüne dönüşsün. Bir kartın iki kez mi iki yüz kez mi okutulduğunu, bunun için analitik altyapısı kurmadan görebiliyorsun.
+**İlgiyi ölç.** Tag'i [kartvizite](/tr/business-card/), afişe, ürün kutusuna ya da vitrine yapıştır, sayaç sessiz bir ilgi ölçütüne dönüşsün. Bir kartın iki kez mi iki yüz kez mi okutulduğunu, bunun için analitik altyapısı kurmadan görebiliyorsun.
 
 **Gerçekliği kanıtla.** Sayaç yalnızca artıyor, geri sarılamıyor. Yalnızca artabilen bir sayıyı inandırıcı biçimde taklit etmek zor; sınırlı üretim ürünlerinde ve sahtecilik denetiminde yerini bu yüzden hak ettiğini düşünüyorum. Gerçek tag'in makul, tırmanan bir geçmişi olur; kopyasının olmaz. NFC'nin bu yanı ilgini çekiyorsa [NFC şifreli sırları nasıl güvende tutuyor](/tr/blog/nfc-safe-encrypted-secrets/) yazısında daha ileri gittim.
 

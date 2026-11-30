@@ -127,6 +127,23 @@
          "uk": "Посібники та інструкції про NFC-мітки: як вибрати відповідний чип NTAG, як записати NDEF-записи і як надійно налаштувати дії одним дотиком на iPhone та Android."
       }
    },
+   "tagProduct_business-cards": {
+      "localizations": {
+         "en": "Make your own digital business card with NFC.cool Business Card",
+         "de": "Erstell deine eigene digitale Visitenkarte mit NFC.cool Business Card",
+         "ja": "NFC.cool Business Cardで自分のデジタル名刺を作る",
+         "pt": "Crie o seu próprio cartão de visita digital com a NFC.cool Business Card",
+         "zh": "用 NFC.cool Business Card 制作你自己的电子名片",
+         "id": "Buat kartu nama digital Anda sendiri dengan NFC.cool Business Card",
+         "es": "Crea tu propia tarjeta de visita digital con NFC.cool Business Card",
+         "fr": "Créez votre propre carte de visite numérique avec NFC.cool Business Card",
+         "ar": "أنشئ بطاقة عملك الرقمية الخاصة مع NFC.cool Business Card",
+         "it": "Crea il tuo biglietto da visita digitale con NFC.cool Business Card",
+         "tr": "NFC.cool Business Card ile kendi dijital kartvizitini oluştur",
+         "ru": "Сделай свою цифровую визитку в NFC.cool Business Card",
+         "uk": "Створи власну цифрову візитівку в NFC.cool Business Card"
+      }
+   },
    "tagDesc_business-cards": {
       "localizations": {
          "en": "Everything on digital business cards - NFC taps, App Clips, editable profiles, and replacing paper cards at conferences, across teams, and in every industry.",

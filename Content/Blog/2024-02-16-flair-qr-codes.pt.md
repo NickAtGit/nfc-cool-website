@@ -60,7 +60,7 @@ O QR Studio exporta PNG nítido até 4096×4096 pixels, por isso não tem de se 
 
 ## Onde a personalidade compensa de facto
 
-Os códigos QR personalizados não são apenas estéticos - são reconhecíveis. Um código QR com marca num museu, numa ementa de restaurante, num rótulo de produto ou num cartão de visita diz a quem o vê "este é conteúdo curado, não spam". Os 0,5 segundos de confiança que isso compra são a diferença entre uma leitura e uma desistência.
+Os códigos QR personalizados não são apenas estéticos - são reconhecíveis. Um código QR com marca num museu, numa ementa de restaurante, num rótulo de produto ou num [cartão de visita](/pt/business-card/) diz a quem o vê "este é conteúdo curado, não spam". Os 0,5 segundos de confiança que isso compra são a diferença entre uma leitura e uma desistência.
 
 É para isto que o QR Studio foi feito: códigos bonitos que continuam a ser lidos, prontos a integrar em qualquer design.
 

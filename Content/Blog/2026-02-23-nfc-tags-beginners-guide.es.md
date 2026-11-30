@@ -101,7 +101,7 @@ La mayor memoria de la línea NTAG de consumo, y la etiqueta que elegiría si so
 | Caso de uso | Etiqueta recomendada | Por qué |
 |---|---|---|
 | URL de sitio web | NTAG213 | Datos mínimos, la más barata |
-| Tarjeta de visita digital | NTAG213 o NTAG215 | El enlace URL necesita ~100 caracteres |
+| [Tarjeta de visita digital](/es/business-card/) | NTAG213 o NTAG215 | El enlace URL necesita ~100 caracteres |
 | Compartir Wi-Fi | NTAG215 | Las credenciales pueden ser largas |
 | vCard completa almacenada en la etiqueta | NTAG216 | Necesita más memoria |
 | Activador de hogar inteligente | NTAG213 | Solo necesita un ID único |

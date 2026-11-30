@@ -61,7 +61,7 @@ Saya membuka tab Networking di NFC.cool Business Card dan melihat: siapa yang sa
 
 Tab Networking dimulai dari kontak di ponsel Anda, jadi tidak masalah bagaimana seseorang masuk ke buku alamat Anda: lewat ketukan pada kartunya, kode QR di konferensi yang ramai, atau kartu kertas yang Anda ketik sendiri.
 
-Free dan Personal menyertakan satu kartu, Pro hingga 10 (peran berbeda, acara berbeda, versi diri Anda yang berbeda), dan tim hingga 10 per orang. Konteksnya tersimpan bersama kontak, jadi tetap ada, kartu mana pun yang Anda bagikan.
+Free dan Personal menyertakan satu kartu, Pro hingga 10 (peran berbeda, acara berbeda, versi diri Anda yang berbeda), dan [tim](/id/business-card/teams/) hingga 10 per orang. Konteksnya tersimpan bersama kontak, jadi tetap ada, kartu mana pun yang Anda bagikan.
 
 ---
 

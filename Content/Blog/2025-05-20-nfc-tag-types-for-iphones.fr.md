@@ -56,7 +56,7 @@ Les modèles NTAG213, NTAG215 et NTAG216 sont les plus populaires de cette séri
 
 Une remarque pratique qui m'a épargné beaucoup de frustration : plus le tag et son antenne sont grands, plus un lecteur NFC le détecte de façon fiable. J'éviterais les autocollants extrêmement bon marché et fragiles si la fiabilité compte pour votre projet - les quelques centimes économisés ne valent pas un tag qui ne se lit qu'à la troisième tentative.
 
-Ce que les iPhone font principalement avec le NFC, c'est lire des messages au format NDEF (NFC Data Exchange Format) - des URL, du texte brut ou des vCard (cartes de visite numériques). Tout tag qui prend en charge le NDEF, et c'est le cas de la plupart des tags de la série NTAG, est un choix solide pour les utilisateurs d'iPhone. Quand vous serez prêt à y inscrire réellement des données, j'ai écrit un tutoriel pas à pas sur [comment écrire des tags NFC sur iPhone](/fr/blog/write-nfc-tags-iphone/).
+Ce que les iPhone font principalement avec le NFC, c'est lire des messages au format NDEF (NFC Data Exchange Format) - des URL, du texte brut ou des vCard ([cartes de visite numériques](/fr/business-card/)). Tout tag qui prend en charge le NDEF, et c'est le cas de la plupart des tags de la série NTAG, est un choix solide pour les utilisateurs d'iPhone. Quand vous serez prêt à y inscrire réellement des données, j'ai écrit un tutoriel pas à pas sur [comment écrire des tags NFC sur iPhone](/fr/blog/write-nfc-tags-iphone/).
 
 ---
 

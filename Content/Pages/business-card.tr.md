@@ -1,6 +1,7 @@
 ---
 title: "Ücretsiz Dijital Kartvizit Uygulaması: NFC ve QR"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "Telefonunda ücretsiz dijital kartvizit oluştur. NFC okutarak, QR kodla, App Clip ya da Apple Wallet ile paylaş, karşındaki seni tek dokunuşla kaydetsin."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

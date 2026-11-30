@@ -1,6 +1,7 @@
 ---
 title: "Ekipler için dijital kartvizit: tek marka, tüm müşteri adayları tek yerde"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Ekipler için dijital kartvizit: iki kullanıcıdan başlar, 14 gün deneme. Kilitli tek marka, ortak müşteri adayı kutusu, HubSpot ve webhook'lar."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---

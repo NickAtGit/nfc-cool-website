@@ -178,6 +178,8 @@ faq:
 
 relatedReadingTitle: "Что почитать дальше"
 relatedReading:
+  - title: "Приложение для цифровой визитки"
+    url: "/business-card/"
   - title: "Считать NFC-метку онлайн, прямо в браузере"
     url: "/online-nfc-reader/"
   - title: "NFC-метки: полное руководство для начинающих"

@@ -99,7 +99,7 @@ Der häufigste Einsatz und der, den ich selbst am meisten nutze. Schreib eine be
 
 **Typische Einsätze:**
 - Speisekarte per Link auf einem Tag am Tisch
-- Portfolio oder LinkedIn-Profil auf einer Visitenkarte
+- Portfolio oder LinkedIn-Profil auf einer [Visitenkarte](/de/business-card/)
 - Produktseite auf einem Tag am Ladenregal
 - Feedback-Formular am Empfang
 
