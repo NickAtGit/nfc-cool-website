@@ -119,7 +119,7 @@ ISO-15693-UIDs beginnen mit `E0`, in der Reihenfolge, die auf dem Chip aufgedruc
 
 ### Die NDEF-Nachricht
 
-Mit `ndef=1` enthält `ndef` die rohe NDEF-Nachricht des Tags, also die Records ohne TLV-Header, als Base64url ohne Padding ([RFC 4648, Abschnitt 5](https://www.rfc-editor.org/rfc/rfc4648#section-5)): `-` und `_` statt `+` und `/`, und kein `=`. Enthält der Tag keine NDEF-Nachricht, fehlt der Parameter.
+Mit `ndef=1` enthält `ndef` die rohe NDEF-Nachricht des Tags, also die Datensätze ohne TLV-Header, als Base64url ohne Padding ([RFC 4648, Abschnitt 5](https://www.rfc-editor.org/rfc/rfc4648#section-5)): `-` und `_` statt `+` und `/`, und kein `=`. Enthält der Tag keine NDEF-Nachricht, fehlt der Parameter.
 
 ```js
 // Node.js

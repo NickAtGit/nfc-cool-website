@@ -120,7 +120,7 @@ Einen Kartentyp musst du vorher nicht auswählen. Die App erkennt selbst, was f�
 
 ## Deine Karte fehlt in der Liste? Schick sie mir
 
-Jetzt kommst du ins Spiel. Erkennt NFC.cool einen Chip, kann ihn aber nicht vollständig lesen, zeigt der Kartenbildschirm **Hilf uns, diese Karte zu lesen**. Hat die App ein Guthaben gelesen und trotzdem kommt dir etwas falsch vor, steht an derselben Stelle **Stimmt etwas nicht?**
+Jetzt kommst du ins Spiel. Erkennt NFC.cool einen Chip, kann ihn aber nicht vollständig lesen, zeigt der Kartenbildschirm **Hilf uns, diese Karte zu lesen**. Hat die App ein Guthaben gelesen und kommt dir trotzdem etwas falsch vor, steht an derselben Stelle **Stimmt etwas nicht?**
 
 Tippe auf **Lesedaten senden**, gib Namen und Land der Karte ein und sag mir, falls es ein Guthaben gibt, ob es stimmt. Bevor irgendetwas rausgeht, tippe auf **Daten ansehen** und schau dir genau an, was gesendet wird: was die Karte beim Auslesen geantwortet hat, der Chiptyp, dein Gerät und deine App-Version sowie dein Land. Weder dein Name noch irgendein Konto gehört dazu, und die Seriennummer der Karte sowie jede Kartennummer, die die App erkennt, werden maskiert. Eine Karte, die die App noch nicht kennt, könnte trotzdem Angaben enthalten, die sie nicht als solche erkennt, und genau deshalb schaust du zuerst selbst drauf. Klappt das Senden nicht, kannst du mir die Daten auch per E-Mail schicken.
 

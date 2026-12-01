@@ -47,13 +47,13 @@ O NFC é, na verdade, um subconjunto do RFID (Radio-Frequency Identification). �
 
 | | NFC | RFID |
 |---|---|---|
-| **Frequência** | Apenas 13,56 MHz | 125 KHz - 960 MHz |
+| **Frequência** | Apenas 13,56 MHz | 125 kHz - 960 MHz |
 | **Alcance** | Até ~4 cm | Até vários metros |
 | **Comunicação** | Bidirecional | Normalmente unidirecional |
 | **Padronizado** | ISO 14443 / ISO 18092 | Vários padrões |
 | **Uso pelo consumidor** | Elevado (telemóveis, pagamentos) | Maioritariamente industrial |
 
-Todo o NFC é RFID, mas nem todo o RFID é NFC. O crachá que passa para entrar num escritório funciona muitas vezes a 125 KHz, e o seu telemóvel simplesmente não consegue ler isso. As tags NFC usam a frequência de 13,56 MHz que os telemóveis suportam. "Porque é que o meu telemóvel não lê o crachá do trabalho?" é uma das perguntas que mais me fazem, e esta é quase sempre a resposta. (Se é esse o buraco em que está metido, escrevi um artigo inteiro sobre [porque é que o seu iPhone não consegue abrir uma porta RFID](/pt/blog/iphone-rfid-condo-doors/).)
+Todo o NFC é RFID, mas nem todo o RFID é NFC. O crachá que passa para entrar num escritório funciona muitas vezes a 125 kHz, e o seu telemóvel simplesmente não consegue ler isso. As tags NFC usam a frequência de 13,56 MHz que os telemóveis suportam. "Porque é que o meu telemóvel não lê o crachá do trabalho?" é uma das perguntas que mais me fazem, e esta é quase sempre a resposta. (Se é esse o buraco em que está metido, escrevi um artigo inteiro sobre [porque é que o seu iPhone não consegue abrir uma porta RFID](/pt/blog/iphone-rfid-condo-doors/).)
 
 ---
 
@@ -332,7 +332,7 @@ Quer experimentar? Aqui está um projeto de cinco minutos por onde eu faria qual
 4. **Coloque a tag:** num sítio visível - junto à porta de entrada, no frigorífico, num quarto de hóspedes
 5. **Teste-a:** toque com um telemóvel diferente e deve receber um pedido para se juntar à rede
 
-Custo total: cerca de 0,30 USD e dois minutos. Cada convidado que o visite vai agradecer-lhe.
+Custo total: cerca de 0,40 USD e cinco minutos. Cada convidado que o visite vai agradecer-lhe.
 
 ---
 

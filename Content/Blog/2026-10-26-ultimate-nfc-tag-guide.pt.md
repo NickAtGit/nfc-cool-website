@@ -246,7 +246,7 @@ O byte de prefixo é o único golpe de génio do registo URI. Em vez de escrever
 | 10 | telnet:// | 22 | urn:epc: |
 | 11 | imap: | 23 | urn:nfc: |
 
-Assim, `https://nfc.cool/` é guardado como o byte 04 seguido de `nfc.cool/`: nove bytes de payload para um URL de dezassete caracteres. A própria ficha técnica do NTAG 5 da NXP traz o exemplo `D1 01 0C 55 01` seguido de `nxp.com/nfc`, que descodificado dá `http://www.nxp.com/nfc`.
+Assim, `https://nfc.cool/` é guardado como o byte 04 seguido de `nfc.cool/`: dez bytes de payload para um URL de dezassete caracteres. A própria ficha técnica do NTAG 5 da NXP traz o exemplo `D1 01 0C 55 01` seguido de `nxp.com/nfc`, que descodificado dá `http://www.nxp.com/nfc`.
 
 ### O envelope à volta do registo
 

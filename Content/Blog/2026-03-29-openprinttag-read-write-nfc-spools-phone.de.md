@@ -70,11 +70,11 @@ Selbst harzspezifische Felder wie `last_stir_time` sind in der Spec drin: Da ste
 
 ## Der Tag: kein gewöhnlicher NFC-Sticker
 
-Ein technisches Detail, das du kennen solltest, bevor du etwas bestellst: **OpenPrintTag ist für ISO-15693-Tags (NFC-V) ausgelegt**, konkret für die Chips **NXP ICODE SLIX und ICODE SLIX2**. Das sind Tags vom NFC-Forum-Typ 5, und ihre Lesereichweite ist deutlich größer als bei den üblichen NFC-A-Tags: mit einem eigenen Reader bis zu 1,5 Meter. Wenn du bisher nur die günstigen NTAG-Sticker gekauft hast, die in den meisten Projekten stecken, ist das eine andere Tag-Familie. Den ganzen Überblick gebe ich in [NFC-Tag-Typen fürs iPhone](/de/blog/nfc-tag-types-for-iphones/).
+Ein technisches Detail, das du kennen solltest, bevor du etwas bestellst: **OpenPrintTag ist für ISO-15693-Tags (NFC-V) ausgelegt**, konkret für die Chips **NXP ICODE SLIX und ICODE SLIX2**. Das sind Tags vom NFC-Forum-Typ 5, und ihre Lesereichweite ist deutlich größer als bei den üblichen NFC-A-Tags: mit einem eigenen Lesegerät bis zu 1,5 Meter. Wenn du bisher nur die günstigen NTAG-Sticker gekauft hast, die in den meisten Projekten stecken, ist das eine andere Tag-Familie. Den ganzen Überblick gebe ich in [NFC-Tag-Typen fürs iPhone](/de/blog/nfc-tag-types-for-iphones/).
 
-Warum ausgerechnet NFC-V? Der im Drucker eingebaute Reader muss die Spule erkennen, egal wie sie gerade gedreht ist. Mit der größeren Reichweite von NFC-V klappt das, ohne dass der Tag exakt ausgerichtet sein muss. Das ist gut durchdacht.
+Warum ausgerechnet NFC-V? Das im Drucker eingebaute Lesegerät muss die Spule erkennen, egal wie sie gerade gedreht ist. Mit der größeren Reichweite von NFC-V klappt das, ohne dass der Tag exakt ausgerichtet sein muss. Das ist gut durchdacht.
 
-**Und was ist mit normalen NTAG-Stickern?** Das OpenPrintTag-Format basiert auf NDEF, technisch kann eine Handy-App wie NFC.cool die Daten also auf jeden NFC-Tag schreiben und von jedem lesen, auch von NTAG213/215/216. Ich habe das ausprobiert, und solange nur Handys im Spiel sind, funktioniert es tadellos. Aber: **Drucker-Hardware und Apps wie die von Prusa erkennen ausschließlich NFC-V-Tags.** Sollen deine Spulen also auch vom NFC-Reader im Drucker gelesen werden, nimm ICODE SLIX2. Und kauf dir bitte nicht, wie es vermutlich die meisten machen würden, eine Tüte NTAG213 dafür.
+**Und was ist mit normalen NTAG-Stickern?** Das OpenPrintTag-Format basiert auf NDEF, technisch kann eine Handy-App wie NFC.cool die Daten also auf jeden NFC-Tag schreiben und von jedem lesen, auch von NTAG213/215/216. Ich habe das ausprobiert, und solange nur Handys im Spiel sind, funktioniert es tadellos. Aber: **Drucker-Hardware und Apps wie die von Prusa erkennen ausschließlich NFC-V-Tags.** Sollen deine Spulen also auch vom NFC-Lesegerät im Drucker gelesen werden, nimm ICODE SLIX2. Und kauf dir bitte nicht, wie es vermutlich die meisten machen würden, eine Tüte NTAG213 dafür.
 
 Wenn du leere Tags kaufst, achte gezielt auf **ICODE SLIX2** oder **ISO 15693**. Passende Tags gibt es bei [Amazon US](https://amzn.to/3LTh1fT) oder [Amazon Europa](https://amzn.to/4oJpQr4) (Affiliate-Links).
 
@@ -88,7 +88,7 @@ Wenn du leere Tags kaufst, achte gezielt auf **ICODE SLIX2** oder **ISO 15693**.
 </ol>
 </figure>
 
-Für OpenPrintTag brauchst du weder einen Prusa-Drucker noch irgendwelche Spezial-Hardware, dein Handy reicht. Genau das wollte ich unbedingt bauen, denn das Handy in der Hosentasche ist der NFC-Reader, den sowieso jeder dabeihat.
+Für OpenPrintTag brauchst du weder einen Prusa-Drucker noch irgendwelche Spezial-Hardware, dein Handy reicht. Genau das wollte ich unbedingt bauen, denn das Handy in der Hosentasche ist das NFC-Lesegerät, das sowieso jeder dabeihat.
 
 NFC.cool Tools unterstützt OpenPrintTag nativ, auf [iOS](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-openprinttag-read-write-nfc-spools-phone-de&mt=8) genauso wie auf [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-openprinttag-read-write-nfc-spools-phone-de), und ich habe bewusst dafür gesorgt, dass das Feature komplett kostenlos ist.
 
@@ -113,13 +113,13 @@ Wer unter die Haube schauen will, sieht sich im Expertenmodus die rohen NDEF-Dat
 
 ## Warum überhaupt das Handy?
 
-Prusa-Drucker bekommen NFC-Reader eingebaut, und Projekte wie [SpoolSense](https://github.com/SpoolSense) (ein Open-Source-Reader auf ESP32-Basis) liefern eigene Hardware dazu. Wozu dann noch das Handy? Meine Argumente:
+Prusa-Drucker bekommen NFC-Lesegeräte eingebaut, und Projekte wie [SpoolSense](https://github.com/SpoolSense) (ein Open-Source-Lesegerät auf ESP32-Basis) liefern eigene Hardware dazu. Wozu dann noch das Handy? Meine Argumente:
 
 - **Funktioniert mit jedem Drucker:** Voron, Bambu Lab, Creality, Ender, ganz egal, was bei dir steht
 - **Tags für jedes Filament:** Prusament kommt schon mit Tag, aber Fillamentum, eSUN, Hatchbox oder jede andere Marke taggst du einfach selbst
 - **Inventar auch ohne Drucker in der Nähe:** Spulen am Schreibtisch scannen, im Lager oder im Makerspace
 - **Tags debuggen:** Wenn der Drucker einen Tag nicht lesen will, scannst du ihn mit dem Handy und siehst, was wirklich draufsteht. Dafür greife ich selbst am häufigsten zum Handy.
-- **Keine zusätzliche Hardware:** Dein Handy hat den NFC-Reader schon drin, und genau darum geht es ja
+- **Keine zusätzliche Hardware:** Dein Handy hat das NFC-Lesegerät schon drin, und genau darum geht es ja
 
 ---
 
@@ -142,8 +142,8 @@ Prusa-Drucker bekommen NFC-Reader eingebaut, und Projekte wie [SpoolSense](https
 OpenPrintTag ist noch jung, aber es tut sich spürbar etwas:
 
 - **Prusament** wird auf jeder Spule mit OpenPrintTag-NFC-Tag ausgeliefert
-- **Prusa-Drucker** bekommen native NFC-Reader
-- **Open-Source-Reader** wie SpoolSense (auf ESP32-Basis) entstehen in der Community
+- **Prusa-Drucker** bekommen eingebaute NFC-Lesegeräte
+- **Open-Source-Lesegeräte** wie SpoolSense (auf ESP32-Basis) entstehen in der Community
 - **Mehr als 22 Firmen** sind der Initiative beigetreten
 - **NFC.cool** ist die einzige Allzweck-NFC-App mit voller OpenPrintTag-Unterstützung auf iOS und Android, und eingebaut habe ich es, weil ich es selbst nutzen wollte
 

@@ -3,13 +3,13 @@ backLinkText: "← Alle Funktionen"
 
 card:
   title: "Webhooks & Automatisierung"
-  description: "Fünf Hooks feuern im Moment, in dem du scannst - POST an deinen Server, Shortcut starten, URL öffnen, Ergebnis vorlesen oder Sound abspielen. NFC.cool scannt; was dann passiert, gehört dir."
+  description: "Fünf Hooks feuern im Moment, in dem du scannst - POST an deinen Server, Kurzbefehl starten, URL öffnen, Ergebnis vorlesen oder Sound abspielen. NFC.cool scannt; was dann passiert, gehört dir."
   imagePath: "/assets/images/Webflow/webhook.webp"
   platforms: "iOS · Android"
 
 hero:
   title: "Webhooks & Automatisierung"
-  subtitle: "Fünf eingebaute Hooks feuern im Moment, in dem du einen NFC-Tag, einen QR-Code oder einen Barcode scannst - POST an deinen Server, URL automatisch öffnen, Shortcut starten, Ergebnis vorlesen oder Sound abspielen. NFC.cool ist der Scanner; die Aktion gehört dir."
+  subtitle: "Fünf eingebaute Hooks feuern im Moment, in dem du einen NFC-Tag, einen QR-Code oder einen Barcode scannst - POST an deinen Server, URL automatisch öffnen, Kurzbefehl starten, Ergebnis vorlesen oder Sound abspielen. NFC.cool ist der Scanner; die Aktion gehört dir."
   platforms: "iOS · Android"
   heroImagePath: "/assets/images/Webflow/webhook.webp"
 
@@ -17,19 +17,19 @@ capabilitiesTitle: "Die fünf Hooks"
 capabilities:
   - title: "Webhook (POST an deine URL)"
     description: "HTTP POST mit strukturiertem JSON-Body im Moment des Scans. Eine URL konfigurieren, optional HTTP Basic Auth, fertig. iOS und Android."
-  - title: "Shortcut (iOS)"
-    description: "Bei einer gescannten URL mit Schema <code>shortcuts://</code> startet automatisch der passende iOS-Shortcut - ohne weiteren Tap. Speise Scan-Daten in alles, was Shortcuts erreichen kann."
+  - title: "Kurzbefehl (iOS)"
+    description: "Bei einer gescannten URL mit Schema <code>shortcuts://</code> startet automatisch der passende iOS-Kurzbefehl - ohne weiteren Tap. Speise Scan-Daten in alles, was Kurzbefehle erreichen können."
   - title: "Links öffnen (iOS)"
-    description: "Bei einer normalen URL als Payload öffnet sich Safari (oder das passende Deep-Link-Ziel) automatisch. Der „Tippen zum Öffnen“-Schritt entfällt."
+    description: "Bei einer normalen URL als Inhalt öffnet sich Safari (oder das passende Deep-Link-Ziel) automatisch. Der „Tippen zum Öffnen“-Schritt entfällt."
   - title: "Sprachausgabe (iOS)"
-    description: "Liest die Payload laut vor, freihändig. Sprechgeschwindigkeit einstellbar. Nützlich für Barrierefreiheit, hands-busy-Workflows oder einfach zur Bestätigung."
+    description: "Liest den gescannten Inhalt laut vor, freihändig. Sprechgeschwindigkeit einstellbar. Nützlich für Barrierefreiheit, hands-busy-Workflows oder einfach zur Bestätigung."
   - title: "Audio abspielen (iOS)"
-    description: "Spielt einen Bestätigungston beim Scannen - deine eigene Audiodatei oder einer der eingebauten Töne."
+    description: "Spielt einen Bestätigungston beim Scannen - deine eigene Audiodatei oder einen der eingebauten Töne."
 
 subsectionsTitle: "Wie der Webhook funktioniert"
 subsections:
   - title: "Auslöser - NFC, QR und Barcode"
-    body: "<p>Webhooks feuern bei drei Event-Quellen: <strong>NFC-Scans</strong>, <strong>QR-Scans</strong>, <strong>Barcode-Scans</strong>. Jede Quelle hat ihren eigenen Ein-/Aus-Schalter, sodass du z. B. NFC-Lesungen ins Inventur-System schicken kannst, ohne dass der Kamera-Scanner denselben Endpunkt zuspammt. Der Webhook selbst ist immer derselbe - eine URL, ein JSON-Payload, ein POST.</p>"
+    body: "<p>Webhooks feuern bei drei Event-Quellen: <strong>NFC-Scans</strong>, <strong>QR-Scans</strong>, <strong>Barcode-Scans</strong>. Jede Quelle hat ihren eigenen Ein-/Aus-Schalter, sodass du z. B. NFC-Scans ins Inventur-System schicken kannst, ohne dass der Kamera-Scanner denselben Endpunkt zuspammt. Der Webhook selbst ist immer derselbe - eine URL, eine JSON-Payload, ein POST.</p>"
     platforms: "iOS · Android"
 
   - title: "Payload-Form"
@@ -57,7 +57,7 @@ specs:
       - "`structured` - verschachteltes JSON für strukturierte Tag-Typen"
   - title: "Quellen"
     items:
-      - "NFC-Scans (NDEF-Lesungen)"
+      - "NFC-Scans (NDEF-Lesevorgänge)"
       - "QR-Scans"
       - "Barcode-Scans"
       - "Jede Quelle einzeln aktivierbar"
@@ -66,7 +66,7 @@ pricing:
   title: "Free vs Platinum"
   columns: ["Free", "Platinum"]
   rows:
-    - label: "NFC & QR Webhook"
+    - label: "NFC- & QR-Webhook"
       values: ["✗", "✓"]
     - label: "Sprachgenerator"
       values: ["✗", "✓"]
@@ -78,7 +78,7 @@ pricing:
 faqTitle: "Häufig gefragt"
 faq:
   - question: "Funktioniert das auf Android?"
-    answer: "Ja - Webhooks sind sowohl in der iOS- als auch in der Android-Version von NFC.cool Tools verfügbar. Die JSON-Payload-Form ist plattformübergreifend gleich. (Die anderen vier iOS-Hooks - Auto-Shortcut, Sprachausgabe, Audio, Link-Öffnen - sind iOS-only.)"
+    answer: "Ja - Webhooks sind sowohl in der iOS- als auch in der Android-Version von NFC.cool Tools verfügbar. Die JSON-Payload-Form ist plattformübergreifend gleich. (Die anderen vier iOS-Hooks - Auto-Kurzbefehl, Sprachausgabe, Audio, Link-Öffnen - sind iOS-only.)"
   - question: "Wie viele URLs kann ich konfigurieren?"
     answer: "Heute eine URL. Dieselbe URL empfängt alle Scan-Events, unterschieden durch die aktivierten Quell-Schalter und den Payload-Typ."
   - question: "Welche Authentifizierung wird unterstützt?"
@@ -86,6 +86,6 @@ faq:
   - question: "Was passiert, wenn mein Server offline ist?"
     answer: "Der POST schlägt fehl und das Ereignis wird auf dem Gerät geloggt. Eine automatische Retry-Queue gibt es heute nicht; baue deinen Handler idempotent und triggere im Zweifel aus dem Scan-Verlauf neu."
   - question: "Gibt es ein Payload-Größenlimit?"
-    answer: "Kein hartes Limit seitens NFC.cool. Die Tag-Payloads selbst sind durch den NFC-Standard begrenzt (wenige KB für typische NDEF-Tags)."
+    answer: "Kein hartes Limit seitens NFC.cool. Die Nutzdaten auf dem Tag selbst sind durch den NFC-Standard begrenzt (wenige KB für typische NDEF-Tags)."
   - question: "Wo kann ich es live sehen?"
     answer: "Klone den <a href=\"https://github.com/NickAtGit/nfc-cool-webhook-server\">Web-Server auf GitHub</a>, starte ihn lokal, richte die App darauf - und beobachte, wie die Scans in Echtzeit eintreffen."

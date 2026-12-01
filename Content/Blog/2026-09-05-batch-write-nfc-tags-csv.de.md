@@ -42,11 +42,11 @@ https://example.com/products/1003
 
 Wenn sich deine Werte nur durch eine Nummer oder eine ID unterscheiden, lass eine Formel die Spalte füllen. Den ersten Wert tippst du ein, ziehst ihn nach unten, und die Liste ist fertig, egal wie lang sie ist. Liegen die IDs schon in einer Datei vor, öffne diese Datei in der Tabellenkalkulation und setz den festen Teil per Formel davor.
 
-Die App schaut sich an, womit jeder Wert beginnt, und wählt den passenden Record-Typ:
+Die App schaut sich an, womit jeder Wert beginnt, und wählt den passenden Datensatztyp:
 
-- Ein Link (`https://`, `http://` oder `www.`) wird zu einem URL-Record. Handy an den Tag halten, und der Browser öffnet ihn.
+- Ein Link (`https://`, `http://` oder `www.`) wird zu einem URL-Datensatz. Handy an den Tag halten, und der Browser öffnet ihn.
 - `tel:`, `mailto:`, `sms:` und `geo:` werden zur passenden Aktion, ein Tag kann also eine Nummer wählen, eine neue E-Mail öffnen oder einen Ort auf der Karte zeigen.
-- `WIFI:T:WPA;S:MyNetwork;P:secret;;` wird zu einem WLAN-Record, im selben Format, das auch ein WLAN-QR-Code verwendet. Ein Haken dabei: In dieser Zeichenkette stecken Semikolons, deshalb geht die App davon aus, dass deine Datei durch Semikolons getrennt ist, und zerlegt sie in Einzelteile. Stell das Trennzeichen in der App auf Komma, dann bleibt die Zeile in einem Stück.
+- `WIFI:T:WPA;S:MyNetwork;P:secret;;` wird zu einem WLAN-Datensatz, im selben Format, das auch ein WLAN-QR-Code verwendet. Ein Haken dabei: In dieser Zeichenkette stecken Semikolons, deshalb geht die App davon aus, dass deine Datei durch Semikolons getrennt ist, und zerlegt sie in Einzelteile. Stell das Trennzeichen in der App auf Komma, dann bleibt die Zeile in einem Stück.
 - `shortcuts://` startet einen iOS-Kurzbefehl.
 - Alles andere wird als einfacher Text geschrieben.
 
@@ -57,9 +57,9 @@ Zwei Dinge, auf die du achten solltest:
 1. **Keine Kopfzeile.** Die App behandelt jede nicht leere Zeile als Inhalt. Steht in deiner ersten Zeile „URL“, dann steht auf dem ersten Tag das Wort URL.
 2. **Leere Zeilen sind kein Problem.** Sie werden übersprungen, genau wie Leerzeichen vor und nach einem Wert.
 
-### Wenn ein Tag mehrere Records braucht
+### Wenn ein Tag mehrere Datensätze braucht
 
-Manchmal soll auf einem Tag mehr als eine Sache stehen, zum Beispiel Website, Telefonnummer und E-Mail-Adresse pro Person. Dafür legst du weitere Spalten an. In der App wählst du unter **Gruppieren nach** die Option **Nach Zeilen**, und jede Zeile wird zu einem Tag mit einem Record pro Zelle. **Nach Spalten** dreht das um und macht aus jeder Spalte einen Tag, falls du die Tabelle andersherum aufgebaut hast. Bei einer einspaltigen Datei gibt es stattdessen die Einstellung **Zeilen pro NFC-Tag**, damit drei Zeilen als drei Records auf einen Tag passen.
+Manchmal soll auf einem Tag mehr als eine Sache stehen, zum Beispiel Website, Telefonnummer und E-Mail-Adresse pro Person. Dafür legst du weitere Spalten an. In der App wählst du unter **Gruppieren nach** die Option **Nach Zeilen**, und jede Zeile wird zu einem Tag mit einem Datensatz pro Zelle. **Nach Spalten** dreht das um und macht aus jeder Spalte einen Tag, falls du die Tabelle andersherum aufgebaut hast. Bei einer einspaltigen Datei gibt es stattdessen die Einstellung **Zeilen pro NFC-Tag**, damit drei Zeilen als drei Datensätze auf einen Tag passen.
 
 ---
 
@@ -90,7 +90,7 @@ Zwei Dinge zu Numbers: Jede neue Tabelle kommt mit einer grau hinterlegten Titel
 2. Wähle als Format **CSV UTF-8 (durch Trennzeichen getrennt) (.csv)**.
 3. Excel speichert nur das Blatt, das du gerade vor dir hast, und warnt, dass Formatierungen verloren gehen. Bestätige das, die Formatierungen brauchst du nicht.
 
-Welches Trennzeichen Excel nimmt, hängt von den Regionseinstellungen deines Systems ab. Auf einem englischen System ist das ein Komma, auf einem deutschen, französischen, niederländischen und den meisten anderen europäischen Systemen ein Semikolon, weil das Komma dort schon als Dezimaltrennzeichen vergeben ist. Du musst daran nichts ändern: NFC.cool erkennt Komma, Semikolon und Tabulator automatisch. Es heißt aber auch, dass deine Werte selbst Kommas enthalten dürfen.
+Welches Trennzeichen Excel nimmt, hängt von den Regionseinstellungen deines Systems ab. Auf einem englischen System ist das ein Komma, auf deutschen, französischen, niederländischen und den meisten anderen europäischen Systemen ein Semikolon, weil das Komma dort schon als Dezimaltrennzeichen vergeben ist. Du musst daran nichts ändern: NFC.cool erkennt Komma, Semikolon und Tabulator automatisch. Es heißt aber auch, dass deine Werte selbst Kommas enthalten dürfen.
 
 ### Google Sheets
 
@@ -120,9 +120,9 @@ Jeder Weg ist recht, solange die Datei am Ende auf dem iPhone in der Dateien-App
 
 Die App legt sich eine eigene Kopie der Datei an. Während du Tags beschreibst, werden die Zeilen aus dieser Kopie entfernt. Deine Originaltabelle auf dem Rechner bleibt unangetastet, die vollständige Liste hast du also immer noch.
 
-Sobald die Datei ausgewählt ist, zeigt die App, was sie erkannt hat: das Trennzeichen, die Anzahl der Spalten, den Gruppierungsmodus und wie viele Tags du brauchen wirst. Die eine Zahl, die ich immer prüfe, ist **Bytes pro NFC-Tag**, die Größe der größten Nachricht im Stapel. Vergleich sie mit deinen Tags. Ein NTAG213 fasst 144 Bytes, ein NTAG215 504 und ein NTAG216 888. Ein kurzer Link liegt bei etwa 50 Bytes, für Links reichen also die günstigsten Tags. Ein WLAN-Record oder eine längere Kontaktkarte braucht einen 215 oder 216. Wenn du nicht sicher bist, welchen Chip du hast, wirf einen Blick in meinen [Ratgeber zu den NFC-Tag-Typen](/de/blog/nfc-tag-types-for-iphones/).
+Sobald die Datei ausgewählt ist, zeigt die App, was sie erkannt hat: das Trennzeichen, die Anzahl der Spalten, den Gruppierungsmodus und wie viele Tags du brauchen wirst. Die eine Zahl, die ich immer prüfe, ist **Bytes pro NFC-Tag**, die Größe der größten Nachricht im Stapel. Vergleich sie mit deinen Tags. Ein NTAG213 fasst 144 Bytes, ein NTAG215 504 und ein NTAG216 888. Ein kurzer Link liegt bei etwa 50 Bytes, für Links reichen also die günstigsten Tags. Ein WLAN-Datensatz oder eine längere Kontaktkarte braucht einen 215 oder 216. Wenn du nicht sicher bist, welchen Chip du hast, wirf einen Blick in meinen [Ratgeber zu den NFC-Tag-Typen](/de/blog/nfc-tag-types-for-iphones/).
 
-Öffne die **Stapelvorschau**, um jeden Tag mit den Records zu sehen, die er bekommt. Was dort steht, wird genau so geschrieben.
+Öffne die **Stapelvorschau**, um jeden Tag mit den Datensätzen zu sehen, die er bekommt. Was dort steht, wird genau so geschrieben.
 
 <figure class="phone-figure" data-layout="stage">
 <figcaption>Importieren und prüfen</figcaption>
@@ -157,4 +157,4 @@ Hundert Tags sind schnell geschafft, wenn du erst einmal im Rhythmus bist.
 
 **Sperr die Tags, die du weitergibst, oder schütz sie mit einem Passwort.** Direkt neben dem CSV-Stapelschreiben gibt es die Modi Stapelsperren und Stapel-Passwortschutz. Die Sperre macht einen Tag für immer schreibgeschützt, mit einem Passwort kannst du ihn später noch ändern, aber sonst niemand. Tags, die du aus der Hand gibst, schickst du hinterher noch durch einen der beiden Modi, damit niemand den Inhalt überschreiben kann.
 
-Das CSV-Stapelschreiben steckt in [NFC.cool Tools auf dem iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-batch-write-nfc-tags-csv-de&mt=8) und auf [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-batch-write-nfc-tags-csv-de). Und wenn du mich auf einer Konferenz oder einem Meetup triffst: Frag mich nach einem Tag.
+Das CSV-Stapelschreiben steckt in [NFC.cool Tools auf dem iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-batch-write-nfc-tags-csv-de&mt=8) und auf [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-batch-write-nfc-tags-csv-de). Und wenn du mich auf einer Konferenz oder einem Meetup triffst: Frag mich nach einem NFC-Tag.

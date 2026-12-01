@@ -14,7 +14,7 @@ description: "Lies, was Menschen über NFC.cool sagen - echte 5-Sterne-Bewertung
 
 **{{RATINGS_TOOLS_IOS_VALUE}}★** NFC.cool Tools auf iPhone ({{RATINGS_TOOLS_IOS_COUNT}} Bewertungen) · **{{RATINGS_TOOLS_ANDROID_VALUE}}★** NFC.cool Tools auf Android ({{RATINGS_TOOLS_ANDROID_COUNT}} Bewertungen) · **{{RATINGS_BUSINESS_CARD_VALUE}}★** NFC.cool Business Card auf iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} Bewertungen).
 
-Jedes Zitat unten ist eine echte Bewertung mit dem Original-Nicknamen. Einige wurden in einer anderen Sprache verfasst und ins Deutsche übersetzt (entsprechend gekennzeichnet) - mit der Handle findest du das Original im Store.
+Jedes Zitat unten ist eine echte Bewertung mit dem Original-Nicknamen. Einige wurden in einer anderen Sprache verfasst und ins Deutsche übersetzt (entsprechend gekennzeichnet) - mit dem Handle findest du das Original im Store.
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-reviews-de&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">

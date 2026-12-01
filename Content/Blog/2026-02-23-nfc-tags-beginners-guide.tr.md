@@ -47,13 +47,13 @@ NFC aslında RFID'nin (Radyo Frekansıyla Tanımlama) bir alt kümesi. Farkı ş
 
 | | NFC | RFID |
 |---|---|---|
-| **Frekans** | Yalnızca 13,56 MHz | 125 KHz - 960 MHz |
+| **Frekans** | Yalnızca 13,56 MHz | 125 kHz - 960 MHz |
 | **Menzil** | Yaklaşık 4 cm'ye kadar | Birkaç metreye kadar |
 | **İletişim** | Çift yönlü | Genelde tek yönlü |
 | **Standart** | ISO 14443 / ISO 18092 | Birden çok standart |
 | **Tüketici kullanımı** | Yüksek (telefonlar, ödemeler) | Çoğunlukla endüstriyel |
 
-Her NFC bir RFID'dir ama her RFID bir NFC değildir. Ofise girmek için okuttuğun kart çoğu zaman 125 KHz'de çalışıyor ve telefonun onu okuyamıyor. NFC tag'ler ise telefonların desteklediği 13,56 MHz frekansını kullanıyor. "Telefonum iş kartımı neden okumuyor?" en sık aldığım sorulardan biri ve yanıtı neredeyse her zaman bu. (O tavşan deliğine düştüysen [iPhone'un RFID kapısını neden açmadığı](/tr/blog/iphone-rfid-condo-doors/) üzerine koca bir yazı yazdım.)
+Her NFC bir RFID'dir ama her RFID bir NFC değildir. Ofise girmek için okuttuğun kart çoğu zaman 125 kHz'de çalışıyor ve telefonun onu okuyamıyor. NFC tag'ler ise telefonların desteklediği 13,56 MHz frekansını kullanıyor. "Telefonum iş kartımı neden okumuyor?" en sık aldığım sorulardan biri ve yanıtı neredeyse her zaman bu. (O tavşan deliğine düştüysen [iPhone'un RFID kapısını neden açmadığı](/tr/blog/iphone-rfid-condo-doors/) üzerine koca bir yazı yazdım.)
 
 ---
 
@@ -332,7 +332,7 @@ Denemek ister misin? Herkesi başlatacağım beş dakikalık bir proje:
 4. **Tag'i yerleştir:** görünür bir yere; kapının yanına, buzdolabına, misafir odasına
 5. **Sına:** başka bir telefonla okut, ağa katılma istemi çıkmalı
 
-Toplam maliyet: yaklaşık 0,30 dolar ve iki dakika. Gelen her misafir bunun için sana teşekkür edecek.
+Toplam maliyet: yaklaşık 0,40 dolar ve beş dakika. Gelen her misafir bunun için sana teşekkür edecek.
 
 ---
 

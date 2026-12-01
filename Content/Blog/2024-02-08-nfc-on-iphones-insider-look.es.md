@@ -34,7 +34,7 @@ Eso cambió con **iOS 11** (2017), que introdujo el framework **Core NFC** y por
 
 Los dispositivos NFC operan en uno de dos roles por interacción: **activo** (alimentado, genera un campo) o **pasivo** (sin batería, capta energía del campo). Esta es la única idea a la que vuelvo siempre que alguien me pregunta cómo funciona NFC.
 
-Cuando haces un pago con Apple Pay, tu iPhone es el lector activo. Genera un campo de radio a 13,56 MHz. El elemento NFC del terminal de pago se activa dentro de ese campo, se identifica y intercambia una pequeña cantidad de datos criptográficos con tu móvil. Los datos de tu tarjeta nunca salen del **Secure Element** - un chip dedicado y aislado por hardware en el teléfono. Lo que sale es un token de un solo uso.
+Cuando haces un pago con Apple Pay, el lector activo es el terminal de pago. Es él quien genera un campo de radio a 13,56 MHz. Dentro de ese campo, tu iPhone se comporta como una tarjeta sin contacto (emulación de tarjeta), se identifica e intercambia una pequeña cantidad de datos criptográficos con el terminal. Los datos de tu tarjeta nunca salen del **Secure Element** - un chip dedicado y aislado por hardware en el teléfono. Lo que sale es un token de un solo uso.
 
 Cuando tocas un adhesivo NFC en un cartel, los roles se invierten. La etiqueta del cartel es pasiva - no tiene batería. El lector de tu iPhone la alimenta, la etiqueta responde con los registros NDEF que tenga almacenados, e iOS decide qué hacer (abrir una URL, lanzar una app, mostrar una tarjeta de contacto, activar un Atajo). Esa segunda mitad - el lado de la etiqueta - es la parte donde vive NFC.cool, y si quieres verlo en acción sin instalar nada, puedes [leer etiquetas NFC directamente desde tu navegador](/es/online-nfc-reader/) en Android.
 

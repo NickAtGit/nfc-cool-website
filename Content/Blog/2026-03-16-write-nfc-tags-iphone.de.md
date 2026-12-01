@@ -334,7 +334,7 @@ Die Kurzbefehle-App von iOS hat die Aktion „NFC-Tag festlegen“ für einfache
 
 ### Brauchen NFC-Tags Batterien?
 
-Nein. NFC-Tags sind **passiv**: Sie haben keine Batterie und holen sich beim Scannen ihren Strom aus dem NFC-Reader deines Handys. Deshalb halten Tags auch **10 Jahre und länger**, es kann schlicht nichts leer werden.
+Nein. NFC-Tags sind **passiv**: Sie haben keine Batterie und holen sich beim Scannen ihren Strom aus dem NFC-Feld deines Handys. Deshalb halten Tags auch **10 Jahre und länger**, es kann schlicht nichts leer werden.
 
 ### Kann ich einen NFC-Tag mit einem Passwort schützen?
 
@@ -356,7 +356,7 @@ Jetzt weißt du, wie man NFC-Tags beschreibt, und ab hier steht dir so ziemlich 
 
 Wenn du eine leistungsfähige NFC-Schreib-App suchst, die trotzdem einfach zu bedienen ist: **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-de&mt=8)** ist die App, die ich genau dafür gebaut habe, von der simplen URL bis zur erweiterten Tag-Verwaltung, mit iOS-Kurzbefehl-Anbindung für Automatisierungen.
 
-Und wenn du aus NFC-Tags professionelle digitale Visitenkarten machen willst: Mit **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-de&mt=8)** legst du dir ein schickes Kartenprofil an und schreibst dessen URL auf jeden NFC-Tag. Die App-Oberfläche und der App Clip gibt es auf iOS in 35 Sprachen, Android-Empfänger sehen eine Website auf der nfc.cool-Domain (derzeit nur auf Englisch).
+Und wenn du aus NFC-Tags professionelle digitale Visitenkarten machen willst: Mit **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-de&mt=8)** legst du dir ein schickes Kartenprofil an und schreibst dessen URL auf jeden NFC-Tag. Die App-Oberfläche und den App Clip gibt es auf iOS in 35 Sprachen, Android-Empfänger sehen eine Website auf der nfc.cool-Domain (derzeit nur auf Englisch).
 
 **NFC.cool Tools laden:** [App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-de&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-de)
 

@@ -46,7 +46,7 @@ Il modo più rapido per contattarci è l'email. Leggiamo ogni messaggio personal
 
 <details class="faq-item">
 <summary>Che differenza c'è tra l'app iOS e quella Android?</summary>
-<p>L'app per iPhone è un set completo di strumenti di scansione: NFC, codici QR e codici a barre, documenti (con OCR), oggetti 3D e ambienti. L'app Android si concentra sulla lettura e sulla scrittura dei tag NFC; gli altri strumenti sono nella roadmap Android. Il biglietto da visita digitale è un'app a sé su entrambe le piattaforme.</p>
+<p>L'app per iPhone è un set completo di strumenti di scansione: NFC, codici QR e codici a barre, documenti (con OCR), oggetti 3D e ambienti. L'app Android legge e scrive i tag NFC, scansiona codici QR e codici a barre e include QR Code Studio. La scansione di documenti, oggetti 3D e ambienti è solo per iPhone. Il biglietto da visita digitale è un'app a sé su entrambe le piattaforme.</p>
 </details>
 
 <details class="faq-item">

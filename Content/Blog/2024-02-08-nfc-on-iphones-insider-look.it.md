@@ -34,9 +34,9 @@ Le cose sono cambiate con **iOS 11** (2017), che ha introdotto il framework **Co
 
 In ogni interazione un dispositivo NFC ricopre uno di due ruoli: **attivo** (alimentato, genera un campo) oppure **passivo** (senza batteria, ricava energia dal campo). È il concetto a cui torno ogni volta che qualcuno mi chiede come funziona l'NFC.
 
-Quando paghi con Apple Pay, l'iPhone è il lettore attivo: genera un campo radio a 13,56 MHz. L'elemento NFC del terminale di pagamento si sveglia dentro quel campo, si identifica e scambia con il telefono una piccola quantità di dati crittografici. I dati della carta non escono mai dal **Secure Element**, un chip dedicato e isolato a livello hardware. Quello che esce è un token monouso.
+Quando paghi con Apple Pay, il lettore attivo è il terminale di pagamento: genera un campo radio a 13,56 MHz. Dentro quel campo l'iPhone si comporta come una carta contactless (emulazione di carta), si identifica e scambia con il terminale una piccola quantità di dati crittografici. I dati della carta non escono mai dal **Secure Element**, un chip dedicato e isolato a livello hardware. Quello che esce è un token monouso.
 
-Quando avvicini il telefono a un adesivo NFC su un manifesto, i ruoli si invertono. Il tag del manifesto è passivo e non ha batteria: lo alimenta il lettore dell'iPhone. Il tag risponde con i record NDEF che ha in memoria e iOS decide cosa farne: aprire un indirizzo web, lanciare un'app, mostrare una scheda contatto, avviare un Comando rapido. È in questa seconda metà, il lato del tag, che vive NFC.cool; se vuoi vederla all'opera senza installare niente, su Android puoi [leggere i tag NFC direttamente dal browser](/it/online-nfc-reader/).
+Quando avvicini il telefono a un adesivo NFC su un manifesto, i ruoli si invertono. Il tag del manifesto è passivo e non ha batteria: ora il lettore è l'iPhone, che lo alimenta. Il tag risponde con i record NDEF che ha in memoria e iOS decide cosa farne: aprire un indirizzo web, lanciare un'app, mostrare una scheda contatto, avviare un Comando rapido. È in questa seconda metà, il lato del tag, che vive NFC.cool; se vuoi vederla all'opera senza installare niente, su Android puoi [leggere i tag NFC direttamente dal browser](/it/online-nfc-reader/).
 
 ---
 

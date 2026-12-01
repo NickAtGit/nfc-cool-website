@@ -46,7 +46,7 @@ Bize ulaşmanın en hızlı yolu e-posta. Her mesajı bizzat okuyor ve bir iş g
 
 <details class="faq-item">
 <summary>iOS ve Android uygulamaları arasındaki fark ne?</summary>
-<p>iPhone uygulaması tam bir tarama araç seti: NFC, QR ve barkod, belge (OCR ile), 3B ve oda tarama. Android uygulaması NFC okuma ve yazmaya odaklanıyor. Diğer araçlar Android yol haritasında. Dijital kartvizit ise iki platformda da kendi uygulaması.</p>
+<p>iPhone uygulaması tam bir tarama araç seti: NFC, QR ve barkod, belge (OCR ile), 3B ve oda tarama. Android uygulaması NFC okuyup yazıyor, QR kod ve barkod tarıyor ve QR Code Studio'yu da içeriyor. Belge, 3B ve oda tarama yalnızca iPhone'da. Dijital kartvizit ise iki platformda da kendi uygulaması.</p>
 </details>
 
 <details class="faq-item">

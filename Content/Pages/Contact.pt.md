@@ -46,7 +46,7 @@ A forma mais rápida de nos contactar é por email. Lemos cada mensagem pessoalm
 
 <details class="faq-item">
 <summary>Qual é a diferença entre as apps de iOS e de Android?</summary>
-<p>A app de iPhone é um conjunto completo de ferramentas de digitalização - NFC, QR e códigos de barras, documentos (com OCR), digitalização 3D e de divisões. A app de Android foca-se na leitura e gravação de NFC. As restantes ferramentas estão no roteiro do Android. O cartão de visita digital é uma app própria em ambas as plataformas.</p>
+<p>A app de iPhone é um conjunto completo de ferramentas de digitalização - NFC, QR e códigos de barras, documentos (com OCR), digitalização 3D e de divisões. A app de Android lê e grava NFC, digitaliza códigos QR e códigos de barras e inclui o QR Code Studio. A digitalização de documentos, 3D e de divisões é exclusiva do iPhone. O cartão de visita digital é uma app própria em ambas as plataformas.</p>
 </details>
 
 <details class="faq-item">

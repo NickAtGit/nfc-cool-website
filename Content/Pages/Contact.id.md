@@ -46,7 +46,7 @@ Cara tercepat untuk menghubungi kami adalah melalui email. Kami membaca setiap p
 
 <details class="faq-item">
 <summary>Apa perbedaan aplikasi iOS dan Android?</summary>
-<p>Aplikasi iPhone adalah toolkit pemindaian lengkap - NFC, QR &amp; Barcode, Dokumen (dengan OCR), Pemindaian 3D dan Ruangan. Aplikasi Android berfokus pada membaca dan menulis NFC. Alat lainnya ada dalam roadmap Android. Kartu Nama Digital adalah aplikasi tersendiri di kedua platform.</p>
+<p>Aplikasi iPhone adalah toolkit pemindaian lengkap - NFC, QR &amp; Barcode, Dokumen (dengan OCR), Pemindaian 3D dan Ruangan. Aplikasi Android membaca dan menulis NFC, memindai kode QR dan barcode, serta menyertakan QR Code Studio. Pemindaian Dokumen, 3D, dan Ruangan hanya tersedia di iPhone. Kartu Nama Digital adalah aplikasi tersendiri di kedua platform.</p>
 </details>
 
 <details class="faq-item">

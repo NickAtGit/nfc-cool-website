@@ -47,13 +47,13 @@ El NFC es en realidad un subconjunto del RFID (Radio-Frequency Identification, i
 
 | | NFC | RFID |
 |---|---|---|
-| **Frecuencia** | Solo 13,56 MHz | 125 KHz - 960 MHz |
+| **Frecuencia** | Solo 13,56 MHz | 125 kHz - 960 MHz |
 | **Alcance** | Hasta ~4 cm | Hasta varios metros |
 | **Comunicación** | Bidireccional | Normalmente unidireccional |
 | **Estandarizado** | ISO 14443 / ISO 18092 | Múltiples estándares |
 | **Uso de consumo** | Alto (móviles, pagos) | Principalmente industrial |
 
-Todo NFC es RFID, pero no todo RFID es NFC. La tarjeta que pasas para entrar a una oficina suele funcionar a 125 KHz, y tu móvil simplemente no puede leerla. Las etiquetas NFC usan la frecuencia de 13,56 MHz que sí soportan los móviles. "¿Por qué mi móvil no lee el carné del trabajo?" es una de las preguntas que más me hacen, y esta es casi siempre la respuesta. (Si es el agujero en el que estás metido, escribí un artículo entero sobre [por qué tu iPhone no puede abrir una puerta RFID](/es/blog/iphone-rfid-condo-doors/).)
+Todo NFC es RFID, pero no todo RFID es NFC. La tarjeta que pasas para entrar a una oficina suele funcionar a 125 kHz, y tu móvil simplemente no puede leerla. Las etiquetas NFC usan la frecuencia de 13,56 MHz que sí soportan los móviles. "¿Por qué mi móvil no lee el carné del trabajo?" es una de las preguntas que más me hacen, y esta es casi siempre la respuesta. (Si es el agujero en el que estás metido, escribí un artículo entero sobre [por qué tu iPhone no puede abrir una puerta RFID](/es/blog/iphone-rfid-condo-doors/).)
 
 ---
 
@@ -332,7 +332,7 @@ Nada fundamental. Una tarjeta NFC es simplemente una etiqueta NFC en un cuerpo c
 4. **Coloca la etiqueta:** en algún lugar visible - junto a la puerta, en la nevera, en la habitación de invitados
 5. **Pruébala:** tócala con otro móvil y deberías recibir una propuesta para unirte a la red
 
-Coste total: unos 0,30 USD y dos minutos. Todos los invitados que pasen por casa te lo agradecerán.
+Coste total: unos 0,40 USD y cinco minutos. Todos los invitados que pasen por casa te lo agradecerán.
 
 ---
 

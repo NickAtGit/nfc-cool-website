@@ -47,7 +47,7 @@ Für 95 % der Anwendungsfälle - Kontaktkarten, Automations-Trigger, URL-Shortcu
 
 ## Amiibo sichern? Hol dir NTAG215
 
-Amiibo sind konkret **NTAG215**-Chips. Wenn du [Amiibo mit NFC.cool sicherst](/de/blog/amiibo-iphone-android-read-collect-backup/), kauf leere **NTAG215**-Tags - nicht das NTAG216, das wir sonst überall empfehlen. Das ist der eine Fall, in dem du den Chip exakt treffen musst: NFC.cool schreibt die neu verschlüsselte Kopie auf ein NTAG215, denselben Chiptyp, den auch ein echtes Amiibo nutzt.
+Amiibo sind konkret **NTAG215**-Chips. Wenn du [Amiibo mit NFC.cool sicherst](/de/blog/amiibo-iphone-android-read-collect-backup/), kauf leere **NTAG215**-Tags - nicht den NTAG216, den wir sonst überall empfehlen. Das ist der eine Fall, in dem du den Chip exakt treffen musst: NFC.cool schreibt die neu verschlüsselte Kopie auf einen NTAG215, denselben Chiptyp, den auch ein echtes Amiibo nutzt.
 
 <div class="affiliate-store-box">
 
@@ -83,7 +83,7 @@ iPads und Macs haben keinen NFC-Chip, und manche Fahrkarten wie EZ-Link aus Sing
 
 <article class="page-card">
 <h3>Chip: NTAG216</h3>
-<p>NXPs NTAG216 hat die größte Kapazität der NTAG-Familie - 888 Bytes beschreibbar. Funktioniert mit jedem iPhone, das Background-NFC unterstützt (XR / XS und neuer). Der Chipname sollte im Listing stehen; nennt der Verkäufer den Chip nicht, weiter klicken.</p>
+<p>NXPs NTAG216 hat die größte Kapazität der NTAG-Familie - 888 Bytes beschreibbar. Funktioniert mit jedem iPhone, das Background-NFC unterstützt (XR / XS und neuer). Der Chipname sollte im Listing stehen; nennt der Verkäufer den Chip nicht, weiterklicken.</p>
 </article>
 
 <article class="page-card">

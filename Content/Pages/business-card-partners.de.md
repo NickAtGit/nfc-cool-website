@@ -79,7 +79,7 @@ Jeder Partner bekommt einen Verkaufsleitfaden, der zu seiner Arbeitsweise passt.
 <article class="page-card"><h3>Vertriebler und Wiederverkäufer</h3><p>Bring NFC.cool zu den Firmen mit, denen du schon etwas verkaufst, und verdiene an jedem Team, das startet.</p></article>
 <article class="page-card"><h3>Event- und Messeleute</h3><p>Schlag es Ausstellern und Veranstaltern vor, die aus jedem Händedruck einen Lead machen wollen.</p></article>
 <article class="page-card"><h3>Netzwerke und Verbände</h3><p>Unternehmensnetzwerke, Kammern, Coworking Spaces und Franchise-Zentralen können es jedem Mitglied oder Standort anbieten.</p></article>
-<article class="page-card"><h3>Buchhalter und Steuerberater</h3><p>Personal und Onboarding inklusive: Gib jedem neuen Kollegen vom ersten Tag an eine Karte im Design der Firma.</p></article>
+<article class="page-card"><h3>Buchhalter und Steuerberater</h3><p>HR und Onboarding inklusive: Gib jedem neuen Kollegen vom ersten Tag an eine Karte im Design der Firma.</p></article>
 </div>
 
 </section>

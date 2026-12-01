@@ -246,7 +246,7 @@ Il byte di prefisso è l'unica trovata ingegnosa del record URI. Invece di scriv
 | 10 | telnet:// | 22 | urn:epc: |
 | 11 | imap: | 23 | urn:nfc: |
 
-Quindi `https://nfc.cool/` viene memorizzato come il byte 04 seguito da `nfc.cool/`: nove byte di payload per un URL di diciassette caratteri. Il datasheet dell'NTAG 5 di NXP riporta come esempio `D1 01 0C 55 01` seguito da `nxp.com/nfc`, che decodificato diventa `http://www.nxp.com/nfc`.
+Quindi `https://nfc.cool/` viene memorizzato come il byte 04 seguito da `nfc.cool/`: dieci byte di payload per un URL di diciassette caratteri. Il datasheet dell'NTAG 5 di NXP riporta come esempio `D1 01 0C 55 01` seguito da `nxp.com/nfc`, che decodificato diventa `http://www.nxp.com/nfc`.
 
 ### La busta intorno al record
 

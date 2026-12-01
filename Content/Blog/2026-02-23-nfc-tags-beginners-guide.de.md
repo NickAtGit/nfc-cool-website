@@ -47,13 +47,13 @@ NFC ist genau genommen eine Untermenge von RFID (Radio-Frequency Identification)
 
 | | NFC | RFID |
 |---|---|---|
-| **Frequenz** | Nur 13,56 MHz | 125 KHz - 960 MHz |
+| **Frequenz** | Nur 13,56 MHz | 125 kHz - 960 MHz |
 | **Reichweite** | Bis ~4 cm | Bis zu mehrere Meter |
 | **Kommunikation** | In beide Richtungen | Meist nur in eine Richtung |
 | **Standardisiert** | ISO 14443 / ISO 18092 | Mehrere Standards |
 | **Einsatz bei Endverbrauchern** | Hoch (Handys, Bezahlen) | Überwiegend industriell |
 
-Alles, was NFC ist, ist auch RFID - aber nicht umgekehrt. Der Ausweis, den du morgens ans Lesegerät hältst, um ins Büro zu kommen, funkt oft bei 125 KHz, und das kann dein Handy schlicht nicht lesen. NFC-Tags nutzen 13,56 MHz, und genau diese Frequenz beherrschen Handys. „Warum liest mein Handy meinen Firmenausweis nicht?“ gehört zu den Fragen, die ich am häufigsten bekomme, und das ist fast immer die Antwort. (Falls du gerade genau an diesem Punkt hängst: Dazu habe ich einen eigenen Beitrag geschrieben, [warum dein iPhone keine RFID-Tür öffnen kann](/de/blog/iphone-rfid-condo-doors/).)
+Alles, was NFC ist, ist auch RFID - aber nicht umgekehrt. Der Ausweis, den du morgens ans Lesegerät hältst, um ins Büro zu kommen, funkt oft bei 125 kHz, und das kann dein Handy schlicht nicht lesen. NFC-Tags nutzen 13,56 MHz, und genau diese Frequenz beherrschen Handys. „Warum liest mein Handy meinen Firmenausweis nicht?“ gehört zu den Fragen, die ich am häufigsten bekomme, und das ist fast immer die Antwort. (Falls du gerade genau an diesem Punkt hängst: Dazu habe ich einen eigenen Beitrag geschrieben, [warum dein iPhone keine RFID-Tür öffnen kann](/de/blog/iphone-rfid-condo-doors/).)
 
 ---
 
@@ -68,7 +68,7 @@ Das sind mit Abstand die häufigsten NFC-Tags für den Privatgebrauch:
 #### NTAG213
 - **Speicher:** 144 Byte (davon etwa 132 nutzbar)
 - **Ideal für:** URLs, Kontaktkarten, einfache Automatisierungen
-- **Preis:** die günstigste Option (ca. 0,15-0,30 $ pro Tag)
+- **Preis:** die günstigste Option (ca. 0,15-0,30 $ pro Stück)
 - **URL-Länge:** bis etwa 130 Zeichen
 
 Das Arbeitstier unter den Tags. Für eine einzelne URL oder ein kurzes Stück Text reicht der NTAG213 völlig - genau den nutzen die meisten NFC-Visitenkarten und Marketing-Tags.
@@ -76,7 +76,7 @@ Das Arbeitstier unter den Tags. Für eine einzelne URL oder ein kurzes Stück Te
 #### NTAG215
 - **Speicher:** 504 Byte (davon etwa 488 nutzbar)
 - **Ideal für:** längere URLs, vCards mit mehreren Feldern, WLAN-Zugangsdaten
-- **Preis:** ca. 0,20-0,40 $ pro Tag
+- **Preis:** ca. 0,20-0,40 $ pro Stück
 - **URL-Länge:** bis etwa 480 Zeichen
 
 Eine solide Mittelklasse: genug Luft für längere URLs und vCards mit mehreren Feldern und trotzdem günstig genug fürs Großpack. Derselbe Chip steckt übrigens in den Amiibo-Figuren von Nintendo, deshalb sind beschreibbare NTAG215 so leicht zu bekommen.
@@ -84,7 +84,7 @@ Eine solide Mittelklasse: genug Luft für längere URLs und vCards mit mehreren 
 #### NTAG216
 - **Speicher:** 888 Byte (davon etwa 868 nutzbar)
 - **Ideal für:** komplette vCards, mehrere Datensätze, längere Texte
-- **Preis:** ca. 0,30-0,60 $ pro Tag
+- **Preis:** ca. 0,30-0,60 $ pro Stück
 - **URL-Länge:** bis etwa 850 Zeichen
 
 Der meiste Speicher in der NTAG-Reihe für Endkunden, und der Tag, zu dem ich greifen würde, wenn du nur einen kaufst. Mit der Reserve läufst du gegen keine Wand: komplette vCards, mehrere Datensätze, längere Texte, Platz für spätere Änderungen. Außerdem ist es der Chip, mit dem ich NFC.cool standardmäßig teste.
@@ -332,7 +332,7 @@ Lust, es auszuprobieren? Hier ist ein Fünf-Minuten-Projekt, das ich jedem als E
 4. **Tag anbringen:** irgendwo, wo man ihn sieht - an der Haustür, am Kühlschrank, im Gästezimmer
 5. **Testen:** Halte ein anderes Handy dran, und es sollte dich fragen, ob du dem Netzwerk beitreten willst
 
-Kostenpunkt: etwa 0,30 € und zwei Minuten. Jeder Gast, der bei dir vorbeikommt, wird es dir danken.
+Kostenpunkt: etwa 0,40 € und fünf Minuten. Jeder Gast, der bei dir vorbeikommt, wird es dir danken.
 
 ---
 

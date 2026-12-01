@@ -23,7 +23,7 @@ Ich bin kein Anwalt, und das hier ist keine Rechtsberatung. Aber ich arbeite jed
 
 ## Was ist ein digitaler Produktpass?
 
-Ein digitaler Produktpass (DPP) ist ein strukturierter digitaler Datensatz, der zu einem physischen Produkt gehört. Ich stelle mir das als die komplette Biografie eines Produkts vor: Wo es herkommt, woraus es besteht, wie es hergestellt wurde und wie es am Ende recycelt oder entsorgt werden soll.
+Ein digitaler Produktpass (DPP) ist ein strukturierter digitaler Datensatz, der zu einem physischen Produkt gehört. Ich stelle mir das als die komplette Biografie eines Produkts vor: wo es herkommt, woraus es besteht, wie es hergestellt wurde und wie es am Ende recycelt oder entsorgt werden soll.
 
 Ein PDF oder eine Webseite ist das aber nicht, und der Unterschied ist wichtig. Ein DPP ist eine **standardisierte, maschinenlesbare Datenschicht**, die an ein konkretes Produktexemplar oder ein Produktmodell gekoppelt ist. Verbraucher, Behörden, Händler und Recycler sollen ihn lesen können, wobei jeder die Daten sieht, die für ihn relevant sind.
 
@@ -127,7 +127,7 @@ Wer im industriellen Maßstab ausrollt, erledigt die Massenprogrammierung mit De
 <figure class="phone-figure" data-layout="stage">
 <figcaption>Ein digitaler Produktpass in NFC.cool Tools</figcaption>
 <ol>
-<li><img src="/assets/images/Blog/screens/eu-digital-product-passport-2026/1-dpp-440w.webp" alt="Der Bildschirm Digital Product Passport in NFC.cool Tools, mit Read a Passport und Create a Passport"><p><strong>Digital Product Passport.</strong> Einen Pass von einem Tag lesen oder einen eigenen erstellen, nach dem Standard des NFC Forum.</p></li>
+<li><img src="/assets/images/Blog/screens/eu-digital-product-passport-2026/1-dpp-440w.webp" alt="Der Bildschirm Digital Product Passport in NFC.cool Tools, mit Read a Passport und Create a Passport"><p><strong>Digital Product Passport.</strong> Einen Pass von einem Tag lesen oder einen eigenen erstellen, nach dem Standard des NFC Forums.</p></li>
 <li><img src="/assets/images/Blog/screens/eu-digital-product-passport-2026/2-read-440w.webp" alt="Ein gelesener Pass für eine Merino Wool Jacket: Produkt-ID, Herstellungsdatum, Link zum Pass, Hersteller und Materialien"><p><strong>Einen lesen.</strong> Produkt, Hersteller, Materialien und Umweltwirkung, direkt vom Tag.</p></li>
 <li><img src="/assets/images/Blog/screens/eu-digital-product-passport-2026/3-create-440w.webp" alt="Das Formular für einen neuen Pass: Produkt, Hersteller, Daten und Materialien"><p><strong>Einen erstellen.</strong> Produktdaten eintragen und auf einen Tag schreiben, zum Testen oder für eine kleine Serie.</p></li>
 </ol>

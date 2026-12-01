@@ -72,7 +72,7 @@ Die Einkaufsliste ist angenehm kurz:
 
 - **NFC-Tags.** Ein einfacher NTAG213-Sticker reicht völlig, die Links aus diesem Beitrag passen locker darauf. Falls du dir bei den Tag-Typen unsicher bist, erklärt mein [Ratgeber zu NFC-Tags fürs iPhone](/de/blog/nfc-tag-types-for-iphones/) die Unterschiede.
 - **Durchsichtige Acrylaufsteller**, in die du eine gedruckte Karte einschiebst. Die werden als Menükarten- oder Schilderhalter verkauft und kosten ein paar Euro das Stück.
-- **Einen Farbdrucker.**
+- **Ein Farbdrucker.**
 - **[NFC.cool Business Card](/de/business-card/)** für die Tischaufsteller.
 - **NFC.cool Tools** für den Bewertungslink und um deine Tags mit einem Passwort zu schützen, fürs [iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-google-review-nfc-stand-de&mt=8) und für [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-google-review-nfc-stand-de).
 

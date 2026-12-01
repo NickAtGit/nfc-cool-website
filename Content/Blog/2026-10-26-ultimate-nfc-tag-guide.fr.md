@@ -246,7 +246,7 @@ L'octet de préfixe est la seule idée astucieuse de l'enregistrement URI. Au li
 | 10 | telnet:// | 22 | urn:epc: |
 | 11 | imap: | 23 | urn:nfc: |
 
-Ainsi, `https://nfc.cool/` est stocké sous la forme de l'octet 04 suivi de `nfc.cool/` : neuf octets de charge utile pour une URL de dix-sept caractères. La fiche technique du NTAG 5 de NXP donne l'exemple `D1 01 0C 55 01` suivi de `nxp.com/nfc`, qui se décode en `http://www.nxp.com/nfc`.
+Ainsi, `https://nfc.cool/` est stocké sous la forme de l'octet 04 suivi de `nfc.cool/` : dix octets de charge utile pour une URL de dix-sept caractères. La fiche technique du NTAG 5 de NXP donne l'exemple `D1 01 0C 55 01` suivi de `nxp.com/nfc`, qui se décode en `http://www.nxp.com/nfc`.
 
 ### L'enveloppe autour de l'enregistrement
 

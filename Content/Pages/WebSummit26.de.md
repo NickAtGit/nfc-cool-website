@@ -124,7 +124,7 @@ Der Code gilt bis zum 30. November 2026. Die Team-Preise enthalten die Mehrwerts
 
 <details class="faq-item">
 <summary>Können wir später noch Leute hinzufügen?</summary>
-<p>Ja. Die Anzahl der Plätze änderst du jederzeit im Web-Dashboard, selbst bis zu 500.</p>
+<p>Ja. Die Anzahl der Plätze änderst du jederzeit selbst im Web-Dashboard, bis zu 500.</p>
 </details>
 
 <details class="faq-item">

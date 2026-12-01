@@ -12,7 +12,7 @@ imageAlt: "Verschiedene NFC-Tag-Typen neben einem iPhone aufgereiht"
 
 NFC-Tags sind kleine Chips, die ein paar Informationen speichern, und jedes NFC-fähige Gerät, also auch dein Handy, kann sie auslesen. Was mir damals allerdings niemand gesagt hat: NFC-Tag ist nicht gleich NFC-Tag. Es gibt einen ganzen Zoo an Typen von verschiedenen Herstellern, jeder mit eigenen Macken, und genau deshalb ist es überraschend fummelig, den richtigen fürs iPhone zu finden.
 
-Ich entwickle seit Jahren NFC.cool, eine App zum Lesen und Schreiben von NFC-Tags, und „Welchen Tag soll ich für mein iPhone kaufen?“ gehört zu den Fragen, die mir mit Abstand am häufigsten gestellt werden. Das hier ist also die Antwort, die ich darauf immer gebe. Ich gehe die fünf NFC-Tag-Typen durch, erzähle dir, wer die Chips eigentlich herstellt, und warum einer davon für fast jedes iPhone-Projekt die sichere Wahl ist. Wenn NFC für dich komplett neu ist, fang am besten mit meinem [kompletten Einsteiger-Guide zu NFC-Tags](/de/blog/nfc-tags-beginners-guide/) an. Dieser Post hier geht schon eine Stufe tiefer ins Detail.
+Ich entwickle seit Jahren NFC.cool, eine App zum Lesen und Schreiben von NFC-Tags, und „Welchen Tag soll ich für mein iPhone kaufen?“ gehört zu den Fragen, die mir mit Abstand am häufigsten gestellt werden. Das hier ist also die Antwort, die ich darauf immer gebe. Ich gehe die fünf NFC-Tag-Typen durch, erzähle dir, wer die Chips eigentlich herstellt und warum einer davon für fast jedes iPhone-Projekt die sichere Wahl ist. Wenn NFC für dich komplett neu ist, fang am besten mit meinem [kompletten Einsteiger-Guide zu NFC-Tags](/de/blog/nfc-tags-beginners-guide/) an. Dieser Post hier geht schon eine Stufe tiefer ins Detail.
 
 ---
 
@@ -54,7 +54,7 @@ Und damit zum eigentlich wichtigen Punkt. Alle iPhones ab dem iPhone 7 lesen NDE
 
 Die Modelle NTAG213, NTAG215 und NTAG216 sind die beliebtesten dieser Serie und laufen mit iPhones hervorragend. Genau mit denen teste ich tagein, tagaus. Ihr Speicher (144 bis 888 Bytes) reicht für die meisten Projekte aus der Praxis, jedes NFC-fähige iPhone kann sie komplett lesen und beschreiben, und weil sie wiederbeschreibbar sind, kannst du den Inhalt so oft ändern, wie du willst.
 
-Noch ein Tipp aus der Praxis, der mir viel Frust erspart hat: Je größer der Tag und seine Antenne, desto zuverlässiger erkennt ihn ein NFC-Reader. Von den ganz billigen, hauchdünnen Stickern würde ich die Finger lassen, wenn es bei deinem Projekt auf Zuverlässigkeit ankommt. Die paar Cent Ersparnis sind es nicht wert, wenn der Tag erst beim dritten Anlauf gelesen wird.
+Noch ein Tipp aus der Praxis, der mir viel Frust erspart hat: Je größer der Tag und seine Antenne, desto zuverlässiger erkennt ihn ein NFC-Lesegerät. Von den ganz billigen, hauchdünnen Stickern würde ich die Finger lassen, wenn es bei deinem Projekt auf Zuverlässigkeit ankommt. Die paar Cent Ersparnis sind es nicht wert, wenn der Tag erst beim dritten Anlauf gelesen wird.
 
 Hauptsächlich lesen iPhones per NFC sogenannte NDEF-Nachrichten (NFC Data Exchange Format): URLs, reinen Text oder vCards, also [digitale Visitenkarten](/de/business-card/). Jeder Tag, der NDEF unterstützt, und das tun die meisten NTAG-Tags, ist für iPhone-Nutzer eine solide Wahl. Und wenn du dann tatsächlich etwas auf einen Tag schreiben willst: Dafür habe ich eine Schritt-für-Schritt-Anleitung [zum Beschreiben von NFC-Tags mit dem iPhone](/de/blog/write-nfc-tags-iphone/) geschrieben.
 

@@ -24,7 +24,7 @@ capabilities:
   - title: "Scan-Verlauf & Teilen"
     description: "Jeder Scan wird mit Zeitstempel gespeichert. Markiere wichtige Scans als Favorit, gib einem Scan einen eigenen Titel und teile ihn direkt aus der Verlaufsansicht."
   - title: "Automatische Aktion beim Lesen"
-    description: "Links öffnen sich beim Scannen automatisch, auf iPhone und Android. Auf dem iPhone kann ein Scan außerdem einen Shortcut ausführen, einen Webhook auslösen oder vorgelesen werden - dieselben fünf Hooks wie bei NFC und QR."
+    description: "Links öffnen sich beim Scannen automatisch, auf iPhone und Android. Auf dem iPhone kann ein Scan außerdem einen Kurzbefehl ausführen, einen Webhook auslösen oder vorgelesen werden - dieselben fünf Hooks wie bei NFC und QR."
 
 subsectionsTitle: "Für das Scannen großer Mengen"
 subsections:
@@ -38,8 +38,8 @@ subsections:
     body: "<p>Richte den Barcode-Scanner auf dein Backend-System aus. Jeder gelesene Barcode löst einen Webhook an deine URL aus, sodass deine Inventur-Datenbank, dein Teilnehmer-CRM oder dein Bibliothekskatalog in Echtzeit aktualisiert wird, während die Kamera weiterläuft. Siehe <a href=\"/de/features/webhooks/\">Webhooks & Automatisierung</a> für JSON-Payload und Referenz-Server.</p>"
     platforms: "iOS"
 
-  - title: "Shortcuts & App Intents"
-    body: "<p>NFC.cool klinkt sich mit eingebauten Aktionen direkt in die iOS-Kurzbefehle-App ein: den zuletzt gescannten NFC-Tag abrufen, eine Nachricht auf einen Tag schreiben, den Scanner öffnen oder den zuletzt gescannten QR-Code holen. Verkette sie zu Shortcuts, die einen Tag scannen, die Payload parsen und dann tun, was immer du willst - Automatisierung, Logging, Journaling, alles. Dieselben Aktionen treiben den <strong>Scan-Button</strong> auf dem Lockscreen unter iOS 17+ an.</p>"
+  - title: "Kurzbefehle & App Intents"
+    body: "<p>NFC.cool klinkt sich mit eingebauten Aktionen direkt in die iOS-Kurzbefehle-App ein: den zuletzt gescannten NFC-Tag abrufen, eine Nachricht auf einen Tag schreiben, den Scanner öffnen oder den zuletzt gescannten QR-Code holen. Verkette sie zu Kurzbefehlen, die einen Tag scannen, die Nutzdaten auswerten und dann tun, was immer du willst - Automatisierung, Logging, Journaling, alles. Dieselben Aktionen treiben den <strong>Scan-Button</strong> auf dem Sperrbildschirm unter iOS 17+ an.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp"
     imageAlt: "iPhone verbindet NFC-Tag mit Automationsblöcken"
     platforms: "iOS"

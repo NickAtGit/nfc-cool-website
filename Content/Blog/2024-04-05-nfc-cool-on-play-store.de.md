@@ -5,7 +5,7 @@ date: 2024-04-05
 tags: ["announcements", "android", "nfc-tags"]
 summary: "NFC.cool Tools ist jetzt bei Google Play. NFC-Tags scannen und beschreiben - ab sofort auch auf Android, mit demselben Funktionsumfang wie die iOS-App überall dort, wo Android die passende Hardware mitbringt."
 metaTitle: "NFC.cool Tools - jetzt bei Google Play"
-metaDescription: "NFC.cool Tools gibt es bei Google Play. NFC-Tags lesen und beschreiben auf Android: URLs, vCards, WLAN, Klartext und eigene MIME-Records, genau wie auf dem iPhone."
+metaDescription: "NFC.cool Tools gibt es bei Google Play. NFC-Tags lesen und beschreiben auf Android: URLs, vCards, WLAN, Klartext und eigene MIME-Datensätze, genau wie auf dem iPhone."
 ogTitle: "NFC.cool ist jetzt im Play Store"
 ogDescription: "NFC.cool Tools ist jetzt bei Google Play - NFC-Tags scannen und beschreiben auf Android."
 image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
@@ -20,8 +20,8 @@ image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
 
 Die Android-Version konzentriert sich auf die NFC-Grundfunktionen, die auf beiden Plattformen gleich sind:
 
-- **NFC-Tags lesen.** Jeder NDEF-formatierte Tag, jeder Record-Typ: URL, vCard, WLAN, Klartext, eigene MIME-Typen.
-- **NFC-Tags beschreiben.** Stell dir jeden beliebigen Record-Typ zusammen und schreib ihn auf leere Tags. Wenn der Tag danach irgendwo öffentlich hängt, kannst du ihn zum Schluss sperren.
+- **NFC-Tags lesen.** Jeder NDEF-formatierte Tag, jeder Datensatztyp: URL, vCard, WLAN, Klartext, eigene MIME-Typen.
+- **NFC-Tags beschreiben.** Stell dir jeden beliebigen Datensatztyp zusammen und schreib ihn auf leere Tags. Wenn der Tag danach irgendwo öffentlich hängt, kannst du ihn zum Schluss sperren.
 - **NFC.cool Business Card (eingebaut).** In der Android-Version steckt die digitale Visitenkarte als Funktion direkt in der App: Karte anlegen, auf einen Tag schreiben, mit einem einzigen Scan weitergeben. Wer sie mit einem iPhone empfängt, sieht einen App Clip; auf Android öffnet sich eine Webseite auf der nfc.cool-Domain.
 
 ---

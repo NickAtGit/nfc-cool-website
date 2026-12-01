@@ -22,7 +22,7 @@ QR-Codes müssen keine schlichten Schwarz-Weiß-Quadrate sein. Die Fehlerkorrekt
 </ol>
 </figure>
 
-Im QR Studio kannst du für den Vordergrund (die Module) und den Hintergrund jede beliebige Farbe wählen. Du kannst den Code an deine Markenfarben anpassen, ihn auf eine Kampagne abstimmen oder einfach dafür sorgen, dass er auf einem Plakat nicht so ins Auge sticht.
+Im QR Studio kannst du für den Vordergrund (die Module) und den Hintergrund jede beliebige Farbe wählen. Du kannst den Code an deine Markenfarben anpassen, ihn auf eine Kampagne abstimmen oder einfach dafür sorgen, dass er auf einem Plakat nicht wie ein Fremdkörper wirkt.
 
 Eine harte Regel gibt es aber: **Kontrast**. Ein QR-Scanner tastet Pixel ab und entscheidet für jeden, ob er „dunkel“ oder „hell“ ist. Liegen Vordergrund und Hintergrund in der Helligkeit zu nah beieinander, gibt der Scanner auf, auch wenn der Code fürs menschliche Auge völlig in Ordnung aussieht.
 

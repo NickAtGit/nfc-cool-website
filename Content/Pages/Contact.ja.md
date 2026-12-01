@@ -46,7 +46,7 @@ description: "NFC.coolへのお問い合わせ - メールサポート、よく�
 
 <details class="faq-item">
 <summary>iOS版とAndroid版の違いは？</summary>
-<p>iPhone版はフル機能のスキャン・ツールキットです - NFC、QR・バーコード、書類(OCR付き)、3D・ルームスキャン。Android版はNFCの読み取りと書き込みに特化しています。その他のツールはAndroidのロードマップに含まれています。デジタル名刺は、どちらのプラットフォームでも独立したアプリです。</p>
+<p>iPhone版はフル機能のスキャン・ツールキットです - NFC、QR・バーコード、書類(OCR付き)、3D・ルームスキャン。Android版はNFCの読み取りと書き込み、QRコードとバーコードのスキャンに対応し、QR Code Studioも搭載しています。書類、3D、ルームスキャンはiPhone専用です。デジタル名刺は、どちらのプラットフォームでも独立したアプリです。</p>
 </details>
 
 <details class="faq-item">

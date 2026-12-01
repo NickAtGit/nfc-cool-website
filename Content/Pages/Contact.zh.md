@@ -46,7 +46,7 @@ description: "联系 NFC.cool：有问题就发邮件，每条消息都有人亲
 
 <details class="faq-item">
 <summary>iOS 版和 Android 版有什么区别？</summary>
-<p>iPhone 版是一套完整的扫描工具集：NFC、二维码和条形码、文档（带 OCR）、3D 和房间扫描。Android 版专注于 NFC 的读取与写入。其他工具已列入 Android 的开发计划。电子名片在两个平台上都是独立的 App。</p>
+<p>iPhone 版是一套完整的扫描工具集：NFC、二维码和条形码、文档（带 OCR）、3D 和房间扫描。Android 版可以读写 NFC、扫描二维码和条形码，还内置 QR Code Studio。文档、3D 和房间扫描仅限 iPhone。电子名片在两个平台上都是独立的 App。</p>
 </details>
 
 <details class="faq-item">

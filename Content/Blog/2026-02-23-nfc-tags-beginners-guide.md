@@ -47,13 +47,13 @@ NFC is actually a subset of RFID (Radio-Frequency Identification). Here's how I 
 
 | | NFC | RFID |
 |---|---|---|
-| **Frequency** | 13.56 MHz only | 125 KHz - 960 MHz |
+| **Frequency** | 13.56 MHz only | 125 kHz - 960 MHz |
 | **Range** | Up to ~4 cm | Up to several meters |
 | **Communication** | Two-way | Usually one-way |
 | **Standardized** | ISO 14443 / ISO 18092 | Multiple standards |
 | **Consumer use** | High (phones, payments) | Mostly industrial |
 
-All NFC is RFID, but not all RFID is NFC. The badge you swipe to get into an office often runs at 125 KHz, and your phone simply can't read that. NFC tags use the 13.56 MHz frequency phones do support. "Why won't my phone read my work badge?" is one of the questions I get asked most, and this is almost always the answer. (If that's the rabbit hole you're in, I wrote a whole post on [why your iPhone can't open an RFID door](/blog/iphone-rfid-condo-doors/).)
+All NFC is RFID, but not all RFID is NFC. The badge you swipe to get into an office often runs at 125 kHz, and your phone simply can't read that. NFC tags use the 13.56 MHz frequency phones do support. "Why won't my phone read my work badge?" is one of the questions I get asked most, and this is almost always the answer. (If that's the rabbit hole you're in, I wrote a whole post on [why your iPhone can't open an RFID door](/blog/iphone-rfid-condo-doors/).)
 
 ---
 
@@ -332,7 +332,7 @@ Want to try it? Here's a five-minute project I'd start anyone with:
 4. **Place the tag:** somewhere visible - by the front door, on the fridge, in a guest room
 5. **Test it:** tap with a different phone and you should get a prompt to join the network
 
-Total cost: about $0.30 and two minutes. Every guest who visits will thank you for it.
+Total cost: about $0.40 and five minutes. Every guest who visits will thank you for it.
 
 ---
 

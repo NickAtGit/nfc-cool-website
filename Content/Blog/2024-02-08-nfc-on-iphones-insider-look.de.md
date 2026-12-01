@@ -10,7 +10,7 @@ ogTitle: "NFC auf dem iPhone: Ein Blick hinter die Kulissen"
 ogDescription: "Wie NFC auf dem iPhone wirklich funktioniert - Protokoll, Secure Element, Core NFC und die iOS-Geschichte."
 image: "/assets/images/Blog/nfc-on-iphones-insider-look.webp"
 ---
-Viel von der Technik, die wir jeden Tag benutzen, fällt gar nicht mehr auf. Wir halten das Handy irgendwo dran, um zu bezahlen, zu entsperren, zu scannen oder etwas zu teilen - und denken keine Sekunde an das Protokoll darunter. NFC gehört zu dieser stillen Infrastruktur, und nach Jahren Arbeit an NFC.cool, meiner App zum Lesen und Schreiben von NFC-Tags, habe ich mehr Zeit in diesem Maschinenraum verbracht als die meisten Menschen je verbringen werden. Hier zeige ich dir, wie das auf deinem iPhone wirklich abläuft - so, wie ich es einem neugierigen Freund erklären würde.
+Viel von der Technik, die wir jeden Tag benutzen, fällt gar nicht mehr auf. Wir halten das Handy irgendwo dran, um zu bezahlen, zu entsperren, zu scannen oder etwas zu teilen - und denken keine Sekunde an das Protokoll darunter. NFC gehört zu dieser stillen Infrastruktur, und nach Jahren Arbeit an NFC.cool, meiner App zum Lesen und Schreiben von NFC-Tags, habe ich mehr Zeit in diesem Maschinenraum verbracht, als die meisten Menschen je verbringen werden. Hier zeige ich dir, wie das auf deinem iPhone wirklich abläuft - so, wie ich es einem neugierigen Freund erklären würde.
 
 ---
 
@@ -34,9 +34,9 @@ Mit **iOS 11** (2017) kam das **Core NFC**-Framework, und Entwickler wie ich dur
 
 Bei jeder Interaktion hat ein NFC-Gerät eine von zwei Rollen: **aktiv** (mit Stromversorgung, baut ein Feld auf) oder **passiv** (ohne Batterie, zieht sich den Strom aus dem Feld). Auf diesen einen Gedanken komme ich immer wieder zurück, wenn mich jemand fragt, wie NFC funktioniert.
 
-Wenn du mit Apple Pay bezahlst, ist dein iPhone der aktive Reader. Es erzeugt ein Funkfeld bei 13,56 MHz. Das NFC-Element im Terminal wacht in diesem Feld auf, meldet sich und tauscht mit deinem Handy eine kleine kryptografische Nutzlast aus. Deine Kartendaten verlassen dabei nie das **Secure Element**, einen eigenen, hardwareseitig abgeschotteten Chip im iPhone. Nach draußen geht nur ein Einmal-Token.
+Wenn du mit Apple Pay bezahlst, ist das Terminal das aktive Lesegerät. Es erzeugt ein Funkfeld bei 13,56 MHz. Dein iPhone verhält sich in diesem Feld wie eine kontaktlose Karte (Kartenemulation), meldet sich beim Terminal und tauscht mit ihm eine kleine Menge kryptografischer Daten aus. Deine Kartendaten verlassen dabei nie das **Secure Element**, einen eigenen, hardwareseitig abgeschotteten Chip im iPhone. Nach draußen geht nur ein Einmal-Token.
 
-Hältst du dein iPhone dagegen an einen NFC-Sticker auf einem Poster, sind die Rollen vertauscht. Der Tag im Poster ist passiv, er hat keine Batterie. Der Reader in deinem iPhone versorgt ihn mit Strom, der Tag antwortet mit den NDEF-Records, die auf ihm gespeichert sind, und iOS entscheidet, was damit passiert: eine URL öffnen, eine App starten, eine Kontaktkarte anzeigen, einen Kurzbefehl auslösen. Diese zweite Hälfte, die Tag-Seite, ist die Welt, in der NFC.cool zu Hause ist. Und wenn du das ausprobieren willst, ohne etwas zu installieren, kannst du auf Android [NFC-Tags direkt im Browser lesen](/de/online-nfc-reader/).
+Hältst du dein iPhone dagegen an einen NFC-Sticker auf einem Poster, sind die Rollen vertauscht. Der Tag im Poster ist passiv, er hat keine Batterie. Jetzt ist dein iPhone das Lesegerät und versorgt ihn mit Strom, der Tag antwortet mit den NDEF-Datensätzen, die auf ihm gespeichert sind, und iOS entscheidet, was damit passiert: eine URL öffnen, eine App starten, eine Kontaktkarte anzeigen, einen Kurzbefehl auslösen. Diese zweite Hälfte, die Tag-Seite, ist die Welt, in der NFC.cool zu Hause ist. Und wenn du das ausprobieren willst, ohne etwas zu installieren, kannst du auf Android [NFC-Tags direkt im Browser lesen](/de/online-nfc-reader/).
 
 ---
 
@@ -48,9 +48,9 @@ Hältst du dein iPhone dagegen an einen NFC-Sticker auf einem Poster, sind die R
 </ol>
 </figure>
 
-Über dem NFC-Funk liegt die Datenschicht, und die heißt **NDEF**, kurz für NFC Data Exchange Format. Ich beschreibe es gern als winziges Record-Format, das sich selbst beschreibt: Ein Tag trägt einen oder mehrere Records, und jeder Record hat einen Typ (URI, Text, vCard, WLAN-Zugangsdaten, eigener MIME-Typ) und eine Payload.
+Über dem NFC-Funk liegt die Datenschicht, und die heißt **NDEF**, kurz für NFC Data Exchange Format. Ich beschreibe es gern als winziges Datensatzformat, das sich selbst beschreibt: Ein Tag trägt einen oder mehrere Datensätze, und jeder Datensatz hat einen Typ (URI, Text, vCard, WLAN-Zugangsdaten, eigener MIME-Typ) und Nutzdaten.
 
-Jedes NFC-fähige Handy auf diesem Planeten spricht NDEF. Deshalb liest ein iPhone problemlos einen Tag, der auf einem Android-Gerät beschrieben wurde, und umgekehrt. Es ist eine der wenigen Stellen im Mobile-Bereich, an denen iOS und Android sich wirklich einen Standard teilen, und ehrlich gesagt bin ich beim Bauen neuer Features für nichts so dankbar wie für genau diese Interoperabilität: Ich schreibe für das Format, nicht für eine Plattform. Wenn du selbst Records schreiben willst, zeige ich das Schritt für Schritt in [NFC-Tags mit dem iPhone beschreiben](/de/blog/write-nfc-tags-iphone/).
+Jedes NFC-fähige Handy auf diesem Planeten spricht NDEF. Deshalb liest ein iPhone problemlos einen Tag, der auf einem Android-Gerät beschrieben wurde, und umgekehrt. Es ist eine der wenigen Stellen im Mobile-Bereich, an denen iOS und Android sich wirklich einen Standard teilen, und ehrlich gesagt bin ich beim Bauen neuer Features für nichts so dankbar wie für genau diese Interoperabilität: Ich schreibe für das Format, nicht für eine Plattform. Wenn du selbst Datensätze schreiben willst, zeige ich das Schritt für Schritt in [NFC-Tags mit dem iPhone beschreiben](/de/blog/write-nfc-tags-iphone/).
 
 ---
 
@@ -69,4 +69,4 @@ Beim Lesen von Tags sieht die Angriffsfläche anders aus, denn hier ist es der T
 
 NFC gehört zu den Protokollen, die verschwinden, sobald sie funktionieren, und genau deshalb macht es mir so viel Spaß, darauf aufzubauen. Du hältst dein Handy an ein Drehkreuz, ein Bezahlterminal, eine Visitenkarte, einen Smart Speaker - und etwas passiert. Kein Pairing, keine PIN, keine App, die erst starten muss. Nur eine bewusste Handbewegung, die genau einen Austausch freigibt.
 
-Genau dafür habe ich [NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-on-iphones-insider-look-de&mt=8) gebaut: damit jeder alles nutzen kann, was NDEF hergibt, ohne vorher das Protokoll lernen zu müssen. Jeden Tag lesen, jeden Record-Typ schreiben, den Tag am Ende sperren. Auf dem iPhone oder auf [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-on-iphones-insider-look-de).
+Genau dafür habe ich [NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-on-iphones-insider-look-de&mt=8) gebaut: damit jeder alles nutzen kann, was NDEF hergibt, ohne vorher das Protokoll lernen zu müssen. Beliebige Tags lesen, jeden Datensatztyp schreiben, den Tag am Ende sperren. Auf dem iPhone oder auf [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-on-iphones-insider-look-de).

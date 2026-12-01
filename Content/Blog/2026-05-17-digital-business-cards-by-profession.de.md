@@ -25,7 +25,7 @@ Statt also den x-ten „Papier-Visitenkarten sind tot“-Artikel zu schreiben, h
 
 Drei Dinge vorweg, die für alle gelten.
 
-Erstens: Verschwendung. Laut einer Untersuchung von Adobe, der meistzitierten Zahl der ganzen Branche, landen rund 88 % aller Papier-Visitenkarten innerhalb einer Woche im Müll. Du zahlst für den Druck, du nimmst beim Überreichen einen Moment Aufmerksamkeit deines Gegenübers in Anspruch, und in neun von zehn Fällen kommt dabei nichts heraus.
+Erstens: Verschwendung. Laut einer Untersuchung von Adobe landen rund 88 % aller Papier-Visitenkarten innerhalb einer Woche im Müll. Das ist die meistzitierte Zahl der ganzen Branche. Du zahlst für den Druck, du nimmst beim Überreichen einen Moment Aufmerksamkeit deines Gegenübers in Anspruch, und in neun von zehn Fällen kommt dabei nichts heraus.
 
 Zweitens: Sie veraltet. Eine Papierkarte ist in dem Moment festgeschrieben, in dem sie aus der Druckerei kommt. Neuer Titel, neue Nummer, neue Adresse: Die Karte in der Schublade deines Kontakts zeigt weiter die alten Angaben.
 
@@ -63,7 +63,7 @@ Miami, Vancouver, London, Dubai: Große Märkte ziehen internationale Käufer an
 
 Eine Papierkarte hat genau einen Kontaktmoment: die Übergabe. Lässt du die nächsten Tage verstreichen, ist der Interessent weg, weil die Karte irgendwo unten im Stapel liegt oder schon im Papierkorb. Eine digitale Karte bleibt im Handy des Interessenten, wo er sie jederzeit wiederfindet, und manche Apps zeigen dir sogar, wann sie angesehen wurde. Einen besseren Anlass, sich zu melden, gibt es kaum.
 
-Noch etwas, das für deine Glaubwürdigkeit zählt: In der Technology-Umfrage 2025 der National Association of Realtors gaben 47 % der Käufer an, dass ihnen die Technikkompetenz eines Maklers bei der Wahl „sehr wichtig“ ist. Eine Karte, die sich auf dem Handy sauber öffnet und deine Objekte und virtuellen Rundgänge nur einen Fingertipp entfernt hat, ist beim Akquisegespräch ein kleines, aber echtes Signal. Was sich in der Praxis bewährt: Leg dir eine eigene Besichtigungskarte an, mit Objektadresse und Link zum Rundgang, und schalte danach wieder auf deine allgemeine Karte um.
+Noch etwas, das für deine Glaubwürdigkeit zählt: In der Technology-Umfrage 2025 der National Association of Realtors gaben 47 % der Käufer an, dass ihnen die Technikkompetenz eines Maklers bei der Wahl „sehr wichtig“ ist. Eine Karte, die sich auf dem Handy sauber öffnet und bei der deine Objekte und virtuellen Rundgänge nur einen Fingertipp entfernt sind, ist beim Akquisegespräch ein kleines, aber echtes Signal. Was sich in der Praxis bewährt: Leg dir eine eigene Besichtigungskarte an, mit Objektadresse und Link zum Rundgang, und schalte danach wieder auf deine allgemeine Karte um.
 
 ---
 

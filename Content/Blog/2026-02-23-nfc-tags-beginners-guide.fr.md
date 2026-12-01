@@ -47,13 +47,13 @@ Le NFC est en fait un sous-ensemble du RFID (identification par radiofréquence)
 
 | | NFC | RFID |
 |---|---|---|
-| **Fréquence** | 13,56 MHz uniquement | 125 KHz - 960 MHz |
+| **Fréquence** | 13,56 MHz uniquement | 125 kHz - 960 MHz |
 | **Portée** | Jusqu'à ~4 cm | Jusqu'à plusieurs mètres |
 | **Communication** | Bidirectionnelle | Généralement unidirectionnelle |
 | **Normalisation** | ISO 14443 / ISO 18092 | Plusieurs normes |
 | **Usage grand public** | Élevé (téléphones, paiements) | Surtout industriel |
 
-Tout NFC est du RFID, mais tout RFID n'est pas du NFC. Le badge que vous passez pour entrer dans un bureau fonctionne souvent à 125 KHz, et votre téléphone ne peut tout simplement pas le lire. Les tags NFC utilisent la fréquence 13,56 MHz que les téléphones prennent en charge. « Pourquoi mon téléphone ne lit-il pas mon badge de travail ? » est l'une des questions qu'on me pose le plus, et c'est presque toujours la réponse. (Si c'est le sujet qui vous occupe, j'ai écrit tout un article sur [pourquoi votre iPhone ne peut pas ouvrir une porte RFID](/fr/blog/iphone-rfid-condo-doors/).)
+Tout NFC est du RFID, mais tout RFID n'est pas du NFC. Le badge que vous passez pour entrer dans un bureau fonctionne souvent à 125 kHz, et votre téléphone ne peut tout simplement pas le lire. Les tags NFC utilisent la fréquence 13,56 MHz que les téléphones prennent en charge. « Pourquoi mon téléphone ne lit-il pas mon badge de travail ? » est l'une des questions qu'on me pose le plus, et c'est presque toujours la réponse. (Si c'est le sujet qui vous occupe, j'ai écrit tout un article sur [pourquoi votre iPhone ne peut pas ouvrir une porte RFID](/fr/blog/iphone-rfid-condo-doors/).)
 
 ---
 
@@ -332,7 +332,7 @@ Envie d'essayer ? Voici un projet de cinq minutes par lequel je ferais débuter 
 4. **Placez le tag :** à un endroit visible - près de la porte d'entrée, sur le frigo, dans une chambre d'amis
 5. **Testez-le :** approchez un autre téléphone et vous devriez recevoir une invitation à rejoindre le réseau
 
-Coût total : environ 0,30 $ et deux minutes. Chaque invité qui passe vous en remerciera.
+Coût total : environ 0,40 $ et cinq minutes. Chaque invité qui passe vous en remerciera.
 
 ---
 

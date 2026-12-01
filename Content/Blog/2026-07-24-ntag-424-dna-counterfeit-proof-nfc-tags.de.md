@@ -23,7 +23,7 @@ Also habe ich gemacht, was ich immer mache, wenn mich ein Tag neugierig macht: b
 
 Von außen ist das ein ganz gewöhnlicher NFC-Tag. In einem Haufen Billig-Tags würdest du ihn nicht wiederfinden, und jedes Handy liest ihn anstandslos. Wer meinen [Ratgeber zu den NFC-Tag-Typen](/de/blog/nfc-tag-types-for-iphones/) kennt: Es ist ein weiterer Typ-4-Tag, mit dem dein iPhone problemlos zurechtkommt.
 
-Der Unterschied steckt im „DNA“. Im Chip liegen ein paar AES-128-Schlüssel und eine kleine Krypto-Engine, und damit kann er etwas, das weder ein einfacher NTAG215 noch ein Sticker aus dem Multipack kann: Er *signiert* jeden einzelnen Scan. Auf diese Signatur kommt alles an. Sie macht aus einem Tag, der nur „hier ist ein Link“ sagt, einen Tag, der sagt: „Hier ist ein Link, und hier ist der kryptografische Beweis, dass ich, genau dieser echte Chip, ihn gerade in diesem Moment ausgebe.“
+Der Unterschied steckt in der „DNA“. Im Chip liegen ein paar AES-128-Schlüssel und eine kleine Krypto-Engine, und damit kann er etwas, das weder ein einfacher NTAG215 noch ein Sticker aus dem Multipack kann: Er *signiert* jeden einzelnen Scan. Auf diese Signatur kommt alles an. Sie macht aus einem Tag, der nur „hier ist ein Link“ sagt, einen Tag, der sagt: „Hier ist ein Link, und hier ist der kryptografische Beweis, dass ich, genau dieser echte Chip, ihn gerade in diesem Moment ausgebe.“
 
 Und genau dafür zahlen die Luxusmarken: nicht für den Link, sondern für den Beweis, dass ein echter Chip ihn ausgibt.
 
@@ -156,7 +156,7 @@ Unter den Dateien liegt die Konfiguration des Chips selbst, die NXP über einen 
 - **Limit für fehlgeschlagene Authentifizierungen.** Wie viele Versuche mit falschem Schlüssel der Chip duldet, bevor er Key 0 sperrt. Das schützt davor, dass jemand Schlüssel durchprobiert, aber stellst du es zu niedrig ein, kann eine Handvoll fehlgeschlagener Scans den Hauptschlüssel für immer sperren.
 - **Stärke der Rückmodulation.** Stark oder Standard. Standard kann an kleinen Antennen unlesbar sein, also lässt man es am besten auf der Voreinstellung.
 - **Verkettetes Schreiben.** Lässt sich abschalten, dann ist ein einzelner Schreibvorgang auf einen Frame begrenzt. Endgültig.
-- **Capability-Bytes.** Zwei freie Bytes, die NXP für eigene Zwecke freihält.
+- **Capability-Bytes.** Zwei freie Bytes, die NXP für deine eigenen Zwecke freilässt.
 - **LRP.** Der Schalter für die gesicherte Kommunikation, der weiter unten einen eigenen Abschnitt bekommt.
 
 ### Der Tresor

@@ -46,7 +46,7 @@ Am schnellsten erreichst du uns per E-Mail. Wir lesen jede Nachricht persönlich
 
 <details class="faq-item">
 <summary>Worin unterscheiden sich die iOS- und Android-App?</summary>
-<p>Die iPhone-App ist ein vollwertiges Scan-Toolkit - NFC, QR &amp; Barcodes, Dokumente (mit OCR), 3D- und Raumscan. Die Android-App konzentriert sich auf NFC-Lesen und -Schreiben. Die übrigen Tools sind auf der Android-Roadmap. Die digitale Visitenkarte ist auf beiden Plattformen eine eigene App.</p>
+<p>Die iPhone-App ist ein vollwertiges Scan-Toolkit - NFC, QR &amp; Barcodes, Dokumente (mit OCR), 3D- und Raumscan. Die Android-App kann NFC lesen und schreiben, scannt QR-Codes und Barcodes und bringt das QR Code Studio mit. Dokument-, 3D- und Raumscan gibt es nur auf dem iPhone. Die digitale Visitenkarte ist auf beiden Plattformen eine eigene App.</p>
 </details>
 
 <details class="faq-item">

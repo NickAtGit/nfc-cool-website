@@ -47,13 +47,13 @@ NFC sebenarnya adalah bagian dari RFID (Radio-Frequency Identification / Identif
 
 | | NFC | RFID |
 |---|---|---|
-| **Frekuensi** | 13,56 MHz saja | 125 KHz - 960 MHz |
+| **Frekuensi** | 13,56 MHz saja | 125 kHz - 960 MHz |
 | **Jangkauan** | Hingga ~4 cm | Hingga beberapa meter |
 | **Komunikasi** | Dua arah | Biasanya satu arah |
 | **Terstandarisasi** | ISO 14443 / ISO 18092 | Berbagai standar |
 | **Penggunaan konsumen** | Tinggi (ponsel, pembayaran) | Sebagian besar industri |
 
-Semua NFC adalah RFID, tetapi tidak semua RFID adalah NFC. Kartu yang Anda gesek untuk masuk ke kantor sering berjalan pada 125 KHz, dan ponsel Anda tidak dapat membacanya. Tag NFC menggunakan frekuensi 13,56 MHz yang didukung ponsel. "Mengapa ponsel saya tidak bisa membaca lencana kerja saya?" adalah salah satu pertanyaan yang paling sering saya terima, dan ini hampir selalu jawabannya. (Jika Anda sedang mendalami topik itu, saya menulis seluruh artikel tentang [mengapa iPhone Anda tidak bisa membuka pintu RFID](/id/blog/iphone-rfid-condo-doors/).)
+Semua NFC adalah RFID, tetapi tidak semua RFID adalah NFC. Kartu yang Anda gesek untuk masuk ke kantor sering berjalan pada 125 kHz, dan ponsel Anda tidak dapat membacanya. Tag NFC menggunakan frekuensi 13,56 MHz yang didukung ponsel. "Mengapa ponsel saya tidak bisa membaca lencana kerja saya?" adalah salah satu pertanyaan yang paling sering saya terima, dan ini hampir selalu jawabannya. (Jika Anda sedang mendalami topik itu, saya menulis seluruh artikel tentang [mengapa iPhone Anda tidak bisa membuka pintu RFID](/id/blog/iphone-rfid-condo-doors/).)
 
 ---
 
@@ -332,7 +332,7 @@ Ingin mencobanya? Ini adalah proyek lima menit yang akan saya rekomendasikan kep
 4. **Tempatkan tag:** di tempat yang terlihat - di dekat pintu depan, di lemari es, di kamar tamu
 5. **Uji coba:** ketuk dengan ponsel lain dan Anda akan mendapat prompt untuk bergabung dengan jaringan
 
-Total biaya: sekitar $0,30 dan dua menit. Setiap tamu yang berkunjung akan berterima kasih kepada Anda.
+Total biaya: sekitar $0,40 dan lima menit. Setiap tamu yang berkunjung akan berterima kasih kepada Anda.
 
 ---
 

@@ -46,7 +46,7 @@ The fastest way to reach us is by email. We read every message personally and re
 
 <details class="faq-item">
 <summary>What's the difference between the iOS and Android apps?</summary>
-<p>The iPhone app is a full scanning toolkit - NFC, QR &amp; Barcodes, Documents (with OCR), 3D and Room Scanning. The Android app focuses on NFC reading and writing. The other tools are on the Android roadmap. The Digital Business Card is its own app on both platforms.</p>
+<p>The iPhone app is a full scanning toolkit - NFC, QR &amp; Barcodes, Documents (with OCR), 3D and Room Scanning. The Android app reads and writes NFC, scans QR codes and barcodes, and includes QR Code Studio. Document, 3D and Room Scanning are iPhone-only. The Digital Business Card is its own app on both platforms.</p>
 </details>
 
 <details class="faq-item">

@@ -64,7 +64,7 @@ Das steht im Wörterbuch drin:
 
 Um den Parser aus deinem eigenen Kurzbefehl heraus aufzurufen, brauchst du drei Aktionen:
 
-1. **Kurzbefehl-Eingabe** als Text empfangen (hier landet die NFC-Nutzlast).
+1. **Kurzbefehl-Eingabe** als Text empfangen (hier landen die Nutzdaten des Tags).
 2. **Kurzbefehl ausführen** -> Parse NFC Tap Counter, mit diesem Text als Eingabe. **Bei Ausführung anzeigen** ausschalten, damit er unsichtbar bleibt.
 3. **Wörterbuchwert abrufen** -> `tagID`, `count`, `content` oder welche Schlüssel du eben brauchst.
 
@@ -97,7 +97,7 @@ Und falls du dich mal fragst, wie man den Parser richtig aufruft: Dieser Kurzbef
 
 Tag-Inhalte können auf zwei Wegen bei deinem Kurzbefehl landen. Dem Parser ist beides recht.
 
-**Über den Tag (Inhaltstyp Kurzbefehl).** Schreib den Tag mit Inhaltstyp **Kurzbefehl**, wähl deinen Kurzbefehl über seinen Namen aus und schalte die gewünschten Schalter ein. Von da an startet jeder Scan deinen Kurzbefehl, und die NFC-Nutzlast steckt schon in der Eingabe. Darin rufst du Parse NFC Tap Counter mit dieser Eingabe auf und hast `tagID` und `count` sofort zur Hand.
+**Über den Tag (Inhaltstyp Kurzbefehl).** Schreib den Tag mit Inhaltstyp **Kurzbefehl**, wähl deinen Kurzbefehl über seinen Namen aus und schalte die gewünschten Schalter ein. Von da an startet jeder Scan deinen Kurzbefehl, und die Nutzdaten des Tags stecken schon in der Eingabe. Darin rufst du Parse NFC Tap Counter mit dieser Eingabe auf und hast `tagID` und `count` sofort zur Hand.
 
 **Über eine URL (Inhaltstyp URL).** Das ist der häufigere Fall. Der Tag trägt eine URL, das Handy öffnet sie beim Scan, und der Zählerstand hängt als `?nfc=...` hinten dran. Wenn statt des Browsers (oder zusätzlich zu ihm) ein Kurzbefehl reagieren soll, geht das auch: Bau einen Kurzbefehl, der eine Safari-Webseite als Eingabe annimmt, und lass Parse NFC Tap Counter auf der URL laufen. Der Parser schneidet den `?nfc=`-Teil sauber heraus und gibt dir die URL ohne Anhang als `content` zurück. Die kannst du dann an einen Browser, einen API-Aufruf oder was auch immer weiterreichen, das eine saubere URL erwartet.
 

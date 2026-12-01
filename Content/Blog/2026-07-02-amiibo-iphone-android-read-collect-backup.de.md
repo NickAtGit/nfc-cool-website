@@ -3,7 +3,7 @@ id: "amiibo-iphone-android-read-collect-backup-2026-07"
 title: "Amiibo auf iPhone und Android lesen, sammeln und sichern"
 date: "2026-07-02"
 tags: ["announcements", "iphone", "android"]
-summary: "NFC.cool soll die beste NFC-App auf iPhone und Android sein, also habe ich ihr vollständige Amiibo-Unterstützung eingebaut: Figur scannen und alle Details sehen, eine eigene Sammlung anlegen und ein Backup auf ein leeres NTAG215 schreiben. Hier erkläre ich, wie Amiibo technisch wirklich funktionieren - und warum die App keine Keys mitbringt."
+summary: "NFC.cool soll die beste NFC-App auf iPhone und Android sein, also habe ich ihr vollständige Amiibo-Unterstützung eingebaut: Figur scannen und alle Details sehen, eine eigene Sammlung anlegen und ein Backup auf einen leeren NTAG215 schreiben. Hier erkläre ich, wie Amiibo technisch wirklich funktionieren - und warum die App keine Keys mitbringt."
 image: "/assets/images/Blog/amiibo-iphone-android-read-collect-backup.webp"
 imageAlt: "Eine ausgedachte NFC-Sammelfigur neben einem Smartphone, auf dem eine private Sammlung zu sehen ist"
 author: "Nicolo Stanciu"
@@ -46,7 +46,7 @@ Drei Dinge, in der Reihenfolge, in der du sie vermutlich brauchst.
 
 **Sammeln.** Jedes gescannte Amiibo landet in „Meine Sammlung“, einem schlichten Raster mit allem, was du besitzt. Die Sammlung bleibt auf deinem Gerät (auf dem iPhone wird sie per iCloud mit deinen anderen Apple-Geräten synchronisiert), und die Artworks werden lokal zwischengespeichert, damit auch offline alles richtig aussieht. Allein das hat aus meinem tristen kleinen Regal etwas gemacht, in dem ich gern herumstöbere.
 
-**Sichern und wiederherstellen.** Hast du deine eigenen Keys importiert, kannst du eine Figur als frisch verschlüsselte Kopie auf ein leeres NTAG215 schreiben. Das geht direkt nach dem Scan einer Figur oder aus einem `.bin`-Dump, den du auf dem Gerät gespeichert hast. Die App leitet die Schlüssel für den leeren Tag in deiner Hand neu ab und signiert die Daten passend für genau diesen Tag. So ist die Kopie aus sich heraus gültig, statt eine Byte-für-Byte-Fälschung zu sein, die ohnehin scheitern würde. Der Schreibvorgang ist endgültig: Ist der Tag einmal gesperrt, bleibt er gesperrt. Die App sagt dir das deutlich, bevor du bestätigst.
+**Sichern und wiederherstellen.** Hast du deine eigenen Keys importiert, kannst du eine Figur als frisch verschlüsselte Kopie auf einen leeren NTAG215 schreiben. Das geht direkt nach dem Scan einer Figur oder aus einem `.bin`-Dump, den du auf dem Gerät gespeichert hast. Die App leitet die Schlüssel für den leeren Tag in deiner Hand neu ab und signiert die Daten passend für genau diesen Tag. So ist die Kopie aus sich heraus gültig, statt eine Byte-für-Byte-Fälschung zu sein, die ohnehin scheitern würde. Der Schreibvorgang ist endgültig: Ist der Tag einmal gesperrt, bleibt er gesperrt. Die App sagt dir das deutlich, bevor du bestätigst.
 
 <figure class="phone-figure" data-layout="stage">
 <figcaption>Lesen, sammeln, sichern</figcaption>
@@ -75,7 +75,7 @@ Zwei Punkte, die ich unmissverständlich sagen will.
 
 Erstens: Das ist meine App, nicht die von Nintendo. NFC.cool wird nicht von Nintendo hergestellt, steht in keiner Verbindung zu Nintendo und wird von Nintendo weder unterstützt noch gesponsert. Amiibo, Nintendo Switch und die genannten Spieltitel sind Marken ihrer jeweiligen Inhaber; ich nenne sie nur, damit du weißt, womit die Funktion kompatibel ist.
 
-Zweitens: Backup und Wiederherstellen sind für Lernzwecke und den privaten Gebrauch gedacht, also um Figuren zu schützen, die dir schon gehören. Mach eine Zweitkopie von der Figur, die dein Kind dauernd fallen lässt, oder lass das Original in der Verpackung, während ein billiges NTAG215 den Alltag abbekommt. Dafür habe ich das gebaut. Bring deine eigenen Keys mit, sichere nur Figuren, die dir wirklich gehören, und respektiere Nintendos Rechte und die Gesetze, die bei dir gelten. Was du mit dem Werkzeug anstellst, liegt in deiner Verantwortung.
+Zweitens: Backup und Wiederherstellen sind für Lernzwecke und den privaten Gebrauch gedacht, also um Figuren zu schützen, die dir schon gehören. Mach eine Zweitkopie von der Figur, die dein Kind dauernd fallen lässt, oder lass das Original in der Verpackung, während ein billiger NTAG215 den Alltag abbekommt. Dafür habe ich das gebaut. Bring deine eigenen Keys mit, sichere nur Figuren, die dir wirklich gehören, und respektiere Nintendos Rechte und die Gesetze, die bei dir gelten. Was du mit dem Werkzeug anstellst, liegt in deiner Verantwortung.
 
 ---
 
@@ -83,7 +83,7 @@ Zweitens: Backup und Wiederherstellen sind für Lernzwecke und den privaten Gebr
 
 Ich wollte das nicht einfach blind veröffentlichen, also habe ich es auf die einzige Weise getestet, die wirklich zählt.
 
-Ich habe eine meiner eigenen Figuren gescannt, ein Backup auf ein leeres NTAG215 geschrieben und bin mit der Kopie rüber zur Switch. The Legend of Zelda: Tears of the Kingdom gestartet, die Kopie an den rechten Joy-Con gehalten, und schon lag eine Handvoll Items im Inventar. Genau wie beim Original. Keine Fehlermeldung, kein „Dieses Amiibo kann nicht gelesen werden“. Da war das Ganze für mich plötzlich echt. Die ganze Rechnerei bei der Schlüsselableitung, all die Byte-Layouts, und am Ende steht ein billiger leerer Sticker, den eine Nintendo-Konsole ohne Murren als echte Figur akzeptiert.
+Ich habe eine meiner eigenen Figuren gescannt, ein Backup auf einen leeren NTAG215 geschrieben und bin mit der Kopie rüber zur Switch. The Legend of Zelda: Tears of the Kingdom gestartet, die Kopie an den rechten Joy-Con gehalten, und schon lag eine Handvoll Items im Inventar. Genau wie beim Original. Keine Fehlermeldung, kein „Dieses Amiibo kann nicht gelesen werden“. Da war das Ganze für mich plötzlich echt. Die ganze Rechnerei bei der Schlüsselableitung, all die Byte-Layouts, und am Ende steht ein billiger leerer Sticker, den eine Nintendo-Konsole ohne Murren als echte Figur akzeptiert.
 
 Das Regal neben meinem Schreibtisch ist jetzt mehr als Deko. Es ist ein Feature.
 

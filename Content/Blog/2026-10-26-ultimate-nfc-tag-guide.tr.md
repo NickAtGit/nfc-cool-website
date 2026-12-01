@@ -246,7 +246,7 @@ URI kaydının tek zekice yanı önek baytı. `https://` yazmak yerine ilk yük 
 | 10 | telnet:// | 22 | urn:epc: |
 | 11 | imap: | 23 | urn:nfc: |
 
-Yani `https://nfc.cool/`, 04 baytı ve ardından `nfc.cool/` olarak saklanır: on yedi karakterlik URL için dokuz baytlık yük. NXP'nin kendi NTAG 5 veri sayfası örnek olarak `D1 01 0C 55 01` ve ardından `nxp.com/nfc` veriyor; çözüldüğünde `http://www.nxp.com/nfc` çıkıyor.
+Yani `https://nfc.cool/`, 04 baytı ve ardından `nfc.cool/` olarak saklanır: on yedi karakterlik URL için on baytlık yük. NXP'nin kendi NTAG 5 veri sayfası örnek olarak `D1 01 0C 55 01` ve ardından `nxp.com/nfc` veriyor; çözüldüğünde `http://www.nxp.com/nfc` çıkıyor.
 
 ### Kaydın etrafındaki zarf
 
