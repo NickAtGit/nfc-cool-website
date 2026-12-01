@@ -78,13 +78,13 @@
       "localizations": { "en": "← All Tags", "de": "← Alle Themen", "ja": "← すべてのタグ", "pt": "← Todos os tópicos", "zh": "← 所有主题", "id": "← Semua Topik", "es": "← Todos los temas", "fr": "← Tous les thèmes", "ar": "→ كل المواضيع", "it": "← Tutti gli argomenti", "tr": "← Tüm etiketler", "ru": "← Все теги", "uk": "← Усі теги" }
    },
    "tagName_nfc-tags": {
-      "localizations": { "en": "NFC Tags", "de": "NFC Tags", "ja": "NFC Tags", "pt": "Tags NFC", "zh": "NFC 标签", "id": "Tag NFC", "es": "Etiquetas NFC", "fr": "Tags NFC", "ar": "وسوم NFC", "it": "Tag NFC", "tr": "NFC Tag'ler", "ru": "NFC-метки", "uk": "NFC-мітки" }
+      "localizations": { "en": "NFC Tags", "de": "NFC-Tags", "ja": "NFC Tags", "pt": "Tags NFC", "zh": "NFC 标签", "id": "Tag NFC", "es": "Etiquetas NFC", "fr": "Tags NFC", "ar": "وسوم NFC", "it": "Tag NFC", "tr": "NFC Tag'ler", "ru": "NFC-метки", "uk": "NFC-мітки" }
    },
    "tagName_business-cards": {
       "localizations": { "en": "Business Cards", "de": "Visitenkarten", "ja": "デジタル名刺", "pt": "Cartões de Visita", "zh": "电子名片", "id": "Kartu Nama", "es": "Tarjetas de Visita", "fr": "Cartes de visite", "ar": "بطاقات العمل", "it": "Biglietti da visita", "tr": "Kartvizitler", "ru": "Визитки", "uk": "Візитівки" }
    },
    "tagName_qr-codes": {
-      "localizations": { "en": "QR Codes", "de": "QR Codes", "ja": "QR Codes", "pt": "Códigos QR", "zh": "二维码", "id": "Kode QR", "es": "Códigos QR", "fr": "QR codes", "ar": "رموز QR", "it": "Codici QR", "tr": "QR Kodlar", "ru": "QR-коды", "uk": "QR-коди" }
+      "localizations": { "en": "QR Codes", "de": "QR-Codes", "ja": "QR Codes", "pt": "Códigos QR", "zh": "二维码", "id": "Kode QR", "es": "Códigos QR", "fr": "QR codes", "ar": "رموز QR", "it": "Codici QR", "tr": "QR Kodlar", "ru": "QR-коды", "uk": "QR-коди" }
    },
    "tagName_iphone": {
       "localizations": { "en": "iPhone", "de": "iPhone", "ja": "iPhone", "pt": "iPhone", "zh": "iPhone", "id": "iPhone", "es": "iPhone", "fr": "iPhone", "ar": "iPhone", "it": "iPhone", "tr": "iPhone", "ru": "iPhone", "uk": "iPhone" }
@@ -315,7 +315,7 @@
       }
    },
    "featuresHubTitle": {
-      "localizations": { "en": "NFC.cool Features", "de": "NFC.cool Funktionen", "ja": "NFC.coolの機能", "pt": "Funcionalidades NFC.cool", "zh": "NFC.cool 功能", "id": "Fitur NFC.cool", "es": "Funciones de NFC.cool", "fr": "Fonctionnalités NFC.cool", "ar": "ميزات NFC.cool", "it": "Le funzioni di NFC.cool", "tr": "NFC.cool Özellikleri", "ru": "Возможности NFC.cool", "uk": "Можливості NFC.cool" }
+      "localizations": { "en": "NFC.cool Features", "de": "NFC.cool-Funktionen", "ja": "NFC.coolの機能", "pt": "Funcionalidades NFC.cool", "zh": "NFC.cool 功能", "id": "Fitur NFC.cool", "es": "Funciones de NFC.cool", "fr": "Fonctionnalités NFC.cool", "ar": "ميزات NFC.cool", "it": "Le funzioni di NFC.cool", "tr": "NFC.cool Özellikleri", "ru": "Возможности NFC.cool", "uk": "Можливості NFC.cool" }
    },
    "featuresHubSubtitle": {
       "localizations": {
