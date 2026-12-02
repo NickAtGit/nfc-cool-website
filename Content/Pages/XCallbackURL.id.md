@@ -55,13 +55,13 @@ NFC.cool tampil ke depan, menunjukkan siapa yang akan menerima ID tag, lalu memu
 
 <article class="page-card">
 <h3><code>x-post</code></h3>
-<p>NFC.cool mengirim hasil ke sini sebagai JSON melalui POST.</p>
+<p>NFC.cool mengirim hasil ke sini sebagai JSON melalui POST. Setiap hasil langsung tiba di sini, termasuk kegagalan dan pembatalan.</p>
 <p><strong>Wajib:</strong> <code>x-get</code>, <code>x-post</code> atau <code>x-success</code></p>
 </article>
 
 <article class="page-card">
 <h3><code>x-success</code></h3>
-<p>Dibuka setelah pembacaan berhasil, dengan tambahan <code>uid</code>, <code>ndef</code>, dan <code>state</code>. Jika dipakai bersama <code>x-get</code> atau <code>x-post</code>, hanya menerima <code>state</code>: UID hanya dikirim ke server yang ditampilkan kepada pengguna, tidak ke tempat lain.</p>
+<p>Dibuka setelah pembacaan berhasil, dengan tambahan <code>uid</code>, <code>ndef</code>, dan <code>state</code>. Jika dipakai bersama <code>x-get</code> atau <code>x-post</code>, dibuka persis seperti yang diberikan, tanpa tambahan apa pun: UID dan <code>state</code> hanya dikirim ke server yang ditampilkan kepada pengguna. Gunakan untuk membawa pengguna kembali ke aplikasi Anda.</p>
 <p><strong>Wajib:</strong> <code>x-get</code>, <code>x-post</code> atau <code>x-success</code></p>
 </article>
 
@@ -171,7 +171,16 @@ Content-Type: application/json
 {"uid":"04A1B2C3D4E5F6","state":"7f3c9a","readAt":"2026-11-19T09:30:00Z","ndef":"0QEFVAJkZUhp"}
 ```
 
-Balas dengan status 2xx apa pun dalam 20 detik. Respons lain dianggap gagal: pengguna dapat mengirimnya lagi, dan saat NFC.cool ditutup, `delivery-failed` dilaporkan ke `x-error`. Gunakan `x-post` jika halaman yang memulai pembacaan tidak dapat dibuka kembali lewat URL, misalnya web view di dalam aplikasi lain; pengguna kembali melalui tautan yang ditampilkan iOS di pojok kiri atas.
+```
+POST https://your-server.example/api/uid
+Content-Type: application/json
+
+{"error":"business-plan-required","state":"7f3c9a"}
+```
+
+Kegagalan dan pembatalan juga dikirim, dengan kode yang sama seperti `x-get` ditambah `delivery-failed`, yang dikirim saat pengguna menutup NFC.cool setelah UID tidak berhasil dikirim. Setiap percobaan mendapat tepat satu POST. Setelah `cancelled` atau `scan-failed`, pengguna dapat mencoba lagi, dan pembacaan yang berhasil kemudian mengirim `uid`: anggap POST terakhir untuk sebuah `state` sebagai jawabannya. POST error yang gagal tidak diulang.
+
+Balas dengan status 2xx apa pun dalam 20 detik. Respons lain dianggap gagal: pengguna dapat mengirimnya lagi, dan saat NFC.cool ditutup, `delivery-failed` dilaporkan ke `x-error`. Gunakan `x-post` jika halaman yang memulai pembacaan tidak dapat dibuka kembali lewat URL, misalnya web view di dalam aplikasi lain; pengguna kembali melalui `x-success` jika Anda mengaturnya, atau melalui tautan yang ditampilkan iOS di pojok kiri atas.
 
 NFC.cool tidak mengirim cookie bersama `x-get` atau `x-post`. Kenali permintaan dari `state` sekali pakai yang Anda masukkan ke tautan.
 
