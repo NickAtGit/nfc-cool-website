@@ -14,7 +14,7 @@ description: "How the NFC.cool website and the NFC.cool Tools app for iPhone, iP
 
 What personal data the NFC.cool website and the NFC.cool Tools app process, why, who receives it, how long it is kept, and the rights you have under the GDPR.
 
-<strong>Last modified: November 20, 2026</strong>
+<strong>Last modified: December 2, 2026</strong>
 
 </div>
 
@@ -32,7 +32,7 @@ What personal data the NFC.cool website and the NFC.cool Tools app process, why,
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>The website</h3><p>NFC.cool sets no cookies and uses no analytics, tracking pixels or third-party scripts. GitHub hosts it and logs visitors' IP addresses for security.</p></article>
-<article class="page-card"><h3>On your device</h3><p>Reading and writing tags, recognising text, reading passports and ID cards, and 3D capture all happen on your device.</p></article>
+<article class="page-card"><h3>On your device</h3><p>Reading and writing tags, reading contactless cards, recognising text, reading passports and ID cards, and 3D capture all happen on your device. A card read report reaches us only if you choose to send one.</p></article>
 <article class="page-card"><h3>Your iCloud, not ours</h3><p>On iPhone and iPad, what you save in the app syncs through your own iCloud account. We cannot read it.</p></article>
 <article class="page-card"><h3>Analytics and crash reports</h3><p>The app sends usage events and crash reports to Google Firebase, and usage events to our own server, so we can see how it is used and fix problems. You can object.</p></article>
 <article class="page-card"><h3>Our own server</h3><p>Keel, a server we run ourselves in Germany, handles purchases, settings, notifications and NFC.cool Business, next to Qonversion. See <a href="#keel-our-own-server">Keel, our own server</a>.</p></article>
@@ -264,6 +264,27 @@ Each of these services also receives your IP address and the technical details o
 
 <strong>Legal basis:</strong> providing the feature you use (Art. 6(1)(b) GDPR).
 
+### Card read reports
+
+On iPhone and iPad, when the app can't read everything on a contactless card, such as a transit, student or ID card, you can choose to send us what the card answered, so that a future update can read that card. Nothing is sent unless you tap send on the report screen, and the screen shows what the report contains first.
+
+A report contains:
+
+<ul>
+<li>what the app made of the card, and the commands it sent and what the card answered. That can include the card's balance and recent trips or payments;</li>
+<li>the chip's type, maker, memory size and technical details, and the first bytes and the length of its identifier;</li>
+<li>whether it was read by your device or an external reader, your device model, system and app version, and your region setting;</li>
+<li>if you fill them in, a name for the card and whether the balance the app showed was right.</li>
+</ul>
+
+Before sending, the app removes the card's serial number and any card number it recognises. Bank cards are never reported.
+
+The report goes to a small service we run on Cloudflare and is stored in a Cloudflare database. It holds no account, no device identifier and no IP address. Cloudflare receives your IP address with the request, as every server does. The service uses it only to limit how many reports one sender can send per minute, and does not store it. If sending fails, the app offers to send the report by email instead, which reaches us like any email you write to us.
+
+A report holds nothing that identifies you, so we usually can't tell which one is yours. To have a report deleted, email us the card name you gave it and the day you sent it.
+
+<strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR).
+
 ### Webhooks
 
 With Platinum you can set up a webhook. The app then sends the data of each tag you scan (its identifier, the date and its content) directly from your device to a web address you choose, with a user name and password if you set them. We do not receive this data. Whoever runs that address decides what happens to it.
@@ -302,6 +323,7 @@ These features process their data on your device:
 <li>scanning QR codes and barcodes, and recognising text in scanned documents (on Android with Google's ML Kit, on your phone);</li>
 <li>title suggestions for scanned documents, on iPhone and iPad with Apple's on-device models;</li>
 <li>3D capture of objects and rooms;</li>
+<li>reading contactless cards, such as transit cards, and what they store. What the app reads stays on your device unless you send a card read report;</li>
 <li>reading the chip in passports and ID cards, and checking that it is genuine. On Android, the passport and ID wallet stays on your phone, encrypted with AES-GCM. On iPhone and iPad it syncs through your iCloud, as described above.</li>
 </ul>
 
@@ -343,7 +365,7 @@ These are the recipients of the data this policy describes:
 <li><strong>Google:</strong> Firebase (analytics, crash reports and notification tokens), AdMob (ads in the free version), Google Places and Google Maps (the review link), Google search on Android, Google Play purchases, and Block Store, which keeps data for you on Android.</li>
 <li><strong>Apple:</strong> App Store purchases and the notifications about them that Apple sends to Keel, push delivery, Game Center and the Apple Search Ads attribution token. iCloud keeps data for you, as your own provider.</li>
 <li><strong>Qonversion:</strong> manages purchases, settings and tests, receives the attribution token, and receives Apple's purchase notifications from Keel.</li>
-<li><strong>Cloudflare:</strong> runs the small service that adds newsletter sign-ups to Mailjet.</li>
+<li><strong>Cloudflare:</strong> runs the small service that adds newsletter sign-ups to Mailjet, and the one that receives and stores card read reports.</li>
 <li><strong>Mailjet:</strong> sends the newsletter, and Keel's emails about NFC.cool Business.</li>
 <li><strong>Stripe:</strong> takes payments for NFC.cool Business.</li>
 <li><strong>lima-city:</strong> hosts our email inbox and the server Keel runs on, and stores Keel's encrypted backups.</li>
@@ -390,6 +412,7 @@ To get a copy of the standard contractual clauses that apply, email info (at) nf
 <li><strong>Keel's logs:</strong> overwritten as new entries come in.</li>
 <li><strong>Keel's backups:</strong> encrypted, made once a day and kept for 7 days. Data deleted from Keel stays in a backup until that backup is deleted, at most 7 days later.</li>
 <li><strong>The newsletter:</strong> we email you until you unsubscribe. Mailjet then keeps your address marked as unsubscribed, so you are not emailed again. To have it deleted completely, email us.</li>
+<li><strong>Card read reports:</strong> deleted 12 months after they arrive, or earlier once the app can read that card.</li>
 <li><strong>Emails you send us:</strong> as long as we need them to answer you and to deal with what follows from your message.</li>
 <li><strong>What the app keeps on your device:</strong> until you delete it, or delete the app.</li>
 <li><strong>What the app keeps in your iCloud or in Google Block Store:</strong> until you delete it there. Deleting the app does not delete it.</li>
