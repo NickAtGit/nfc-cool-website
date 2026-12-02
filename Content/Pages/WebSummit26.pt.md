@@ -41,7 +41,7 @@ Dá a cada pessoa da tua equipa um cartão de visita digital com a tua marca e j
 <article class="page-card promo-plan"><span class="promo-plan-name">Personal</span><h3>1 ano grátis</h3><p>No iPhone. No Android são 90 dias. Depois, $19,99 por ano. Leads, análises e nada de "Made with NFC.cool" no teu cartão. <a href="#personal">Como resgatar</a></p></article>
 </div>
 
-O código é válido até 30 de novembro de 2026. Os preços para equipas incluem IVA e, em euros, o preço mantém o mesmo número. Se cancelares antes de o período grátis terminar, não pagas nada.
+O código é válido até 30 de novembro de 2026. Em euros, o preço para equipas mantém o mesmo número. Se cancelares antes de o período grátis terminar, não pagas nada.
 
 </section>
 

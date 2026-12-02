@@ -41,7 +41,7 @@ Da a todas las personas de tu equipo una tarjeta de visita digital con tu marca 
 <article class="page-card promo-plan"><span class="promo-plan-name">Personal</span><h3>1 año gratis</h3><p>En iPhone. En Android son 90 días. Después, $19,99 al año. Leads, estadísticas y sin "Made with NFC.cool" en tu tarjeta. <a href="#personal">Cómo canjearlo</a></p></article>
 </div>
 
-El código es válido hasta el 30 de noviembre de 2026. Los precios para equipos incluyen el IVA, y en euros el precio para equipos es la misma cifra. Si cancelas antes de que termine el periodo gratis, no pagas nada.
+El código es válido hasta el 30 de noviembre de 2026. En euros, el precio para equipos es la misma cifra. Si cancelas antes de que termine el periodo gratis, no pagas nada.
 
 </section>
 

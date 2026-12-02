@@ -1,5 +1,5 @@
 ---
-title: "Cartes de visite numériques pour les équipes : une marque, tous les prospects réunis"
+title: "Cartes de visite numériques pour équipes : une seule marque"
 slug: "business-card/teams"
 relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Cartes de visite numériques pour les équipes : à partir de deux places, avec 14 jours d'essai. Une marque verrouillée, une boîte de réception partagée pour les prospects, HubSpot et les webhooks."
@@ -16,7 +16,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 NFC.cool Business Card for Teams donne à chaque membre de votre entreprise une carte de visite numérique à votre image, et réunit au même endroit tous les prospects collectés. Chaque échange sur un salon ou chez un client devient un contact que votre équipe peut relancer tout de suite, et quand quelqu'un s'en va, ses prospects restent chez vous.
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
+
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card sur iPhone, dans le monde entier ({{RATINGS_BUSINESS_CARD_COUNT}} évaluations)<span class="sep">·</span><a href="https://www.g2.com/products/nfc-cool-digital-business-card/reviews" target="_blank" rel="noopener">NFC.cool sur G2</a></p>
 
 </div>
 
@@ -54,7 +56,7 @@ NFC.cool Business Card for Teams donne à chaque membre de votre entreprise une 
 <article class="page-card"><h3>Tout ce qu'offre une carte payante</h3><p>Partage par contact NFC, QR code ou lien, Apple Wallet, mode Conférence, capture de prospects et statistiques, sans « Made with NFC.cool » sur la carte. Découvrez <a href="/fr/business-card/">ce que fait l'app Business Card</a>.</p></article>
 </div>
 
-L'authentification unique (SSO) et la synchronisation d'annuaire (SCIM) sont mises en place sur demande. [Contactez-nous](/fr/contact/) en nous indiquant ce qu'utilise votre entreprise.
+L'authentification unique (SSO) et la synchronisation d'annuaire (SCIM) figurent sur notre feuille de route. [Contactez-nous](/fr/contact/) en nous indiquant ce qu'utilise votre entreprise.
 
 La [politique de confidentialité](/privacy/business-card/) explique comment nous traitons les données de votre équipe et les prospects qu'elle collecte.
 
@@ -64,7 +66,7 @@ La [politique de confidentialité](/privacy/business-card/) explique comment nou
 
 ## Combien ça coûte
 
-Les équipes paient par personne, à l'année ou au mois. Les prix incluent la TVA.
+Les équipes paient par personne, à l'année ou au mois.
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} par personne et par an</h3><p>Ou {{PRICE:seat:month}} par mois. Payer à l'année fait économiser {{PRICE:seat:saving}} par personne.</p></article>
@@ -84,7 +86,7 @@ D'après les prix publiés le 5 novembre 2026, NFC.cool est l'offre d'équipe pa
 
 <div class="pricing-table-mount">{{PRICING_TABLE:business-card-teams}}</div>
 
-Prix tels qu'affichés par chaque entreprise sur sa page de tarifs le 5 novembre 2026. Les nôtres incluent la TVA.
+Prix tels qu'affichés par chaque entreprise sur sa page de tarifs le 5 novembre 2026.
 
 Les autres entreprises comparées ont une tarification différente :
 
@@ -92,6 +94,30 @@ Les autres entreprises comparées ont une tarification différente :
 - **V1CE** facture une seule fois par carte, à partir de 74 €, sans abonnement.
 - **Uniqode** affiche son offre Team à 6 $ par utilisateur et par mois.
 - **Popl** donne ses prix lors d'une démo.
+
+</section>
+
+<section class="page-section">
+
+## Ce qu'en disent les utilisateurs
+
+<div class="landing-reviews-grid">
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">La création de cartes de visite est intuitive et le contact avec le support a été rapide et agréable.</blockquote>
+<div class="landing-review-author"><div><strong>ktyllet</strong><span>App Store · Estonie</span></div></div>
+</div>
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">Une superbe app pour un usage professionnel - très pratique et facile à utiliser.</blockquote>
+<div class="landing-review-author"><div><strong>Sergio CABA</strong><span>App Store · Argentine · traduit</span></div></div>
+</div>
+
+</div>
+
+[Tous les avis](/fr/reviews/)
 
 </section>
 
@@ -116,7 +142,7 @@ Recommandez NFC.cool Business Card for Teams aux entreprises avec qui vous trava
 
 <details class="faq-item">
 <summary>Combien ça coûte ?</summary>
-<p>{{PRICE:seat:year}} par personne et par an, ou {{PRICE:seat:month}} par mois. Les prix incluent la TVA. La plus petite équipe compte deux places, soit {{PRICE:seat:year:2}} par an ou {{PRICE:seat:month:2}} par mois.</p>
+<p>{{PRICE:seat:year}} par personne et par an, ou {{PRICE:seat:month}} par mois. La plus petite équipe compte deux places, soit {{PRICE:seat:year:2}} par an ou {{PRICE:seat:month:2}} par mois.</p>
 </details>
 
 <details class="faq-item">
@@ -141,7 +167,7 @@ Recommandez NFC.cool Business Card for Teams aux entreprises avec qui vous trava
 
 <details class="faq-item">
 <summary>Peut-on utiliser l'authentification unique et la synchronisation d'annuaire ?</summary>
-<p>L'authentification unique (SSO) et la synchronisation d'annuaire (SCIM) sont mises en place sur demande. <a href="/fr/contact/">Contactez-nous</a> en nous indiquant ce qu'utilise votre entreprise.</p>
+<p>Pas encore. L'authentification unique (SSO) et la synchronisation d'annuaire (SCIM) figurent sur notre feuille de route. <a href="/fr/contact/">Contactez-nous</a> en nous indiquant ce qu'utilise votre entreprise.</p>
 </details>
 
 <details class="faq-item">
@@ -183,7 +209,7 @@ Recommandez NFC.cool Business Card for Teams aux entreprises avec qui vous trava
 
 <h2 class="landing-cta-title">Prêt à créer votre équipe ?</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
 
 </div>
 </section>

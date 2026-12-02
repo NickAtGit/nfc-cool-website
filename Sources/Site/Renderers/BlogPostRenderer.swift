@@ -18,6 +18,7 @@ struct BlogPostRenderer: Renderer {
       // in this locale renders the same block.
       let landing = try? loadLandingData(context: context)
       let trustLine = loadTrustLine(context: context, trust: landing?.trust)
+      let businessCardTrustLine = loadTrustLine(context: context, trust: landing?.trust, app: .businessCard)
 
       for section in context.sections {
          // Only pages that are actually emitted. Non-default-locale pages
@@ -41,7 +42,8 @@ struct BlogPostRenderer: Renderer {
                dateFormatter: dateFormatter,
                newsletterHTML: newsletterHTML,
                cta: landing?.cta,
-               trust: trustLine
+               trust: trustLine,
+               businessCardTrust: businessCardTrustLine
             ))
          }
       }
@@ -56,7 +58,8 @@ struct BlogPostRenderer: Renderer {
       dateFormatter: DateFormatter,
       newsletterHTML: String,
       cta: CTASection?,
-      trust: TrustLine?
+      trust: TrustLine?,
+      businessCardTrust: TrustLine?
    ) -> OutputFile {
       let helper = OutputFileRenderer(context: context)
       let listingPath = context.router.sectionListingPath(for: section.config)
@@ -203,13 +206,9 @@ struct BlogPostRenderer: Renderer {
       // Every post closes on a download path. `StoreLink` already routes any
       // page id starting with "blog-" to utm_medium=blog, so each post reports
       // as its own campaign in App Store Connect / Play Console.
+      let ctaApps = Self.ctaApps(for: page, in: section)
       let ctaHTML = cta.map { cta in
-         renderFinalCTA(
-            cta: cta,
-            trust: trust,
-            appStoreURL: StoreLink.appStore(app: .tools, page: "blog-\(page.slug)", locale: context.uiStrings.locale),
-            googlePlayURL: StoreLink.googlePlay(app: .tools, page: "blog-\(page.slug)", locale: context.uiStrings.locale)
-         )
+         Self.renderCTA(apps: ctaApps, cta: cta, trust: trust, businessCardTrust: businessCardTrust, page: page, context: context)
       } ?? ""
       let body = """
       <main class="sk-main blog-post">
@@ -237,8 +236,12 @@ struct BlogPostRenderer: Renderer {
       </main>
       """
 
+      // Smart App Banner for the post's first CTA app. Written here so
+      // `SmartAppBannerProcessor`, which skips any page that already has one,
+      // leaves it alone.
+      let bannerAppID = ctaApps.first == .businessCard ? StoreLink.appStoreID(.businessCard) : StoreLink.appStoreID(.tools)
       let html = helper.renderPageShell(
-         head: head,
+         head: head + "<meta name=\"apple-itunes-app\" content=\"app-id=\(bannerAppID)\"/>",
          bodyClass: "sk-page-\(section.config.slug)-post blog-post",
          content: body
       )
@@ -249,6 +252,70 @@ struct BlogPostRenderer: Renderer {
          .appendingPathComponent("index.html")
 
       return OutputFile(outputPath: outputPath, content: html)
+   }
+
+   // MARK: - Closing call to action
+
+   /// The apps a post's closing block and Smart App Banner point at, first app
+   /// first. Frontmatter `ctaApps: "tools, businessCard"` sets them (every
+   /// locale sibling carries the same line); otherwise a blog post tagged
+   /// `business-cards` points at the Business Card app and every other post
+   /// (and the changelog) at Tools.
+   static func ctaApps(for page: Page, in section: ContentSection) -> [StoreLink.App] {
+      if let raw: String = page.extensionValue("ctaApps") {
+         let apps: [StoreLink.App] = raw.split(separator: ",").compactMap { name in
+            switch name.trimmingCharacters(in: .whitespaces) {
+            case "tools": return .tools
+            case "businessCard": return .businessCard
+            default: return nil
+            }
+         }
+         if !apps.isEmpty { return apps }
+      }
+      if section.config.slug == "blog" && page.tags.contains("business-cards") {
+         return [.businessCard]
+      }
+      return [.tools]
+   }
+
+   /// One app: the gradient closing block with that app's title, rating and
+   /// store badges (plus "Start a team" for Business Card). Two apps: the
+   /// first app's title and rating, then one labelled badge row per app.
+   static func renderCTA(apps: [StoreLink.App], cta: CTASection, trust: TrustLine?, businessCardTrust: TrustLine?, page: Page, context: BuildContext) -> String {
+      let locale = context.uiStrings.locale
+      let pageID = "blog-\(page.slug)"
+      func badges(_ app: StoreLink.App) -> String {
+         var row = renderStoreButtons(
+            appStoreURL: StoreLink.appStore(app: app, page: pageID, locale: locale),
+            googlePlayURL: StoreLink.googlePlay(app: app, page: pageID, locale: locale)
+         )
+         if app == .businessCard, let end = row.range(of: "</div>", options: .backwards) {
+            row.insert(contentsOf: TeamButton.html(context: context, page: pageID), at: end.lowerBound)
+         }
+         return row
+      }
+      let first = apps.first ?? .tools
+      let title = first == .businessCard ? context.s(.blogCtaBusinessCardTitle) : cta.title
+      let titleHTML = renderTitleWithBrandTail(title, tagName: "h2", classAttr: "landing-cta-title")
+      let rows: String
+      if apps.count == 1 {
+         rows = badges(first)
+      } else {
+         // App names are brand names, the same in every language.
+         rows = apps.map { app in
+            let name = app == .tools ? "NFC.cool Tools" : "NFC.cool Business Card"
+            return "<div class=\"landing-cta-app\"><p class=\"landing-cta-app-name\">\(name)</p>\(badges(app))</div>"
+         }.joined()
+      }
+      return """
+      <section class="landing-final-cta">
+         <div class="landing-container">
+            \(titleHTML)
+            \(renderTrust(first == .businessCard ? businessCardTrust : trust))
+            \(rows)
+         </div>
+      </section>
+      """
    }
 
    // MARK: - Date formatting

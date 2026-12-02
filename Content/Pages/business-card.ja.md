@@ -14,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # デジタル名刺アプリ
 
-NFC.cool Business Cardなら、名刺をスマホの中に。個人にも、チームにも。NFCタッチやQRコードで渡せて、相手はワンタップであなたを保存できます。
+NFC.cool Business Cardは、スマホで使える無料のデジタル名刺・NFC名刺です。個人にも、チームにも。NFCタッチやQRコードで渡せて、相手はワンタップであなたを保存できます。
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card(iPhone・{{RATINGS_BUSINESS_CARD_COUNT}}件)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card(iPhone・全世界・{{RATINGS_BUSINESS_CARD_COUNT}}件)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ja&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -292,9 +292,17 @@ NFC.cool Business Cardなら、名刺をスマホの中に。個人にも、チ�
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">チームで使い始めませんか？</h2>
+<h2 class="landing-cta-title">無料のデジタル名刺を作ろう</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ja&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Download on the App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-ja" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Get it on Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

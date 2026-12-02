@@ -152,7 +152,7 @@ NFC.cool Business Card è un'[app per biglietti da visita digitali](/it/business
 - **Privacy**: NFC.cool non vende i tuoi dati, l'app non ha pubblicità, non registra le conversazioni e puoi esportare tutto in un file ZIP. NFC.cool non invia marketing a chi guarda il tuo biglietto. Con il piano Team, il tuo team può inviare email di follow-up a chi lascia i propri dati nel tuo modulo per i lead.
 - **Va bene qualsiasi tag NFC.** Io hardware non ne vendo: scrivi il biglietto su un adesivo che hai già.
 - **Prezzi**: un piano Free con un biglietto, poi Personal a $19,99 all'anno (1 biglietto), Pro a $49,99 all'anno (10 biglietti) e [Team](/it/business-card/teams/) a $50 a persona all'anno o $5 al mese (fino a 10 biglietti a persona). In euro la cifra del piano Team è la stessa.
-- **Per i team**: il piano Team si collega a HubSpot, invia i lead ovunque tramite webhook e ha una dashboard web con ruoli e inviti. Il single sign-on e la sincronizzazione della directory si attivano [su richiesta](/it/contact/).
+- **Per i team**: il piano Team si collega a HubSpot, invia i lead ovunque tramite webhook e ha una dashboard web con ruoli e inviti. Il single sign-on e la sincronizzazione della directory sono [nella mia roadmap](/it/contact/).
 - **App native e assistenza del fondatore**: è sviluppata in modo nativo per iPhone e Android, non ha investitori di venture capital alle spalle e quando hai una domanda ti rispondo io.
 
 Per un agente, un medico o chi lavora in proprio, quello che conta ogni giorno è che condividere sia rapido, che il biglietto assomigli davvero *a te* e che niente ti faccia fare brutta figura più avanti. L'ho costruita per questo.

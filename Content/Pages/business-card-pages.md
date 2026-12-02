@@ -22,7 +22,7 @@ Give NFC.cool your website, Google listing or Instagram, and it builds a page fo
 <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-pages-en" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/GooglePlay.svg" alt="Get it on Google Play" width="173" height="52"/>
 </a>
-<a href="https://business.nfc.cool/org/start/page/" class="landing-store-button is-team"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5c2.600 2.700 3.900 5.900 3.900 9.500S14.600 18.800 12 21.500C9.400 18.800 8.100 15.600 8.100 12S9.400 5.200 12 2.500z"/></svg><span><small>In your browser</small>Start on the web</span></a>
+<a href="https://business.nfc.cool/org/start/page/?src=web-business-card-pages-en" class="landing-store-button is-team"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5c2.600 2.700 3.900 5.900 3.900 9.500S14.600 18.800 12 21.500C9.400 18.800 8.100 15.600 8.100 12S9.400 5.200 12 2.500z"/></svg><span><small>In your browser</small>Start on the web</span></a>
 </div>
 
 </div>
@@ -146,7 +146,7 @@ A free page still takes requests. They wait for you for 7 days: you see that som
 <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-pages-en" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/GooglePlay.svg" alt="Get it on Google Play" width="173" height="52"/>
 </a>
-<a href="https://business.nfc.cool/org/start/page/" class="landing-store-button is-team"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5c2.600 2.700 3.900 5.900 3.900 9.500S14.600 18.800 12 21.500C9.400 18.800 8.100 15.600 8.100 12S9.400 5.200 12 2.500z"/></svg><span><small>In your browser</small>Start on the web</span></a>
+<a href="https://business.nfc.cool/org/start/page/?src=web-business-card-pages-en" class="landing-store-button is-team"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5c2.600 2.700 3.900 5.900 3.900 9.500S14.600 18.800 12 21.500C9.400 18.800 8.100 15.600 8.100 12S9.400 5.200 12 2.500z"/></svg><span><small>In your browser</small>Start on the web</span></a>
 </div>
 
 </div>

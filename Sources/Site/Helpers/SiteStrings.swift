@@ -14,12 +14,13 @@ import SiteKit
 /// not enum cases - they vary with the tag vocabulary and are resolved by raw key.
 enum SiteStringKey: String, CaseIterable {
    case blogBack, blogBackTo, blogRelated, blogNewerPost, blogOlderPost, blogPostNavigation, blogRssFeed
+   case blogCtaBusinessCardTitle
    case blogSubtitleBlog, blogSubtitleChangelog
    case tagsIndexHeading, tagsIndexDescription, tagsBackAll
    case featuresHubTitle, featuresHubSubtitle, featuresLabel, featuresBackAll
    case pricingIncluded, pricingNotIncluded, pricingLimited, pricingNotApplicable, pricingComingSoon
    case navToggle, themeToggle, langFlag, langName
-   case trustRatings
+   case trustRatings, trustRatingsWorldwide
    case teamButtonKicker, teamButtonLabel
    case partnerButtonKicker, partnerButtonLabel, demoButtonKicker, demoButtonLabel
 }

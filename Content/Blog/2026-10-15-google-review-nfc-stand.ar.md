@@ -3,6 +3,7 @@ id: "google-review-nfc-stand-2026-10"
 title: "كيف تصنع بنفسك حامل مراجعات Google بتقنية NFC"
 date: "2026-10-15"
 tags: ["guides", "nfc-tags", "business-cards"]
+ctaApps: "tools, businessCard"
 summary: "حوامل مراجعات Google الصغيرة التي تراها على منضدة المقهى ليست سوى وسم NFC ورمز QR يقودان إلى رابط. سأريك كيف تصنع حاملك بنفسك، ولماذا تحمل الحوامل على طاولات Piano Negro بطاقة البار كاملة على NFC.cool Business Card بدلًا من رابط المراجعة وحده."
 image: "/assets/images/Blog/google-review-nfc-stand.webp"
 imageAlt: "حامل أكريليك شفاف على طاولة في مقهى، فيه بطاقة عليها خمس نجوم ذهبية وعلامة NFC ورمز QR، وبجانبه iPhone تظهر على شاشته صفحة مراجعة بخمس نجوم"

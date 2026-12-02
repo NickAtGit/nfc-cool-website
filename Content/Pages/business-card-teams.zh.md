@@ -1,5 +1,5 @@
 ---
-title: "团队电子名片：统一品牌，线索集中管理"
+title: "团队电子名片：统一品牌，线索集中"
 slug: "business-card/teams"
 relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "团队电子名片：两个席位起，可试用 14 天。所有名片统一锁定公司品牌，线索汇入同一个共享收件箱，可以同步到 HubSpot，也可以通过 Webhook 发送到你指定的地方，整个团队都在网页端管理。试用结束前取消则无需付费。"
@@ -16,7 +16,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 NFC.cool Business Card for Teams 让公司里的每个人都拥有一张符合你们品牌的电子名片，并把他们收集的每条线索都集中在一处。展会或客户会面中的每一次交流，都会变成团队可以立即跟进的联系人；有人离职时，线索也会留在公司。
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
+
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> iPhone 上的 NFC.cool Business Card（全球 {{RATINGS_BUSINESS_CARD_COUNT}} 条评分）<span class="sep">·</span><a href="https://www.g2.com/products/nfc-cool-digital-business-card/reviews" target="_blank" rel="noopener">NFC.cool 在 G2</a></p>
 
 </div>
 
@@ -54,7 +56,7 @@ NFC.cool Business Card for Teams 让公司里的每个人都拥有一张符合�
 <article class="page-card"><h3>付费名片的全部功能</h3><p>可以通过 NFC 轻触、二维码或链接分享，还有 Apple Wallet、会议模式、线索获取和数据分析，名片上也不会出现“Made with NFC.cool”。看看 <a href="/zh/business-card/">NFC.cool Business Card App 能做什么</a>。</p></article>
 </div>
 
-单点登录（SSO）和目录同步（SCIM）可按需开通。[联系我们](/zh/contact/)，告诉我们你们公司用的是什么。
+单点登录（SSO）和目录同步（SCIM）已在我们的开发计划中。[联系我们](/zh/contact/)，告诉我们你们公司用的是什么。
 
 我们如何处理你们团队的数据和收集到的线索，详见[隐私政策](/privacy/business-card/)。
 
@@ -64,7 +66,7 @@ NFC.cool Business Card for Teams 让公司里的每个人都拥有一张符合�
 
 ## 费用
 
-团队按人数付费，可选按年或按月。价格已含增值税。
+团队按人数付费，可选按年或按月。
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>每人每年 {{PRICE:seat:year}}</h3><p>或每月 {{PRICE:seat:month}}。按年付费，每人可省 {{PRICE:seat:saving}}。</p></article>
@@ -84,7 +86,7 @@ NFC.cool Business Card for Teams 让公司里的每个人都拥有一张符合�
 
 <div class="pricing-table-mount">{{PRICING_TABLE:business-card-teams}}</div>
 
-价格以各公司 2026 年 11 月 5 日在其价格页上列出的为准。我们的价格已含增值税。
+价格以各公司 2026 年 11 月 5 日在其价格页上列出的为准。
 
 我们比较的其他公司定价方式不同：
 
@@ -92,6 +94,30 @@ NFC.cool Business Card for Teams 让公司里的每个人都拥有一张符合�
 - **V1CE** 按名片一次性收费，€74 起，没有订阅。
 - **Uniqode** 的 Team 方案标价为每位用户每月 $6。
 - **Popl** 通过演示报价。
+
+</section>
+
+<section class="page-section">
+
+## 用户怎么说
+
+<div class="landing-reviews-grid">
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">创建电子名片的过程很直观，联系客服也响应迅速、体验愉快。</blockquote>
+<div class="landing-review-author"><div><strong>ktyllet</strong><span>App Store · 爱沙尼亚</span></div></div>
+</div>
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">一款很棒的专业应用，非常实用且易于上手。</blockquote>
+<div class="landing-review-author"><div><strong>Sergio CABA</strong><span>App Store · 阿根廷 · 已翻译</span></div></div>
+</div>
+
+</div>
+
+[查看全部评价](/zh/reviews/)
 
 </section>
 
@@ -116,7 +142,7 @@ NFC.cool Business Card for Teams 让公司里的每个人都拥有一张符合�
 
 <details class="faq-item">
 <summary>多少钱？</summary>
-<p>每人每年 {{PRICE:seat:year}}，或每月 {{PRICE:seat:month}}。价格已含增值税。最小的团队是两个席位，也就是每年 {{PRICE:seat:year:2}} 或每月 {{PRICE:seat:month:2}}。</p>
+<p>每人每年 {{PRICE:seat:year}}，或每月 {{PRICE:seat:month}}。最小的团队是两个席位，也就是每年 {{PRICE:seat:year:2}} 或每月 {{PRICE:seat:month:2}}。</p>
 </details>
 
 <details class="faq-item">
@@ -141,7 +167,7 @@ NFC.cool Business Card for Teams 让公司里的每个人都拥有一张符合�
 
 <details class="faq-item">
 <summary>可以使用单点登录和目录同步吗？</summary>
-<p>单点登录（SSO）和目录同步（SCIM）可按需开通。<a href="/zh/contact/">联系我们</a>，告诉我们你们公司用的是什么。</p>
+<p>暂时还不支持。单点登录（SSO）和目录同步（SCIM）已在我们的开发计划中。<a href="/zh/contact/">联系我们</a>，告诉我们你们公司用的是什么。</p>
 </details>
 
 <details class="faq-item">
@@ -183,7 +209,7 @@ NFC.cool Business Card for Teams 让公司里的每个人都拥有一张符合�
 
 <h2 class="landing-cta-title">准备好组建你的团队了吗？</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
 
 </div>
 </section>

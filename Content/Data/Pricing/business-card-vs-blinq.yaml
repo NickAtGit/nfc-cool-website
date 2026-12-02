@@ -1,0 +1,30 @@
+# NFC.cool vs Blinq, for /business-card/vs/blinq/. Rendered by PricingTableRenderer via
+# {{PRICING_TABLE:business-card-vs-blinq}} in Content/Pages/business-card-vs-blinq.md.
+# Blinq's numbers were read off https://blinq.me/pricing on 2026-12-02, billed annually unless
+# a row says otherwise. Re-read the page, and change the date in the page's text, before
+# changing anything here.
+columns: ["NFC.cool", "Blinq"]
+columnPills: ["is-team"]
+rows:
+  - label: "Free cards"
+    values: ["1", "2"]
+  - label: "One person, paid yearly"
+    values: ["$19.99 (1 card) or $49.99 (10 cards)", "$87.96 (5 cards)"]
+  - label: "Team, per person a year"
+    values: ["$50", "$59.88 per card"]
+  - label: "Smallest team"
+    values: ["2 seats", "5 cards"]
+  - label: "Lowest cost for a team, a year"
+    values: ["**$100**", "**$299.40**"]
+  - label: "Team free trial"
+    values: ["14 days", "30 days"]
+  - label: "Native CRM sync"
+    values: ["HubSpot", "Salesforce, HubSpot, Dynamics 365 and more"]
+  - label: "Other systems"
+    values: ["Team", "Zapier and API"]
+  - label: "MCP for AI assistants"
+    values: ["Team", "Pro and up"]
+  - label: "SSO and SCIM"
+    values: ["soon", "Enterprise"]
+  - label: "Languages on the App Store listing"
+    values: ["35", "1"]

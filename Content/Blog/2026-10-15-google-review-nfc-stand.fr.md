@@ -3,6 +3,7 @@ id: "google-review-nfc-stand-2026-10"
 title: "Comment fabriquer votre propre présentoir NFC pour les avis Google"
 date: "2026-10-15"
 tags: ["guides", "nfc-tags", "business-cards"]
+ctaApps: "tools, businessCard"
 summary: "Les petits présentoirs d'avis Google posés sur les comptoirs des cafés ne sont qu'un tag NFC et un QR code qui pointent vers un lien. Je vous montre comment fabriquer le vôtre, et pourquoi les présentoirs posés sur les tables du Piano Negro portent toute la NFC.cool Business Card du bar plutôt qu'un simple lien d'avis."
 image: "/assets/images/Blog/google-review-nfc-stand.webp"
 imageAlt: "Un présentoir en plexiglas transparent sur une table de café, avec un carton portant cinq étoiles dorées, un symbole NFC et un QR code, à côté d'un iPhone qui affiche un écran d'avis cinq étoiles"

@@ -17,7 +17,7 @@ Başka uygulama geliştiricileri bu yazıya eklenmek için bana sık sık e-post
 
 Burada sıralama yok, çünkü doğru kart onu kimin aldığına göre değişiyor. Bulacağın şey bir durum listesi ve her durum için ilk bakacağım ürün. Bireylerin ve küçük ekiplerin çoğu için benim tercihim NFC.cool, nedenini de sonda anlatıyorum.
 
-> **5 Kasım 2026'da güncellendi.** Buradaki her fiyatı ve planı o gün yeniden okudum. Linq artık listede yok, çünkü başka bir işe yöneldi (aşağıda anlatıyorum).
+> **2 Aralık 2026'da güncellendi.** O gün Blinq, HiHello ve Popl'un sayfalarını ve bütün App Store sayfalarını yeniden okudum. Diğer fiyatlar 5 Kasım 2026 tarihli. Linq artık listede yok, çünkü başka bir işe yöneldi (aşağıda anlatıyorum).
 
 ---
 
@@ -46,7 +46,7 @@ Her birinde aynı şeylere baktım:
 | Elindeki tag'lerde NFC istiyorsun | NFC.cool ya da HiHello | İkisi de kartını her tag'e yazabileceğini söylüyor |
 | 2-4 kişilik ekibin var, CRM eşitlemesi istiyorsun | NFC.cool Team | 2 kullanıcı için yılda $100 |
 | Kurucudan hızlı yanıt istiyorsun | NFC.cool | Yazdığın kişi onu geliştiren kişi |
-| SSO ya da dizin eşitlemesi gerekiyor | NFC.cool Team ya da HiHello, Blinq ve Wave | NFC.cool'da talep üzerine kurulur, diğerlerinde planın parçası |
+| SSO ya da dizin eşitlemesi gerekiyor | HiHello, Blinq ya da Wave | Onlarda planın parçası, NFC.cool'da yol haritamda |
 | Fuarlar için alıyorsun | Popl | Etkinlikte müşteri adayı toplama üzerine kurulu |
 | Akılda kalan fiziksel kart istiyorsun | V1CE ya da Mobilo | Metal, bambu ve özel kartlar |
 
@@ -74,7 +74,7 @@ Yıllık ödemede diğerleri şöyle çıkıyor: HiHello Professional $72 (8 kar
 
 ## Farklı dillerde çalışıyorsan
 
-NFC.cool'un [App Store sayfasında](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-tr&mt=8) 35 dil görünüyor. Aynı gün HiHello'nunkinde 3, Blinq, Popl, Wave ve Mobilo'nunkinde ise yalnızca İngilizce görünüyordu. App Clip de çevrili, yani kartını iPhone'da açan kişi düğmeleri ve etiketleri kendi dilinde görüyor.
+NFC.cool'un [App Store sayfasında](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-tr&mt=8) 35 dil görünüyor. 2 Aralık 2026'da HiHello'nunkinde 3, Popl'unkinde 5, Blinq, Wave ve Mobilo'nunkinde ise yalnızca İngilizce görünüyordu. App Clip de çevrili, yani kartını iPhone'da açan kişi düğmeleri ve etiketleri kendi dilinde görüyor.
 
 ---
 
@@ -84,7 +84,7 @@ NFC.cool, Free dahil her planda yazılabilir her NFC tag'le çalışıyor: çık
 
 [HiHello da aynısını söylüyor](https://www.hihello.com/features/nfc-business-cards): donanım satmıyor ve kartını elindeki her NFC tag'e yazabilirsin. Yine de fiyat sayfasında NFC kart programlamayı ücretli Professional planı altında listeliyor, o yüzden sana hangisinin uyduğuna bak.
 
-Blinq, Wave, Mobilo ve V1CE kendi kartlarını satıyor. Okuduğum sayfalarda hiçbirinin üçüncü taraf tag'lerden söz ettiğini göremedim; bu, kullanamayacağını kanıtlamaz.
+Blinq, Wave, Mobilo ve V1CE kendi kartlarını satıyor. [Blinq'e göre](https://blinq.me/) Blinq bağlantını başka bir şirketin NFC kartına da koyabilirsin. Okuduğum sayfalarda Wave, Mobilo ya da V1CE'nin üçüncü taraf tag'lerden söz ettiğini göremedim; bu, kullanamayacağını kanıtlamaz.
 
 ---
 
@@ -109,13 +109,13 @@ Yayımlanan fiyatlara göre **NFC.cool Team, 2-4 kişi için bulabildiğim, CRM 
 
 İki şirket farklı fiyatlandırıyor, o yüzden tabloda yoklar. [Mobilo'nun Pro sütununda](https://www.mobilocard.com/pricing-3) "up to 5 users" ibaresiyle ücretsiz kullanıcı lisansı, tek seferlik $4,99'dan başlayan kartlar ve yılda $20'lik CRM eklentisi var. [V1CE](https://v1ce.co/pricing) kart başına bir kez ücret alıyor, €74'ten başlıyor, 5 ve üzerinde %30'a varan indirim yapıyor. Sayfaları bunlarla birlikte hangi ekip yönetim araçlarının geldiğini açıkça yazmıyor, o yüzden onlara sor.
 
-[NFC.cool Business Card for Teams](/tr/business-card/teams/) sana şunları veriyor: herkese bir kart (kişi başı 10'a kadar), her kartta kilitli şirket markası, roller ve davetlerle web panosu, müşteri adayları için ortak gelen kutusu, kart kart Insights, HubSpot ve webhook'lar, markalı ve otomatik takip e-postaları ve yapay zekâ asistanını bağlama imkânı. Biri ayrıldığında müşteri adayları ekipte kalıyor. [14 günlük deneme](https://business.nfc.cool/org/start/) için ödeme kartı gerekiyor.
+[NFC.cool Business Card for Teams](/tr/business-card/teams/) sana şunları veriyor: herkese bir kart (kişi başı 10'a kadar), her kartta kilitli şirket markası, roller ve davetlerle web panosu, müşteri adayları için ortak gelen kutusu, kart kart Insights, HubSpot ve webhook'lar, markalı ve otomatik takip e-postaları ve yapay zekâ asistanını bağlama imkânı. Biri ayrıldığında müşteri adayları ekipte kalıyor. [14 günlük deneme](https://business.nfc.cool/org/start/?src=blog-best-digital-business-card-apps-2026-tr) için ödeme kartı gerekiyor.
 
 ---
 
 ## Şirketin SSO ya da dizin eşitlemesi istiyorsa
 
-**NFC.cool Team ikisini de talep üzerine ekleyebiliyor.** [Şirketinin ne kullandığını bana yaz](/tr/contact/), tek oturum açmayı ve dizin eşitlemesini senin için kurayım.
+**NFC.cool Team'de ikisi de henüz yok.** İkisi de yol haritamda. [Şirketinin ne kullandığını bana yaz](/tr/contact/), önce hangisini yapacağımı bileyim.
 
 Diğerleri bunları şöyle listeliyor:
 
@@ -132,7 +132,7 @@ Diğerleri bunları şöyle listeliyor:
 
 Sorun fiyat. Kendi sözleriyle: "we quote pricing over a meeting instead of publishing it on our website". Söz verdiği şey ise kullanıcı başı ücret ve kullanım ücreti olmaması. Kimseyle konuşmadan rakam görmek istiyorsan Popl bunu veremiyor. [Bireyler için ücretsiz plan ve Pro planları](https://popl.co/pages/digital-business-card) da var, ama ilgisinin ekiplerde olduğu belli.
 
-Wave, Blinq ve HiHello da yaka kartı tarıyor, farklı fiyatlarla. Wave kredi satıyor: fiyat sayfasının varsayılan olarak gösterdiği pakette kredinin tanesi $2,50, her yaka kartı dört kredi tüketiyor. Blinq, toplanan ve zenginleştirilen müşteri adayı başına $9,99 listeliyor. HiHello Business'ta kullanıcı başına ayda 50 tarama var ve ekip bunları ortak kullanıyor.
+Wave, Blinq ve HiHello da yaka kartı tarıyor, farklı fiyatlarla. Wave kredi satıyor: fiyat sayfasının varsayılan olarak gösterdiği pakette kredinin tanesi $2,50, her yaka kartı dört kredi tüketiyor. Blinq Business'ta sınırsız müşteri adayı toplama ve yaka kartı tarama var, fuarlar için de Blinq etkinlik başına $500 ya da sınırsız etkinlik için $4.999 olan bir [Event Lead Capture eklentisi](https://blinq.me/pricing) satıyor. HiHello Business'ta kullanıcı başına ayda 50 tarama var ve ekip bunları ortak kullanıyor.
 
 NFC.cool ise tersinden çalışıyor: Konferans Modu, iPhone'da ve Android'de QR kodunu kilitli ekrana sabitliyor, böylece insanlar telefonunun kilidini açmana gerek kalmadan *seni* tarıyor. Ücretli planlarda görüntülemeler, kaydetmeler ve yeni müşteri adayları orada artıyor, bir etkinlikten gelen her adayı da etiketleyebiliyorsun.
 
@@ -220,6 +220,6 @@ Burada olmak için kimse para ödemiyor, geri bağlantı karşılığında da ki
 
 Doğru kart onu kimin aldığına göre değişiyor. Wave'in cömert bir ücretsiz planı var, Popl fuarlar için kurulmuş, V1CE güzel nesneler yapıyor.
 
-Bireylerin ve küçük ekiplerin çoğu için NFC.cool Business Card'ı seçerim. Kendin için alacağın, burada yayımlanan en düşük abonelik onda; 2-4 kişi için bulabildiğim, CRM eşitlemeli en ucuz abonelikli ekip planı da onda. iPhone ve Android'de yerel uygulamalar alıyorsun, verini kimse satmıyor, arkasında girişim yatırımcıları yok, bir şey sorduğunda da kurucu hızlıca yanıtlıyor. Şirketin tek oturum açma istiyorsa [bana sor](/tr/contact/), kurayım.
+Bireylerin ve küçük ekiplerin çoğu için NFC.cool Business Card'ı seçerim. Kendin için alacağın, burada yayımlanan en düşük abonelik onda; 2-4 kişi için bulabildiğim, CRM eşitlemeli en ucuz abonelikli ekip planı da onda. iPhone ve Android'de yerel uygulamalar alıyorsun, verini kimse satmıyor, arkasında girişim yatırımcıları yok, bir şey sorduğunda da kurucu hızlıca yanıtlıyor. Şirketinin tek oturum açmaya bugün ihtiyacı varsa yukarıdaki seçeneklerden birine bak. Benim yol haritamda var.
 
-[NFC.cool dijital kartvizit uygulamasına ve planlarına göz atabilir](/tr/business-card/), [14 günlük denemeyle ekip kurabilir](https://business.nfc.cool/org/start/) ya da uygulamayı [App Store'dan](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-tr&mt=8) veya [Google Play'den](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-best-digital-business-card-apps-2026-tr) edinebilirsin.
+[NFC.cool dijital kartvizit uygulamasına ve planlarına göz atabilir](/tr/business-card/), [14 günlük denemeyle ekip kurabilir](https://business.nfc.cool/org/start/?src=blog-best-digital-business-card-apps-2026-tr) ya da uygulamayı [App Store'dan](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-tr&mt=8) veya [Google Play'den](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-best-digital-business-card-apps-2026-tr) edinebilirsin.

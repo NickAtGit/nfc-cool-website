@@ -14,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # تطبيق بطاقة العمل الرقمية
 
-يضع NFC.cool Business Card بطاقتك على هاتفك، للأفراد والفرق. شاركها بلمسة NFC أو برمز QR، ويحفظك الآخرون بلمسة واحدة.
+يقدّم لك NFC.cool Business Card بطاقة عمل رقمية وبطاقة عمل NFC مجانية على هاتفك، للأفراد والفرق. شاركها بلمسة NFC أو برمز QR، ويحفظك الآخرون بلمسة واحدة.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card على iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} تقييم)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card على iPhone حول العالم ({{RATINGS_BUSINESS_CARD_COUNT}} تقييم)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ar&mt=8" class="landing-store-button is-apple" aria-label="التنزيل من App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -292,9 +292,17 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">هل أنت مستعد لإعداد فريقك؟</h2>
+<h2 class="landing-cta-title">أنشئ بطاقة عملك الرقمية مجانًا</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ar&mt=8" class="landing-store-button is-apple" aria-label="التنزيل من App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="التنزيل من App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-ar" class="landing-store-button is-google" aria-label="احصل عليه من Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="احصل عليه من Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

@@ -3,6 +3,7 @@ id: "google-review-nfc-stand-2026-10"
 title: "Cómo montar tu propio expositor de reseñas de Google con NFC"
 date: "2026-10-15"
 tags: ["guides", "nfc-tags", "business-cards"]
+ctaApps: "tools, businessCard"
 summary: "Esos pequeños expositores de reseñas de Google que ves en el mostrador de las cafeterías no son más que una etiqueta NFC y un código QR que apuntan a un enlace. Te enseño a montar el tuyo, y por qué los expositores de las mesas de Piano Negro llevan toda su tarjeta de NFC.cool Business Card y no solo el enlace para dejar una reseña."
 image: "/assets/images/Blog/google-review-nfc-stand.webp"
 imageAlt: "Un expositor de metacrilato transparente en la mesa de una cafetería, con una tarjeta que muestra cinco estrellas doradas, un símbolo NFC y un código QR, junto a un iPhone con una pantalla de reseña de cinco estrellas"

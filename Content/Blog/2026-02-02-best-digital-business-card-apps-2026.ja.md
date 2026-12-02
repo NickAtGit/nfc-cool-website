@@ -17,7 +17,7 @@ ogDescription: "7つのデジタル名刺アプリを、誰が買うのかとい
 
 ここにランキングはありません。どの名刺が合うかは、誰が買うかで変わるからです。代わりに状況ごとに、私ならまず見る製品を挙げていきます。個人や小規模チームの多くにおすすめするのはNFC.coolです。理由は最後に説明します。
 
-> **2026年11月5日更新**。ここに載せた価格とプランは、すべてこの日に確認し直しました。Linqはもうリストに入っていません。別の事業に移ったためです（詳しくは後ほど）。
+> **2026年12月2日更新**。この日に、Blinq、HiHello、Poplのページと、すべてのApp Storeの掲載情報を確認し直しました。それ以外の価格は2026年11月5日時点のものです。Linqはもうリストに入っていません。別の事業に移ったためです（詳しくは後ほど）。
 
 ---
 
@@ -46,7 +46,7 @@ ogDescription: "7つのデジタル名刺アプリを、誰が買うのかとい
 | 手持ちのタグでNFCを使いたい | NFC.coolまたはHiHello | どちらも、どのタグにもカードを書き込めるとしている |
 | 2人から4人のチームでCRM連携が欲しい | NFC.coolのTeam | 2シートで年$100 |
 | 創業者からすぐに返事が欲しい | NFC.cool | 作っている本人に連絡できる |
-| SSOやディレクトリ同期が必要 | NFC.coolのTeam、またはHiHello、Blinq、Wave | NFC.coolではご要望に応じて設定、他社はプランに含まれる |
+| SSOやディレクトリ同期が必要 | HiHello、Blinq、Wave | 各社ではプランに含まれる。NFC.coolは今後対応予定 |
 | 展示会のために購入する | Popl | イベントでのリード取得を軸に作られている |
 | 記憶に残る物理カードが欲しい | V1CEまたはMobilo | 金属、竹、カスタムのカード |
 
@@ -74,7 +74,7 @@ NFC.coolのFreeプランでは、カード1枚、NFC、QRコード、リンク�
 
 ## 複数の言語をまたいで仕事をするなら
 
-NFC.coolの[App Storeの掲載情報](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-ja&mt=8)には35言語が載っています。同じ日に確認したところ、HiHelloは3言語で、Blinq、Popl、Wave、Mobiloはいずれも英語のみでした。App Clipも翻訳されているので、iPhoneであなたのカードを開いた人には、ボタンやラベルがその人の言語で表示されます。
+NFC.coolの[App Storeの掲載情報](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-ja&mt=8)には35言語が載っています。2026年12月2日に確認したところ、HiHelloは3言語、Poplは5言語で、Blinq、Wave、Mobiloはいずれも英語のみでした。App Clipも翻訳されているので、iPhoneであなたのカードを開いた人には、ボタンやラベルがその人の言語で表示されます。
 
 ---
 
@@ -84,7 +84,7 @@ NFC.coolは、Freeを含むすべてのプランで、書き込み可能なNFC�
 
 [HiHelloも同じことを言っています](https://www.hihello.com/features/nfc-business-cards)。ハードウェアは販売しておらず、手持ちのどのNFCタグにもカードを書き込めるとのことです。ただし料金ページでは、NFCカードへの書き込みが有料のProfessionalプランの項目に載っているので、ご自身の場合にどちらが当てはまるか確認してください。
 
-Blinq、Wave、Mobilo、V1CEは、いずれも自社のカードを販売しています。私が読んだページには、他社製タグについての説明は見つかりませんでした。ただし、それは使えないという証拠にはなりません。
+Blinq、Wave、Mobilo、V1CEは、いずれも自社のカードを販売しています。[Blinqによると](https://blinq.me/)、Blinqのリンクは他社のNFCカードにも書き込めます。Wave、Mobilo、V1CEについては、私が読んだページに他社製タグの説明は見つかりませんでした。ただし、それは使えないという証拠にはなりません。
 
 ---
 
@@ -109,13 +109,13 @@ Blinq、Wave、Mobilo、V1CEは、いずれも自社のカードを販売して�
 
 ほかの2つは料金の仕組みが異なるため、この表には入れていません。[MobiloのProの列](https://www.mobilocard.com/pricing-3)には、「up to 5 users」の無料ユーザーライセンス、$4.99からの買い切りカード、年$20のCRMアドオンが載っています。[V1CE](https://v1ce.co/pricing)はカード1枚ごとの買い切りで€74からで、5枚以上なら最大30%引きです。どちらのページにも、これらにどのチーム管理ツールが付くのかは明記されていなかったので、直接問い合わせてください。
 
-[NFC.cool Business Card for Teams](/ja/business-card/teams/)で手に入るものは次のとおりです。メンバーごとのカード（1人あたり最大10枚）、すべてのカードでロックされる会社のブランド、役割設定と招待に対応したWebダッシュボード、リードの共有受信箱、カードごとのInsights、HubSpotとWebhook、ブランド入りのフォローアップメールと自動フォローアップ、そしてAIアシスタントとの接続です。メンバーが抜けても、そのリードはチームに残ります。[14日間のトライアル](https://business.nfc.cool/org/start/)には支払い用カードの登録が必要です。
+[NFC.cool Business Card for Teams](/ja/business-card/teams/)で手に入るものは次のとおりです。メンバーごとのカード（1人あたり最大10枚）、すべてのカードでロックされる会社のブランド、役割設定と招待に対応したWebダッシュボード、リードの共有受信箱、カードごとのInsights、HubSpotとWebhook、ブランド入りのフォローアップメールと自動フォローアップ、そしてAIアシスタントとの接続です。メンバーが抜けても、そのリードはチームに残ります。[14日間のトライアル](https://business.nfc.cool/org/start/?src=blog-best-digital-business-card-apps-2026-ja)には支払い用カードの登録が必要です。
 
 ---
 
 ## 会社でSSOやディレクトリ同期が必要なら
 
-**NFC.coolのTeamなら、ご要望に応じてどちらも追加できます**。[お使いのシステムを教えていただければ](/ja/contact/)、シングルサインオンとディレクトリ同期を私が設定します。
+**NFC.coolのTeamは、まだどちらにも対応していません**。今後の対応を予定しています。[お使いのシステムを教えていただければ](/ja/contact/)、何から作るかの参考にします。
 
 他社の掲載内容は次のとおりです。
 
@@ -132,7 +132,7 @@ Blinq、Wave、Mobilo、V1CEは、いずれも自社のカードを販売して�
 
 難点は価格です。Popl自身の言葉を借りれば、「we quote pricing over a meeting instead of publishing it on our website」。約束しているのは、シート課金も従量課金もないということです。誰かと話す前に数字を知りたい場合、Poplからは得られません。[個人向けの無料プランとProプラン](https://popl.co/pages/digital-business-card)もありますが、注力先がチームであることは明らかです。
 
-Wave、Blinq、HiHelloもバッジをスキャンできますが、料金の仕組みは異なります。Waveはクレジット制で、料金ページに標準で表示されるパックでは1クレジット$2.50、バッジ1枚で4クレジットを使います。Blinqは、取得してエンリッチしたリード1件につき$9.99と記載しています。HiHello Businessには1ユーザーあたり月50回のスキャンが含まれ、チーム全体で共有できます。
+Wave、Blinq、HiHelloもバッジをスキャンできますが、料金の仕組みは異なります。Waveはクレジット制で、料金ページに標準で表示されるパックでは1クレジット$2.50、バッジ1枚で4クレジットを使います。Blinq Businessにはリード取得とバッジスキャンが無制限で含まれ、展示会向けには[Event Lead Captureアドオン](https://blinq.me/pricing)を1イベント$500、イベント数無制限なら$4,999で販売しています。HiHello Businessには1ユーザーあたり月50回のスキャンが含まれ、チーム全体で共有できます。
 
 NFC.coolは発想が逆です。カンファレンスモードは、iPhoneでもAndroidでもQRコードをロック画面にピン留めするので、スマホのロックを解除しなくても、相手が*あなた*をスキャンできます。有料プランなら、表示数、保存数、新しいリードの数がその場で増えていき、イベントで得たすべてのリードにタグを付けられます。
 
@@ -220,6 +220,6 @@ NFC.cool Business Cardは、iPhoneとAndroid向けのネイティブアプリで
 
 どの名刺が合うかは、誰が買うかで変わります。Waveには充実した無料プランがあり、Poplは展示会向けに作られ、V1CEは美しいカードを作っています。
 
-個人や小規模チームの多くに、私が選ぶのはNFC.cool Business Cardです。個人向けの公開サブスクリプションはここで挙げた中で最も安く、CRM連携込みのサブスクリプション型チームプランも、2人から4人で私が見つけた中で最安です。iPhoneとAndroidのネイティブアプリがあり、あなたのデータが売られることはなく、ベンチャー投資家も背後にいません。質問すれば、創業者がすぐに答えます。会社でシングルサインオンが必要なら、[ご連絡ください](/ja/contact/)。私が設定します。
+個人や小規模チームの多くに、私が選ぶのはNFC.cool Business Cardです。個人向けの公開サブスクリプションはここで挙げた中で最も安く、CRM連携込みのサブスクリプション型チームプランも、2人から4人で私が見つけた中で最安です。iPhoneとAndroidのネイティブアプリがあり、あなたのデータが売られることはなく、ベンチャー投資家も背後にいません。質問すれば、創業者がすぐに答えます。今すぐシングルサインオンが必要なら、上で紹介した他社を選んでください。NFC.coolでも対応を予定しています。
 
-[NFC.coolのデジタル名刺とプランの詳細](/ja/business-card/)を読むことも、[14日間のトライアルでチームを始める](https://business.nfc.cool/org/start/)こともできます。アプリは[App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-ja&mt=8)または[Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-best-digital-business-card-apps-2026-ja)から入手できます。
+[NFC.coolのデジタル名刺とプランの詳細](/ja/business-card/)を読むことも、[14日間のトライアルでチームを始める](https://business.nfc.cool/org/start/?src=blog-best-digital-business-card-apps-2026-ja)こともできます。アプリは[App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-ja&mt=8)または[Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-best-digital-business-card-apps-2026-ja)から入手できます。

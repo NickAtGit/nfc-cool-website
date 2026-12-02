@@ -14,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # App per biglietti da visita digitali
 
-NFC.cool Business Card porta il tuo biglietto sul telefono, per privati e team. Condividilo via NFC o con un codice QR e chi lo riceve ti salva con un tocco.
+NFC.cool Business Card è un biglietto da visita digitale e NFC gratuito sul telefono, per privati e team. Condividilo via NFC o con un codice QR e chi lo riceve ti salva con un tocco.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card su iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} valutazioni)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card su iPhone, in tutto il mondo ({{RATINGS_BUSINESS_CARD_COUNT}} valutazioni)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-it&mt=8" class="landing-store-button is-apple" aria-label="Scarica dall'App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -292,9 +292,17 @@ Un biglietto personale appartiene a una persona sola. In un team i biglietti app
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">Pronto a creare il tuo team?</h2>
+<h2 class="landing-cta-title">Crea gratis il tuo biglietto da visita digitale</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-it&mt=8" class="landing-store-button is-apple" aria-label="Scarica dall'App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Scarica dall'App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-it" class="landing-store-button is-google" aria-label="Disponibile su Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Disponibile su Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

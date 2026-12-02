@@ -3,6 +3,7 @@ id: "google-review-nfc-stand-2026-10"
 title: "NFCでGoogleクチコミスタンドを自作する方法"
 date: "2026-10-15"
 tags: ["guides", "nfc-tags", "business-cards"]
+ctaApps: "tools, businessCard"
 summary: "カフェのレジ横でよく見かける、Googleクチコミ用の小さなスタンド。中身は、リンクを書き込んだNFCタグとQRコードだけです。自作の方法と、Piano Negroのテーブルに置いたスタンドに、クチコミのリンクだけでなくお店のNFC.cool Business Cardを丸ごと載せた理由をお話しします。"
 image: "/assets/images/Blog/google-review-nfc-stand.webp"
 imageAlt: "カフェのテーブルに置かれた透明なアクリルスタンド。金色の星5つとNFCマーク、QRコードが入ったカードが差し込まれ、隣には星5つのクチコミ画面を表示したiPhone"

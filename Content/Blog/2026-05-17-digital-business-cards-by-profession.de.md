@@ -152,7 +152,7 @@ NFC.cool Business Card ist eine eigenständige [digitale Visitenkarten-App](/de/
 - **Datenschutz**: NFC.cool verkauft deine Daten nicht, die App zeigt keine Werbung und zeichnet keine Gespräche auf, und du kannst alles als ZIP exportieren. NFC.cool schickt den Leuten, die deine Karte ansehen, kein Marketing. Im Team-Plan kann dein Team Follow-up-E-Mails an Leute schicken, die über dein Lead-Formular ihre Daten hinterlassen.
 - **Jeder NFC-Tag funktioniert.** Ich verkaufe keine Hardware. Schreib deine Karte auf einen Sticker, den du sowieso schon hast.
 - **Preise**: ein Free-Plan mit einer Karte, darüber Personal für 19,99 $ im Jahr (1 Karte), Pro für 49,99 $ im Jahr (10 Karten) und [Team](/de/business-card/teams/) für 50 $ pro Person im Jahr oder 5 $ im Monat (bis zu 10 Karten pro Person). In Euro gilt beim Team-Preis dieselbe Zahl.
-- **Für Teams**: Der Team-Plan lässt sich mit HubSpot verbinden, schickt Leads per Webhook überallhin und hat ein Web-Dashboard mit Rollen und Einladungen. Single Sign-on und Verzeichnis-Sync gibt es [auf Anfrage](/de/contact/).
+- **Für Teams**: Der Team-Plan lässt sich mit HubSpot verbinden, schickt Leads per Webhook überallhin und hat ein Web-Dashboard mit Rollen und Einladungen. Single Sign-on und Verzeichnis-Sync stehen [auf meiner Roadmap](/de/contact/).
 - **Native Apps und Support vom Gründer**: Die App ist nativ für iPhone und Android gebaut und nicht VC-finanziert, und wenn du eine Frage hast, antworte ich dir selbst.
 
 Für einen Makler, eine Ärztin oder eine Selbstständige zählt im Alltag, dass das Teilen schnell geht, dass die Karte nach *dir* aussieht und dass dich später nichts in Verlegenheit bringt. Dafür habe ich die App gebaut.

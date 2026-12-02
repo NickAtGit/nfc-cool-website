@@ -17,6 +17,9 @@
    "blogPostNavigation": {
       "localizations": { "en": "Post Navigation", "de": "Beitragsnavigation", "ja": "記事ナビゲーション", "pt": "Navegação de artigos", "zh": "文章导航", "id": "Navigasi Artikel", "es": "Navegación de artículos", "fr": "Navigation des articles", "ar": "التنقل بين المقالات", "it": "Navigazione degli articoli", "tr": "Yazılar arası gezinme", "ru": "Навигация по статьям", "uk": "Навігація між статтями" }
    },
+   "blogCtaBusinessCardTitle": {
+      "localizations": { "en": "Make Your Free Digital Business Card", "de": "Erstelle deine kostenlose digitale Visitenkarte", "ja": "無料のデジタル名刺を作ろう", "pt": "Crie o seu cartão de visita digital grátis", "zh": "免费制作你的电子名片", "id": "Buat kartu nama digital gratis Anda", "es": "Crea gratis tu tarjeta de visita digital", "fr": "Créez gratuitement votre carte de visite numérique", "ar": "أنشئ بطاقة عملك الرقمية مجانًا", "it": "Crea gratis il tuo biglietto da visita digitale", "tr": "Ücretsiz dijital kartvizitini oluştur", "ru": "Создай бесплатную цифровую визитку", "uk": "Створи безкоштовну цифрову візитівку" }
+   },
    "blogRssFeed": {
       "localizations": { "en": "RSS Feed", "de": "RSS-Feed", "ja": "RSSフィード", "pt": "Feed RSS", "zh": "RSS 订阅", "id": "Umpan RSS", "es": "Feed RSS", "fr": "Flux RSS", "ar": "خلاصة RSS", "it": "Feed RSS", "tr": "RSS Akışı", "ru": "RSS-лента", "uk": "RSS-стрічка" }
    },
@@ -387,5 +390,8 @@
    },
    "trustRatings": {
       "localizations": { "en": "ratings", "de": "Bewertungen", "ja": "件の評価", "pt": "avaliações", "zh": "个评分", "id": "ulasan", "es": "valoraciones", "fr": "notes", "ar": "تقييم", "it": "valutazioni", "tr": "değerlendirme", "ru": "оценок", "uk": "оцінок" }
+   },
+   "trustRatingsWorldwide": {
+      "localizations": { "en": "ratings worldwide", "de": "Bewertungen weltweit", "ja": "件の評価（全世界）", "pt": "avaliações em todo o mundo", "zh": "个评分（全球）", "id": "ulasan di seluruh dunia", "es": "valoraciones en todo el mundo", "fr": "notes dans le monde entier", "ar": "تقييم حول العالم", "it": "valutazioni in tutto il mondo", "tr": "değerlendirme (dünya geneli)", "ru": "оценок по всему миру", "uk": "оцінок у всьому світі" }
    }
 }

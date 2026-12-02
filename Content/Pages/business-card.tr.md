@@ -14,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # Dijital Kartvizit Uygulaması
 
-NFC.cool Business Card kartvizitini telefonuna taşır, ister tek başına kullan ister ekibinle. NFC okutarak ya da QR kodla paylaş, karşındaki seni tek dokunuşla kaydetsin.
+NFC.cool Business Card, telefonunda taşıdığın ücretsiz dijital ve NFC kartvizittir. İster tek başına kullan ister ekibinle. NFC okutarak ya da QR kodla paylaş, karşındaki seni tek dokunuşla kaydetsin.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> iPhone'da NFC.cool Business Card ({{RATINGS_BUSINESS_CARD_COUNT}} değerlendirme)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> iPhone'da NFC.cool Business Card, dünya genelinde ({{RATINGS_BUSINESS_CARD_COUNT}} değerlendirme)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-tr&mt=8" class="landing-store-button is-apple" aria-label="App Store'dan indir" target="_blank" rel="noopener nofollow sponsored">
@@ -292,9 +292,17 @@ Kişisel kart tek kişinindir. Ekipte ise kartlar şirketindir ve bu, kartların
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">Ekibini kurmaya hazır mısın?</h2>
+<h2 class="landing-cta-title">Ücretsiz dijital kartvizitini oluştur</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-tr&mt=8" class="landing-store-button is-apple" aria-label="App Store'dan indir" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="App Store'dan indir" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-tr" class="landing-store-button is-google" aria-label="Google Play'den edin" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Google Play'den edin" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

@@ -14,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # Digital Business Card App
 
-NFC.cool Business Card puts your card on your phone, for individuals and teams. Share it with an NFC tap or a QR code, and they save you in one tap.
+NFC.cool Business Card is a free digital and NFC business card on your phone, for individuals and teams. Share it with an NFC tap or a QR code, and they save you in one tap.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card on iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} ratings)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card on iPhone, worldwide ({{RATINGS_BUSINESS_CARD_COUNT}} ratings)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-en&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -292,9 +292,17 @@ A personal card belongs to one person. On a team, the cards belong to the compan
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">Ready to set up your team?</h2>
+<h2 class="landing-cta-title">Make Your Free Digital Business Card</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-en&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Download on the App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-en" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Get it on Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

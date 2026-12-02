@@ -152,7 +152,7 @@ A NFC.cool Business Card é uma [aplicação de cartão de visita digital](/pt/b
 - **Privacidade**: a NFC.cool não vende os seus dados, a aplicação não tem anúncios, não grava conversas e pode exportar tudo em ZIP. A NFC.cool não envia marketing a quem vê o seu cartão. No plano Team, a sua equipa pode enviar emails de seguimento às pessoas que deixam os dados no seu formulário de leads.
 - **Qualquer tag NFC funciona.** Não vendo hardware - grave o seu cartão num autocolante que já tenha.
 - **Preços**: um plano Free com um cartão e, depois, o Personal a $19,99 por ano (1 cartão), o Pro a $49,99 por ano (10 cartões) e o [Team](/pt/business-card/teams/) a $50 por pessoa e por ano ou $5 por mês (até 10 cartões por pessoa). Em euros, o preço para equipas mantém o mesmo número.
-- **Para equipas**: o plano Team liga-se ao HubSpot, envia leads para qualquer lado por webhook e tem um painel web com funções e convites. O início de sessão único e a sincronização de diretório são configurados [a pedido](/pt/contact/).
+- **Para equipas**: o plano Team liga-se ao HubSpot, envia leads para qualquer lado por webhook e tem um painel web com funções e convites. O início de sessão único e a sincronização de diretório estão [no meu roteiro](/pt/contact/).
 - **Aplicações nativas e apoio do fundador**: é construída de raiz para iPhone e Android, não tem investimento de capital de risco e, quando tem uma dúvida, quem responde sou eu.
 
 Para um agente, um médico ou um trabalhador independente, o que importa no dia a dia é que a partilha seja rápida, que o cartão se pareça *consigo*, e que nada o envergonhe mais tarde. Foi para isso que a construí.

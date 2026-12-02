@@ -41,7 +41,7 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 <article class="page-card promo-plan"><span class="promo-plan-name">Personal</span><h3>1年間無料</h3><p>iPhoneの場合です。Androidでは90日間無料。その後は年$19.99です。リードとアナリティクスが使え、カードに「Made with NFC.cool」は表示されません。<a href="#personal">受け取り方を見る</a></p></article>
 </div>
 
-コードは2026年11月30日まで有効です。チーム料金はVAT込みで、ユーロ建てでも数字は同じです。無料期間が終わる前に解約すれば、料金は一切かかりません。
+コードは2026年11月30日まで有効です。チーム料金はユーロ建てでも数字は同じです。無料期間が終わる前に解約すれば、料金は一切かかりません。
 
 </section>
 

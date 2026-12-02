@@ -14,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # Application de carte de visite numérique
 
-NFC.cool Business Card met votre carte sur votre téléphone, pour les particuliers comme pour les équipes. Partagez-la d'un simple contact NFC ou par QR code, et l'on vous enregistre d'un geste.
+NFC.cool Business Card est une carte de visite numérique et NFC gratuite sur votre téléphone, pour les particuliers comme pour les équipes. Partagez-la d'un simple contact NFC ou par QR code, et l'on vous enregistre d'un geste.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card sur iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} évaluations)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card sur iPhone, dans le monde entier ({{RATINGS_BUSINESS_CARD_COUNT}} évaluations)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-fr&mt=8" class="landing-store-button is-apple" aria-label="Télécharger dans l'App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -292,9 +292,17 @@ Une carte personnelle appartient à une seule personne. Dans une équipe, les ca
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">Prêt à créer votre équipe ?</h2>
+<h2 class="landing-cta-title">Créez gratuitement votre carte de visite numérique</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-fr&mt=8" class="landing-store-button is-apple" aria-label="Télécharger dans l'App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Télécharger dans l'App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-fr" class="landing-store-button is-google" aria-label="Disponible sur Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Disponible sur Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

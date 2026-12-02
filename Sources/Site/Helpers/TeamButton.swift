@@ -18,7 +18,12 @@ import SiteKit
 /// - `{{PARTNER_BUTTON}}`: "Become a partner" (`partnerButtonKicker`,
 ///   `partnerButtonLabel`), on `/business-card/partners/`.
 /// - `{{DEMO_BUTTON}}`: "See the demo" (`demoButtonKicker`, `demoButtonLabel`),
-///   on `/business-card/partners/`.
+///   on `/business-card/partners/` and `/business-card/teams/`.
+///
+/// Every badge link carries `?src={page}-{locale}`, the same campaign id
+/// `StoreLink` writes into `ct=` (e.g. `web-business-card-teams-en`,
+/// `blog-namedrop-vs-nfc-business-cards-de`), so business.nfc.cool can store
+/// which page started a team. Without a page id the source is `web-{locale}`.
 enum TeamButton {
    struct Badge {
       let token: String
@@ -53,23 +58,31 @@ enum TeamButton {
    static let token = team.token
 
    /// The "Start a team" badge for the build's current locale.
-   static func html(context: BuildContext) -> String {
-      self.html(self.team, context: context)
+   /// `page` is the `StoreLink` page id (`web-business-card`, `blog-<slug>`).
+   static func html(context: BuildContext, page: String? = nil) -> String {
+      self.html(self.team, context: context, page: page)
    }
 
    /// A badge for the build's current locale.
-   static func html(_ badge: Badge, context: BuildContext) -> String {
+   static func html(_ badge: Badge, context: BuildContext, page: String? = nil) -> String {
       let kicker = context.s(badge.kicker).htmlEscaped
       let label = context.s(badge.label).htmlEscaped
-      return #"<a href=""# + badge.href + #"" class="landing-store-button is-team"# + badge.modifier + #"">"#
+      let href = self.href(badge, page: page, locale: context.uiStrings.locale)
+      return #"<a href=""# + href + #"" class="landing-store-button is-team"# + badge.modifier + #"">"#
          + badge.icon + "<span><small>\(kicker)</small>\(label)</span></a>"
    }
 
+   /// The badge's link with `?src={page}-{locale}` (`web-{locale}` without a page).
+   static func href(_ badge: Badge, page: String?, locale: String) -> String {
+      let source = [page, locale].compactMap { $0 }.joined(separator: "-")
+      return badge.href + "?src=" + (page == nil ? "web-\(locale)" : source)
+   }
+
    /// Replaces every badge token in `html` with its badge.
-   static func resolveTokens(in html: String, context: BuildContext) -> String {
+   static func resolveTokens(in html: String, context: BuildContext, page: String? = nil) -> String {
       var out = html
       for badge in self.badges where out.contains(badge.token) {
-         out = out.replacingOccurrences(of: badge.token, with: self.html(badge, context: context))
+         out = out.replacingOccurrences(of: badge.token, with: self.html(badge, context: context, page: page))
       }
       return out
    }

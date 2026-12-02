@@ -41,7 +41,7 @@ Ekibindeki herkese kendi markanla dijital kartvizit ver, tanıştıkları herkes
 <article class="page-card promo-plan"><span class="promo-plan-name">Personal</span><h3>1 yıl ücretsiz</h3><p>iPhone'da. Android'de 90 gün. Sonrasında yılda $19,99. Müşteri adayı toplama ve istatistikler, üstelik kartında "Made with NFC.cool" yazısı da yok. <a href="#personal">Nasıl kullanılır</a></p></article>
 </div>
 
-Kod 30 Kasım 2026'ya kadar geçerli. Ekip fiyatlarına KDV dahildir, ekip fiyatı euro olarak da aynı rakamdır. Ücretsiz süre bitmeden iptal edersen hiçbir şey ödemezsin.
+Kod 30 Kasım 2026'ya kadar geçerli. Ekip fiyatı euro olarak da aynı rakamdır. Ücretsiz süre bitmeden iptal edersen hiçbir şey ödemezsin.
 
 </section>
 

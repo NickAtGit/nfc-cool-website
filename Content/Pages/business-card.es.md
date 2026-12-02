@@ -14,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # App de tarjetas de visita digitales
 
-NFC.cool Business Card pone tu tarjeta en el móvil, para ti y para tu equipo. Compártela con un toque NFC o un código QR, y te guardan con un toque.
+NFC.cool Business Card es una tarjeta de visita digital y NFC gratis en tu móvil, para ti y para tu equipo. Compártela con un toque NFC o un código QR, y te guardan con un toque.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card en iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} valoraciones)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card en iPhone, en todo el mundo ({{RATINGS_BUSINESS_CARD_COUNT}} valoraciones)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-es&mt=8" class="landing-store-button is-apple" aria-label="Descargar en la App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -292,9 +292,17 @@ Una tarjeta personal pertenece a una persona. En un equipo, las tarjetas pertene
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">¿Todo listo para crear tu equipo?</h2>
+<h2 class="landing-cta-title">Crea gratis tu tarjeta de visita digital</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-es&mt=8" class="landing-store-button is-apple" aria-label="Descargar en la App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Descargar en la App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-es" class="landing-store-button is-google" aria-label="Consíguelo en Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Consíguelo en Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

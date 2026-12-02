@@ -1,5 +1,5 @@
 ---
-title: "Tarjetas de visita digitales para equipos: una marca, una bandeja de leads"
+title: "Tarjetas de visita digitales para equipos: una sola marca"
 slug: "business-card/teams"
 relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Tarjetas de visita digitales para equipos: desde dos plazas, con 14 días de prueba. Una marca bloqueada, una bandeja de leads compartida, HubSpot y webhooks."
@@ -16,7 +16,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 NFC.cool Business Card for Teams da a todas las personas de tu empresa una tarjeta de visita digital con tu marca y reúne en un solo lugar todos los leads que recogen. Cada conversación en una feria o con un cliente se convierte en un contacto al que tu equipo puede dar seguimiento enseguida, y cuando alguien se va, sus leads se quedan en tu empresa.
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
+
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card en iPhone, en todo el mundo ({{RATINGS_BUSINESS_CARD_COUNT}} valoraciones)<span class="sep">·</span><a href="https://www.g2.com/products/nfc-cool-digital-business-card/reviews" target="_blank" rel="noopener">NFC.cool en G2</a></p>
 
 </div>
 
@@ -54,7 +56,7 @@ NFC.cool Business Card for Teams da a todas las personas de tu empresa una tarje
 <article class="page-card"><h3>Todo lo que tiene una tarjeta de pago</h3><p>Compartir con un toque NFC, código QR o enlace, Apple Wallet, Modo Conferencia, captación de leads y estadísticas, sin "Made with NFC.cool" en la tarjeta. Mira <a href="/es/business-card/">lo que hace la app Business Card</a>.</p></article>
 </div>
 
-El inicio de sesión único (SSO) y la sincronización de directorios (SCIM) se configuran a petición. [Contacta con nosotros](/es/contact/) y cuéntanos qué usa tu empresa.
+El inicio de sesión único (SSO) y la sincronización de directorios (SCIM) están en nuestra hoja de ruta. [Contacta con nosotros](/es/contact/) y cuéntanos qué usa tu empresa.
 
 La [política de privacidad](/privacy/business-card/) explica cómo tratamos los datos de tu equipo y los leads que recoge.
 
@@ -64,7 +66,7 @@ La [política de privacidad](/privacy/business-card/) explica cómo tratamos los
 
 ## Cuánto cuesta
 
-Los equipos pagan por persona, al año o al mes. Los precios incluyen el IVA.
+Los equipos pagan por persona, al año o al mes.
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} por persona al año</h3><p>O {{PRICE:seat:month}} al mes. Con el pago anual ahorras {{PRICE:seat:saving}} por persona.</p></article>
@@ -84,7 +86,7 @@ Según los precios publicados el 5 de noviembre de 2026, NFC.cool es el plan de 
 
 <div class="pricing-table-mount">{{PRICING_TABLE:business-card-teams}}</div>
 
-Precios tal como cada empresa los indicaba en su página de precios el 5 de noviembre de 2026. Los nuestros incluyen el IVA.
+Precios tal como cada empresa los indicaba en su página de precios el 5 de noviembre de 2026.
 
 Las demás empresas que comparamos fijan sus precios de otra manera:
 
@@ -92,6 +94,30 @@ Las demás empresas que comparamos fijan sus precios de otra manera:
 - **V1CE** cobra una sola vez por tarjeta, desde 74 €, sin suscripción.
 - **Uniqode** indica su plan Team a $6 por usuario al mes.
 - **Popl** da presupuesto a través de una demo.
+
+</section>
+
+<section class="page-section">
+
+## Lo que dicen de la app
+
+<div class="landing-reviews-grid">
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">La creación de la tarjeta de visita es intuitiva y el contacto con el soporte fue rápido y agradable.</blockquote>
+<div class="landing-review-author"><div><strong>ktyllet</strong><span>App Store · Estonia</span></div></div>
+</div>
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">Una gran app para uso profesional - muy práctica y fácil de usar.</blockquote>
+<div class="landing-review-author"><div><strong>Sergio CABA</strong><span>App Store · Argentina · traducida</span></div></div>
+</div>
+
+</div>
+
+[Todas las reseñas](/es/reviews/)
 
 </section>
 
@@ -116,7 +142,7 @@ Recomienda NFC.cool Business Card for Teams a las empresas con las que trabajas 
 
 <details class="faq-item">
 <summary>¿Cuánto cuesta?</summary>
-<p>{{PRICE:seat:year}} por persona al año, o {{PRICE:seat:month}} al mes. Los precios incluyen el IVA. El equipo más pequeño es de dos plazas, es decir, {{PRICE:seat:year:2}} al año o {{PRICE:seat:month:2}} al mes.</p>
+<p>{{PRICE:seat:year}} por persona al año, o {{PRICE:seat:month}} al mes. El equipo más pequeño es de dos plazas, es decir, {{PRICE:seat:year:2}} al año o {{PRICE:seat:month:2}} al mes.</p>
 </details>
 
 <details class="faq-item">
@@ -141,7 +167,7 @@ Recomienda NFC.cool Business Card for Teams a las empresas con las que trabajas 
 
 <details class="faq-item">
 <summary>¿Podemos usar inicio de sesión único y sincronización de directorios?</summary>
-<p>El inicio de sesión único (SSO) y la sincronización de directorios (SCIM) se configuran a petición. <a href="/es/contact/">Contacta con nosotros</a> y cuéntanos qué usa tu empresa.</p>
+<p>Todavía no. El inicio de sesión único (SSO) y la sincronización de directorios (SCIM) están en nuestra hoja de ruta. <a href="/es/contact/">Contacta con nosotros</a> y cuéntanos qué usa tu empresa.</p>
 </details>
 
 <details class="faq-item">
@@ -183,7 +209,7 @@ Recomienda NFC.cool Business Card for Teams a las empresas con las que trabajas 
 
 <h2 class="landing-cta-title">¿Todo listo para crear tu equipo?</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
 
 </div>
 </section>

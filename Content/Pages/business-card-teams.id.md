@@ -1,5 +1,5 @@
 ---
-title: "Kartu nama digital untuk tim: satu merek, satu kotak masuk prospek"
+title: "Kartu nama digital untuk tim: satu merek, satu kotak masuk"
 slug: "business-card/teams"
 relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Kartu nama digital untuk tim: mulai dua kursi, dengan uji coba 14 hari. Satu merek yang terkunci, kotak masuk prospek bersama, HubSpot, dan webhook."
@@ -16,7 +16,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 NFC.cool Business Card for Teams memberi semua orang di perusahaan Anda kartu nama digital dengan merek Anda, dan menyimpan semua prospek yang mereka kumpulkan di satu tempat. Setiap obrolan di pameran atau pertemuan dengan klien menjadi kontak yang bisa langsung ditindaklanjuti tim Anda, dan saat seseorang pergi, prospeknya tetap ada di perusahaan Anda.
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
+
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card di iPhone, seluruh dunia ({{RATINGS_BUSINESS_CARD_COUNT}} penilaian)<span class="sep">·</span><a href="https://www.g2.com/products/nfc-cool-digital-business-card/reviews" target="_blank" rel="noopener">NFC.cool di G2</a></p>
 
 </div>
 
@@ -54,7 +56,7 @@ NFC.cool Business Card for Teams memberi semua orang di perusahaan Anda kartu na
 <article class="page-card"><h3>Semua yang ada di kartu berbayar</h3><p>Berbagi lewat ketukan NFC, kode QR, atau tautan, Apple Wallet, Mode Konferensi, perolehan prospek, dan analitik, tanpa "Made with NFC.cool" di kartu. Lihat <a href="/id/business-card/">apa saja yang bisa dilakukan aplikasi Business Card</a>.</p></article>
 </div>
 
-Single sign-on (SSO) dan sinkronisasi direktori (SCIM) disiapkan atas permintaan. [Hubungi kami](/id/contact/) dan sebutkan apa yang dipakai perusahaan Anda.
+Single sign-on (SSO) dan sinkronisasi direktori (SCIM) ada di peta jalan kami. [Hubungi kami](/id/contact/) dan sebutkan apa yang dipakai perusahaan Anda.
 
 [Kebijakan privasi](/privacy/business-card/) menjelaskan cara kami menangani data tim Anda dan prospek yang dikumpulkannya.
 
@@ -64,7 +66,7 @@ Single sign-on (SSO) dan sinkronisasi direktori (SCIM) disiapkan atas permintaan
 
 ## Berapa biayanya
 
-Tim membayar per orang, tahunan atau bulanan. Harga sudah termasuk PPN.
+Tim membayar per orang, tahunan atau bulanan.
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} per orang per tahun</h3><p>Atau {{PRICE:seat:month}} per bulan. Membayar tahunan menghemat {{PRICE:seat:saving}} per orang.</p></article>
@@ -84,7 +86,7 @@ Berdasarkan harga yang dipublikasikan pada 5 November 2026, NFC.cool adalah pake
 
 <div class="pricing-table-mount">{{PRICING_TABLE:business-card-teams}}</div>
 
-Harga sesuai yang dicantumkan tiap perusahaan di halaman harganya pada 5 November 2026. Harga kami sudah termasuk PPN.
+Harga sesuai yang dicantumkan tiap perusahaan di halaman harganya pada 5 November 2026.
 
 Perusahaan lain yang kami bandingkan menetapkan harga paketnya secara berbeda:
 
@@ -92,6 +94,30 @@ Perusahaan lain yang kami bandingkan menetapkan harga paketnya secara berbeda:
 - **V1CE** menagih sekali per kartu, mulai €74, tanpa langganan.
 - **Uniqode** mencantumkan paket Team-nya seharga $6 per pengguna per bulan.
 - **Popl** memberikan penawaran harga lewat demo.
+
+</section>
+
+<section class="page-section">
+
+## Kata pengguna tentang aplikasinya
+
+<div class="landing-reviews-grid">
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">Pembuatan kartu nama sangat intuitif dan kontak dengan dukungan berlangsung cepat dan menyenangkan.</blockquote>
+<div class="landing-review-author"><div><strong>ktyllet</strong><span>App Store · Estonia</span></div></div>
+</div>
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">Aplikasi yang luar biasa untuk penggunaan profesional - sangat praktis dan mudah digunakan.</blockquote>
+<div class="landing-review-author"><div><strong>Sergio CABA</strong><span>App Store · Argentina · translated</span></div></div>
+</div>
+
+</div>
+
+[Semua ulasan](/id/reviews/)
 
 </section>
 
@@ -116,7 +142,7 @@ Rekomendasikan NFC.cool Business Card for Teams kepada bisnis yang bekerja sama 
 
 <details class="faq-item">
 <summary>Berapa biayanya?</summary>
-<p>{{PRICE:seat:year}} per orang per tahun, atau {{PRICE:seat:month}} per bulan. Harga sudah termasuk PPN. Tim terkecil adalah dua kursi, jadi {{PRICE:seat:year:2}} per tahun atau {{PRICE:seat:month:2}} per bulan.</p>
+<p>{{PRICE:seat:year}} per orang per tahun, atau {{PRICE:seat:month}} per bulan. Tim terkecil adalah dua kursi, jadi {{PRICE:seat:year:2}} per tahun atau {{PRICE:seat:month:2}} per bulan.</p>
 </details>
 
 <details class="faq-item">
@@ -141,7 +167,7 @@ Rekomendasikan NFC.cool Business Card for Teams kepada bisnis yang bekerja sama 
 
 <details class="faq-item">
 <summary>Bisakah kami memakai single sign-on dan sinkronisasi direktori?</summary>
-<p>Single sign-on (SSO) dan sinkronisasi direktori (SCIM) disiapkan atas permintaan. <a href="/id/contact/">Hubungi kami</a> dan sebutkan apa yang dipakai perusahaan Anda.</p>
+<p>Belum. Single sign-on (SSO) dan sinkronisasi direktori (SCIM) ada di peta jalan kami. <a href="/id/contact/">Hubungi kami</a> dan sebutkan apa yang dipakai perusahaan Anda.</p>
 </details>
 
 <details class="faq-item">
@@ -183,7 +209,7 @@ Rekomendasikan NFC.cool Business Card for Teams kepada bisnis yang bekerja sama 
 
 <h2 class="landing-cta-title">Siap membuat tim Anda?</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
 
 </div>
 </section>

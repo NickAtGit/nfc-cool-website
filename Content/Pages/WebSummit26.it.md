@@ -41,7 +41,7 @@ Dai a tutto il team un biglietto da visita digitale con il tuo brand e raccogli 
 <article class="page-card promo-plan"><span class="promo-plan-name">Personal</span><h3>1 anno gratis</h3><p>Su iPhone. Su Android sono 90 giorni. Poi $19,99 all'anno. Lead, statistiche e niente "Made with NFC.cool" sul biglietto. <a href="#personal">Come riscattarlo</a></p></article>
 </div>
 
-Il codice vale fino al 30 novembre 2026. I prezzi del piano Team includono l'IVA, e in euro la cifra è la stessa. Se disdici prima della fine del periodo gratuito, non paghi nulla.
+Il codice vale fino al 30 novembre 2026. In euro, il prezzo del piano Team è la stessa cifra. Se disdici prima della fine del periodo gratuito, non paghi nulla.
 
 </section>
 

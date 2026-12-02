@@ -152,7 +152,7 @@ NFC.cool Business Card is a standalone [digital business card app](/business-car
 - **Privacy**: NFC.cool doesn't sell your data, the app has no ads, it doesn't record conversations, and you can export everything as a ZIP. NFC.cool doesn't send marketing to people who view your card. On the Team plan, your team can send follow-up emails to people who leave their details through your lead form.
 - **Any NFC tag works.** I don't sell hardware - write your card to a sticker you already own.
 - **Pricing**: a Free plan with one card, then Personal at $19.99 a year (1 card), Pro at $49.99 a year (10 cards), and [Team](/business-card/teams/) at $50 per person a year or $5 a month (up to 10 cards per person). In euros, the team price is the same number.
-- **For teams**: the Team plan connects to HubSpot, sends leads anywhere by webhook, and has a web dashboard with roles and invites. Single sign-on and directory sync are set up [on request](/contact/).
+- **For teams**: the Team plan connects to HubSpot, sends leads anywhere by webhook, and has a web dashboard with roles and invites. Single sign-on and directory sync are [on my roadmap](/contact/).
 - **Native apps and founder support**: it's built natively for iPhone and Android, it isn't VC-backed, and when you have a question, you hear from me.
 
 For an agent, a physician, or a soloist, what matters day to day is that sharing is fast, the card looks like *you*, and nothing embarrasses you later. That's what I built it for.

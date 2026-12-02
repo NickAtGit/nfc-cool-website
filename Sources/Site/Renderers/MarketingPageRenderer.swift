@@ -202,7 +202,11 @@ struct MarketingPageRenderer: Renderer {
       // (e.g. the business-card plan comparison) into generated table HTML,
       // and any badge token (`{{TEAM_BUTTON}}`, `{{PARTNER_BUTTON}}`, `{{DEMO_BUTTON}}`) into its badge.
       let withTables = try PricingTableRenderer.resolvePricingTokens(in: page.htmlContent, locale: page.locale, context: context)
-      let withButton = TeamButton.resolveTokens(in: withTables, context: context)
+      // `page` matches the `web-<slug>` campaign id the store links use, so a
+      // team started from here reports `?src=web-business-card-teams-en`.
+      let withButton = TeamButton.resolveTokens(
+         in: withTables, context: context,
+         page: "web-" + page.slug.replacingOccurrences(of: "/", with: "-"))
       // `{{PRICE:…}}` last, so tokens inside pricing-table cells are resolved too.
       let priced = try PriceToken.resolveTokens(in: withButton, locale: page.locale, context: context)
       let body = Self.insertingRelatedPosts(into: priced, page: page, context: context)

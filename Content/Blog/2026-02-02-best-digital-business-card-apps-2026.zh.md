@@ -17,7 +17,7 @@ ogDescription: "七款电子名片 App，按买的人是谁来分类，价格都
 
 这里没有排名，因为哪张名片合适，要看买的人是谁。你会看到的是一组不同的情况，以及每种情况下我会先看的产品。对大多数个人和小团队，我选 NFC.cool，理由放在文末。
 
-> **2026 年 11 月 5 日更新**。这里的每个价格和方案都在当天重新核对过。Linq 已不在名单里，因为它转去做别的了（后文会细说）。
+> **2026 年 12 月 2 日更新**。我在当天重新核对了 Blinq、HiHello 和 Popl 的页面以及所有 App Store 页面。其余价格截至 2026 年 11 月 5 日。Linq 已不在名单里，因为它转去做别的了（后文会细说）。
 
 ---
 
@@ -46,7 +46,7 @@ ogDescription: "七款电子名片 App，按买的人是谁来分类，价格都
 | 想在已有的标签上用 NFC | NFC.cool 或 HiHello | 两家都说可以把名片写入任意标签 |
 | 团队 2 到 4 人，想要 CRM 同步 | NFC.cool Team | 2 个席位每年 $100 |
 | 想很快得到创始人的答复 | NFC.cool | 你的邮件直接到开发者本人手里 |
-| 需要 SSO 或目录同步 | NFC.cool Team，或 HiHello、Blinq 和 Wave | NFC.cool 按需开通，其他几家包含在方案中 |
+| 需要 SSO 或目录同步 | HiHello、Blinq 或 Wave | 这几家包含在方案中，NFC.cool 已列入开发计划 |
 | 为展会采购 | Popl | 围绕活动线索获取打造 |
 | 想要一张让人记住的实体名片 | V1CE 或 Mobilo | 金属、竹制和定制名片 |
 
@@ -74,7 +74,7 @@ NFC.cool 的 Free 方案提供一张名片，可以通过 NFC、二维码或链�
 
 ## 如果你跨语言工作
 
-NFC.cool 的 [App Store 页面](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-zh&mt=8)显示 35 种语言。同一天，HiHello 的页面列出 3 种，Blinq、Popl、Wave 和 Mobilo 的页面都只列出英语。App Clip 也有翻译，所以有人用 iPhone 打开你的名片时，按钮和标签显示的都是他自己的语言。
+NFC.cool 的 [App Store 页面](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-zh&mt=8)显示 35 种语言。2026 年 12 月 2 日，HiHello 的页面列出 3 种，Popl 的列出 5 种，Blinq、Wave 和 Mobilo 的页面都只列出英语。App Clip 也有翻译，所以有人用 iPhone 打开你的名片时，按钮和标签显示的都是他自己的语言。
 
 ---
 
@@ -84,7 +84,7 @@ NFC.cool 在所有方案上（包括 Free）都能配合任何可写入的 NFC �
 
 [HiHello 也是这么说的](https://www.hihello.com/features/nfc-business-cards)：它不卖硬件，你可以把名片写入任何已有的 NFC 标签。不过它的价格页确实把 NFC 卡片编程列在付费的 Professional 方案下，所以请确认哪种说法适用于你。
 
-Blinq、Wave、Mobilo 和 V1CE 都卖自家的卡。在我读过的页面上，没有一家说明过第三方标签的用法，但这不能证明不能用。
+Blinq、Wave、Mobilo 和 V1CE 都卖自家的卡。[Blinq 表示](https://blinq.me/)，你也可以把 Blinq 链接写到别家公司的 NFC 卡上。在我读过的页面上，Wave、Mobilo 和 V1CE 都没有说明过第三方标签的用法，但这不能证明不能用。
 
 ---
 
@@ -109,13 +109,13 @@ Blinq、Wave、Mobilo 和 V1CE 都卖自家的卡。在我读过的页面上，�
 
 另外两家的定价方式不同，所以没放进上表。[Mobilo 的 Pro 一栏](https://www.mobilocard.com/pricing-3)列出“up to 5 users”的免费用户授权、一次性 $4.99 起的名片，以及每年 $20 的 CRM 附加项。[V1CE](https://v1ce.co/pricing) 按名片一次性收费，€74 起，买 5 张或以上最多优惠 30%。它们的页面没有写明这些方案带哪些团队管理工具，所以请直接问它们。
 
-[NFC.cool Business Card for Teams](/zh/business-card/teams/) 提供这些：每人一张名片（每人最多 10 张）、锁定在每张名片上的公司品牌、带角色和邀请的网页仪表盘、共享线索收件箱、细化到每张名片的 Insights、HubSpot 和 Webhook、品牌化跟进邮件和自动跟进邮件，以及连接 AI 助手的方式。有人离职时，他的线索会留在团队里。[14 天试用](https://business.nfc.cool/org/start/)需要绑定支付卡。
+[NFC.cool Business Card for Teams](/zh/business-card/teams/) 提供这些：每人一张名片（每人最多 10 张）、锁定在每张名片上的公司品牌、带角色和邀请的网页仪表盘、共享线索收件箱、细化到每张名片的 Insights、HubSpot 和 Webhook、品牌化跟进邮件和自动跟进邮件，以及连接 AI 助手的方式。有人离职时，他的线索会留在团队里。[14 天试用](https://business.nfc.cool/org/start/?src=blog-best-digital-business-card-apps-2026-zh)需要绑定支付卡。
 
 ---
 
 ## 如果你的公司需要 SSO 或目录同步
 
-**NFC.cool Team 可以按需添加这两项**。[告诉我你们公司用的是什么](/zh/contact/)，我会为你们设置好单点登录和目录同步。
+**NFC.cool Team 目前还没有这两项**。它们已在我的开发计划中。[告诉我你们公司用的是什么](/zh/contact/)，我好知道先做哪一个。
 
 其他几家是这样列的：
 
@@ -132,7 +132,7 @@ Blinq、Wave、Mobilo 和 V1CE 都卖自家的卡。在我读过的页面上，�
 
 问题在价格。用它自己的话说：“we quote pricing over a meeting instead of publishing it on our website”。它承诺的是不按席位收费，也没有使用费。如果你想在跟任何人沟通之前先拿到一个数字，Popl 给不了。它也有[面向个人的免费方案和 Pro 方案](https://popl.co/pages/digital-business-card)，不过团队显然才是它的重心。
 
-Wave、Blinq 和 HiHello 也能扫胸牌，定价各不相同。Wave 卖点数，它的价格页默认显示的套餐里每点 $2.50，扫一个胸牌用四点。Blinq 列出每条采集并补全的线索 $9.99。HiHello Business 每位用户每月含 50 次扫描，在团队内共用。
+Wave、Blinq 和 HiHello 也能扫胸牌，定价各不相同。Wave 卖点数，它的价格页默认显示的套餐里每点 $2.50，扫一个胸牌用四点。Blinq Business 含无限量的线索采集和胸牌扫描，展会方面 Blinq 另售 [Event Lead Capture 附加项](https://blinq.me/pricing)，每场活动 $500，不限场次 $4,999。HiHello Business 每位用户每月含 50 次扫描，在团队内共用。
 
 NFC.cool 的思路正好相反：会议模式把你的二维码固定在 iPhone 和 Android 的锁屏上，别人直接扫*你*，你不用解锁手机。在付费方案上，浏览量、保存数和新线索就在锁屏上累计，你还能给某场活动的每条线索打标签。
 
@@ -220,6 +220,6 @@ NFC.cool Business Card 是 iPhone 和 Android 上的原生 App。你可以通过
 
 哪张名片合适，要看买的人是谁。Wave 的免费方案很大方，Popl 专为展会打造，V1CE 做的是漂亮的实物。
 
-对大多数个人和小团队，我会选 NFC.cool Business Card。在这里，它是面向个人的公开订阅价中最低的，也是我能找到的、面向 2 到 4 人且含 CRM 同步的团队订阅方案中最便宜的。你能用上 iPhone 和 Android 的原生 App，没有人出售你的数据，背后没有风险投资人，有问题时创始人会很快回复。如果你的公司需要单点登录，[问我](/zh/contact/)，我来帮你设置。
+对大多数个人和小团队，我会选 NFC.cool Business Card。在这里，它是面向个人的公开订阅价中最低的，也是我能找到的、面向 2 到 4 人且含 CRM 同步的团队订阅方案中最便宜的。你能用上 iPhone 和 Android 的原生 App，没有人出售你的数据，背后没有风险投资人，有问题时创始人会很快回复。如果你的公司现在就需要单点登录，请选上面的其他几家。它已在我的开发计划中。
 
-你可以[了解 NFC.cool 电子名片 App 及其各个方案](/zh/business-card/)，[开始 14 天团队试用](https://business.nfc.cool/org/start/)，或者在 [App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-zh&mt=8) 或 [Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-best-digital-business-card-apps-2026-zh) 上获取 App。
+你可以[了解 NFC.cool 电子名片 App 及其各个方案](/zh/business-card/)，[开始 14 天团队试用](https://business.nfc.cool/org/start/?src=blog-best-digital-business-card-apps-2026-zh)，或者在 [App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-zh&mt=8) 或 [Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-best-digital-business-card-apps-2026-zh) 上获取 App。

@@ -14,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # App de cartão de visita digital
 
-O NFC.cool Business Card põe o seu cartão no telemóvel, para uso individual e para equipas. Partilhe-o com um toque NFC ou um código QR, e quem o recebe guarda o seu contacto com um toque.
+O NFC.cool Business Card é um cartão de visita digital e NFC grátis no seu telemóvel, para uso individual e para equipas. Partilhe-o com um toque NFC ou um código QR, e quem o recebe guarda o seu contacto com um toque.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card no iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} avaliações)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card no iPhone, em todo o mundo ({{RATINGS_BUSINESS_CARD_COUNT}} avaliações)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-pt&mt=8" class="landing-store-button is-apple" aria-label="Transferir na App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -292,9 +292,17 @@ Um cartão pessoal pertence a uma pessoa. Numa equipa, os cartões pertencem à 
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">Tudo pronto para criar a sua equipa?</h2>
+<h2 class="landing-cta-title">Crie o seu cartão de visita digital grátis</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-pt&mt=8" class="landing-store-button is-apple" aria-label="Transferir na App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Transferir na App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-pt" class="landing-store-button is-google" aria-label="Obter no Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Obter no Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

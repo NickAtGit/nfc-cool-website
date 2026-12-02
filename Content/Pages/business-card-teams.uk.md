@@ -1,5 +1,5 @@
 ---
-title: "Цифрові візитівки для команд: єдиний бренд і всі ліди в одному місці"
+title: "Цифрові візитівки для команд: єдиний бренд, спільні ліди"
 slug: "business-card/teams"
 relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Цифрові візитівки для команд: від двох місць, із 14-денним пробним періодом. Один закріплений бренд, спільна скринька лідів, HubSpot і вебхуки."
@@ -16,7 +16,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 NFC.cool Business Card for Teams дає кожному в компанії цифрову візитівку у фірмовому стилі й тримає всі зібрані ліди в одному місці. Кожна розмова на виставці чи зустрічі з клієнтом стає контактом, з яким команда може одразу попрацювати, а коли хтось іде, ліди залишаються в компанії.
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
+
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card на iPhone, у всьому світі ({{RATINGS_BUSINESS_CARD_COUNT}} оцінок)<span class="sep">·</span><a href="https://www.g2.com/products/nfc-cool-digital-business-card/reviews" target="_blank" rel="noopener">NFC.cool на G2</a></p>
 
 </div>
 
@@ -54,7 +56,7 @@ NFC.cool Business Card for Teams дає кожному в компанії ци�
 <article class="page-card"><h3>Усе, що має платна візитівка</h3><p>Обмін дотиком NFC, через QR-код чи посилання, Apple Wallet, режим конференції, збір лідів і аналітика, без «Made with NFC.cool» на візитівці. Дивись, <a href="/uk/business-card/">що вміє застосунок Business Card</a>.</p></article>
 </div>
 
-Єдиний вхід (SSO) і синхронізація каталогів (SCIM) налаштовуються на запит. [Напиши нам](/uk/contact/), чим користується твоя компанія.
+Єдиний вхід (SSO) і синхронізація каталогів (SCIM) є в наших планах. [Напиши нам](/uk/contact/), чим користується твоя компанія.
 
 Як ми поводимося з даними команди та зібраними лідами, описано в [Політиці конфіденційності](/privacy/business-card/).
 
@@ -64,7 +66,7 @@ NFC.cool Business Card for Teams дає кожному в компанії ци�
 
 ## Скільки це коштує
 
-Команди платять за кожну людину, щороку або щомісяця. Ціни вже містять ПДВ.
+Команди платять за кожну людину, щороку або щомісяця.
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} за людину на рік</h3><p>Або {{PRICE:seat:month}} на місяць. Річна оплата заощаджує {{PRICE:seat:saving}} на людину.</p></article>
@@ -84,7 +86,7 @@ NFC.cool Business Card for Teams дає кожному в компанії ци�
 
 <div class="pricing-table-mount">{{PRICING_TABLE:business-card-teams}}</div>
 
-Ціни вказані так, як кожна компанія подавала їх на своїй сторінці цін 5 листопада 2026 року. Наші містять ПДВ.
+Ціни вказані так, як кожна компанія подавала їх на своїй сторінці цін 5 листопада 2026 року.
 
 Інші компанії, які ми порівнювали, будують ціни інакше:
 
@@ -92,6 +94,30 @@ NFC.cool Business Card for Teams дає кожному в компанії ци�
 - **V1CE** бере разову плату за картку, від €74, без підписки.
 - **Uniqode** вказує для тарифу Team $6 за користувача на місяць.
 - **Popl** називає ціну через демонстрацію.
+
+</section>
+
+<section class="page-section">
+
+## Що кажуть про застосунок
+
+<div class="landing-reviews-grid">
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">Візитівка створюється інтуїтивно, а підтримка відповіла швидко і приємно.</blockquote>
+<div class="landing-review-author"><div><strong>ktyllet</strong><span>App Store · Естонія · переклад</span></div></div>
+</div>
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">Чудовий застосунок для роботи: дуже практичний і простий.</blockquote>
+<div class="landing-review-author"><div><strong>Sergio CABA</strong><span>App Store · Аргентина · переклад</span></div></div>
+</div>
+
+</div>
+
+[Усі відгуки](/uk/reviews/)
 
 </section>
 
@@ -116,7 +142,7 @@ NFC.cool Business Card for Teams дає кожному в компанії ци�
 
 <details class="faq-item">
 <summary>Скільки це коштує?</summary>
-<p>{{PRICE:seat:year}} за людину на рік або {{PRICE:seat:month}} на місяць. Ціни вже містять ПДВ. Найменша команда має два місця, тобто {{PRICE:seat:year:2}} на рік або {{PRICE:seat:month:2}} на місяць.</p>
+<p>{{PRICE:seat:year}} за людину на рік або {{PRICE:seat:month}} на місяць. Найменша команда має два місця, тобто {{PRICE:seat:year:2}} на рік або {{PRICE:seat:month:2}} на місяць.</p>
 </details>
 
 <details class="faq-item">
@@ -141,7 +167,7 @@ NFC.cool Business Card for Teams дає кожному в компанії ци�
 
 <details class="faq-item">
 <summary>Чи можна користуватися єдиним входом і синхронізацією каталогів?</summary>
-<p>Єдиний вхід (SSO) і синхронізація каталогів (SCIM) налаштовуються на запит. <a href="/uk/contact/">Напиши нам</a>, чим користується твоя компанія.</p>
+<p>Поки що ні. Єдиний вхід (SSO) і синхронізація каталогів (SCIM) є в наших планах. <a href="/uk/contact/">Напиши нам</a>, чим користується твоя компанія.</p>
 </details>
 
 <details class="faq-item">
@@ -183,7 +209,7 @@ NFC.cool Business Card for Teams дає кожному в компанії ци�
 
 <h2 class="landing-cta-title">Час налаштувати команду?</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
 
 </div>
 </section>

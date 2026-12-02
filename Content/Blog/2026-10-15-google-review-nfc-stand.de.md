@@ -3,6 +3,7 @@ id: "google-review-nfc-stand-2026-10"
 title: "Google-Bewertungsaufsteller mit NFC selbst bauen"
 date: "2026-10-15"
 tags: ["guides", "nfc-tags", "business-cards"]
+ctaApps: "tools, businessCard"
 summary: "Die kleinen Aufsteller für Google-Bewertungen auf Café-Theken sind nur ein NFC-Tag und ein QR-Code mit einem Link dahinter. Ich zeige dir, wie du dir selbst einen baust, und warum auf den Tischen im Piano Negro gleich die ganze NFC.cool Business Card der Bar steht und nicht nur der Bewertungslink."
 image: "/assets/images/Blog/google-review-nfc-stand.webp"
 imageAlt: "Ein durchsichtiger Acrylaufsteller auf einem Café-Tisch mit einer Karte mit fünf goldenen Sternen, einem NFC-Symbol und einem QR-Code, daneben ein iPhone mit einer Fünf-Sterne-Bewertung"

@@ -14,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # Застосунок цифрової візитівки
 
-NFC.cool Business Card переносить твою візитівку в телефон, для однієї людини чи цілої команди. Ділися нею дотиком NFC або через QR-код, а співрозмовник збереже тебе в контакти одним натисканням.
+NFC.cool Business Card дає тобі безкоштовну цифрову та NFC-візитівку в телефоні, для однієї людини чи цілої команди. Ділися нею дотиком NFC або через QR-код, а співрозмовник збереже тебе в контакти одним натисканням.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card на iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} оцінок)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card на iPhone, у всьому світі ({{RATINGS_BUSINESS_CARD_COUNT}} оцінок)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-uk&mt=8" class="landing-store-button is-apple" aria-label="Завантажити в App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -292,9 +292,17 @@ NFC.cool Business Card переносить твою візитівку в те�
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">Час налаштувати команду?</h2>
+<h2 class="landing-cta-title">Створи безкоштовну цифрову візитівку</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-uk&mt=8" class="landing-store-button is-apple" aria-label="Завантажити в App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Завантажити в App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-uk" class="landing-store-button is-google" aria-label="Завантажити в Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Завантажити в Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

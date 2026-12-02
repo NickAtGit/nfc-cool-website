@@ -1,5 +1,5 @@
 ---
-title: "بطاقات العمل الرقمية للفرق: علامة تجارية واحدة وصندوق واحد للعملاء المحتملين"
+title: "بطاقات العمل الرقمية للفرق: علامة واحدة وصندوق واحد"
 slug: "business-card/teams"
 relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "بطاقات العمل الرقمية للفرق: بدءًا من مقعدين، مع تجربة لمدة ١٤ يومًا. علامة تجارية واحدة مقفلة، وصندوق وارد مشترك للعملاء المحتملين، وHubSpot وwebhooks."
@@ -16,7 +16,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 يمنح NFC.cool Business Card for Teams كل شخص في شركتك بطاقة عمل رقمية بعلامتك التجارية، ويحفظ كل العملاء المحتملين الذين يجمعونهم في مكان واحد. كل محادثة في معرض أو اجتماع مع عميل تتحول إلى جهة اتصال يمكن لفريقك متابعتها فورًا، وعندما يغادر أحدهم يبقى عملاؤه المحتملون في شركتك.
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
+
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card على iPhone حول العالم ({{RATINGS_BUSINESS_CARD_COUNT}} تقييم)<span class="sep">·</span><a href="https://www.g2.com/products/nfc-cool-digital-business-card/reviews" target="_blank" rel="noopener">NFC.cool على G2</a></p>
 
 </div>
 
@@ -54,7 +56,7 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 <article class="page-card"><h3>كل ما في البطاقة المدفوعة</h3><p>المشاركة بلمسة NFC أو رمز QR أو رابط، وApple Wallet، ووضع المؤتمرات، وجمع العملاء المحتملين، والتحليلات، دون عبارة «Made with NFC.cool» على البطاقة. اطّلع على <a href="/ar/business-card/">ما يقدّمه تطبيق Business Card</a>.</p></article>
 </div>
 
-يُعدّ تسجيل الدخول الموحّد (SSO) ومزامنة الدليل (SCIM) عند الطلب. [تواصل معنا](/ar/contact/) وأخبرنا بما تستخدمه شركتك.
+تسجيل الدخول الموحّد (SSO) ومزامنة الدليل (SCIM) ضمن خطتنا القادمة. [تواصل معنا](/ar/contact/) وأخبرنا بما تستخدمه شركتك.
 
 توضّح [سياسة الخصوصية](/privacy/business-card/) كيف نتعامل مع بيانات فريقك والعملاء المحتملين الذين يجمعهم.
 
@@ -64,7 +66,7 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 ## كم يكلّف
 
-تدفع الفرق عن كل شخص، سنويًا أو شهريًا. والأسعار تشمل ضريبة القيمة المضافة.
+تدفع الفرق عن كل شخص، سنويًا أو شهريًا.
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} للشخص في السنة</h3><p>أو {{PRICE:seat:month}} في الشهر. والدفع السنوي يوفّر {{PRICE:seat:saving}} للشخص.</p></article>
@@ -84,7 +86,7 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 <div class="pricing-table-mount">{{PRICING_TABLE:business-card-teams}}</div>
 
-الأسعار كما أدرجتها كل شركة في صفحة أسعارها في ٥ نوفمبر ٢٠٢٦. وتشمل أسعارنا ضريبة القيمة المضافة.
+الأسعار كما أدرجتها كل شركة في صفحة أسعارها في ٥ نوفمبر ٢٠٢٦.
 
 أما الشركات الأخرى التي قارنّا بينها فتسعّر خططها بطريقة مختلفة:
 
@@ -92,6 +94,30 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 - **V1CE** تتقاضى مبلغًا لمرة واحدة عن كل بطاقة، يبدأ من €٧٤، دون اشتراك.
 - **Uniqode** تدرج خطة Team لديها بسعر $٦ للمستخدم في الشهر.
 - **Popl** تقدّم عروض الأسعار من خلال عرض توضيحي.
+
+</section>
+
+<section class="page-section">
+
+## ماذا يقول المستخدمون عن التطبيق
+
+<div class="landing-reviews-grid">
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">إنشاء بطاقة العمل سهل وبديهي، وكان التواصل مع الدعم سريعًا ولطيفًا.</blockquote>
+<div class="landing-review-author"><div><strong>ktyllet</strong><span>App Store · إستونيا</span></div></div>
+</div>
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">تطبيق رائع للاستخدام المهني - عملي جدًا وسهل الاستعمال.</blockquote>
+<div class="landing-review-author"><div><strong>Sergio CABA</strong><span>App Store · الأرجنتين · مُترجَم</span></div></div>
+</div>
+
+</div>
+
+[كل التقييمات](/ar/reviews/)
 
 </section>
 
@@ -116,7 +142,7 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 <details class="faq-item">
 <summary>كم يكلّف؟</summary>
-<p>{{PRICE:seat:year}} للشخص في السنة، أو {{PRICE:seat:month}} في الشهر. والأسعار تشمل ضريبة القيمة المضافة. وأصغر فريق مقعدان، أي {{PRICE:seat:year:2}} في السنة أو {{PRICE:seat:month:2}} في الشهر.</p>
+<p>{{PRICE:seat:year}} للشخص في السنة، أو {{PRICE:seat:month}} في الشهر. وأصغر فريق مقعدان، أي {{PRICE:seat:year:2}} في السنة أو {{PRICE:seat:month:2}} في الشهر.</p>
 </details>
 
 <details class="faq-item">
@@ -141,7 +167,7 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 <details class="faq-item">
 <summary>هل يمكننا استخدام تسجيل الدخول الموحّد ومزامنة الدليل؟</summary>
-<p>يُعدّ تسجيل الدخول الموحّد (SSO) ومزامنة الدليل (SCIM) عند الطلب. <a href="/ar/contact/">تواصل معنا</a> وأخبرنا بما تستخدمه شركتك.</p>
+<p>ليس بعد. تسجيل الدخول الموحّد (SSO) ومزامنة الدليل (SCIM) ضمن خطتنا القادمة. <a href="/ar/contact/">تواصل معنا</a> وأخبرنا بما تستخدمه شركتك.</p>
 </details>
 
 <details class="faq-item">
@@ -183,7 +209,7 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 <h2 class="landing-cta-title">هل أنت مستعد لإعداد فريقك؟</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
 
 </div>
 </section>
