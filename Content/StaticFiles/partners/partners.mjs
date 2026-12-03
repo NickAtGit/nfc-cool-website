@@ -82,7 +82,7 @@ const NUMBER_STYLES = {
   en: { grouping: ',' }, de: { grouping: '.' }, ja: { grouping: ',' }, pt: { grouping: '.' },
   zh: { grouping: ',' }, id: { grouping: '.' }, es: { grouping: '.' }, fr: { grouping: ' ' },
   ar: { grouping: '٬', digits: '٠١٢٣٤٥٦٧٨٩' }, it: { grouping: '.' }, tr: { grouping: '.' },
-  ru: { grouping: ' ' }, uk: { grouping: ' ' },
+  ru: { grouping: ' ' }, uk: { grouping: ' ' }, ko: { grouping: ',' },
 };
 const styleFor = locale => NUMBER_STYLES[String(locale || 'en').split(/[-_]/)[0].toLowerCase()] || NUMBER_STYLES.en;
 const groupRun = (run, sep) => run.replace(/(?<=.)(?=(?:.{3})+$)/gu, sep);

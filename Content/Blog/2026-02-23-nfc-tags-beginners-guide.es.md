@@ -175,7 +175,7 @@ Esta es la parte que realmente me divierte. Grabar en una etiqueta significa pro
 ### Qué necesitas
 
 1. Un móvil con NFC
-2. Una app de grabación NFC (como **NFC.cool Tools** - disponible para [iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) y [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-en))
+2. Una app de grabación NFC (como **NFC.cool Tools** - disponible para [iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-es&mt=8) y [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-es))
 3. Una etiqueta NFC en blanco o regrabable
 
 ### Cómo grabar una etiqueta
@@ -229,7 +229,7 @@ Coloca una etiqueta en un bote de pastillas. Escanearla registra una marca de ti
 ### En el trabajo
 
 **6. Tarjetas de visita digitales**
-El caso de uso NFC más popular en los negocios. En lugar de tarjetas de papel, una tarjeta de visita NFC comparte tus datos de contacto con un solo toque. [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) te permite crear una tarjeta digital profesional y grabar su URL en cualquier etiqueta NFC de terceros - los destinatarios en iOS ven un App Clip nativo, los de Android abren un sitio web en el dominio nfc.cool, y ambos pueden guardar tu contacto con un toque.
+El caso de uso NFC más popular en los negocios. En lugar de tarjetas de papel, una tarjeta de visita NFC comparte tus datos de contacto con un solo toque. [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-nfc-tags-beginners-guide-es&mt=8) te permite crear una tarjeta digital profesional y grabar su URL en cualquier etiqueta NFC de terceros - los destinatarios en iOS ven un App Clip nativo, los de Android abren un sitio web en el dominio nfc.cool, y ambos pueden guardar tu contacto con un toque.
 
 **7. Registro en salas de reuniones**
 Pon una etiqueta fuera de las salas de reuniones. Tocarla lanza tu calendario o registra la asistencia - más sencillo que cualquier sistema de reservas.
@@ -327,7 +327,7 @@ Nada fundamental. Una tarjeta NFC es simplemente una etiqueta NFC en un cuerpo c
 **Proyecto: una etiqueta para compartir el Wi-Fi en casa**
 
 1. **Compra etiquetas:** hazte con un pack de [pegatinas NTAG216](/es/affiliate-links/) (unos 10 USD por 25)
-2. **Descarga NFC.cool Tools:** para [iOS](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) o [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-en)
+2. **Descarga NFC.cool Tools:** para [iOS](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-es&mt=8) o [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-es)
 3. **Graba tus credenciales de Wi-Fi:** abre la app, elige Grabar, luego Wi-Fi, introduce el nombre de tu red y la contraseña, y acerca el móvil a la etiqueta
 4. **Coloca la etiqueta:** en algún lugar visible - junto a la puerta, en la nevera, en la habitación de invitados
 5. **Pruébala:** tócala con otro móvil y deberías recibir una propuesta para unirte a la red
@@ -342,6 +342,6 @@ Las etiquetas NFC son una de esas tecnologías que parecen complejas y resultan 
 
 He construido mi trabajo en torno a estos pequeños chips, y sigo encontrándoles nuevos usos. Ya sea que quieras automatizar tu mañana, compartir tus datos de contacto o construir algo divertido - una etiqueta es el puente entre tocar un móvil y hacer que algo ocurra en el mundo real.
 
-**¿Listo para empezar a programar etiquetas NFC?** Descarga [NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) para iPhone o [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-en) - es la forma más sencilla que conozco de leer, grabar y gestionar etiquetas NFC.
+**¿Listo para empezar a programar etiquetas NFC?** Descarga [NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-es&mt=8) para iPhone o [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-es) - es la forma más sencilla que conozco de leer, grabar y gestionar etiquetas NFC.
 
-**¿Quieres una tarjeta de visita digital con NFC?** Echa un vistazo a [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) - comparte tu contacto con un solo toque. La interfaz de la app y el App Clip están disponibles en 35 idiomas.
+**¿Quieres una tarjeta de visita digital con NFC?** Echa un vistazo a [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-nfc-tags-beginners-guide-es&mt=8) - comparte tu contacto con un solo toque. La interfaz de la app y el App Clip están disponibles en 35 idiomas.

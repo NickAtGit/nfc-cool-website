@@ -95,6 +95,8 @@ NFC.cool Business Card for Teams 让公司里的每个人都拥有一张符合�
 - **Uniqode** 的 Team 方案标价为每位用户每月 $6。
 - **Popl** 通过演示报价。
 
+与单个对手详细对比：[NFC.cool vs Blinq](/business-card/vs/blinq/)、[vs HiHello](/business-card/vs/hihello/)、[vs Popl](/business-card/vs/popl/)。
+
 </section>
 
 <section class="page-section">

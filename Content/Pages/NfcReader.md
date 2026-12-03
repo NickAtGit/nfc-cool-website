@@ -15,7 +15,7 @@ image: "/assets/images/og-landing-v2.webp"
 
 # Online NFC Reader
 
-I built this so you can read an NFC tag straight from your browser - no app, no sign-up. Tap *Scan a Tag*, hold your phone to the tag, and its contents appear right away. Switch to the *Write* tab and you can put a link or text onto a tag too. Everything runs on your phone, and nothing you scan ever leaves it.
+I built this so you can read an NFC tag straight from your browser - no app, no sign-up. Tap *Read NFC*, hold your phone to the tag, and its contents appear right away. Switch to the *Write* tab and you can put a link or text onto a tag too. Everything runs on your phone, and nothing you scan ever leaves it.
 
 <div class="nfc-hero-reqs"><span class="platform-pill is-android"><svg class="platform-pill-icon" viewBox="2 2 20 20" fill="none" aria-hidden="true"><path d="M8.4 3 9.9 5.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M15.6 3 14.1 5.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M5.5 10.4a6.5 6.5 0 0 1 13 0Z" fill="currentColor"/><circle cx="9.6" cy="7.9" r="1" fill="#fff"/><circle cx="14.4" cy="7.9" r="1" fill="#fff"/><rect x="5.6" y="11.3" width="12.8" height="7.3" rx="1.5" fill="currentColor"/><rect x="2.4" y="11.6" width="2.4" height="6" rx="1.2" fill="currentColor"/><rect x="19.2" y="11.6" width="2.4" height="6" rx="1.2" fill="currentColor"/><rect x="7.9" y="18" width="2.4" height="3.9" rx="1.2" fill="currentColor"/><rect x="13.7" y="18" width="2.4" height="3.9" rx="1.2" fill="currentColor"/></svg><span class="platform-pill-label">Chrome on Android</span></span></div>
 
@@ -297,7 +297,7 @@ Apple blocks NFC in every iOS browser, so no website can read or write tags on a
 
 <details class="faq-item">
 <summary>Can I read and write NFC tags without an app?</summary>
-<p>Yes, on an Android phone in Chrome. The page uses your browser's built-in Web NFC, so there is nothing to install - tap Scan to read a tag, or use the Write tab to put a link, text, contact, Wi-Fi network and more onto one.</p>
+<p>Yes, on an Android phone in Chrome. The page uses your browser's built-in Web NFC, so there is nothing to install - tap Read NFC to read a tag, or use the Write tab to put a link, text, contact, Wi-Fi network and more onto one.</p>
 </details>
 
 <details class="faq-item">

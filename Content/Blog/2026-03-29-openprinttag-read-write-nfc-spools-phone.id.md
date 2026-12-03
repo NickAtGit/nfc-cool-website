@@ -90,7 +90,7 @@ Jika Anda membeli tag kosong, cari khusus **ICODE SLIX2** atau **ISO 15693**. An
 
 Anda tidak memerlukan printer Prusa atau perangkat keras khusus apa pun untuk bekerja dengan OpenPrintTag - cukup ponsel Anda. Inilah bagian yang paling ingin saya bangun, karena ponsel di saku Anda adalah pembaca NFC yang paling mudah diakses.
 
-NFC.cool Tools mendukung OpenPrintTag secara native di [iOS](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-openprinttag-read-write-nfc-spools-phone-en&mt=8) dan [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-openprinttag-read-write-nfc-spools-phone-en), dan saya memastikan fitur ini sepenuhnya gratis.
+NFC.cool Tools mendukung OpenPrintTag secara native di [iOS](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-openprinttag-read-write-nfc-spools-phone-id&mt=8) dan [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-openprinttag-read-write-nfc-spools-phone-id), dan saya memastikan fitur ini sepenuhnya gratis.
 
 **Membaca tag:**
 1. Buka NFC.cool Tools
@@ -155,7 +155,7 @@ Saya telah menyaksikan industri cetak 3D membutuhkan standar terbuka untuk gulun
 
 **Yang Anda butuhkan:**
 - iPhone 7 atau yang lebih baru, atau ponsel Android dengan NFC
-- NFC.cool Tools ([App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-openprinttag-read-write-nfc-spools-phone-en&mt=8) / [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-openprinttag-read-write-nfc-spools-phone-en)), gratis, OpenPrintTag sudah termasuk
+- NFC.cool Tools ([App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-openprinttag-read-write-nfc-spools-phone-id&mt=8) / [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-openprinttag-read-write-nfc-spools-phone-id)), gratis, OpenPrintTag sudah termasuk
 - Tag NFC ICODE SLIX2 / ISO 15693 kosong ([Amazon US](https://amzn.to/3LTh1fT) / [Amazon Europe](https://amzn.to/4oJpQr4), tautan afiliasi)
 - Beberapa gulungan filamen untuk diberi tag
 

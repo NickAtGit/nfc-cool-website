@@ -10,7 +10,7 @@ ogTitle: "NFC.cool 现已登陆 Play Store"
 ogDescription: "NFC.cool Tools 已在 Google Play 上线：Android 上的 NFC 扫描与标签写入。"
 image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
 ---
-> **2026 年 8 月更新：** [NFC.cool Business Card](/zh/business-card/) 现在在 Android 上也是一款独立 App - [在 Google Play 上获取](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-zh)。NFC.cool Tools 里已有的名片照常可用，新名片则在这款独立 App 中创建。
+> **2026 年 8 月更新：** [NFC.cool Business Card](/zh/business-card/) 现在在 Android 上也是一款独立 App - [在 Google Play 上获取](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-zh)。NFC.cool Tools 里已有的名片照常可用，新名片则在这款独立 App 中创建。此后二维码和条形码扫描器也来到了 Android，所以下文提到的功能中，仍仅限 iOS 的只剩 3D 扫描、房间扫描和文档扫描。
 
 **NFC.cool Tools** 现已在 [Google Play Store](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-zh) 上架。在 iOS 上耕耘多年之后，Android 版正式上线，而且内置了 NFC.cool Business Card。
 
@@ -28,7 +28,7 @@ Android 版聚焦于两个平台共享的核心 NFC 能力：
 
 ## 哪些功能（暂时）仅限 iOS
 
-NFC.cool Tools 中有几项功能依赖于 Android 没有对应物的 Apple 硬件：用于 3D 扫描和房间扫描的 LiDAR 传感器、用于文档扫描的 Vision 框架，以及藏在相机 App 背后的系统二维码扫描器。这些目前仍仅限 iOS。
+NFC.cool Tools 中有几项功能依赖于 Android 没有对应物的 Apple 硬件：用于 3D 扫描和房间扫描的 LiDAR 传感器、用于文档扫描的 Vision 框架，以及藏在相机 App 背后的系统二维码扫描器。这些在发布时仅限 iOS。
 
 不过，NFC 的读取与写入能力是完全一致的。凡是你能在 iPhone 上对标签做的事，在 Android 上也能做。
 

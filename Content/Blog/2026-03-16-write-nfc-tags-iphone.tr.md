@@ -7,7 +7,7 @@ summary: "iPhone'un NFC tag okumaktan fazlasını yapabiliyor: yazabiliyor da. D
 image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
 imageAlt: "İlerleme ve onay simgeleriyle boş NFC tag'lere veri yazan iPhone"
 metaTitle: "iPhone'unla NFC tag nasıl yazılır: adım adım rehber (2026)"
-metaDescription: "iPhone'unla NFC tag yazmayı öğren. NFC.cool Tools ve iOS Kısayolları ile adres, Wi-Fi, kişi ve otomasyon programlamak için adım adım yönergeler."
+metaDescription: "iPhone'unla NFC tag yazmayı öğren. NFC.cool Tools ve iOS Kestirmeler ile adres, Wi-Fi, kişi ve otomasyon programlamak için adım adım yönergeler."
 ogTitle: "iPhone'unla NFC tag nasıl yazılır"
 ogDescription: "iPhone'unla NFC tag yazmak için adım adım rehber: adresler, Wi-Fi, kişiler ve otomasyonlar. Özel donanım gerekmiyor."
 ---
@@ -55,9 +55,9 @@ Emin değilsen NTAG216 etiketlerden karışık bir paketle başla ve fazla düş
 
 iPhone'unun tag'lere veri yazmak için bir uygulamaya ihtiyacı var. Apple'ın yerleşik NFC desteği okumayı karşılıyor ama yazmak için ayrı bir uygulama gerekiyor.
 
-Yıllarımı buna verdiğim için yanlılığımı açıkça söyleyeyim: **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-tr&mt=8)** hem iPhone hem [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-tr) için tam bunun üzerine kuruldu. Standart tüm NDEF kayıt türlerini (adresler, metin, Wi-Fi ayarları, kişiler ve dahası) yazmayı destekliyor ve tag belleğinin ne kadarını kullandığını tam olarak gösteren temiz bir arayüzü var. Ayrıca tag kilitlemeni, teknik ayrıntıları okumanı ve iOS Kısayolları üzerinden yazmayı otomatikleştirmeni sağlıyor. Özelliklerin tamamını [NFC okuma ve yazma sayfasında](/tr/features/nfc-reader-writer/) görebilirsin.
+Yıllarımı buna verdiğim için yanlılığımı açıkça söyleyeyim: **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-tr&mt=8)** hem iPhone hem [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-tr) için tam bunun üzerine kuruldu. Standart tüm NDEF kayıt türlerini (adresler, metin, Wi-Fi ayarları, kişiler ve dahası) yazmayı destekliyor ve tag belleğinin ne kadarını kullandığını tam olarak gösteren temiz bir arayüzü var. Ayrıca tag kilitlemeni, teknik ayrıntıları okumanı ve iOS Kestirmeler üzerinden yazmayı otomatikleştirmeni sağlıyor. Özelliklerin tamamını [NFC okuma ve yazma sayfasında](/tr/features/nfc-reader-writer/) görebilirsin.
 
-Başka seçenekler de var (temel adres yazımı için Apple'ın Kısayollar uygulaması gibi) ama ayrı bir NFC uygulaması, ne yazdığın ve nasıl yazdığın üzerinde daha çok denetim veriyor.
+Başka NFC uygulamaları da var, ama birine mutlaka ihtiyacın olacak: Apple'ın Kestirmeler uygulaması tek başına tag yazamıyor. Ayrı bir NFC uygulaması da ne yazdığın ve nasıl yazdığın üzerinde denetimi sana veriyor.
 
 ---
 
@@ -161,11 +161,11 @@ Okutulduğunda arama başlatmak ya da e-posta yazmak için bir `tel:` veya `mail
 
 ### Uygulamaya özel veri
 
-Bazı uygulamalar, kendi uygulama eylemlerini tetikleyen özel NDEF kayıtları yazabiliyor. Örneğin belirli bir kısayolu, çalma listesini ya da uygulama ekranını açan bir kayıt yazabilirsin.
+Bazı uygulamalar, kendi uygulama eylemlerini tetikleyen özel NDEF kayıtları yazabiliyor. Örneğin belirli bir kestirmeyi, çalma listesini ya da uygulama ekranını açan bir kayıt yazabilirsin.
 
 ---
 
-## İleri düzey: iOS Kısayolları ile yazmak
+## İleri düzey: iOS Kestirmeler ile yazmak
 
 <figure class="phone-figure" data-layout="float">
 <ol>
@@ -173,27 +173,27 @@ Bazı uygulamalar, kendi uygulama eylemlerini tetikleyen özel NDEF kayıtları 
 </ol>
 </figure>
 
-Burası benim için işin eğlenceli olduğu yer. Apple'ın **Kısayollar** uygulamasında yerleşik NFC yazma desteği var ve NFC.cool Tools bunu kendi kısayol eylemleriyle daha da genişletiyor.
+Burası benim için işin eğlenceli olduğu yer. Apple'ın **Kestirmeler** uygulaması NFC tag'e tepki verebiliyor ama tag yazan bir eylemi yok. Yazma işini NFC.cool Tools kendi kestirme eylemleriyle ekliyor.
 
-### Kısayollarla temel adres yazımı
+### Tag okuttuğunda kestirme çalıştır
 
-1. **Kısayollar** uygulamasını aç
-2. Yeni bir kısayol oluştur
-3. **"NFC Tag Ayarla"** eylemini ara (Betikleme → NFC altında)
-4. Ne yazılacağını ayarla (adres, metin ve benzeri)
-5. Kısayolu çalıştır ve bir tag okut
+1. **Kestirmeler** uygulamasını aç ve **Otomasyon** sekmesine geç
+2. **+** simgesine dokun ve **NFC**'yi seç
+3. **Tara**'ya dokun, iPhone'u tag'e yaklaştır ve tag'e ad ver
+4. Çalışacak kestirmeyi ya da eylemleri seç
+5. Her seferinde onaylamak istemiyorsan **Hemen Çalıştır**'ı aç
 
-Aynı veriyle birden çok tag'i toplu yazmak için işe yarıyor.
+iOS tag'i seri numarasından tanır ve ona hiçbir şey yazmaz; bu yüzden içinde veri olan tag'ler de dahil her tag'le çalışır.
 
-### NFC.cool Tools kısayol bütünleşmesi
+### NFC.cool Tools kestirme bütünleşmesi
 
-NFC.cool Tools kendi kısayol eylemlerini ekliyor ve sana daha çok seçenek veriyor:
+NFC.cool Tools kendi kestirme eylemlerini ekliyor ve sana daha çok seçenek veriyor:
 
-- **Tag Yaz.** Desteklenen herhangi bir kayıt türünü programlı olarak yaz.
-- **Tag Oku.** Tara ve tag verisini kısayoluna döndür.
-- **Okuma Geçmişi.** Son okuma sonuçlarına eriş.
+- **NFC etiketi yaz.** Tag'e metin ya da bağlantı yazar; bağlantılar, telefon numaraları, e-posta adresleri, kişiler ve Wi-Fi ağları diğer telefonların anladığı biçimde yazılır.
+- **Tara ve döndür.** Tag'i okur, içeriğini ve seri numarasını kestirmene verir.
+- **Son taranan NFC etiketini al.** En son okuttuğun tag'in içeriğini döndürür.
 
-Bu, otomasyon olanaklarını açıyor. Örneğin şunu yapan bir kısayol kurabilirsin:
+Bu, otomasyon olanaklarını açıyor. Örneğin şunu yapan bir kestirme kurabilirsin:
 1. Ürün adını sorar
 2. `https://siten.com/urun/{ad}` gibi bir adres üretir
 3. Bunu bir NFC tag'e yazar
@@ -210,7 +210,7 @@ Dönüp durduğum projeler bunlar; kurmaya hazır ve her biri birkaç dakika sü
 ### Akıllı ev tag'leri
 
 **Komodin tag'i: "uyku modu"**
-Şunları yapan bir iOS kısayolunu tetikleyen adres yaz:
+Şunları yapan bir iOS kestirmesini tetikleyen adres yaz:
 - Rahatsız Etme'yi aç
 - Yarının alarmını kur
 - Ekran parlaklığını düşür
@@ -314,7 +314,7 @@ Bunlar zor yoldan öğrendiğim küçük dersler; sen öğrenmek zorunda kalma.
 
 5. **Suya dayanıklı seçenekler var.** Epoksi kaplı NFC tag'ler su geçirmiyor ve daha dayanıklı. Dış mekan, mutfak ya da banyo için iyi.
 
-6. **NFC tag'leri Kısayollar'la birleştir.** iPhone'da NFC tag'lerin asıl gücü yalnızca adres açmak değil, karmaşık otomasyonlar tetiklemek. Bir NFC tag herhangi bir iOS kısayolunu başlatabiliyor; o da akıllı ev cihazlarını denetleyebiliyor, mesaj gönderebiliyor, veri kaydedebiliyor ve dahası.
+6. **NFC tag'leri Kestirmeler'le birleştir.** iPhone'da NFC tag'lerin asıl gücü yalnızca adres açmak değil, karmaşık otomasyonlar tetiklemek. Bir NFC tag herhangi bir iOS kestirmesini başlatabiliyor; o da akıllı ev cihazlarını denetleyebiliyor, mesaj gönderebiliyor, veri kaydedebiliyor ve dahası.
 
 ---
 
@@ -330,7 +330,7 @@ Tag kilitlenmemişse evet. Standart NFC tag'ler **100.000'den fazla kez** yenide
 
 ### Uygulama olmadan NFC tag yazabilir miyim?
 
-iOS Kısayolları'nda temel yazma işleri için (adresler, metin) yerleşik bir "NFC Tag Ayarla" eylemi var. Ama Wi-Fi bilgileri, kişiler ve daha karmaşık kayıtlar için NFC.cool Tools gibi bir uygulamaya ihtiyacın olacak.
+Yalnızca iOS ile olmaz. Kestirmeler uygulaması tag okuttuğunda otomasyon çalıştırabiliyor ama tag yazan bir eylemi yok. Bağlantı, metin, Wi-Fi bilgileri ya da kişi yazmak için NFC.cool Tools gibi bir uygulama gerekir.
 
 ### NFC tag'lerin pile ihtiyacı var mı?
 
@@ -354,7 +354,7 @@ Sınırsız. Kaç tag yazacağına dair bir kısıt yok. Sınırlayıcı etken t
 
 Artık NFC tag yazmayı bildiğine göre olanaklar sonuna kadar açık. Önerim hep aynı: basit tek bir projeyle başla, örneğin misafirler için bir Wi-Fi tag'i ya da bir kartvizit tag'i, o küçük kazancı al ve üstüne kur.
 
-Güçlü ve kullanımı kolay bir NFC yazma uygulaması arıyorsan **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-tr&mt=8)**, tam bunu karşılamak için yazdığım uygulama: temel adres yazımından gelişmiş tag yönetimine, otomasyon için iOS Kısayolları bütünleşmesine kadar.
+Güçlü ve kullanımı kolay bir NFC yazma uygulaması arıyorsan **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-tr&mt=8)**, tam bunu karşılamak için yazdığım uygulama: temel adres yazımından gelişmiş tag yönetimine, otomasyon için iOS Kestirmeler bütünleşmesine kadar.
 
 NFC tag'leri profesyonel dijital kartvizitlere çevirmek istiyorsan **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-tr&mt=8)** güzel bir kart profili oluşturmanı ve adresini herhangi bir NFC tag'ine yazmanı sağlıyor. Uygulama arayüzü ve App Clip iOS'ta 35 dili destekliyor; Android'deki alıcılar ise nfc.cool alan adında bir site görüyor (şimdilik yalnızca İngilizce).
 

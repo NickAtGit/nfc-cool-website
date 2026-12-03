@@ -92,4 +92,4 @@ Kesulitan pada:
 
 Untuk hal-hal yang dikuasainya, hasilnya benar-benar berguna - bukan mainan. Untuk sisanya, bersiaplah untuk membersihkan jaring di Blender atau menerima batasannya.
 
-3D Scan adalah bagian dari [NFC.cool Tools untuk iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-3d-scan-feature-en&mt=8). Object Capture Apple membutuhkan sensor LiDAR, sehingga berjalan di iPhone Pro (iPhone 12 Pro dan yang lebih baru) dan model iPad Pro (2020 dan yang lebih baru).
+3D Scan adalah bagian dari [NFC.cool Tools untuk iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-3d-scan-feature-id&mt=8). Object Capture Apple membutuhkan sensor LiDAR, sehingga berjalan di iPhone Pro (iPhone 12 Pro dan yang lebih baru) dan model iPad Pro (2020 dan yang lebih baru).

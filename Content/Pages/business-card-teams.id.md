@@ -95,6 +95,8 @@ Perusahaan lain yang kami bandingkan menetapkan harga paketnya secara berbeda:
 - **Uniqode** mencantumkan paket Team-nya seharga $6 per pengguna per bulan.
 - **Popl** memberikan penawaran harga lewat demo.
 
+Bandingkan secara rinci dengan satu pesaing: [NFC.cool vs Blinq](/business-card/vs/blinq/), [vs HiHello](/business-card/vs/hihello/), [vs Popl](/business-card/vs/popl/).
+
 </section>
 
 <section class="page-section">

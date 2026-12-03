@@ -73,7 +73,7 @@ Le moyen le plus rapide de nous joindre, c'est par e-mail. Nous lisons chaque me
 
 <details class="faq-item">
 <summary>Quelles langues sont prises en charge par l'OCR ?</summary>
-<p>Le scan de documents utilise le framework Vision d'Apple, qui reconnaît actuellement l'anglais, le français, l'italien, l'allemand, l'espagnol, le portugais et le chinois simplifié. La reconnaissance de l'écriture manuscrite est prise en charge à partir d'iOS 16.</p>
+<p>Le scan de documents utilise le framework Vision d'Apple. Sur les versions récentes d'iOS, il reconnaît plus de 30 langues, dont l'anglais, l'espagnol, le français, l'allemand, l'italien, le portugais, le néerlandais, le polonais, le turc, le russe, l'ukrainien, l'arabe, le chinois, le japonais, le coréen, le thaï, le vietnamien, l'indonésien et l'hindi ; les versions plus anciennes d'iOS en reconnaissent moins. L'écriture manuscrite est également reconnue.</p>
 </details>
 
 <details class="faq-item">

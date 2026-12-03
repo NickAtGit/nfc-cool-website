@@ -92,6 +92,10 @@ struct TrustLine: Sendable {
    let rating: String
    let count: String
    let ratingsWord: String
+   /// What goes between the count and `ratingsWord`. Empty for Korean and
+   /// Japanese, whose label starts with the counter that is written onto the
+   /// number (`70,660개 평가`, `70,660件の評価`); a space there is a spelling error.
+   let countSeparator: String
    let version: String?
    let price: String?
 }
@@ -116,6 +120,7 @@ func loadTrustLine(context: BuildContext, trust: TrustSection?, app: StoreLink.A
       count: LocaleNumber.integer(rating.ratingCount, locale: locale),
       // The Business Card count is the worldwide total, so it says so.
       ratingsWord: context.s(app == .tools ? .trustRatings : .trustRatingsWorldwide),
+      countSeparator: ["ko", "ja"].contains(locale) ? "" : " ",
       version: app == .tools ? trust.version : nil,
       price: trust.price
    )
@@ -127,7 +132,7 @@ func renderTrust(_ trust: TrustLine?, classAttr: String = "landing-hero-trust") 
    guard let trust else { return "" }
    var parts: [String] = [
       "<span class=\"stars\">★</span>\(trust.rating.htmlEscaped)",
-      "\(trust.count.htmlEscaped) \(trust.ratingsWord.htmlEscaped)",
+      "\(trust.count.htmlEscaped)\(trust.countSeparator)\(trust.ratingsWord.htmlEscaped)",
    ]
    if let version = trust.version {
       parts.append("v\(version.htmlEscaped)")

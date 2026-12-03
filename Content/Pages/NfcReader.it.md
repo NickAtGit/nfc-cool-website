@@ -297,7 +297,7 @@ Apple blocca l'NFC in tutti i browser per iOS, quindi nessun sito può leggere o
 
 <details class="faq-item">
 <summary>Posso leggere e scrivere tag NFC senza installare un'app?</summary>
-<p>Sì, su un telefono Android con Chrome. La pagina usa il Web NFC integrato nel browser, quindi non c'è niente da installare: tocca Leggi per scansionare un tag, oppure passa alla scheda Scrivi per salvare sul tag un link, un testo, un contatto, una rete Wi-Fi e altro ancora.</p>
+<p>Sì, su un telefono Android con Chrome. La pagina usa il Web NFC integrato nel browser, quindi non c'è niente da installare: tocca Leggi NFC per scansionare un tag, oppure passa alla scheda Scrivi per salvare sul tag un link, un testo, un contatto, una rete Wi-Fi e altro ancora.</p>
 </details>
 
 <details class="faq-item">

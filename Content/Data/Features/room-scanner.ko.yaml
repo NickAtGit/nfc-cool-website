@@ -1,0 +1,90 @@
+slug: "room-scanner"
+backLinkText: "← 모든 기능"
+
+card:
+  title: "룸 스캐너"
+  description: "방 안을 걸어 다니면 RoomPlan이 벽, 문, 창문, 가구가 담긴 깔끔한 평면도를 만들어요. 방 치수와 면적 계산까지 들어 있어요."
+  imagePath: "/assets/images/Webflow/scan-room.webp"
+  platforms: "iOS 전용"
+
+hero:
+  title: "룸 스캐너"
+  subtitle: "LiDAR 기반 RoomPlan으로 공간을 한 바퀴 걸으면 벽, 문, 창문, 가구까지 담긴 깔끔한 평면도가 완성돼요. 결과는 USDZ 장면 하나로 내보내요."
+  platforms: "iOS 전용"
+  heroImagePath: "/assets/images/Webflow/scan-room.webp"
+
+capabilitiesTitle: "이런 걸 할 수 있어요"
+capabilities:
+  - title: "RoomPlan으로 촬영"
+    description: "iPhone의 LiDAR 센서로 방 안을 걸어 다니세요. NFC.cool이 벽, 문, 창문, 개구부를 담은 파라메트릭 모델을 실시간으로 만들어요."
+  - title: "가구 인식"
+    description: "침대, 소파, 테이블, 의자, 수납장, 레인지, 싱크대, 변기, 욕조, TV를 알아보고 장면 안에 이름표를 붙여요."
+  - title: "바닥 면적과 치수"
+    description: "방마다 바닥 면적, 천장 높이, 벽별 치수를 알려 줘요. 모델에서 바로 읽거나, 내보내는 USDZ에 넣어 두세요."
+  - title: "AR Quick Look"
+    description: "완성한 방을 AR Quick Look으로 열거나 USDZ로 공유하세요. 받는 사람은 메시지 앱 안에서 모델 주위를 걸어 다니며 볼 수 있어요."
+
+subsectionsTitle: "한 번 걸으면 쓸 만한 평면도가 나와요"
+subsections:
+  - title: "방을 AR로 띄우기"
+    body: "<p>스캔이 끝나면 AR Quick Look으로 띄워서 디지털 트윈 주위를 직접 걸어 다녀 보세요. 가구를 사기 전에 배치가 맞는지 확인하거나, 태블릿 속 도면으로는 잘 와닿지 않는 크기를 실감할 때 유용해요.</p>"
+    imagePath: "/assets/images/Blog/mac-3d-detail.webp"
+    imageAlt: "방 스캔 세부 화면"
+    platforms: "iOS"
+
+  - title: "여러 방 작업하기"
+    body: "<p>스캔 한 번에 방 하나예요. 주방, 거실, 침실을 차례로 스캔하면 보관함에 나란히 쌓이고, 원하는 3D 편집기로 이어 붙여 여러 방이 담긴 USDZ 하나로 만들 수 있어요. 부동산 매물 소개, 리모델링 계획, 보험용 기록에 특히 쓸모가 많아요.</p>"
+    platforms: "iOS"
+
+  - title: "단축어와 App Intents"
+    body: "<p>NFC.cool은 iOS 단축어 앱에 바로 연결되는 동작을 기본으로 제공해요. 마지막으로 읽은 NFC 태그 가져오기, 태그에 메시지 쓰기, 스캐너 열기, 마지막으로 스캔한 QR 코드 가져오기가 있어요. 이 동작을 엮으면 태그를 읽고, 내용을 분석하고, 그다음 원하는 일을 실행하는 단축어를 만들 수 있어요. 자동화든, 기록이든, 일기든 뭐든 좋아요. iOS 17 이상의 잠금 화면 <strong>스캔 버튼</strong> 제어 항목도 같은 동작으로 움직여요.</p>"
+    imagePath: "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp"
+    imageAlt: "NFC 태그를 자동화 블록에 연결하는 iPhone"
+    platforms: "iOS"
+
+  - title: "iPhone, iPad, Mac 사이 iCloud 동기화"
+    body: "<p>스캔한 방은 iCloud 문서 폴더에 저장돼요. 그래서 스캔한 iPhone, 검토한 iPad, 편집할 <a href=\"/ko/blog/nfc-cool-comes-to-mac/\">Mac</a> 모두 같은 보관함을 봐요. 공간은 한 번만 걸어 두고, 평면도는 나중에 책상에서 다듬으세요.</p>"
+    imagePath: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
+    imageAlt: "iPhone, iPad, Mac에서 동기화되는 NFC.cool"
+    platforms: "iOS"
+
+specsTitle: "하드웨어와 결과물"
+specs:
+  - title: "필요한 하드웨어"
+    items:
+      - "LiDAR가 있는 iPhone(12 Pro 이후 Pro 모델)"
+      - "iPad Pro(2020) 이후 모델도 지원"
+      - "RoomPlan은 iOS 16부터 쓸 수 있고, 최신 개선 사항은 iOS 17 이상에 들어 있음"
+  - title: "결과물"
+    items:
+      - "개체마다 이름이 붙은 USDZ 장면"
+      - "벽, 문, 창문, 개구부"
+      - "인식한 가구 종류"
+      - "바닥 면적과 치수"
+
+pricing:
+  title: "무료와 플래티넘 비교"
+  columns: ["무료", "플래티넘"]
+  rows:
+    - label: "방 스캔"
+      values: ["✓", "✓"]
+    - label: "방 치수 측정"
+      values: ["✓", "✓"]
+    - label: "면적 계산"
+      values: ["✗", "✓"]
+
+faqTitle: "자주 묻는 질문"
+faq:
+  - question: "LiDAR가 필요한가요?"
+    answer: "네. RoomPlan은 LiDAR가 있어야만 쓸 수 있는 Apple API예요. (3D 스캐너도 LiDAR가 필요해요. Apple의 Object Capture가 시작할 때 LiDAR가 있는지 확인하거든요.)"
+  - question: "스캔하는 데 얼마나 걸리나요?"
+    answer: "방 안을 걸어 다니기만 하면 돼요. 결과가 실시간으로 만들어져서, 다 걸으면 바로 완성돼요."
+  - question: "결과를 CAD 프로그램에서 열 수 있나요?"
+    answer: "네. USDZ는 요즘 CAD나 3D 도구 대부분이 지원해요. SketchUp이나 Revit에서 쓰려면 Blender나 무료 USD-OBJ 변환 도구로 변환하세요."
+
+relatedReadingTitle: "더 읽어 보기"
+relatedReading:
+  - title: "3D 스캐너"
+    url: "/ko/features/3d-object-scanner/"
+  - title: "사진 측량과 LiDAR로 하는 iPhone 3D 스캔"
+    url: "/ko/blog/3d-scan-feature/"

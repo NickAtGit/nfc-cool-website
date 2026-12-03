@@ -50,6 +50,8 @@ Untuk masing-masing, saya melihat hal yang sama:
 | Membeli untuk pameran dagang | Popl | Dibangun khusus untuk perolehan prospek di acara |
 | Ingin kartu fisik yang diingat orang | V1CE atau Mobilo | Kartu logam, bambu, dan kustom |
 
+Sedang membandingkan NFC.cool dengan satu pesaing? Saya menulis halaman perbandingan berdampingan untuk [Blinq](/business-card/vs/blinq/), [HiHello](/business-card/vs/hihello/), dan [Popl](/business-card/vs/popl/).
+
 ---
 
 ## Jika Anda ingin kartu nama digital gratis

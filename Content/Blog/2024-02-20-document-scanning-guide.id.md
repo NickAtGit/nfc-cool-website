@@ -77,4 +77,4 @@ Anda bisa saja mengambil foto dokumen. Alasan menggunakan pemindai sebagai ganti
 
 Untuk kwitansi, kontrak, formulir bertanda tangan, dokumen bisnis - pindai, jangan foto.
 
-Pemindaian dokumen adalah bagian dari [NFC.cool Tools untuk iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-document-scanning-guide-en&mt=8) (versi Android berfokus pada NFC; pemindai dokumen membutuhkan framework Vision Apple).
+Pemindaian dokumen adalah bagian dari [NFC.cool Tools untuk iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-document-scanning-guide-id&mt=8) (versi Android berfokus pada NFC; pemindai dokumen membutuhkan framework Vision Apple).

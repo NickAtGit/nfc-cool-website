@@ -47,7 +47,7 @@ specs:
       - "HTTPS推奨、開発時はHTTPも可"
       - "POST、`Content-Type: application/json`"
       - "オプションのHTTP Basic認証(ユーザー名 + パスワード)"
-      - "認証情報はiOS Keychainに暗号化保存"
+      - "認証情報はデバイス上に暗号化保存(iOS Keychain、Android Keystore)"
   - title: "ペイロード"
     items:
       - "`identifier` - タグUIDまたはスキャンされたコード"
@@ -86,7 +86,7 @@ faq:
   - question: "URLは何個まで設定できますか？"
     answer: "今のところ1つです。同じURLがすべてのスキャンイベントを受信し、有効化されたソーストグルとペイロードタイプで識別されます。"
   - question: "どんな認証に対応していますか？"
-    answer: "HTTP Basic認証 - ユーザー名 + パスワード、iOS Keychainに暗号化保存。Bearerトークン、カスタムヘッダー、HMAC署名は現在サポートされていません。"
+    answer: "HTTP Basic認証 - ユーザー名 + パスワード、デバイス上のiOS KeychainまたはAndroid Keystoreに暗号化保存。Bearerトークン、カスタムヘッダー、HMAC署名は現在サポートされていません。"
   - question: "サーバーがオフラインだった場合は？"
     answer: "POSTは失敗し、イベントは端末上にログされます。今のところ自動リトライキューはありません - ハンドラーをidempotentに設計し、スキャン履歴から再トリガーできるようにしてください。"
   - question: "ペイロードサイズの制限は？"

@@ -91,7 +91,7 @@ Esto es opcional, pero causa una gran impresión:
 - **Tarjeta o pegatina NFC** - Una tarjeta NFC física que enlaza a tu perfil digital te da lo mejor de ambos mundos. Le das físicamente algo a alguien (el ritual conocido), pero eso abre instantáneamente tu tarjeta digital en su móvil. Sin instalar apps. Sin teclear. Solo un toque.
 - **Funda de móvil con pegatina NFC** - Todavía más sencillo. Pega una etiqueta NFC en la parte trasera de tu funda que enlace a tu tarjeta. Cuando alguien te pide tu información, simplemente dices "acerca tu móvil a la parte de atrás del mío".
 
-#### Pon tu código QR en la pantalla de bloqueo (iOS)
+#### Pon tu código QR en la pantalla de bloqueo
 
 El Modo Conferencia de NFC.cool Business Card fija el código QR de tu tarjeta directamente en tu pantalla de bloqueo durante toda una jornada de evento - en iPhone funciona como Live Activity, y Android tiene el mismo modo. Es el método de compartición más rápido en las conferencias:
 
@@ -186,7 +186,7 @@ Todo lo que necesitas hacer, en orden:
 - [ ] **Descarga una app de tarjeta de visita digital** (recomendamos [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-es&mt=8) - gratis en [iOS](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-es&mt=8) y en [Android](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-replace-paper-business-cards-conference-es))
 - [ ] **Crea tu tarjeta** con nombre, cargo, empresa, información de contacto y enlaces
 - [ ] **Añade tu foto** - ayuda a la gente a recordarte después del evento
-- [ ] **Guarda tu código QR en Apple Wallet (iOS)** para acceso rápido desde la pantalla de bloqueo
+- [ ] **Añade tu tarjeta a Apple Wallet (iPhone) o Google Wallet (Android)** para tenerla siempre a mano
 - [ ] **Opcional: pide una tarjeta o pegatina NFC** para la experiencia del toque físico
 - [ ] **Personaliza tu tarjeta para el evento específico** (detalles de la charla, llamada a la acción especial)
 - [ ] **Practica el flujo de toque/QR** una vez antes del evento para que resulte natural

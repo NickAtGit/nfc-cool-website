@@ -50,6 +50,8 @@ En cada una me fijé en lo mismo:
 | Compras para ferias | Popl | Pensada para captar leads en eventos |
 | Quieres una tarjeta física que se recuerde | V1CE o Mobilo | Tarjetas de metal, de bambú y personalizadas |
 
+¿Comparas NFC.cool con un rival concreto? He escrito comparativas lado a lado con [Blinq](/business-card/vs/blinq/), [HiHello](/business-card/vs/hihello/) y [Popl](/business-card/vs/popl/).
+
 ---
 
 ## Si quieres una tarjeta de visita digital gratis

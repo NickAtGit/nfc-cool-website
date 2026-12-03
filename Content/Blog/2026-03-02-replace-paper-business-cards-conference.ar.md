@@ -91,7 +91,7 @@ ogDescription: "توقّف عن طباعة ٥٠٠ بطاقة ينتهي بها �
 - **بطاقة أو ملصق NFC** - بطاقة NFC مادية ترتبط بملفك الرقمي تمنحك أفضل ما في العالمين. فأنت تسلّم شخصًا شيئًا ماديًا (الطقس المألوف)، لكنه يفتح بطاقتك الرقمية فورًا على هاتفه. لا تثبيت تطبيق. لا كتابة. مجرد لمسة.
 - **غطاء هاتف بملصق NFC** - أبسط من ذلك. ألصِق وسم NFC على ظهر غطاء هاتفك بحيث يرتبط ببطاقتك. وحين يسألك أحدهم عن معلوماتك، تقول ببساطة «المس هاتفك بظهر هاتفي.»
 
-#### ضع رمز QR على شاشة القفل (iOS)
+#### ضع رمز QR على شاشة القفل
 
 يثبّت وضع المؤتمرات في NFC.cool Business Card رمز QR الخاص ببطاقتك مباشرة على شاشة القفل لديك طوال يوم الفعالية - على iPhone يعمل على هيئة Live Activity، وعلى Android يتوفّر الوضع نفسه. وهذه أسرع طريقة للمشاركة في المؤتمرات:
 
@@ -186,7 +186,7 @@ ogDescription: "توقّف عن طباعة ٥٠٠ بطاقة ينتهي بها �
 - [ ] **نزّل تطبيق بطاقة عمل رقمية** (نوصي بـ[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-ar&mt=8) - مجاني على [iOS](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-ar&mt=8) و[Android](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-replace-paper-business-cards-conference-ar))
 - [ ] **أنشئ بطاقتك** بالاسم والمنصب والشركة ومعلومات الاتصال والروابط
 - [ ] **أضِف صورتك** - فهي تساعد الناس على تذكّرك بعد الفعالية
-- [ ] **احفظ رمز QR في Apple Wallet (iOS)** للوصول السريع من شاشة القفل
+- [ ] **أضف بطاقتك إلى Apple Wallet (iPhone) أو Google Wallet (Android)** للوصول السريع
 - [ ] **اختياري: اطلب بطاقة أو ملصق NFC** لتجربة اللمس المادية
 - [ ] **خصّص بطاقتك للفعالية المحددة** (تفاصيل المحاضرة، دعوة خاصة إلى إجراء)
 - [ ] **تدرّب على تدفّق اللمس/QR** مرة واحدة قبل الفعالية كي يبدو طبيعيًا

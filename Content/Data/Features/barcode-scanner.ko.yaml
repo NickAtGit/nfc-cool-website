@@ -1,0 +1,98 @@
+slug: "barcode-scanner"
+backLinkText: "← 모든 기능"
+
+card:
+  title: "바코드 스캐너"
+  description: "iPhone과 Android에서 EAN, UPC, Code 128, QR, PDF417, Data Matrix 등을 스캔하세요. 일괄 모드는 카메라를 계속 열어 둬서 재고 조사와 체크인에 딱이에요."
+  imagePath: "/assets/images/Webflow/qr-barcode.webp"
+  platforms: "iOS · Android"
+
+hero:
+  title: "바코드 스캐너"
+  subtitle: "iPhone과 Android에서 EAN, UPC, Code 128, QR, Data Matrix 등을 스캔하고, iPhone에서는 GS1 DataBar와 Micro 계열까지 모두 19가지 형식을 읽어요. 재고 조사와 행사 체크인은 일괄 모드로 하세요."
+  platforms: "iOS · Android"
+  heroImagePath: "/assets/images/Webflow/qr-barcode.webp"
+
+capabilitiesTitle: "이런 걸 할 수 있어요"
+capabilities:
+  - title: "주요 바코드 형식 모두 지원"
+    description: "EAN-13/8, UPC-A/E, Code 128, Code 39, Code 93, ITF, ITF-14, Codabar, PDF417, Aztec, Data Matrix, QR은 두 플랫폼에서, GS1 DataBar, Code 39 Mod 43, Micro QR, Micro PDF417은 iPhone에서 읽어요. 형식은 자동으로 알아보니 모드를 바꿀 필요가 없어요."
+  - title: "일괄 모드"
+    description: "카메라를 다시 겨눌 필요 없이 바코드 여러 개를 연달아 스캔하세요. 재고 조사, 행사 체크인, 도서관 자료 정리에 유용해요."
+  - title: "상품 검색"
+    description: "스캔한 상품 바코드를 탭하면 바코드 번호를 검색 엔진으로 찾아 결과를 바로 보여 줘요. iPhone에서는 Google, Ecosia, DuckDuckGo, Bing, Startpage 중에서 검색 엔진을 고를 수 있어요."
+  - title: "스캔 기록과 공유"
+    description: "스캔할 때마다 시간과 함께 저장돼요. 중요한 스캔은 즐겨찾기에 넣고, 제목을 붙이고, 기록 화면에서 바로 공유하세요."
+  - title: "스캔하면 바로 실행"
+    description: "iPhone과 Android 모두 링크를 스캔하는 순간 바로 열 수 있어요. iPhone에서는 단축어 실행, 웹훅 전송, 소리 내어 읽기도 돼요. NFC와 QR에 쓰는 자동 동작 다섯 가지를 그대로 쓰거든요."
+
+subsectionsTitle: "대량 스캔을 위해 만들었어요"
+subsections:
+  - title: "멀티 스캔, 일괄 읽기, 필요할 때 켜지는 플래시"
+    body: "<p>설정 세 가지면 한 번 쓰고 끝나던 스캐너가 쉬지 않고 이어지는 작업 도구가 돼요. <strong>멀티 스캔</strong>은 카메라를 한 번 켠 채로 코드 여러 개를 스캔해요. <strong>일괄 읽기</strong>는 카메라를 계속 열어 둬서 재고 조사나 행사 체크인에 좋아요. <strong>토치 자동 활성화</strong>는 어두우면 LED를 알아서 켜 줘서 손전등 버튼을 더듬어 찾을 필요가 없어요.</p>"
+    imagePath: "/assets/images/Features/qr-scanner-multi-scan-batch-torch.webp"
+    imageAlt: "플래시를 켜고 QR 코드와 바코드 여러 개를 스캔하는 iPhone"
+    platforms: "iOS · Android"
+
+  - title: "재고 조사와 행사 체크인을 위한 웹훅"
+    body: "<p>바코드 스캐너를 사내 업무 시스템에 연결해 보세요. 바코드를 읽을 때마다 지정한 URL로 웹훅이 가서, 카메라가 움직이는 동안 재고 데이터베이스, 참석자 CRM, 도서관 목록이 실시간으로 갱신돼요. JSON 데이터 구조와 참고용 서버는 <a href=\"/ko/features/webhooks/\">웹훅과 자동화</a>에서 확인하세요.</p>"
+    platforms: "iOS"
+
+  - title: "단축어와 App Intents"
+    body: "<p>NFC.cool은 iOS 단축어 앱에 바로 연결되는 동작을 기본으로 제공해요. 마지막으로 읽은 NFC 태그 가져오기, 태그에 메시지 쓰기, 스캐너 열기, 마지막으로 스캔한 QR 코드 가져오기가 있어요. 이 동작을 엮으면 태그를 읽고, 내용을 분석하고, 그다음 원하는 일을 실행하는 단축어를 만들 수 있어요. 자동화든, 기록이든, 일기든 뭐든 좋아요. iOS 17 이상의 잠금 화면 <strong>스캔 버튼</strong> 제어 항목도 같은 동작으로 움직여요.</p>"
+    imagePath: "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp"
+    imageAlt: "NFC 태그를 자동화 블록에 연결하는 iPhone"
+    platforms: "iOS"
+
+  - title: "iPhone, iPad, Mac 사이 iCloud 동기화"
+    body: "<p>바코드 스캔 기록이 같은 iCloud 계정의 모든 기기에서 동기화돼요. iPhone으로 진열대의 상품을 스캔하고, iPad에서 목록을 검토하고, <a href=\"/ko/blog/nfc-cool-comes-to-mac/\">Mac</a>에서 제목을 붙여 공유하세요. 기록은 하나로 맞춰져 있어서 손으로 옮길 게 없어요.</p>"
+    imagePath: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
+    imageAlt: "iPhone, iPad, Mac에서 동기화되는 NFC.cool"
+    platforms: "iOS"
+
+specsTitle: "지원 형식(iOS 19가지, Android 13가지)"
+specs:
+  - title: "1차원 바코드"
+    items:
+      - "EAN-13, EAN-8"
+      - "UPC-A, UPC-E(iOS는 UPC-A를 EAN-13으로 읽어요)"
+      - "Code 39(iOS는 Mod 43 포함)"
+      - "Code 93, Code 128"
+      - "Codabar"
+      - "Interleaved 2 of 5, ITF-14"
+      - "GS1 DataBar 표준, Expanded, Limited(iOS)"
+  - title: "2차원 코드와 스택형 코드"
+    items:
+      - "QR Code"
+      - "Micro QR(iOS)"
+      - "PDF417"
+      - "Micro PDF417(iOS)"
+      - "Aztec"
+      - "Data Matrix"
+
+pricing:
+  title: "무료와 플래티넘 비교"
+  columns: ["무료", "플래티넘"]
+  rows:
+    - label: "QR 코드와 바코드 읽기"
+      values: ["✓", "✓"]
+    - label: "QR 코드와 바코드 일괄 읽기"
+      values: ["✗", "✓"]
+
+faqTitle: "자주 묻는 질문"
+faq:
+  - question: "바코드 스캐너는 Android에서도 되나요?"
+    answer: "네. Android용 NFC.cool Tools는 EAN, UPC, Code 128, Code 39, Code 93, ITF, Codabar, QR, PDF417, Aztec, Data Matrix까지 13가지 형식을 읽고, 일괄 모드와 멀티 스캔 모드도 있어요. GS1 DataBar, Micro QR, Micro PDF417, 스캔할 때의 웹훅, 검색 엔진 선택은 아직 iPhone 전용이에요."
+  - question: "바코드 여러 개를 한 번에 스캔할 수 있나요?"
+    answer: "네. 일괄 모드를 켜면 카메라가 계속 열려 있고, 찾은 바코드가 모두 목록에 쌓여요. 목록에서 항목을 탭하면 그 바코드로 할 일을 고를 수 있어요."
+  - question: "스캔한 내용을 저장하고 공유할 수 있나요?"
+    answer: "네. 스캔한 내용은 모두 시간과 함께 기록 화면에 남아요. 거기서 즐겨찾기에 넣고, 제목을 붙이고, 공유하세요."
+  - question: "오프라인에서도 스캔되나요?"
+    answer: "스캔 자체는 돼요. 바코드 읽기는 기기 안에서만 이뤄지거든요. 다만 상품 검색은 바코드 번호를 검색 엔진으로 찾는 기능이라 인터넷이 필요해요."
+
+relatedReadingTitle: "더 읽어 보기"
+relatedReading:
+  - title: "URL만이 아니에요: QR 코드에 담을 수 있는 것들"
+    url: "/ko/blog/tap-scan-thrive/"
+  - title: "QR 코드 스캐너와 스튜디오"
+    url: "/ko/features/qr-scanner/"

@@ -51,9 +51,11 @@ Entwickelt habe ich das Ganze mit dem HID OMNIKEY 5022 CL, und er ist auch das e
 Das sind alle Lesegeräte, von denen ich bisher weiß, dass sie mit NFC.cool laufen:
 
 - **HID OMNIKEY 5022 CL** - das Lesegerät, mit dem ich entwickelt und alles durchgetestet habe ([Amazon](https://amzn.to/3SNPi46))
-- **HID OMNIKEY 5422** - von einem Nutzer als funktionierend gemeldet ([Amazon](https://amzn.to/4xZVEwe))
-- **ACS ACR1552U-M1** - von einem Nutzer als funktionierend gemeldet ([Amazon](https://amzn.to/4xZVEwe))
-- **ACS ACR1255U-J1** - von einem Nutzer als funktionierend gemeldet ([Amazon](https://amzn.to/4xZVEwe))
+- **HID OMNIKEY 5422** - von einem Nutzer als funktionierend gemeldet
+- **ACS ACR1552U-M1** - von einem Nutzer als funktionierend gemeldet
+- **ACS ACR1255U-J1** - von einem Nutzer als funktionierend gemeldet
+
+Zum Preisvergleich für die anderen Lesegeräte gibt es hier eine [Amazon-Suche nach externen NFC-Lesegeräten](https://amzn.to/4xZVEwe).
 
 Danke an alle, die mir geschrieben haben. Ich kann nicht jedes Lesegerät auf dem Markt kaufen, jedes Modell nach dem ersten steht also nur deshalb hier, weil jemand es gekauft, ausprobiert und sich die Zeit genommen hat, mir Bescheid zu sagen. Wenn du ein Lesegerät benutzt, das hier fehlt: [Schreib mir](/de/contact/), ob es funktioniert hat oder wo es gehakt hat, und ich nehme es in diesen Beitrag auf.
 

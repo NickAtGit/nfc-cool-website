@@ -59,7 +59,7 @@ specs:
   - title: "Riconoscimento"
     items:
       - "OCR del framework Vision di iOS"
-      - "Alfabeto latino, cirillico e greco"
+      - "Scritture latina, cirillica, araba, cinese, giapponese, coreana, thailandese e devanagari"
       - "Riconoscimento della scrittura a mano"
       - "Rilevamento di più lingue"
       - "Il testo riconosciuto si può modificare dopo la scansione"
@@ -96,7 +96,7 @@ faq:
   - question: "L'OCR funziona senza connessione?"
     answer: "Sì. Vision di iOS si occupa dell'OCR interamente sul dispositivo. Puoi scansionare i documenti e riconoscerne il testo in aereo, in mezzo al bosco, ovunque."
   - question: "Quali lingue riconosce l'OCR?"
-    answer: "Per ora Vision di iOS riconosce l'inglese, il francese, l'italiano, il tedesco, lo spagnolo, il portoghese e il cinese semplificato. In più riconosce la scrittura a mano."
+    answer: "Sulle versioni recenti di iOS, il framework Vision di Apple riconosce più di 30 lingue, tra cui inglese, spagnolo, francese, tedesco, italiano, portoghese, olandese, polacco, turco, russo, ucraino, arabo, cinese, giapponese, coreano, thailandese, vietnamita, indonesiano e hindi. Le versioni meno recenti di iOS ne riconoscono meno. In più riconosce la scrittura a mano."
   - question: "Quanto è preciso l'OCR?"
     answer: "Molto preciso sul testo stampato. Con la scrittura a mano dipende da quanto è ordinata e dal contrasto. In ogni caso il testo riconosciuto si può correggere dopo la scansione."
   - question: "Dove finiscono i documenti scansionati?"

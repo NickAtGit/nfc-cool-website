@@ -90,7 +90,7 @@ Si compras etiquetas en blanco, busca específicamente **ICODE SLIX2** o **ISO 1
 
 No necesitas una impresora Prusa ni ningún hardware especial para trabajar con OpenPrintTag, solo tu móvil. Esta es la parte que más ganas tenía de construir, porque un móvil en el bolsillo es el lector NFC más accesible que existe.
 
-NFC.cool Tools es compatible con OpenPrintTag de forma nativa tanto en [iOS](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-openprinttag-read-write-nfc-spools-phone-en&mt=8) como en [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-openprinttag-read-write-nfc-spools-phone-en), y me aseguré de que la función fuera completamente gratuita.
+NFC.cool Tools es compatible con OpenPrintTag de forma nativa tanto en [iOS](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-openprinttag-read-write-nfc-spools-phone-es&mt=8) como en [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-openprinttag-read-write-nfc-spools-phone-es), y me aseguré de que la función fuera completamente gratuita.
 
 **Leer una etiqueta:**
 1. Abre NFC.cool Tools
@@ -155,7 +155,7 @@ Llevo años viendo cómo la industria de la impresión 3D necesitaba un estánda
 
 **Lo que necesitas:**
 - iPhone 7 o posterior, o un móvil Android con NFC
-- NFC.cool Tools ([App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-openprinttag-read-write-nfc-spools-phone-en&mt=8) / [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-openprinttag-read-write-nfc-spools-phone-en)), gratuito, con OpenPrintTag incluido
+- NFC.cool Tools ([App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-openprinttag-read-write-nfc-spools-phone-es&mt=8) / [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-openprinttag-read-write-nfc-spools-phone-es)), gratuito, con OpenPrintTag incluido
 - Etiquetas NFC ICODE SLIX2 / ISO 15693 en blanco ([Amazon EE. UU.](https://amzn.to/3LTh1fT) / [Amazon Europa](https://amzn.to/4oJpQr4), enlaces de afiliado)
 - Algunas bobinas de filamento para etiquetar
 

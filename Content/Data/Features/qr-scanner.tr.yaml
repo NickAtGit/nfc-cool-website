@@ -24,7 +24,7 @@ capabilities:
   - title: "Geçmiş ve yeniden paylaşım"
     description: "Her tarama cihazda saklanır: içeriği yeniden aç, kopyala, paylaş ya da doğrudan eyleme geri dön."
   - title: "Okuyunca otomatik çalışsın"
-    description: "Kod tarandığı anda bağlantıyı aç ya da ses bağlantısını çal. iPhone'da tarama ayrıca kısayol çalıştırabilir, webhook tetikleyebilir ya da sonucu sesli okuyabilir. NFC taramalarını da besleyen aynı beş kancalı otomasyon."
+    description: "Kod tarandığı anda bağlantıyı aç ya da ses bağlantısını çal. iPhone'da tarama ayrıca kestirme çalıştırabilir, webhook tetikleyebilir ya da sonucu sesli okuyabilir. NFC taramalarını da besleyen aynı beş kancalı otomasyon."
 
 subsectionsTitle: "Tarayıcıdan fazlası"
 subsections:
@@ -50,8 +50,8 @@ subsections:
     imageAlt: "Fener ışığıyla birden çok QR kod ve barkod tarayan iPhone"
     platforms: "iOS · Android"
 
-  - title: "Kısayollar ve App Intents"
-    body: "<p>NFC.cool, hazır eylemleriyle doğrudan iOS Kısayollar uygulamasına bağlanır: son okunan NFC tag'ini al, tag'e mesaj yaz, tarayıcıyı aç ya da son okunan QR kodu getir. Bunları zincirleyip tag okuyan, içeriğini çözen ve sonrasında ne istersen onu başlatan kısayollar kur: otomasyon, kayıt tutma, günlük, aklına ne gelirse. Aynı eylemler iOS 17 ve sonrasındaki kilit ekranı <strong>Tarama Düğmesi</strong> denetimini de besler.</p>"
+  - title: "Kestirmeler ve App Intents"
+    body: "<p>NFC.cool, hazır eylemleriyle doğrudan iOS Kestirmeler uygulamasına bağlanır: son okunan NFC tag'ini al, tag'e mesaj yaz, tarayıcıyı aç ya da son okunan QR kodu getir. Bunları zincirleyip tag okuyan, içeriğini çözen ve sonrasında ne istersen onu başlatan kestirmeler kur: otomasyon, kayıt tutma, günlük, aklına ne gelirse. Aynı eylemler iOS 17 ve sonrasındaki kilit ekranı <strong>Tarama Düğmesi</strong> denetimini de besler.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp"
     imageAlt: "NFC tag'ini otomasyon bloklarına bağlayan iPhone"
     platforms: "iOS"
@@ -103,7 +103,7 @@ pricing:
 faqTitle: "Sık sorulanlar"
 faq:
   - question: "QR tarayıcı Android'de çalışır mı?"
-    answer: "Evet. Android'deki NFC.cool Tools QR kodları ve barkodları tarar, geçmişte saklar; QR Kod Stüdyosu ve ana ekran için QR widget'ı da içinde. Bazı parçalar şimdilik yalnızca iPhone'da: fotoğraflardan ve ekran görüntülerinden kod okuma, Micro QR, Kısayollar, taramada webhook ve sesli sonuç, iCloud eşitleme."
+    answer: "Evet. Android'deki NFC.cool Tools QR kodları ve barkodları tarar, geçmişte saklar; QR Kod Stüdyosu ve ana ekran için QR widget'ı da içinde. Bazı parçalar şimdilik yalnızca iPhone'da: fotoğraflardan ve ekran görüntülerinden kod okuma, Micro QR, Kestirmeler, taramada webhook ve sesli sonuç, iCloud eşitleme."
   - question: "Stüdyo'da üretilen QR kodlar her okuyucuyla uyumlu mu?"
     answer: "Evet. Bunlar isteğe bağlı görsel dokunuşlar taşıyan standart QR kodlar. Her standart okuyucu (iOS Kamera, Google Lens, Android'in hazır tarayıcıları) bunları çözer."
   - question: "Ekran görüntüsünden QR kod tarayabilir miyim?"

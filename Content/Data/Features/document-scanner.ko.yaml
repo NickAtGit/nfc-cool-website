@@ -1,0 +1,110 @@
+slug: "document-scanner"
+backLinkText: "← 모든 기능"
+
+card:
+  title: "OCR 문서 스캐너"
+  description: "iPhone과 iPad에서 테두리를 자동으로 찾고 기기 안에서 OCR까지 처리해 문서를 스캔해요. 문서는 본인의 iCloud로만 동기화되고 NFC.cool로는 오지 않아요. 검색되는 여러 쪽 PDF로 내보내세요."
+  imagePath: "/assets/images/Webflow/document-scan.webp"
+  platforms: "iOS 전용"
+
+hero:
+  title: "OCR 문서 스캐너"
+  subtitle: "테두리를 자동으로 찾고 기울기를 바로잡아 문서를 스캔하세요. 기기 안에서 OCR로 글자를 인식해 검색할 수 있고, 본인의 iCloud로만 동기화돼 NFC.cool은 읽을 수 없어요."
+  platforms: "iOS 전용"
+  heroImagePath: "/assets/images/Webflow/document-scan.webp"
+
+capabilitiesTitle: "이런 걸 할 수 있어요"
+capabilities:
+  - title: "테두리 자동 인식"
+    description: "문서에 카메라를 겨누면 NFC.cool이 네 모서리를 찾아 자동으로 찍어요. 여러 쪽을 스캔할 때는 문서 한 묶음을 한 번에 담을 수 있어요."
+  - title: "원근 보정"
+    description: "비스듬히 찍혔나요? NFC.cool이 페이지를 반듯한 직사각형으로 펴고, 그림자를 지우고, 대비를 높여서 평판 스캐너로 스캔한 것처럼 만들어 줘요."
+  - title: "기기 안에서 처리하는 OCR"
+    description: "글자 인식은 iPhone이나 iPad 안에서 이뤄지고, 문서도 그 안의 텍스트도 NFC.cool로 오지 않아요. 페이지마다 인식한 텍스트가 이미지와 함께 저장되고, 본인의 iCloud로 동기화되며, 앱 안에서 검색할 수 있어요."
+  - title: "텍스트가 들어간 PDF 내보내기"
+    description: "OCR로 인식한 텍스트 레이어를 넣어 여러 쪽짜리 PDF를 만들어요. 어떤 PDF 뷰어에서든 단어를 하나하나 선택하고, 복사하고, 검색할 수 있죠."
+  - title: "간편한 공유와 저장"
+    description: "Mail, 메시지, AirDrop으로 보내거나 파일 앱에 저장하세요. 워터마크도, 가입도, NFC.cool 로고도 없어요."
+
+subsectionsTitle: "스크린샷보다 똑똑하게"
+subsections:
+  - title: "여러 쪽 스캔과 자동 제목"
+    body: "<p>문서가 늘 한 장은 아니죠. NFC.cool은 촬영 사이에도 카메라를 열어 두고, 페이지 순서를 바꾸거나 잘못 찍힌 장을 빼고, 모두 하나의 문서로 묶어 줘요. 내장된 제목 추천 기능이 첫 페이지를 읽고 알맞은 파일 이름을 제안하니, 매번 이름을 바꾸느라 번거로울 일이 없어요.</p>"
+    imagePath: "/assets/images/Webflow/document-scan-detail.webp"
+    imageAlt: "여러 쪽 문서의 세부 화면"
+    platforms: "iOS"
+
+  - title: "사진 보관함에서 가져오기"
+    body: "<p>영수증을 이미 기본 카메라로 찍어 두셨나요? 사진 보관함에서 이미지를 한 장이든 여러 장이든 고르세요. 가져온 사진에도 NFC.cool이 새로 찍을 때와 똑같이 테두리 인식, 원근 보정, OCR을 적용해요. 몇 달 동안 여기저기 흩어진 사진을 뒤늦게 정리할 때 유용해요.</p>"
+    platforms: "iOS"
+
+  - title: "압축률은 원하는 대로"
+    body: "<p>휴대폰으로 만든 PDF는 조금만 방심해도 용량이 금세 불어나요. NFC.cool은 압축률을 설정에서 바꿀 수 있게 해 두었어요. 보관용 고화질과 이메일에 붙이기 좋은 작은 용량 중에서 고르세요. 다시 스캔할 필요는 없어요.</p>"
+    platforms: "iOS"
+
+  - title: "단축어와 App Intents"
+    body: "<p>NFC.cool은 iOS 단축어 앱에 바로 연결되는 동작을 기본으로 제공해요. 마지막으로 읽은 NFC 태그 가져오기, 태그에 메시지 쓰기, 스캐너 열기, 마지막으로 스캔한 QR 코드 가져오기가 있어요. 이 동작을 엮으면 태그를 읽고, 내용을 분석하고, 그다음 원하는 일을 실행하는 단축어를 만들 수 있어요. 자동화든, 기록이든, 일기든 뭐든 좋아요. iOS 17 이상의 잠금 화면 <strong>스캔 버튼</strong> 제어 항목도 같은 동작으로 움직여요.</p>"
+    imagePath: "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp"
+    imageAlt: "NFC 태그를 자동화 블록에 연결하는 iPhone"
+    platforms: "iOS"
+
+  - title: "iPhone, iPad, Mac 사이 iCloud 동기화"
+    body: "<p>문서는 iCloud를 통해 같은 계정의 모든 기기에서 매끄럽게 동기화돼요. iPhone으로 계약서를 스캔하고, iPad에서 검토하고, <a href=\"/ko/blog/nfc-cool-comes-to-mac/\">Mac</a>에서 서명하세요. 보관함이 하나라서 이리저리 내보낼 필요가 없어요. 원본 이미지와 인식한 텍스트가 함께 따라가요.</p>"
+    imagePath: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
+    imageAlt: "iPhone, iPad, Mac에서 동기화되는 NFC.cool"
+    platforms: "iOS"
+
+specsTitle: "기능과 한계"
+specs:
+  - title: "인식"
+    items:
+      - "iOS Vision 프레임워크 OCR"
+      - "라틴 문자, 키릴 문자, 아랍 문자, 한자, 일본어 문자, 한글, 태국 문자, 데바나가리 문자"
+      - "손글씨 인식"
+      - "여러 언어 자동 감지"
+      - "인식한 텍스트는 스캔 후에 수정 가능"
+  - title: "출력"
+    items:
+      - "텍스트 레이어가 들어간 PDF"
+      - "페이지별 JPEG / HEIC 이미지"
+      - "여러 쪽 문서"
+      - "흑백 모드(선택)"
+      - "압축률 설정"
+  - title: "개인정보 보호"
+    items:
+      - "OCR은 모두 기기 안에서 처리"
+      - "문서와 텍스트는 NFC.cool로 업로드되지 않음"
+      - "문서는 저희 서버가 아니라 본인의 iCloud로 동기화"
+
+pricing:
+  title: "무료와 플래티넘 비교"
+  columns: ["무료", "플래티넘"]
+  rows:
+    - label: "문서 스캔"
+      values: ["✓", "✓"]
+    - label: "사진으로 문서 만들기"
+      values: ["✓", "✓"]
+    - label: "OCR"
+      values: ["✓", "✓"]
+    - label: "PDF로 내보내기"
+      values: ["✗", "✓"]
+    - label: "iCloud로 자동 내보내기"
+      values: ["✗", "✓"]
+
+faqTitle: "자주 묻는 질문"
+faq:
+  - question: "OCR은 오프라인에서도 되나요?"
+    answer: "네. OCR은 iOS Vision이 모두 기기 안에서 처리해요. 비행기 안이든 깊은 산속이든 어디서나 문서를 스캔하고 글자를 인식해요."
+  - question: "OCR은 어떤 언어를 지원하나요?"
+    answer: "최신 iOS에서는 Apple의 Vision 프레임워크가 30개가 넘는 언어를 인식해요. 영어, 스페인어, 프랑스어, 독일어, 이탈리아어, 포르투갈어, 네덜란드어, 폴란드어, 튀르키예어, 러시아어, 우크라이나어, 아랍어, 중국어, 일본어, 한국어, 태국어, 베트남어, 인도네시아어, 힌디어 등이에요. 이전 iOS 버전은 인식하는 언어가 더 적어요. 손글씨도 인식해요."
+  - question: "OCR은 얼마나 정확한가요?"
+    answer: "인쇄된 글자는 매우 정확해요. 손글씨는 얼마나 또박또박 썼는지, 대비가 어떤지에 따라 달라져요. 인식한 텍스트는 스캔한 뒤에 언제든 고칠 수 있어요."
+  - question: "스캔한 문서는 어디에 저장되나요?"
+    answer: "기기의 앱 안에 저장돼요. 같은 Apple 계정으로 로그인한 다른 iPhone, iPad, Mac과는 본인의 iCloud로 동기화되고, NFC.cool은 문서를 읽을 수 없어요. 플래티넘에서는 파일 앱으로 자동 내보내기를 켜면 새 문서가 생길 때마다 앱의 iCloud Drive 폴더에 PDF로도 저장돼서 파일 앱에서 볼 수 있어요."
+
+relatedReadingTitle: "더 읽어 보기"
+relatedReading:
+  - title: "주머니 속 문서 스캐너 활용법"
+    url: "/ko/blog/document-scanning-guide/"
+  - title: "3D 스캐너"
+    url: "/ko/features/3d-object-scanner/"

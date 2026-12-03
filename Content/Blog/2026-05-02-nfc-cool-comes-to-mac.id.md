@@ -110,6 +110,6 @@ Aplikasi Mac bukan produk terpisah. Ini adalah aplikasi NFC.cool yang sudah Anda
 
 Jika Anda sudah memiliki NFC.cool di iPhone atau iPad, aplikasinya menunggu Anda di Mac App Store - langganan yang sama, akun yang sama, perpustakaan yang sama.
 
-[Unduh NFC.cool Tools untuk iPhone, iPad, dan Mac](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-cool-comes-to-mac-en&mt=8)
+[Unduh NFC.cool Tools untuk iPhone, iPad, dan Mac](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-cool-comes-to-mac-id&mt=8)
 
-Pengguna Android? [NFC.cool untuk Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-comes-to-mac-en) siap untuk Anda.
+Pengguna Android? [NFC.cool untuk Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-comes-to-mac-id) siap untuk Anda.

@@ -50,6 +50,8 @@ J'ai regardé les mêmes points pour chacune :
 | Achetez pour des salons professionnels | Popl | Conçu autour de la capture de prospects en événement |
 | Voulez une carte physique dont on se souvient | V1CE ou Mobilo | Cartes en métal, en bambou et personnalisées |
 
+Vous hésitez entre NFC.cool et un concurrent précis ? J'ai rédigé des comparatifs détaillés pour [Blinq](/business-card/vs/blinq/), [HiHello](/business-card/vs/hihello/) et [Popl](/business-card/vs/popl/).
+
 ---
 
 ## Si vous voulez une carte de visite numérique gratuite

@@ -10,7 +10,7 @@ ogTitle: "NFC.cool ya está en la Play Store"
 ogDescription: "NFC.cool Tools ya está en Google Play - lectura de NFC y escritura de etiquetas en Android."
 image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
 ---
-> **Actualización, agosto de 2026:** [NFC.cool Business Card](/es/business-card/) ahora también es una app dedicada en Android - [consíguela en Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-es). Las tarjetas que ya existen dentro de NFC.cool Tools siguen funcionando; las nuevas se crean en la app dedicada.
+> **Actualización, agosto de 2026:** [NFC.cool Business Card](/es/business-card/) ahora también es una app dedicada en Android - [consíguela en Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-es). Las tarjetas que ya existen dentro de NFC.cool Tools siguen funcionando; las nuevas se crean en la app dedicada. Desde entonces, el escáner de códigos QR y de barras ha llegado a Android, así que de las funciones de abajo solo los escáneres 3D, de habitaciones y de documentos siguen siendo exclusivos de iOS.
 
 **NFC.cool Tools** ya está disponible en la [Google Play Store](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-es). Tras años en iOS, la versión Android está en marcha - y viene con el NFC.cool Business Card integrado de serie.
 
@@ -28,7 +28,7 @@ La versión Android se centra en el núcleo NFC compartido entre las dos platafo
 
 ## Qué es exclusivo de iOS (por ahora)
 
-Algunas funciones de NFC.cool Tools dependen de hardware de Apple que no tiene equivalente en Android - el sensor LiDAR para el escáner 3D y de habitaciones, el framework Vision para el escáner de documentos, y el escáner QR del sistema que vive dentro de la app Cámara. Esas se quedan en iOS.
+Algunas funciones de NFC.cool Tools dependen de hardware de Apple que no tiene equivalente en Android - el sensor LiDAR para el escáner 3D y de habitaciones, el framework Vision para el escáner de documentos, y el escáner QR del sistema que vive dentro de la app Cámara. En el lanzamiento, esas se quedaron en iOS.
 
 La base de lectura y escritura NFC, en cambio, es idéntica. Todo lo que puedes hacer con una etiqueta en iPhone, puedes hacerlo en Android.
 

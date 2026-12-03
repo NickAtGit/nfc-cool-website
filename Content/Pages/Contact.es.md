@@ -73,7 +73,7 @@ La forma más rápida de contactar con nosotros es por email. Leemos cada mensaj
 
 <details class="faq-item">
 <summary>¿Qué idiomas de OCR se admiten?</summary>
-<p>El escaneo de documentos usa el framework Vision de Apple, que actualmente reconoce inglés, francés, italiano, alemán, español, portugués y chino simplificado. El reconocimiento de escritura a mano se admite en iOS 16 y posteriores.</p>
+<p>El escaneo de documentos usa el framework Vision de Apple. En las versiones actuales de iOS reconoce más de 30 idiomas, entre ellos inglés, español, francés, alemán, italiano, portugués, neerlandés, polaco, turco, ruso, ucraniano, árabe, chino, japonés, coreano, tailandés, vietnamita, indonesio e hindi; las versiones anteriores reconocen menos. También reconoce la escritura a mano.</p>
 </details>
 
 <details class="faq-item">

@@ -95,6 +95,8 @@ Les autres entreprises comparées ont une tarification différente :
 - **Uniqode** affiche son offre Team à 6 $ par utilisateur et par mois.
 - **Popl** donne ses prix lors d'une démo.
 
+Comparez en détail avec un concurrent : [NFC.cool vs Blinq](/business-card/vs/blinq/), [vs HiHello](/business-card/vs/hihello/), [vs Popl](/business-card/vs/popl/).
+
 </section>
 
 <section class="page-section">

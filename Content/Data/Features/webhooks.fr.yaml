@@ -47,7 +47,7 @@ specs:
       - "HTTPS recommandé ; HTTP autorisé en développement"
       - "POST avec `Content-Type: application/json`"
       - "Authentification HTTP Basic facultative (nom d'utilisateur + mot de passe)"
-      - "Identifiants stockés chiffrés dans le trousseau iOS"
+      - "Identifiants stockés chiffrés sur l'appareil (trousseau iOS, Android Keystore)"
   - title: "Charge utile"
     items:
       - "`identifier` - UID du tag ou code scanné"
@@ -82,7 +82,7 @@ faq:
   - question: "Combien d'URL puis-je configurer ?"
     answer: "Une seule URL pour l'instant. Cette même URL reçoit tous les événements de scan, différenciés par les sources activées et le type de contenu."
   - question: "Quelle authentification est prise en charge ?"
-    answer: "L'authentification HTTP Basic - nom d'utilisateur + mot de passe, stockés chiffrés dans le trousseau iOS. Les jetons Bearer, les en-têtes personnalisés et la signature HMAC ne sont pas pris en charge pour le moment."
+    answer: "L'authentification HTTP Basic - nom d'utilisateur + mot de passe, stockés chiffrés sur votre appareil, dans le trousseau iOS ou l'Android Keystore. Les jetons Bearer, les en-têtes personnalisés et la signature HMAC ne sont pas pris en charge pour le moment."
   - question: "Que se passe-t-il si mon serveur est hors ligne ?"
     answer: "Le POST échoue et l'événement est journalisé sur l'appareil. Il n'y a pas encore de file de nouvelles tentatives automatiques ; si votre serveur risque d'être instable, concevez votre gestionnaire pour qu'il soit idempotent en cas de nouvelle tentative, puis relancez le webhook depuis l'historique des scans."
   - question: "Y a-t-il une limite de taille pour la charge utile ?"

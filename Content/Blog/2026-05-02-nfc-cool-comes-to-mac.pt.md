@@ -110,6 +110,6 @@ A app de Mac não é um produto separado. É a mesma app NFC.cool que já conhec
 
 Se já tem a NFC.cool no seu iPhone ou iPad, ela está à sua espera na Mac App Store - a mesma subscrição, a mesma conta, a mesma biblioteca.
 
-[Descarregue o NFC.cool Tools para iPhone, iPad e Mac](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-cool-comes-to-mac-en&mt=8)
+[Descarregue o NFC.cool Tools para iPhone, iPad e Mac](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-cool-comes-to-mac-pt&mt=8)
 
-Utilizador de Android? O [NFC.cool para Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-comes-to-mac-en) também o tem coberto.
+Utilizador de Android? O [NFC.cool para Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-comes-to-mac-pt) também o tem coberto.

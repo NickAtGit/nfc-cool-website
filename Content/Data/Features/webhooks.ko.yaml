@@ -1,0 +1,100 @@
+slug: "webhooks"
+backLinkText: "← 모든 기능"
+
+card:
+  title: "웹훅과 자동화"
+  description: "스캔하는 순간 자동 동작 다섯 가지가 실행돼요. 서버로 POST 전송, 단축어 실행, URL 열기, 결과 읽어 주기, 소리 재생까지. 스캔은 NFC.cool이, 그다음은 직접 정하세요."
+  imagePath: "/assets/images/Webflow/webhook.webp"
+  platforms: "iOS · Android"
+
+hero:
+  title: "웹훅과 자동화"
+  subtitle: "NFC 태그, QR 코드, 바코드를 스캔하는 순간 서버로 POST 전송, URL 열기, 단축어 실행, 소리 내어 읽기, 효과음 재생이 실행돼요. 스캔은 NFC.cool이, 그다음 동작은 직접 정하세요."
+  platforms: "iOS · Android"
+  heroImagePath: "/assets/images/Webflow/webhook.webp"
+
+capabilitiesTitle: "자동 동작 다섯 가지"
+capabilities:
+  - title: "웹훅(지정한 URL로 POST)"
+    description: "스캔에 성공하는 순간 구조화된 JSON 본문을 HTTP POST로 보내요. URL 하나를 넣고, 필요하면 HTTP Basic 인증만 설정하면 끝이에요. iOS와 Android 모두 지원해요."
+  - title: "단축어(iOS)"
+    description: "스캔한 URL이 `shortcuts://` 스킴이면 해당 iOS 단축어를 자동으로 실행해요. 한 번 더 탭할 필요가 없어요. 스캔 데이터를 단축어가 닿는 곳 어디로든 보내세요."
+  - title: "링크 열기(iOS)"
+    description: "내용이 일반 URL이면 Safari(또는 딥 링크로 연결된 앱)에서 자동으로 열어요. ‘탭해서 열기’ 단계를 건너뛰어요."
+  - title: "음성 합성(iOS)"
+    description: "스캔한 내용을 소리 내어 읽어 줘서 손을 쓸 필요가 없어요. 말하는 속도는 조절할 수 있어요. 접근성, 손이 바쁜 작업, 아니면 그냥 확실한 확인용으로 좋아요."
+  - title: "오디오 재생(iOS)"
+    description: "스캔할 때 확인음을 재생해요. 직접 고른 오디오 파일이나 기본 효과음 중 하나를 쓰세요."
+
+subsectionsTitle: "웹훅은 이렇게 작동해요"
+subsections:
+  - title: "트리거: NFC, QR, 바코드"
+    body: "<p>웹훅은 <strong>NFC 스캔</strong>, <strong>QR 스캔</strong>, <strong>바코드 스캔</strong> 세 가지 이벤트에서 실행돼요. 이벤트마다 켜고 끄는 스위치가 따로 있어서, NFC 읽기만 재고 시스템으로 보내고 카메라 스캔은 같은 엔드포인트로 쏟아지지 않게 할 수 있어요. 웹훅 자체는 똑같아요. URL 하나, JSON 데이터 하나, POST 한 번이에요.</p>"
+    platforms: "iOS · Android"
+
+  - title: "데이터 구조"
+    body: "<p>POST 요청마다 이런 모양의 JSON 본문을 보내요.</p><pre><code>{\n  \"identifier\": \"04:A2:7F:1B:5E:80:00\",\n  \"date\": \"2026-05-12T14:23:01Z\",\n  \"content\": \"Filament Spool #1234\",\n  \"tagType\": \"openPrintTag\",\n  \"structured\": {\n    \"material\": \"PLA\",\n    \"color\": \"#FF6F4C\",\n    \"manufacturer\": \"Prusament\",\n    \"uuid\": \"5e8a-7c1d-4f90\"\n  }\n}</code></pre><p><code>tagType</code>과 <code>structured</code>는 <a href=\"/ko/features/nfc-reader-writer/\">OpenPrintTag</a> 같은 특수 형식에만 들어가고, 나머지 스캔은 앞의 세 필드만 보내요. 필드별 상세 설명, 인증, curl 예시, 바로 실행할 수 있는 예제 서버는 <a href=\"/ko/developers/\">개발자 문서</a>에 있어요.</p>"
+    platforms: "iOS · Android"
+
+  - title: "GitHub의 참고용 서버"
+    body: "<p>전체 흐름을 처음부터 끝까지 가장 빨리 확인하는 방법은 <a href=\"https://github.com/NickAtGit/nfc-cool-webhook-server\">GitHub의 웹 서버</a>예요. NFC.cool 웹훅 데이터를 받아 기록하고, 그 구조를 실시간으로 보여 주는 최소한의 예제 서버예요. 클론해서 실행하고, iPhone이 그 서버를 가리키게 한 다음, 스캔이 들어오는 걸 지켜보세요.</p>"
+    platforms: "iOS · Android"
+
+specsTitle: "기술 정보"
+specs:
+  - title: "전송"
+    items:
+      - "HTTPS 권장, 개발 중에는 HTTP도 허용"
+      - "`Content-Type: application/json`으로 POST"
+      - "HTTP Basic 인증(사용자 이름 + 비밀번호, 선택)"
+      - "인증 정보는 기기에 암호화해 저장(iOS 키체인, Android 키스토어)"
+  - title: "데이터"
+    items:
+      - "`identifier`: 태그 UID 또는 스캔한 코드"
+      - "`date`: ISO 8601 타임스탬프"
+      - "`content`: 디코딩한 내용(URL 문자열, 텍스트 등)"
+      - "`tagType`: 구조화된 태그에만 포함(예: `openPrintTag`)"
+      - "`structured`: 구조화된 태그 종류용 중첩 JSON"
+  - title: "이벤트"
+    items:
+      - "NFC 스캔(NDEF 읽기)"
+      - "QR 스캔"
+      - "바코드 스캔"
+      - "이벤트마다 따로 켜고 끄기 가능"
+
+pricing:
+  title: "무료와 플래티넘 비교"
+  columns: ["무료", "플래티넘"]
+  rows:
+    - label: "NFC 및 QR 웹훅"
+      values: ["✗", "✓"]
+    - label: "음성 합성기"
+      values: ["✗", "✓"]
+    - label: "단축어"
+      values: ["✗", "✓"]
+    - label: "iCloud 동기화"
+      values: ["✓", "✓"]
+
+faqTitle: "자주 묻는 질문"
+faq:
+  - question: "Android에서도 되나요?"
+    answer: "네. 웹훅은 iOS용과 Android용 NFC.cool Tools 모두에 들어 있고, JSON 데이터 구조도 두 플랫폼이 같아요. (나머지 네 가지 동작인 단축어 자동 실행, 음성, 오디오, 링크 열기는 iOS 전용이에요.)"
+  - question: "URL은 몇 개까지 설정할 수 있나요?"
+    answer: "지금은 하나예요. 모든 스캔 이벤트가 같은 URL로 가고, 어떤 이벤트를 켰는지와 데이터 종류로 구분해요."
+  - question: "어떤 인증 방식을 지원하나요?"
+    answer: "HTTP Basic 인증을 지원해요. 사용자 이름과 비밀번호는 기기 안의 iOS 키체인이나 Android 키스토어에 암호화해 저장해요. Bearer 토큰, 사용자 지정 헤더, HMAC 서명은 아직 지원하지 않아요."
+  - question: "서버가 꺼져 있으면 어떻게 되나요?"
+    answer: "POST가 실패하고, 그 이벤트는 기기에 기록돼요. 아직 자동 재시도 대기열은 없어요. 서버가 불안정할 수 있다면 같은 요청을 다시 받아도 문제없게(멱등하게) 처리하도록 만들고, 스캔 기록에서 다시 보내세요."
+  - question: "데이터 크기 제한이 있나요?"
+    answer: "NFC.cool이 정해 둔 제한은 없어요. 태그에 담기는 데이터 자체가 NFC 표준의 한계를 따르는데, 일반적인 NDEF 태그라면 몇 KB 정도예요."
+  - question: "실제로 작동하는 모습은 어디서 볼 수 있나요?"
+    answer: "<a href=\"https://github.com/NickAtGit/nfc-cool-webhook-server\">GitHub의 웹 서버</a>를 클론해서 로컬에서 실행하고, 앱이 그 서버를 가리키게 하세요. 스캔할 때마다 실시간으로 들어오는 게 보여요."
+
+relatedReadingTitle: "더 읽어 보기"
+relatedReading:
+  - title: "OpenPrintTag: 스마트 3D 프린팅 스풀 읽고 쓰기"
+    url: "/ko/blog/openprinttag-read-write-nfc-spools-phone/"
+  - title: "서버 없이 NFC 태그 스캔 횟수 세는 법"
+    url: "/ko/blog/count-nfc-tag-scans/"
+  - title: "NFC 읽기 및 쓰기"
+    url: "/ko/features/nfc-reader-writer/"

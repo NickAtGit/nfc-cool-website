@@ -10,7 +10,7 @@ import SiteKit
 /// renderer) means adding a language is a data edit, not a code edit, and a
 /// missing translation is a single thing the `i18n-check` gate can see:
 /// `SiteStringKey.allCases` is the contract the checker enumerates against the
-/// catalog. The dynamic per-tag keys (`tagName_<slug>` / `tagDesc_<slug>`) are
+/// catalog. The dynamic per-tag keys (`tagName_<slug>` / `tagDesc_<slug>` / `tagProduct_<slug>`) are
 /// not enum cases - they vary with the tag vocabulary and are resolved by raw key.
 enum SiteStringKey: String, CaseIterable {
    case blogBack, blogBackTo, blogRelated, blogNewerPost, blogOlderPost, blogPostNavigation, blogRssFeed
@@ -23,6 +23,7 @@ enum SiteStringKey: String, CaseIterable {
    case trustRatings, trustRatingsWorldwide
    case teamButtonKicker, teamButtonLabel
    case partnerButtonKicker, partnerButtonLabel, demoButtonKicker, demoButtonLabel
+   case errorPageTitle, errorPageMessage
 }
 
 extension BuildContext {

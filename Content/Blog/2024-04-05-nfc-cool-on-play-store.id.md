@@ -10,7 +10,7 @@ ogTitle: "NFC.cool kini hadir di Play Store"
 ogDescription: "NFC.cool Tools kini tersedia di Google Play - pemindaian NFC dan penulisan tag di Android."
 image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
 ---
-> **Pembaruan, Agustus 2026:** [NFC.cool Business Card](/id/business-card/) kini juga menjadi aplikasi tersendiri di Android - [dapatkan di Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-id). Kartu yang sudah ada di dalam NFC.cool Tools tetap berfungsi; kartu baru dibuat di aplikasi khusus tersebut.
+> **Pembaruan, Agustus 2026:** [NFC.cool Business Card](/id/business-card/) kini juga menjadi aplikasi tersendiri di Android - [dapatkan di Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-id). Kartu yang sudah ada di dalam NFC.cool Tools tetap berfungsi; kartu baru dibuat di aplikasi khusus tersebut. Sejak itu, pemindai kode QR dan barcode juga sudah hadir di Android, jadi dari fitur di bawah ini, hanya pemindai 3D, ruangan, dan dokumen yang masih khusus iOS.
 
 **NFC.cool Tools** kini tersedia di [Google Play Store](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-id). Setelah bertahun-tahun hadir di iOS, versi Android kini telah tersedia - dan dilengkapi dengan NFC.cool Business Card yang sudah disertakan di dalamnya.
 
@@ -28,7 +28,7 @@ Versi Android berfokus pada permukaan NFC inti yang dibagikan di kedua platform:
 
 ## Apa yang masih hanya iOS (untuk saat ini)
 
-Beberapa fitur di NFC.cool Tools bergantung pada perangkat keras Apple yang tidak memiliki padanannya di Android - sensor LiDAR untuk pemindaian 3D dan pemindaian ruangan, framework Vision untuk pemindaian dokumen, dan pemindai kode QR sistem yang ada di balik aplikasi Kamera. Fitur-fitur tersebut tetap hanya untuk iOS.
+Beberapa fitur di NFC.cool Tools bergantung pada perangkat keras Apple yang tidak memiliki padanannya di Android - sensor LiDAR untuk pemindaian 3D dan pemindaian ruangan, framework Vision untuk pemindaian dokumen, dan pemindai kode QR sistem yang ada di balik aplikasi Kamera. Fitur-fitur tersebut hanya tersedia untuk iOS saat peluncuran.
 
 Namun permukaan baca dan tulis NFC-nya identik. Apa pun yang bisa Anda lakukan dengan tag di iPhone, bisa Anda lakukan di Android.
 

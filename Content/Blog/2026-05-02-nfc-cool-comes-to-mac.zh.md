@@ -110,6 +110,6 @@ Mac App 不是一个单独的产品。它就是你早已熟悉的那个 NFC.cool
 
 如果你的 iPhone 或 iPad 上已经有了 NFC.cool，那它就在 Mac App Store 里等着你：同一个订阅，同一个账户，同一个库。
 
-[为 iPhone、iPad 和 Mac 下载 NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-cool-comes-to-mac-en&mt=8)
+[为 iPhone、iPad 和 Mac 下载 NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-cool-comes-to-mac-zh&mt=8)
 
-是 Android 用户？[NFC.cool for Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-comes-to-mac-en) 同样为你准备好了。
+是 Android 用户？[NFC.cool for Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-comes-to-mac-zh) 同样为你准备好了。

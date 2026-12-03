@@ -90,7 +90,7 @@ OpenPrintTag هو صيغة بيانات مفتوحة وشاملة لمواد ا�
 
 لست بحاجة إلى طابعة Prusa أو أي عتاد خاص للتعامل مع OpenPrintTag، بل هاتفك فقط. هذا هو الجزء الذي كنت أكثر حماسًا لبنائه، لأن الهاتف الذي في جيبك هو أيسر قارئ NFC متاح على الإطلاق.
 
-يدعم NFC.cool Tools معيار OpenPrintTag أصليًا على كلٍّ من [iOS](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-openprinttag-read-write-nfc-spools-phone-en&mt=8) و[Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-openprinttag-read-write-nfc-spools-phone-en)، وقد حرصتُ على أن تكون الميزة مجانية بالكامل.
+يدعم NFC.cool Tools معيار OpenPrintTag أصليًا على كلٍّ من [iOS](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-openprinttag-read-write-nfc-spools-phone-ar&mt=8) و[Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-openprinttag-read-write-nfc-spools-phone-ar)، وقد حرصتُ على أن تكون الميزة مجانية بالكامل.
 
 **قراءة وسم:**
 1. افتح NFC.cool Tools
@@ -155,7 +155,7 @@ OpenPrintTag هو صيغة بيانات مفتوحة وشاملة لمواد ا�
 
 **ما تحتاج إليه:**
 - iPhone 7 أو أحدث، أو هاتف Android مزوّد بـNFC
-- NFC.cool Tools ([App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-openprinttag-read-write-nfc-spools-phone-en&mt=8) / [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-openprinttag-read-write-nfc-spools-phone-en))، مجاني، مع تضمين OpenPrintTag
+- NFC.cool Tools ([App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-openprinttag-read-write-nfc-spools-phone-ar&mt=8) / [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-openprinttag-read-write-nfc-spools-phone-ar))، مجاني، مع تضمين OpenPrintTag
 - وسوم NFC فارغة من نوع ICODE SLIX2 / ISO 15693 ([Amazon US](https://amzn.to/3LTh1fT) / [Amazon Europe](https://amzn.to/4oJpQr4)، روابط تسويق بالعمولة)
 - بعض بكرات الخيوط لوسمها
 

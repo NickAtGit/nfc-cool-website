@@ -68,7 +68,7 @@ image: "/assets/images/og-landing-v2.webp"
 
 # Çevrimiçi NFC Okuyucu
 
-Bunu, NFC tag'ini doğrudan tarayıcından okuyabilesin diye yaptım: uygulama yok, kayıt yok. *Tag Okut*'a dokun, telefonunu tag'e tut, içeriği hemen belirsin. *Yaz* sekmesine geçip tag'e bağlantı ya da metin de yazabilirsin. Her şey senin telefonunda çalışır ve okuttuğun hiçbir şey oradan çıkmaz.
+Bunu, NFC tag'ini doğrudan tarayıcından okuyabilesin diye yaptım: uygulama yok, kayıt yok. *NFC oku*'ya dokun, telefonunu tag'e tut, içeriği hemen belirsin. *Yaz* sekmesine geçip tag'e bağlantı ya da metin de yazabilirsin. Her şey senin telefonunda çalışır ve okuttuğun hiçbir şey oradan çıkmaz.
 
 <div class="nfc-hero-reqs"><span class="platform-pill is-android"><svg class="platform-pill-icon" viewBox="2 2 20 20" fill="none" aria-hidden="true"><path d="M8.4 3 9.9 5.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M15.6 3 14.1 5.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M5.5 10.4a6.5 6.5 0 0 1 13 0Z" fill="currentColor"/><circle cx="9.6" cy="7.9" r="1" fill="#fff"/><circle cx="14.4" cy="7.9" r="1" fill="#fff"/><rect x="5.6" y="11.3" width="12.8" height="7.3" rx="1.5" fill="currentColor"/><rect x="2.4" y="11.6" width="2.4" height="6" rx="1.2" fill="currentColor"/><rect x="19.2" y="11.6" width="2.4" height="6" rx="1.2" fill="currentColor"/><rect x="7.9" y="18" width="2.4" height="3.9" rx="1.2" fill="currentColor"/><rect x="13.7" y="18" width="2.4" height="3.9" rx="1.2" fill="currentColor"/></svg><span class="platform-pill-label">Android'de Chrome</span></span></div>
 
@@ -312,7 +312,7 @@ Bu sayfadaki okuyucu gündelik işleri görür: tag oku, sık kullanılan verile
 <article class="page-card nfc-feature-card">
 <span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 4 14h6l-1 7 9-11h-6l1-7Z"/></svg></span>
 <h3>Okutunca ne olacağını otomatikleştir</h3>
-<p>Bir tag webhook tetikleyebilir, iOS kısayolu çalıştırabilir, içeriğini sesli okuyabilir ya da kaç kez okutulduğunu sayabilir. <a href="/tr/blog/count-nfc-tag-scans/">NFC tag okumaları nasıl sayılır</a>.</p>
+<p>Bir tag webhook tetikleyebilir, iOS kestirmesi çalıştırabilir, içeriğini sesli okuyabilir ya da kaç kez okutulduğunu sayabilir. <a href="/tr/blog/count-nfc-tag-scans/">NFC tag okumaları nasıl sayılır</a>.</p>
 </article>
 
 <article class="page-card nfc-feature-card">
@@ -350,7 +350,7 @@ Apple, iOS'taki her tarayıcıda NFC'yi kapatıyor; bu yüzden hiçbir web sites
 
 <details class="faq-item">
 <summary>Uygulama olmadan NFC tag okuyup yazabilir miyim?</summary>
-<p>Evet, Android telefonda Chrome'la. Sayfa tarayıcının yerleşik Web NFC'sini kullanıyor, yani kurulacak bir şey yok. Tag okumak için Okut'a dokun ya da Yaz sekmesinden tag'e bağlantı, metin, kişi, Wi-Fi ağı ve dahasını koy.</p>
+<p>Evet, Android telefonda Chrome'la. Sayfa tarayıcının yerleşik Web NFC'sini kullanıyor, yani kurulacak bir şey yok. Tag okumak için NFC oku düğmesine dokun ya da Yaz sekmesinden tag'e bağlantı, metin, kişi, Wi-Fi ağı ve dahasını koy.</p>
 </details>
 
 <details class="faq-item">
@@ -381,7 +381,7 @@ Apple, iOS'taki her tarayıcıda NFC'yi kapatıyor; bu yüzden hiçbir web sites
 
 ## NFC tag'leri her yerde oku ve yaz
 
-Bu sayfa tarayıcıdaki temel işleri kapsıyor. Ücretsiz NFC.cool uygulaması daha ileri gidiyor: her tag'i okuyor ve 25'ten fazla veri türü yazıyor. Bağlantılar, Wi-Fi, kişiler, kısayollar ve dahası, hem iPhone'da hem Android'de. Uygulamayı ben yazıyor, ben sürdürüyorum.
+Bu sayfa tarayıcıdaki temel işleri kapsıyor. Ücretsiz NFC.cool uygulaması daha ileri gidiyor: her tag'i okuyor ve 25'ten fazla veri türü yazıyor. Bağlantılar, Wi-Fi, kişiler, kestirmeler ve dahası, hem iPhone'da hem Android'de. Uygulamayı ben yazıyor, ben sürdürüyorum.
 
 <div class="tap-cta-buttons">
 <a href="/tr/features/nfc-reader-writer/" class="landing-cta-button">NFC Okuma ve Yazma'yı gör</a>

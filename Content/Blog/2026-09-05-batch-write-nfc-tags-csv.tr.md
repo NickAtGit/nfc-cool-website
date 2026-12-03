@@ -47,7 +47,7 @@ Uygulama her değerin nasıl başladığına bakıp eşleşen kayıt türünü s
 - Bağlantı (`https://`, `http://` ya da `www.`) URL kaydı oluyor. Tag'i okut, tarayıcı açsın.
 - `tel:`, `mailto:`, `sms:` ve `geo:` eşleşen eyleme dönüşüyor, yani bir tag numara çevirebilir, e-posta başlatabilir ya da konum açabilir.
 - `WIFI:T:WPA;S:MyNetwork;P:secret;;` Wi-Fi kaydı oluyor; Wi-Fi QR kodunun kullandığı biçimin aynısı. Tek tuzak: bu dizede noktalı virgül var, yani uygulama dosyanın noktalı virgülle ayrıldığını varsayıp satırı parçalara böler. Uygulamada ayracı virgüle ayarla, satır tek parça kalsın.
-- `shortcuts://` bir iOS kısayolu çalıştırıyor.
+- `shortcuts://` bir iOS kestirmesi çalıştırıyor.
 - Geri kalan her şey düz metin olarak yazılıyor.
 
 Her değeri tek satırda tut. Dosya satır satır okunuyor, yani birkaç satıra yayılan bir kişi kartı birkaç tag'e dağılırdı.

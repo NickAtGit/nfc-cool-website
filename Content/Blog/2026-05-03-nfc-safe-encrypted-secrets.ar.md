@@ -93,4 +93,4 @@ author: "Nicolo Stanciu"
 
 NFC Safe هو محاولتي لأخذ تلك المتانة وإضافة الشيء الوحيد الذي كان ينقصها - التشفير. نسخة احتياطية تعيش أطول من الورق، لا يمكن لأي شخص يعثر عليها قراءتها، وتكلّف أقل من فنجان قهوة. هذا هو نوع الأشياء التي أردتُها لنفسي، فبنيتُها.
 
-متوفّر الآن على [NFC.cool Tools لآيفون](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-safe-encrypted-secrets-en&mt=8) و[Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-safe-encrypted-secrets-en).
+متوفّر الآن على [NFC.cool Tools لآيفون](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-safe-encrypted-secrets-ar&mt=8) و[Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-safe-encrypted-secrets-ar).

@@ -77,4 +77,4 @@ image: "/assets/images/Blog/document-scanning-guide.webp"
 
 بالنسبة إلى الإيصالات والعقود والنماذج الموقّعة ومستندات العمل - امسح، ولا تصوّر.
 
-مسح المستندات جزء من [NFC.cool Tools لهاتف iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-document-scanning-guide-en&mt=8) (نسخة Android تركّز على NFC؛ فماسح المستندات يحتاج إلى إطار عمل Vision من Apple).
+مسح المستندات جزء من [NFC.cool Tools لهاتف iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-document-scanning-guide-ar&mt=8) (نسخة Android تركّز على NFC؛ فماسح المستندات يحتاج إلى إطار عمل Vision من Apple).

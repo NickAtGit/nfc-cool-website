@@ -91,7 +91,7 @@ ogDescription: "别再印 500 张最终进垃圾填埋场的名片了。这里�
 - **NFC 卡片或贴纸**：一张链接到你数字资料的实体 NFC 卡片能让你两全其美。你实实在在地递给对方一样东西（那种熟悉的仪式感），但它会立刻在对方手机上打开你的电子名片。无需安装 App，无需打字，只要轻触一下。
 - **带 NFC 贴纸的手机壳**：更简单。把一张 NFC 标签贴在手机壳背面，链接到你的名片。当有人问你要信息时，你只需说：“把你的手机轻触我手机背面就行。”
 
-#### 把你的二维码放上锁屏（iOS）
+#### 把你的二维码放上锁屏
 
 NFC.cool Business Card 的会议模式（Conference Mode）会把你名片的二维码直接固定在锁屏上，整个活动日全程有效。在 iPhone 上它以实时活动（Live Activity）的形式运行，Android 也有同样的模式。这是会议上最快的分享方式：
 
@@ -186,7 +186,7 @@ NFC.cool 的付费方案会显示有多少人浏览和保存了你的名片，�
 - [ ] **下载一款电子名片 App**（我们推荐 [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-zh&mt=8)：在 [iOS](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-zh&mt=8) 和 [Android](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-replace-paper-business-cards-conference-zh) 上均免费）
 - [ ] **创建你的名片**，填上姓名、头衔、公司、联系信息和链接
 - [ ] **加上你的照片**：它能帮人们在活动结束后记住你
-- [ ] **把你的二维码存入 Apple Wallet（iOS）**，方便从锁屏快速调用
+- [ ] **把你的名片添加到 Apple Wallet（iPhone）或 Google Wallet（Android）**，方便快速调用
 - [ ] **可选：订购一张 NFC 卡片或贴纸**，体验实体轻触
 - [ ] **针对具体活动定制你的名片**（演讲详情、特别的行动号召）
 - [ ] **在活动前练习一次轻触/二维码的流程**，让它显得自然

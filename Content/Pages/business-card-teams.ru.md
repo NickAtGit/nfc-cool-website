@@ -95,6 +95,8 @@ NFC.cool Business Card for Teams даёт каждому в компании ц�
 - **Uniqode** указывает для тарифа Team $6 за пользователя в месяц.
 - **Popl** называет цену на демонстрации.
 
+Сравни подробно с одним из конкурентов: [NFC.cool и Blinq](/business-card/vs/blinq/), [HiHello](/business-card/vs/hihello/), [Popl](/business-card/vs/popl/).
+
 </section>
 
 <section class="page-section">

@@ -10,7 +10,7 @@ ogTitle: "NFC.cool artık Play Store'da"
 ogDescription: "NFC.cool Tools Google Play'de yayında: Android'de NFC okuma ve tag yazma."
 image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
 ---
-> **Güncelleme, Ağustos 2026:** [NFC.cool Business Card](/tr/business-card/) artık Android'de de ayrı bir uygulama, [Google Play'den edinebilirsin](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-tr). NFC.cool Tools içindeki mevcut kartlar çalışmayı sürdürüyor; yeniler ayrı uygulamada başlıyor.
+> **Güncelleme, Ağustos 2026:** [NFC.cool Business Card](/tr/business-card/) artık Android'de de ayrı bir uygulama, [Google Play'den edinebilirsin](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-tr). NFC.cool Tools içindeki mevcut kartlar çalışmayı sürdürüyor; yeniler ayrı uygulamada başlıyor. QR kod ve barkod tarayıcı o zamandan beri Android'e de geldi; aşağıdaki özelliklerden yalnızca 3B, oda ve belge tarayıcıları hâlâ iOS'a özel.
 
 **NFC.cool Tools** artık [Google Play Store'da](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-tr). Yıllarca iOS'ta kaldıktan sonra Android sürümü yayında ve içinde gömülü NFC.cool Business Card ile birlikte geliyor.
 
@@ -28,7 +28,7 @@ Android sürümü iki platformun ortak olduğu temel NFC alanına odaklanıyor:
 
 ## Şimdilik yalnızca iOS'ta olanlar
 
-NFC.cool Tools'taki birkaç özellik Android'de karşılığı olmayan Apple donanımına dayanıyor: 3B tarama ile oda taraması için LiDAR algılayıcısı, belge tarama için Vision çerçevesi ve Kamera uygulamasının arkasındaki sistem QR tarayıcısı. Bunlar yalnızca iOS'ta kalıyor.
+NFC.cool Tools'taki birkaç özellik Android'de karşılığı olmayan Apple donanımına dayanıyor: 3B tarama ile oda taraması için LiDAR algılayıcısı, belge tarama için Vision çerçevesi ve Kamera uygulamasının arkasındaki sistem QR tarayıcısı. Bunlar çıkışta yalnızca iOS'ta kaldı.
 
 NFC okuma ve yazma tarafı ise birebir aynı. iPhone'da bir tag'le ne yapabiliyorsan Android'de de yapabilirsin.
 

@@ -36,6 +36,7 @@ enum LocaleNumber {
       "tr": Style(grouping: ".", decimal: ",", digits: nil),
       "ru": Style(grouping: "\u{00A0}", decimal: ",", digits: nil),
       "uk": Style(grouping: "\u{00A0}", decimal: ",", digits: nil),
+      "ko": Style(grouping: ",", decimal: ".", digits: nil),
    ]
 
    private static func style(for locale: String) -> Style {
