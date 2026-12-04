@@ -51,9 +51,11 @@ Bunu üzerine kurduğum ve fiilen sınadığım tek okuyucu HID OMNIKEY 5022 CL.
 NFC.cool ile çalıştığını bugün bildiğim tüm okuyucular:
 
 - **HID OMNIKEY 5022 CL** - üzerine kurduğum ve uçtan uca sınadığım okuyucu ([Amazon](https://amzn.to/3SNPi46))
-- **HID OMNIKEY 5422** - bir kullanıcı çalıştığını bildirdi ([Amazon](https://amzn.to/4xZVEwe))
-- **ACS ACR1552U-M1** - bir kullanıcı çalıştığını bildirdi ([Amazon](https://amzn.to/4xZVEwe))
-- **ACS ACR1255U-J1** - bir kullanıcı çalıştığını bildirdi ([Amazon](https://amzn.to/4xZVEwe))
+- **HID OMNIKEY 5422** - bir kullanıcı çalıştığını bildirdi
+- **ACS ACR1552U-M1** - bir kullanıcı çalıştığını bildirdi
+- **ACS ACR1255U-J1** - bir kullanıcı çalıştığını bildirdi
+
+Diğer okuyucuların fiyatlarını karşılaştırmak için [Amazon'da harici NFC okuyucu araması](https://amzn.to/4xZVEwe) burada.
 
 Yazan herkese teşekkürler. Piyasadaki her okuyucuyu satın alamam, yani ilkinden sonraki her model bu listede biri onu aldığı, denediği ve bana anlatmaya vakit ayırdığı için var. Burada olmayan bir okuyucu kullanıyorsan çalışıp çalışmadığını ya da nerede takıldığını [bana bildir](/tr/contact/), yazıya ekleyeyim.
 

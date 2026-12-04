@@ -73,7 +73,7 @@ The fastest way to reach us is by email. We read every message personally and re
 
 <details class="faq-item">
 <summary>Which OCR languages are supported?</summary>
-<p>Document Scanning uses Apple's Vision framework, which currently recognizes English, French, Italian, German, Spanish, Portuguese, and Simplified Chinese. Handwriting recognition is supported on iOS 16 and later.</p>
+<p>Document Scanning uses Apple's Vision framework. On current iOS it recognizes more than 30 languages, among them English, Spanish, French, German, Italian, Portuguese, Dutch, Polish, Turkish, Russian, Ukrainian, Arabic, Chinese, Japanese, Korean, Thai, Vietnamese, Indonesian and Hindi; older iOS versions recognize fewer. Handwriting is recognized too.</p>
 </details>
 
 <details class="faq-item">

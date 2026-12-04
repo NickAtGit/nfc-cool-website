@@ -36,7 +36,7 @@ NFC cihazları her etkileşimde iki rolden birinde çalışıyor: **etkin** (gü
 
 Apple Pay ile ödeme yaptığında etkin okuyucu ödeme terminali. 13,56 MHz'de bir radyo alanı üretiyor. Senin iPhone'un bu alanın içinde temassız bir kart gibi davranıyor (kart emülasyonu), kendini tanıtıyor ve terminalle az miktarda kriptografik veri alışverişi yapıyor. Kart verin **Güvenli Öğe**'den, yani telefondaki ayrı, donanımsal olarak yalıtılmış çipten hiç çıkmıyor. Dışarı çıkan şey tek kullanımlık bir simge.
 
-Afişteki bir NFC etiketini okuttuğunda roller yer değiştiriyor. Afişin tag'i edilgen, pili yok. Bu kez okuyucu senin iPhone'un: tag'e güç veriyor, tag üzerinde saklı NDEF kayıtlarıyla yanıt veriyor ve iOS ne yapacağına karar veriyor (adresi aç, uygulama başlat, kişi kartı göster, kısayol tetikle). O ikinci yarı, yani tag tarafı, NFC.cool'un yaşadığı yer. Hiçbir şey kurmadan iş başında görmek istersen Android'de [NFC tag'leri doğrudan tarayıcından okuyabilirsin](/tr/online-nfc-reader/).
+Afişteki bir NFC etiketini okuttuğunda roller yer değiştiriyor. Afişin tag'i edilgen, pili yok. Bu kez okuyucu senin iPhone'un: tag'e güç veriyor, tag üzerinde saklı NDEF kayıtlarıyla yanıt veriyor ve iOS ne yapacağına karar veriyor (adresi aç, uygulama başlat, kişi kartı göster, kestirme tetikle). O ikinci yarı, yani tag tarafı, NFC.cool'un yaşadığı yer. Hiçbir şey kurmadan iş başında görmek istersen Android'de [NFC tag'leri doğrudan tarayıcından okuyabilirsin](/tr/online-nfc-reader/).
 
 ---
 

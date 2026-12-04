@@ -59,7 +59,7 @@ specs:
   - title: "Reconhecimento"
     items:
       - "OCR da framework Vision do iOS"
-      - "Alfabetos latino, cirílico e grego"
+      - "Alfabetos latino, cirílico, árabe, chinês, japonês, coreano, tailandês e devanágari"
       - "Reconhecimento de escrita manual"
       - "Deteção de vários idiomas"
       - "O texto reconhecido é editável após a digitalização"
@@ -96,7 +96,7 @@ faq:
   - question: "O OCR funciona offline?"
     answer: "Sim. O Vision do iOS trata do OCR inteiramente no dispositivo. Pode digitalizar e fazer OCR de documentos num avião, no mato, em qualquer lugar."
   - question: "Que idiomas suporta o OCR?"
-    answer: "O Vision do iOS reconhece atualmente inglês, francês, italiano, alemão, espanhol, português e chinês simplificado. O reconhecimento de escrita manual também é suportado."
+    answer: "No iOS atual, a framework Vision da Apple reconhece mais de 30 idiomas, entre eles inglês, espanhol, francês, alemão, italiano, português, neerlandês, polaco, turco, russo, ucraniano, árabe, chinês, japonês, coreano, tailandês, vietnamita, indonésio e hindi. Versões mais antigas do iOS reconhecem menos. A escrita manual também é reconhecida."
   - question: "Qual é a precisão do OCR?"
     answer: "Muito elevada para texto impresso. A precisão da escrita manual depende da clareza e do contraste. Pode editar qualquer texto reconhecido após a digitalização."
   - question: "Onde são guardados os documentos digitalizados?"

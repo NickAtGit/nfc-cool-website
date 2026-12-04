@@ -15,7 +15,7 @@ image: "/assets/images/og-landing-v2.webp"
 
 # Pembaca NFC online
 
-Saya membuat ini agar Anda bisa membaca tag NFC langsung dari browser - tanpa aplikasi, tanpa daftar. Ketuk *Pindai Tag*, dekatkan ponsel ke tag, dan isinya langsung muncul. Beralih ke tab *Tulis* dan Anda bisa menyimpan tautan atau teks ke tag juga. Semuanya berjalan di ponsel Anda, dan tidak ada yang Anda pindai pernah meninggalkannya.
+Saya membuat ini agar Anda bisa membaca tag NFC langsung dari browser - tanpa aplikasi, tanpa daftar. Ketuk *Baca NFC*, dekatkan ponsel ke tag, dan isinya langsung muncul. Beralih ke tab *Tulis* dan Anda bisa menyimpan tautan atau teks ke tag juga. Semuanya berjalan di ponsel Anda, dan tidak ada yang Anda pindai pernah meninggalkannya.
 
 <div class="nfc-hero-reqs"><span class="platform-pill is-android"><svg class="platform-pill-icon" viewBox="2 2 20 20" fill="none" aria-hidden="true"><path d="M8.4 3 9.9 5.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M15.6 3 14.1 5.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M5.5 10.4a6.5 6.5 0 0 1 13 0Z" fill="currentColor"/><circle cx="9.6" cy="7.9" r="1" fill="#fff"/><circle cx="14.4" cy="7.9" r="1" fill="#fff"/><rect x="5.6" y="11.3" width="12.8" height="7.3" rx="1.5" fill="currentColor"/><rect x="2.4" y="11.6" width="2.4" height="6" rx="1.2" fill="currentColor"/><rect x="19.2" y="11.6" width="2.4" height="6" rx="1.2" fill="currentColor"/><rect x="7.9" y="18" width="2.4" height="3.9" rx="1.2" fill="currentColor"/><rect x="13.7" y="18" width="2.4" height="3.9" rx="1.2" fill="currentColor"/></svg><span class="platform-pill-label">Chrome on Android</span></span></div>
 
@@ -297,7 +297,7 @@ Apple memblokir NFC di setiap browser iOS, sehingga tidak ada situs web yang bis
 
 <details class="faq-item">
 <summary>Bisakah saya membaca dan menulis tag NFC tanpa aplikasi?</summary>
-<p>Ya, di ponsel Android menggunakan Chrome. Halaman ini menggunakan Web NFC bawaan browser Anda, jadi tidak ada yang perlu diinstal - ketuk Pindai untuk membaca tag, atau gunakan tab Tulis untuk menaruh tautan, teks, kontak, jaringan Wi-Fi, dan lainnya ke tag.</p>
+<p>Ya, di ponsel Android menggunakan Chrome. Halaman ini menggunakan Web NFC bawaan browser Anda, jadi tidak ada yang perlu diinstal - ketuk Baca NFC untuk membaca tag, atau gunakan tab Tulis untuk menaruh tautan, teks, kontak, jaringan Wi-Fi, dan lainnya ke tag.</p>
 </details>
 
 <details class="faq-item">

@@ -50,6 +50,8 @@ Per ognuna ho guardato le stesse cose:
 | Compri per le fiere | Popl | Nata attorno alla raccolta dei lead agli eventi |
 | Vuoi un biglietto fisico che resti impresso | V1CE o Mobilo | Tessere in metallo, in bambù e personalizzate |
 
+Vuoi confrontare NFC.cool con un singolo concorrente? Ho scritto pagine di confronto dirette per [Blinq](/business-card/vs/blinq/), [HiHello](/business-card/vs/hihello/) e [Popl](/business-card/vs/popl/).
+
 ---
 
 ## Se vuoi un biglietto da visita digitale gratis

@@ -113,6 +113,9 @@ html[lang="ar"] .sk-lang-current {
 /* The tag page's link to its product page points the reading way. */
 [dir="rtl"] .tag-product-arrow { display: inline-block; transform: scaleX(-1); }
 
+/* The 404's link cards point the reading way too. */
+[dir="rtl"] .error-action-arrow { display: inline-block; transform: scaleX(-1); }
+
 /* ============================================================
    Landing (landing.css)
    ============================================================ */

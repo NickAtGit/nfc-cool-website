@@ -77,4 +77,4 @@ Podia simplesmente tirar uma fotografia do documento. As razões para usar antes
 
 Para recibos, contratos, formulários assinados, documentos profissionais - digitalize, não fotografe.
 
-A digitalização de documentos faz parte da [NFC.cool Tools para iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-document-scanning-guide-en&mt=8) (a versão Android foca-se no NFC; o digitalizador de documentos precisa da framework Vision da Apple).
+A digitalização de documentos faz parte da [NFC.cool Tools para iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-document-scanning-guide-pt&mt=8) (a versão Android foca-se no NFC; o digitalizador de documentos precisa da framework Vision da Apple).

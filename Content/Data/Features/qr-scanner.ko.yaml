@@ -1,0 +1,121 @@
+slug: "qr-scanner"
+backLinkText: "← 모든 기능"
+
+card:
+  title: "QR 코드 스캐너와 스튜디오"
+  description: "iPhone과 Android 카메라로 QR 코드를 스캔하고, 내장된 QR 코드 스튜디오에서 모양과 색상, 로고나 이모지를 넣어 나만의 QR 코드를 디자인하세요."
+  imagePath: "/assets/images/Webflow/qr-studio.webp"
+  platforms: "iOS · Android"
+
+hero:
+  title: "QR 코드 스캐너와 스튜디오"
+  subtitle: "iPhone과 Android 카메라로 어떤 QR 코드든 스캔하고, iPhone에서는 스크린샷 속 코드도 읽어요. QR 코드 스튜디오에서 로고와 이모지, 브랜드 색상을 넣어 디자인해 보세요."
+  platforms: "iOS · Android"
+  heroImagePath: "/assets/images/Webflow/qr-studio.webp"
+
+capabilitiesTitle: "이런 걸 할 수 있어요"
+capabilities:
+  - title: "어떤 QR 코드든 스캔"
+    description: "링크, 연락처, Wi-Fi 정보, 캘린더 일정, 전화번호, 이메일, SMS, 위치까지 NFC.cool이 내용의 종류를 알아보고 알맞은 동작을 제안해요. iPhone에서는 결제 링크와 앱 스토어 링크도 알아봐요."
+  - title: "스크린샷 속 QR 코드 인식"
+    description: "iPhone과 iPad에서는 사진 보관함의 이미지를 고르기만 하면 NFC.cool이 그 안의 QR 코드를 찾아 읽어요. 일부가 가려졌거나 대비가 낮은 코드도 괜찮아요."
+  - title: "QR 코드 스튜디오"
+    description: "색상, 둥근 눈 모양, 픽셀 모양을 바꾸고, 가운데에 로고나 이모지(iPhone에서는 Genmoji도)를 넣어 QR 코드를 디자인하세요. 최대 4096×4096 PNG로 내보낼 수 있어요."
+  - title: "기록과 다시 공유"
+    description: "스캔한 코드는 모두 기기에 저장돼요. 내용을 다시 열거나 복사하고, 공유하거나 바로 그 동작으로 돌아가세요."
+  - title: "스캔하면 바로 실행"
+    description: "코드를 스캔하는 순간 링크를 열거나 오디오 링크를 재생해요. iPhone에서는 단축어 실행, 웹훅 전송, 결과 읽어 주기도 돼요. NFC 스캔에 쓰는 자동 동작 다섯 가지를 그대로 쓰거든요."
+
+subsectionsTitle: "스캐너 그 이상"
+subsections:
+  - title: "위젯: 홈 화면에 띄워 두는 QR 코드"
+    body: "<p>자주 공유하는 QR 코드는 <strong>QR 이미지 위젯</strong>으로 iPhone이나 iPad 홈 화면에 올려 두세요. 사무실 Wi-Fi, 명함 링크, 가게 메뉴판이 한눈에 보이고, 앱을 열지 않아도 상대방이 휴대폰으로 바로 스캔할 수 있어요. <strong>마지막 스캔 위젯</strong>은 가장 최근에 스캔한 코드를 보여 줘서 곧바로 다시 공유하기 좋아요. <strong>스캔 버튼 위젯</strong>은 홈 화면이나 잠금 화면에서 스캐너를 바로 열어요. iOS 17 이상에서는 인터랙티브 컨트롤 덕분에 탭 한 번이면 돼요.</p>"
+    imagePath: "/assets/images/Features/qr-scanner-widgets-home-screen.webp"
+    imageAlt: "QR 코드 위젯과 스캔 버튼이 있는 iPhone 홈 화면"
+    platforms: "iOS"
+
+  - title: "Android: QR 위젯, 빠른 설정 타일, 바로가기"
+    body: "<p>Android에서는 <strong>QR 코드 위젯</strong>이 저장해 둔 코드를 테두리에 담아 홈 화면에 보여 줘요. 크기는 조절되고, 제목은 넣어도 빼도 돼요. 위젯 개수에는 제한이 없고, 플래티넘이면 위젯마다 다른 코드를 띄울 수 있어요. 앱을 찾지 않고 바로 스캔하려면 빠른 설정에 <strong>코드 스캔</strong> 타일을 추가하거나, 앱 아이콘을 길게 눌러 같은 바로가기를 고르세요.</p>"
+    platforms: "Android"
+
+  - title: "QR 코드 스튜디오: 픽셀 모양, 색상, 눈, 로고까지 마음대로"
+    body: "<p>QR 코드 스튜디오를 쓰면 스캔은 잘 되면서도 딱딱한 네모 모양에서 벗어날 수 있어요. 픽셀 모양(둥근 모양, 점, 다이아몬드 등), 눈 스타일, 전경색과 배경색, 가운데 들어갈 로고 이미지나 이모지를 고르세요. iPhone에서는 눈마다 스타일을 따로 정하고 Genmoji까지 넣을 수 있어요. 내보내기 크기는 512, 1024, 1536, 2048, 3072, 4096픽셀 여섯 가지예요.</p><p>Android의 스튜디오는 코드 뒤에 사진, 이모지, 기호, 텍스트 같은 그림을 깔 수도 있고, 디자인하는 동안 계속 검사해 줘요. 코드를 읽을 수 없게 만드는 변경이 생기면 그 즉시 알려 줘요.</p>"
+    imagePath: "/assets/images/Features/qr-scanner-studio-card.webp"
+    imageAlt: "로고를 넣은 QR 코드 스튜디오 화면"
+    platforms: "iOS · Android"
+
+  - title: "멀티 스캔, 일괄 읽기, 필요할 때 켜지는 플래시"
+    body: "<p>설정 세 가지면 한 번 쓰고 끝나던 스캐너가 쉬지 않고 이어지는 작업 도구가 돼요. <strong>멀티 스캔</strong>은 카메라를 한 번 켠 채로 코드 여러 개를 스캔해요. <strong>일괄 읽기</strong>는 카메라를 계속 열어 둬서 재고 조사나 행사 체크인에 좋아요. <strong>토치 자동 활성화</strong>는 어두우면 LED를 알아서 켜 줘서 손전등 버튼을 더듬어 찾을 필요가 없어요.</p>"
+    imagePath: "/assets/images/Features/qr-scanner-multi-scan-batch-torch.webp"
+    imageAlt: "플래시를 켜고 QR 코드와 바코드 여러 개를 스캔하는 iPhone"
+    platforms: "iOS · Android"
+
+  - title: "단축어와 App Intents"
+    body: "<p>NFC.cool은 iOS 단축어 앱에 바로 연결되는 동작을 기본으로 제공해요. 마지막으로 읽은 NFC 태그 가져오기, 태그에 메시지 쓰기, 스캐너 열기, 마지막으로 스캔한 QR 코드 가져오기가 있어요. 이 동작을 엮으면 태그를 읽고, 내용을 분석하고, 그다음 원하는 일을 실행하는 단축어를 만들 수 있어요. 자동화든, 기록이든, 일기든 뭐든 좋아요. iOS 17 이상의 잠금 화면 <strong>스캔 버튼</strong> 제어 항목도 같은 동작으로 움직여요.</p>"
+    imagePath: "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp"
+    imageAlt: "NFC 태그를 자동화 블록에 연결하는 iPhone"
+    platforms: "iOS"
+
+  - title: "iPhone, iPad, Mac 사이 iCloud 동기화"
+    body: "<p>스캔 기록과 QR 스튜디오 디자인이 같은 iCloud 계정의 모든 기기에서 동기화돼요. iPad에서 QR 코드를 디자인하고, iPhone에서 공유하고, <a href=\"/ko/blog/nfc-cool-comes-to-mac/\">Mac</a>에서 고치세요. 보관함도 수정 사항도 똑같아서 이리저리 내보낼 필요가 없어요.</p>"
+    imagePath: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
+    imageAlt: "iPhone, iPad, Mac에서 동기화되는 NFC.cool"
+    platforms: "iOS"
+
+specsTitle: "지원하는 코드와 스튜디오 내보내기"
+specs:
+  - title: "QR 종류"
+    items:
+      - "QR Code(버전 1~40)"
+      - "Micro QR(M1~M4, iOS)"
+      - "카메라 한 화면에 담긴 여러 코드"
+      - "사진과 스크린샷 속 코드(iOS)"
+  - title: "스튜디오 내보내기 크기"
+    items:
+      - "512, 1024, 1536, 2048, 3072, 4096픽셀 정사각형 PNG"
+  - title: "스튜디오 꾸미기"
+    items:
+      - "전경색과 배경색"
+      - "픽셀 모양(둥근 모양, 점, 다이아몬드 등)"
+      - "눈 스타일과 모양(iOS에서는 눈마다 따로 설정)"
+      - "가운데 로고(어떤 이미지나 이모지든 가능, iOS 18 이상에서는 Apple 스티커와 Genmoji도)"
+      - "코드 뒤 배경 그림(Android)"
+
+pricing:
+  title: "무료와 플래티넘 비교"
+  columns: ["무료", "플래티넘"]
+  rows:
+    - label: "QR 코드와 바코드 읽기"
+      values: ["✓", "✓"]
+    - label: "QR 코드 만들기"
+      values: ["limited", "✓"]
+    - label: "QR 코드 스튜디오"
+      values: ["limited", "✓"]
+    - label: "QR 메시지 종류"
+      values: ["limited", "✓"]
+    - label: "QR 코드 위젯"
+      values: ["limited", "✓"]
+    - label: "워터마크 없음"
+      values: ["✗", "✓"]
+    - label: "QR 코드와 바코드 일괄 읽기"
+      values: ["✗", "✓"]
+
+faqTitle: "자주 묻는 질문"
+faq:
+  - question: "QR 스캐너는 Android에서도 되나요?"
+    answer: "네. Android용 NFC.cool Tools도 QR 코드와 바코드를 스캔해 기록에 남기고, QR 코드 스튜디오와 홈 화면 QR 위젯도 들어 있어요. 다만 몇 가지는 아직 iPhone 전용이에요. 사진과 스크린샷 속 코드 읽기, Micro QR, 그리고 스캔할 때의 단축어 실행, 웹훅, 음성 읽기, iCloud 동기화가 그래요."
+  - question: "스튜디오에서 만든 QR 코드는 모든 리더에서 읽히나요?"
+    answer: "네. 겉모양만 꾸민 표준 QR 코드라서 iOS 카메라, Google 렌즈, Android 기본 스캐너 등 표준을 따르는 리더라면 모두 읽을 수 있어요."
+  - question: "스크린샷 속 QR 코드도 스캔할 수 있나요?"
+    answer: "네, iPhone과 iPad에서 돼요. 사진 보관함에서 이미지를 고르면 NFC.cool이 그 안의 QR 코드를 모두 찾아내요. 일부가 가려진 코드도 괜찮아요. Android에서는 카메라로 스캔해요."
+  - question: "스튜디오로 만든 코드에 워터마크나 NFC.cool 로고가 들어가나요?"
+    answer: "무료로 만든 코드에는 작은 출처 표시가 들어가요. 플래티넘으로 만든 코드에는 워터마크가 없어서 온전히 내 디자인만 남아요."
+
+relatedReadingTitle: "더 읽어 보기"
+relatedReading:
+  - title: "개성 있는 QR 코드 디자인하기"
+    url: "/ko/blog/flair-qr-codes/"
+  - title: "URL만이 아니에요: QR 코드에 담을 수 있는 것들"
+    url: "/ko/blog/tap-scan-thrive/"
+  - title: "NFC 명함과 QR 코드, 네트워킹에는 뭐가 나을까요?"
+    url: "/ko/blog/nfc-business-card-vs-qr-code/"

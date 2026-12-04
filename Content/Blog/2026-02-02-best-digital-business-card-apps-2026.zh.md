@@ -50,6 +50,8 @@ ogDescription: "七款电子名片 App，按买的人是谁来分类，价格都
 | 为展会采购 | Popl | 围绕活动线索获取打造 |
 | 想要一张让人记住的实体名片 | V1CE 或 Mobilo | 金属、竹制和定制名片 |
 
+想把 NFC.cool 和某一个对手单独比较？我为 [Blinq](/business-card/vs/blinq/)、[HiHello](/business-card/vs/hihello/) 和 [Popl](/business-card/vs/popl/) 各写了一篇对比页面。
+
 ---
 
 ## 如果你想要免费的电子名片

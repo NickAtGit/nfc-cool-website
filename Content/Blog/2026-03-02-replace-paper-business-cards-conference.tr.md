@@ -91,7 +91,7 @@ Bu isteğe bağlı ama iyi bir izlenim bırakıyor:
 - **NFC kart ya da etiket.** Dijital profiline giden fiziksel bir NFC kart sana iki dünyanın da en iyisini veriyor. Karşındakine fiziksel bir şey uzatıyorsun (tanıdık ritüel) ama bu, dijital kartını anında onun telefonunda açıyor. Uygulama kurmak yok, yazmak yok. Yalnızca bir okutma.
 - **NFC etiketli telefon kılıfı.** Daha da yalını. Kartına bağlanan bir NFC tag'ini telefon kılıfının arkasına yapıştır. Biri bilgini istediğinde "telefonunu benimkinin arkasına okut" demen yeterli.
 
-#### QR kodunu kilit ekranına koy (iOS)
+#### QR kodunu kilit ekranına koy
 
 NFC.cool Business Card'ın Konferans Modu, kartının QR kodunu tam bir etkinlik günü boyunca doğrudan kilit ekranına sabitliyor; iPhone'da Canlı Etkinlik olarak çalışıyor, aynı mod Android'de de var. Konferanslarda en hızlı paylaşım yolu bu:
 
@@ -186,7 +186,7 @@ Sırasıyla yapman gereken her şey:
 - [ ] **Dijital kartvizit uygulaması indir** ([NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-tr&mt=8) öneriyoruz; [iOS](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-tr&mt=8) ve [Android](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-replace-paper-business-cards-conference-tr) sürümlerinde ücretsiz)
 - [ ] **Kartını oluştur:** ad, unvan, şirket, iletişim bilgileri ve bağlantılar
 - [ ] **Fotoğrafını ekle;** etkinlikten sonra seni hatırlamalarına yardım ediyor
-- [ ] **QR kodunu Apple Wallet'a kaydet (iOS)**, kilit ekranından hızlı ulaş
+- [ ] **Kartını Apple Wallet'a (iPhone) ya da Google Wallet'a (Android) ekle**, hızlıca ulaş
 - [ ] **İsteğe bağlı: NFC kart ya da etiket sipariş et**, fiziksel okutma deneyimi için
 - [ ] **Kartını o etkinliğe göre özelleştir** (konuşma bilgileri, özel çağrı)
 - [ ] **Okutma ve QR akışını bir kez prova et** ki doğal gelsin

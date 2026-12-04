@@ -87,4 +87,4 @@ ogDescription: "منحتُ NFC.cool دعمًا كاملًا لـAmiibo - امس�
 
 لم يعد ذلك الرفّ بجوار مكتبي مجرد زينة. لقد صار ميزة.
 
-إن أردت تجربتها، فأدوات Amiibo موجودة في NFC.cool على [iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-amiibo-iphone-android-read-collect-backup-en&mt=8) و[Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-amiibo-iphone-android-read-collect-backup-en)، إلى جوار كل ما بنيته لقراءة الوسوم والكتابة عليها. أحضِر مفاتيحك الخاصة، والمس مجسّمًا، وانظر إلى ما ظل تطبيقك يتجاهله في صمت طوال هذا الوقت.
+إن أردت تجربتها، فأدوات Amiibo موجودة في NFC.cool على [iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-amiibo-iphone-android-read-collect-backup-ar&mt=8) و[Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-amiibo-iphone-android-read-collect-backup-ar)، إلى جوار كل ما بنيته لقراءة الوسوم والكتابة عليها. أحضِر مفاتيحك الخاصة، والمس مجسّمًا، وانظر إلى ما ظل تطبيقك يتجاهله في صمت طوال هذا الوقت.

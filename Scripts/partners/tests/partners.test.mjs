@@ -143,7 +143,7 @@ test('foundingLine writes the count in the page language', () => {
 test('every locale page carries the strings the script fills in', () => {
   const dir = new URL('../../../Content/Pages/', import.meta.url);
   const pages = readdirSync(dir).filter(f => /^business-card-partners(\.[a-z]{2})?\.md$/.test(f));
-  assert.equal(pages.length, 13);
+  assert.equal(pages.length, 14);
   for (const file of pages) {
     const text = readFileSync(new URL(file, dir), 'utf8');
     const attr = name => (text.match(new RegExp(`${name}="([^"]*)"`)) || [])[1] || '';

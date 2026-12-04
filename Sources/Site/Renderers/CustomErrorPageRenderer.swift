@@ -3,17 +3,35 @@ import SiteKit
 
 /// Brand-styled 404 page. Replaces SiteKit's default ErrorPageRenderer.
 ///
-/// Emits `404.html` at the locale root (`/404.html`, `/de/404.html`, `/ja/404.html`).
+/// Emits `404.html` at the locale root (`/404.html`, `/de/404.html`, `/ko/404.html`).
 /// Cloudflare Pages and GitHub Pages both pick these up as the catch-all
 /// 404 response for the matching locale subtree.
+///
+/// The title and message are catalog strings (`errorPageTitle`,
+/// `errorPageMessage`), so `i18n-check` demands them for every locale; they
+/// used to be an inline `switch` with only `de` and `ja`, and every other
+/// locale silently got English. The four link labels are the locale's own nav
+/// titles for the same URLs, so the 404 always names a page the way the header
+/// does, with no second copy to drift.
 struct CustomErrorPageRenderer: Renderer {
    func render(context: BuildContext) throws -> [OutputFile] {
       let helper = OutputFileRenderer(context: context)
       let locale = context.uiStrings.locale
       let defaultLang = context.config.effectiveDefaultLanguage
 
-      let strings = Self.strings(for: locale)
       let basePath = context.router.homePath()
+      let nav = context.config.localization?.localeOverrides?[locale]?.navigation ?? context.config.navigation
+      func label(_ url: String, _ fallback: String) -> String {
+         nav?.items.first { $0.url == url }?.title ?? fallback
+      }
+      let strings = (
+         title: context.s(.errorPageTitle),
+         message: context.s(.errorPageMessage),
+         linkHome: label("/", "Home"),
+         linkFeatures: label("/features/", context.s(.featuresLabel)),
+         linkBlog: label("/blog/", "Blog"),
+         linkSupport: label("/contact/", "Support")
+      )
 
       let head = helper.buildHead(
          title: "\(strings.title) - \(context.config.name)",
@@ -64,49 +82,5 @@ struct CustomErrorPageRenderer: Renderer {
          outputPath = context.outputDirectory.appendingPathComponent(locale).appendingPathComponent("404.html")
       }
       return [OutputFile(outputPath: outputPath, content: html)]
-   }
-
-   // MARK: - Localized strings (inline, since SiteKit's uiStrings only has
-   //         the generic 404 message; we want a friendlier copy).
-
-   private struct LocalizedStrings {
-      let title: String
-      let message: String
-      let linkHome: String
-      let linkFeatures: String
-      let linkBlog: String
-      let linkSupport: String
-   }
-
-   private static func strings(for locale: String) -> LocalizedStrings {
-      switch locale {
-      case "de":
-         return LocalizedStrings(
-            title: "Seite nicht gefunden",
-            message: "Diese Seite gibt es nicht (mehr). Vielleicht hilft einer dieser Links weiter:",
-            linkHome: "Startseite",
-            linkFeatures: "Funktionen",
-            linkBlog: "Blog",
-            linkSupport: "Support"
-         )
-      case "ja":
-         return LocalizedStrings(
-            title: "ページが見つかりません",
-            message: "お探しのページは存在しないか、移動した可能性があります。以下のリンクが役立つかもしれません。",
-            linkHome: "ホーム",
-            linkFeatures: "機能",
-            linkBlog: "ブログ",
-            linkSupport: "サポート"
-         )
-      default:
-         return LocalizedStrings(
-            title: "Page not found",
-            message: "We couldn't find that page. Here's where you might be looking:",
-            linkHome: "Home",
-            linkFeatures: "Features",
-            linkBlog: "Blog",
-            linkSupport: "Support"
-         )
-      }
    }
 }

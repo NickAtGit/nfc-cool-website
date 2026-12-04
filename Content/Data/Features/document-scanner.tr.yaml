@@ -42,8 +42,8 @@ subsections:
     body: "<p>Telefondan çıkan PDF'ler dikkat etmezsen şişebilir. NFC.cool sıkıştırma oranını ayar olarak sunar, böylece arşiv kalitesiyle e-postaya sığan dosya boyutu arasında yeniden tarama yapmadan seçim yaparsın.</p>"
     platforms: "iOS"
 
-  - title: "Kısayollar ve App Intents"
-    body: "<p>NFC.cool, hazır eylemleriyle doğrudan iOS Kısayollar uygulamasına bağlanır: son okunan NFC tag'ini al, tag'e mesaj yaz, tarayıcıyı aç ya da son okunan QR kodu getir. Bunları zincirleyip tag okuyan, içeriğini çözen ve sonrasında ne istersen onu başlatan kısayollar kur: otomasyon, kayıt tutma, günlük, aklına ne gelirse. Aynı eylemler iOS 17 ve sonrasındaki kilit ekranı <strong>Tarama Düğmesi</strong> denetimini de besler.</p>"
+  - title: "Kestirmeler ve App Intents"
+    body: "<p>NFC.cool, hazır eylemleriyle doğrudan iOS Kestirmeler uygulamasına bağlanır: son okunan NFC tag'ini al, tag'e mesaj yaz, tarayıcıyı aç ya da son okunan QR kodu getir. Bunları zincirleyip tag okuyan, içeriğini çözen ve sonrasında ne istersen onu başlatan kestirmeler kur: otomasyon, kayıt tutma, günlük, aklına ne gelirse. Aynı eylemler iOS 17 ve sonrasındaki kilit ekranı <strong>Tarama Düğmesi</strong> denetimini de besler.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp"
     imageAlt: "NFC tag'ini otomasyon bloklarına bağlayan iPhone"
     platforms: "iOS"
@@ -59,7 +59,7 @@ specs:
   - title: "Tanıma"
     items:
       - "iOS Vision çerçevesiyle OCR"
-      - "Latin, Kiril ve Yunan alfabeleri"
+      - "Latin, Kiril, Arap, Çin, Japon, Kore, Tay ve Devanagari yazıları"
       - "El yazısı tanıma"
       - "Çok dilli algılama"
       - "Tanınan metin taramadan sonra düzenlenebilir"
@@ -96,7 +96,7 @@ faq:
   - question: "OCR çevrimdışı çalışır mı?"
     answer: "Evet. iOS Vision, OCR'ı tamamen cihazda yapar. Uçakta, dağ başında, nerede olursan ol tarayıp metne çevirebilirsin."
   - question: "OCR hangi dilleri destekliyor?"
-    answer: "iOS Vision şu anda İngilizce, Fransızca, İtalyanca, Almanca, İspanyolca, Portekizce ve Basitleştirilmiş Çince tanıyor. Ayrıca el yazısı tanıma da destekleniyor."
+    answer: "Güncel iOS'ta Apple'ın Vision çerçevesi 30'dan fazla dili tanıyor; aralarında İngilizce, İspanyolca, Fransızca, Almanca, İtalyanca, Portekizce, Felemenkçe, Lehçe, Türkçe, Rusça, Ukraynaca, Arapça, Çince, Japonca, Korece, Tayca, Vietnamca, Endonezce ve Hintçe var. Eski iOS sürümleri daha az dil tanıyor. El yazısını da tanıyor."
   - question: "OCR ne kadar isabetli?"
     answer: "Basılı metinde çok yüksek. El yazısında isabet, yazının düzgünlüğüne ve kontrasta bağlı. Tanınan metni taramadan sonra düzenleyebilirsin."
   - question: "Taranan belgeler nerede saklanıyor?"

@@ -73,7 +73,7 @@ Am schnellsten erreichst du uns per E-Mail. Wir lesen jede Nachricht persönlich
 
 <details class="faq-item">
 <summary>Welche OCR-Sprachen werden unterstützt?</summary>
-<p>Das Dokumenten-Scannen nutzt Apples Vision-Framework, das aktuell Englisch, Französisch, Italienisch, Deutsch, Spanisch, Portugiesisch und vereinfachtes Chinesisch erkennt. Handschrifterkennung ist ab iOS 16 verfügbar.</p>
+<p>Das Dokumenten-Scannen nutzt Apples Vision-Framework. Unter aktuellem iOS erkennt es mehr als 30 Sprachen, darunter Englisch, Spanisch, Französisch, Deutsch, Italienisch, Portugiesisch, Niederländisch, Polnisch, Türkisch, Russisch, Ukrainisch, Arabisch, Chinesisch, Japanisch, Koreanisch, Thai, Vietnamesisch, Indonesisch und Hindi; ältere iOS-Versionen erkennen weniger. Handschrift wird ebenfalls erkannt.</p>
 </details>
 
 <details class="faq-item">

@@ -91,7 +91,7 @@ This is optional but makes a big impression:
 - **NFC card or sticker** - A physical NFC card that links to your digital profile gives you the best of both worlds. You physically hand someone something (the familiar ritual), but it instantly opens your digital card on their phone. No app install. No typing. Just a tap.
 - **Phone case with NFC sticker** - Even simpler. Stick an NFC tag on the back of your phone case that links to your card. When someone asks for your info, you just say "tap your phone on the back of mine."
 
-#### Put your QR code on your lock screen (iOS)
+#### Put your QR code on your lock screen
 
 NFC.cool Business Card's Conference Mode pins your card's QR code directly on your lock screen for a full event day - on iPhone it runs as a Live Activity, and Android has the same mode. This is the fastest sharing method at conferences:
 
@@ -186,7 +186,7 @@ Here's everything you need to do, in order:
 - [ ] **Download a digital business card app** (we recommend [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-en&mt=8) - free on [iOS](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-en&mt=8) and [Android](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-replace-paper-business-cards-conference-en))
 - [ ] **Create your card** with name, title, company, contact info, and links
 - [ ] **Add your photo** - it helps people remember you after the event
-- [ ] **Save your QR code to Apple Wallet (iOS)** for quick lock-screen access
+- [ ] **Add your card to Apple Wallet (iPhone) or Google Wallet (Android)** for quick access
 - [ ] **Optional: Order an NFC card or sticker** for the physical tap experience
 - [ ] **Customize your card for the specific event** (talk details, special CTA)
 - [ ] **Practice the tap/QR flow** once before the event so it feels natural

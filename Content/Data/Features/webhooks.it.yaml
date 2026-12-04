@@ -47,7 +47,7 @@ specs:
       - "HTTPS consigliato; HTTP ammesso in fase di sviluppo"
       - "POST con `Content-Type: application/json`"
       - "Autenticazione HTTP Basic facoltativa (nome utente e password)"
-      - "Credenziali salvate cifrate nel Portachiavi di iOS"
+      - "Credenziali salvate cifrate sul dispositivo (Portachiavi di iOS, Android Keystore)"
   - title: "Payload"
     items:
       - "`identifier` - UID del tag o codice scansionato"
@@ -82,7 +82,7 @@ faq:
   - question: "Quanti URL posso configurare?"
     answer: "Per ora uno soltanto. Lo stesso indirizzo riceve tutti gli eventi di scansione, distinti dalle sorgenti che hai attivato e dal tipo di contenuto."
   - question: "Quale autenticazione è supportata?"
-    answer: "L'autenticazione HTTP Basic, con nome utente e password salvati cifrati nel Portachiavi di iOS. Al momento non sono supportati i token Bearer, le intestazioni personalizzate e la firma HMAC."
+    answer: "L'autenticazione HTTP Basic, con nome utente e password salvati cifrati sul dispositivo, nel Portachiavi di iOS o nell'Android Keystore. Al momento non sono supportati i token Bearer, le intestazioni personalizzate e la firma HMAC."
   - question: "Cosa succede se il mio server non risponde?"
     answer: "La POST fallisce e l'evento resta registrato sul dispositivo. Per ora non c'è una coda di reinvio automatico: se il server può risultare instabile, scrivi un gestore idempotente, che regga senza effetti collaterali un secondo invio identico, e rilancia la chiamata dalla cronologia delle scansioni."
   - question: "C'è un limite alla dimensione del payload?"

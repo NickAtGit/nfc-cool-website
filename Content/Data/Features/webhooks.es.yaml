@@ -47,7 +47,7 @@ specs:
       - "HTTPS recomendado; HTTP permitido en desarrollo"
       - "POST con `Content-Type: application/json`"
       - "Autenticación HTTP Basic opcional (nombre de usuario + contraseña)"
-      - "Credenciales guardadas cifradas en el Keychain de iOS"
+      - "Credenciales guardadas cifradas en el dispositivo (Keychain de iOS, Android Keystore)"
   - title: "Payload"
     items:
       - "`identifier` - UID de la etiqueta o código escaneado"
@@ -82,7 +82,7 @@ faq:
   - question: "¿Cuántas URLs puedo configurar?"
     answer: "Una URL actualmente. La misma URL recibe todos los eventos de escaneo, distinguidos por los interruptores de fuente activados y por el tipo de payload."
   - question: "¿Qué autenticación se admite?"
-    answer: "Autenticación HTTP Basic - nombre de usuario + contraseña, guardados cifrados en el Keychain de iOS. Los tokens Bearer, las cabeceras personalizadas y la firma HMAC no se admiten actualmente."
+    answer: "Autenticación HTTP Basic - nombre de usuario + contraseña, guardados cifrados en tu dispositivo, en el Keychain de iOS o en el Android Keystore. Los tokens Bearer, las cabeceras personalizadas y la firma HMAC no se admiten actualmente."
   - question: "¿Qué pasa si mi servidor está sin conexión?"
     answer: "El POST falla y el evento queda registrado en el dispositivo. Hoy no existe una cola de reintentos automática; si tu servidor puede ser inestable, diseña tu handler para que sea idempotente en el reintento y vuelve a dispararlo desde el historial de escaneos."
   - question: "¿Hay un límite de tamaño del payload?"

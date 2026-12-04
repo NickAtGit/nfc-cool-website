@@ -73,7 +73,7 @@ Il modo più rapido per contattarci è l'email. Leggiamo ogni messaggio personal
 
 <details class="faq-item">
 <summary>Quali lingue riconosce l'OCR?</summary>
-<p>La scansione dei documenti si appoggia al framework Vision di Apple, che al momento riconosce inglese, francese, italiano, tedesco, spagnolo, portoghese e cinese semplificato. Il riconoscimento della scrittura a mano è disponibile da iOS 16 in poi.</p>
+<p>La scansione dei documenti si appoggia al framework Vision di Apple. Sulle versioni recenti di iOS riconosce più di 30 lingue, tra cui inglese, spagnolo, francese, tedesco, italiano, portoghese, olandese, polacco, turco, russo, ucraino, arabo, cinese, giapponese, coreano, thailandese, vietnamita, indonesiano e hindi; le versioni meno recenti ne riconoscono meno. Riconosce anche la scrittura a mano.</p>
 </details>
 
 <details class="faq-item">

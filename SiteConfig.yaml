@@ -5,7 +5,7 @@ language: "en"
 
 localization:
   defaultLanguage: "en"
-  languages: ["de", "ja", "pt", "zh", "id", "es", "fr", "ar", "it", "tr", "ru", "uk"]
+  languages: ["de", "ja", "pt", "zh", "id", "es", "fr", "ar", "it", "tr", "ru", "uk", "ko"]
   translationMode: "manual"
   legalLanguage: "de"
   # Localized nav + footer labels. URLs stay locale-agnostic; SiteKit prefixes
@@ -710,6 +710,64 @@ localization:
           - title: "Умови використання"
             url: "/terms/"
           - title: "Книга скарг"
+            url: "https://www.livroreclamacoes.pt/Inicio/"
+    ko:
+      navigation:
+        items:
+          - title: "기능"
+            url: "/features/"
+          - title: "디지털 명함"
+            url: "/business-card/"
+          - title: "팀"
+            url: "/business-card/teams/"
+          - title: "NFC 태그 구매"
+            url: "/affiliate-links/"
+          - title: "온라인 NFC 리더"
+            url: "/online-nfc-reader/"
+          - title: "블로그"
+            url: "/blog/"
+          - title: "앱"
+            url: "/apps/"
+          - title: "고객 지원"
+            url: "/contact/"
+        showSearch: false
+        showThemeToggle: true
+      footer:
+        copyrightName: "NFC.cool"
+        startYear: 2017
+        showAttribution: false
+        links:
+          - title: "기능"
+            url: "/features/"
+          - title: "온라인 NFC 리더"
+            url: "/online-nfc-reader/"
+          - title: "디지털 명함"
+            url: "/business-card/"
+          - title: "팀용 디지털 명함"
+            url: "/business-card/teams/"
+          - title: "NFC 태그"
+            url: "/affiliate-links/"
+          - title: "개발자"
+            url: "/developers/"
+          - title: "리뷰"
+            url: "/reviews/"
+          - title: "다른 앱"
+            url: "/apps/"
+          - title: "소개"
+            url: "/about/"
+          - title: "업데이트 내역"
+            url: "/changelog/"
+          - title: "블로그"
+            url: "/blog/"
+          - title: "고객 지원 및 문의"
+            url: "/contact/"
+          - title: "언론"
+            url: "/press/"
+          - title: "개인정보 보호"
+            url: "/privacy/"
+          - title: "이용약관"
+            url: "/terms/"
+          - title: "불만 접수"
             url: "https://www.livroreclamacoes.pt/Inicio/"
 
 contentDirectory: "Content"

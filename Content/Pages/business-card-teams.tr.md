@@ -95,6 +95,8 @@ Karşılaştırdığımız diğer şirketler planlarını farklı fiyatlandırı
 - **Uniqode** Team planını kullanıcı başına ayda $6 olarak listeliyor.
 - **Popl** fiyatı tanıtım görüşmesinde veriyor.
 
+Tek bir rakiple ayrıntılı karşılaştır: [NFC.cool ve Blinq](/business-card/vs/blinq/), [HiHello](/business-card/vs/hihello/), [Popl](/business-card/vs/popl/).
+
 </section>
 
 <section class="page-section">

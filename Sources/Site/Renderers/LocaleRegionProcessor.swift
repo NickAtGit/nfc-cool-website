@@ -43,6 +43,7 @@ struct LocaleRegionProcessor: OutputProcessor {
       ("tr", "tr-TR", "tr_TR", "🇹🇷", ""),
       ("ru", "ru-RU", "ru_RU", "🇷🇺", ""),
       ("uk", "uk-UA", "uk_UA", "🇺🇦", ""),
+      ("ko", "ko-KR", "ko_KR", "🇰🇷", ""),
    ]
 
    func process(outputDirectory: URL, projectDirectory: URL, themeConfig: ThemeConfig?) throws {

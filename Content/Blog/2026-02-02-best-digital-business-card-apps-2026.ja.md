@@ -50,6 +50,8 @@ ogDescription: "7つのデジタル名刺アプリを、誰が買うのかとい
 | 展示会のために購入する | Popl | イベントでのリード取得を軸に作られている |
 | 記憶に残る物理カードが欲しい | V1CEまたはMobilo | 金属、竹、カスタムのカード |
 
+NFC.coolを特定の競合と比べたいなら、[Blinq](/business-card/vs/blinq/)、[HiHello](/business-card/vs/hihello/)、[Popl](/business-card/vs/popl/)との詳しい比較ページを用意しました。
+
 ---
 
 ## 無料のデジタル名刺が欲しいなら

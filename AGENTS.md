@@ -1,6 +1,6 @@
 # NFC.cool - website
 
-Multi-page marketing site for the NFC.cool brand in thirteen locales (`en` plus `de`, `ja`, `pt`, `zh`, `id`, `es`, `fr`, `ar`, `it`, `tr`, `ru`, `uk` - read the live list from `localization.languages` in `SiteConfig.yaml`), built with [SiteKit](https://github.com/FlineDev/SiteKit-Package). Uses the `blog()` recipe with a set of custom renderers layered on top in `Sources/Site/Main.swift` (landing, per-feature, features index, blog index/post, marketing pages, tag listings, 404, robots.txt, static root files) plus site-specific processors (locale region, OG image, ratings, lang picker, etc.).
+Multi-page marketing site for the NFC.cool brand in fourteen locales (`en` plus `de`, `ja`, `pt`, `zh`, `id`, `es`, `fr`, `ar`, `it`, `tr`, `ru`, `uk`, `ko` - read the live list from `localization.languages` in `SiteConfig.yaml`), built with [SiteKit](https://github.com/FlineDev/SiteKit-Package). Uses the `blog()` recipe with a set of custom renderers layered on top in `Sources/Site/Main.swift` (landing, per-feature, features index, blog index/post, marketing pages, tag listings, 404, robots.txt, static root files) plus site-specific processors (locale region, OG image, ratings, lang picker, etc.).
 
 ## Build & serve
 
@@ -16,6 +16,8 @@ python3 Scripts/lint-russian.py   # Russian-only prose lint (see below)
 python3 Scripts/lint-russian.py --selftest   # check the Russian lint's own rules
 python3 Scripts/lint-ukrainian.py   # Ukrainian-only prose lint (see below)
 python3 Scripts/lint-ukrainian.py --selftest   # check the Ukrainian lint's own rules
+python3 Scripts/lint-korean.py   # Korean-only prose lint (see below)
+python3 Scripts/lint-korean.py --selftest   # check the Korean lint's own rules
 node --test "Scripts/fidget/tests/*.test.mjs"   # /fidget/ toy: GLB contract, three bundle, pure modules
 node --test "Scripts/scenes/tests/*.test.mjs"   # blog phone figures: step controller, tilt spring, swipe vs scroll
 node --test "Scripts/prices/tests/*.test.mjs"   # region-aware prices: data matches the service, region, format
@@ -29,7 +31,7 @@ localizable roots (Blog, Pages, Data/Features, Data/Pricing, Landing), a UI-stri
 `Strings/Localizable.json` left untranslated for some locale, a leftover `⟦TODO⟧`
 scaffold marker, an em/en dash in structured data, or a straight ASCII `"` in the prose of
 a locale that has its own quotation marks (`lint.quoteStyle` in `i18n.yaml`: `de` `„…“`,
-`zh` `“…”`, `ja` `「…」`, `fr` `« … »`, `ar` `«…»`, `ru` `«…»`, `uk` `«…»`; `es`/`pt`/`id`/`it`/`tr` are
+`zh` `“…”`, `ja` `「…」`, `fr` `« … »`, `ar` `«…»`, `ru` `«…»`, `uk` `«…»`, `ko` `“…”`; `es`/`pt`/`id`/`it`/`tr` are
 deliberately absent because ASCII quotes are idiomatic there). Frontmatter, code spans, `<script>`/`<style>`
 blocks, HTML attributes and link targets are exempt from that rule. Structural drift (a
 translation missing an optional section the default language has) and "looks untranslated"
@@ -110,6 +112,29 @@ glossary, the Ukrainian calque traps, the dash-avoidance playbook, and euphony -
 `і`/`й`, which need a phonetic model) is in `Scripts/ukrainian-style-guide.md`; read it before
 editing any `.uk` file.
 
+`Scripts/lint-korean.py` is the fifth, for `ko`. Its centrepiece is the one defect a Korean
+reader spots before any other in tech copy: the wrong particle after a Latin word. The
+particle follows how the word is SAID, so `iPhone` (아이폰, consonant) takes `을/이/은/과/으로`,
+`NFC` (엔에프씨, vowel) takes `를/가/는/와/로`, and `URL`, `Apple`, `NFC.cool` (ending in ㄹ) take
+`을/이/은/과` but `로`; `LATIN_SOUND` is the table for the brand and tech words the site uses.
+Next come spacing (`할수 있어요`, `하는것`, `읽을때`, `안되요`, a spaced `3 개`, a hyphenated
+`NFC-태그`), detected from the syllable's final consonant by Hangul arithmetic rather than a
+word list; the orthography traps (`되요`, `할께요`, `몇일`, `금새`, `앱예요`); loanword spelling
+(`컨텐츠`, `메세지`, `비지니스`, `어플`); `당신` and the formal `-습니까`/`-십시오` (this locale is
+해요체 with the pronoun dropped); the double passive; full-width `，。！？`; and three
+mistranslations in the apps' own Korean that must not leak into prose (`쓰기 NFC`, `잠금 태그`,
+`3D 개체`). Warnings, per hit with a line number: a `-습니다` ending (fine inside a quoted
+review, so not an error), a plain-style `-다.`, the calques `에 의해` / `을 가지고 있` /
+`것이 가능`, and plural `-들` (`태그들`). Run `--selftest` to check the RULES: it pins 77 cases,
+including `갈수록`, `수없이`, `별것` and `함께요`, which are correct Korean that a naive spacing
+rule flags. `--app-glossary` prints every English/Korean pair from the two apps' string
+catalogs, for naming a screen the way the app does. Korea also needed CSS the other
+locales did not: `html[lang^="ko"]` in `theme.css` sets `word-break: keep-all` (without it a
+browser breaks lines inside a word) and a Hangul font stack behind Titillium Web, and the trust
+line glues the count to its counter (`70,660개 평가`, and `70,660件の評価` for `ja` too) via `TrustLine.countSeparator`. The
+register, glossary, particle table and calque traps are in `Scripts/korean-style-guide.md`;
+read it before editing any `.ko` file.
+
 Requires Swift 6.2+ and macOS 26 locally. CI uses `swift-actions/setup-swift@v2` on Ubuntu.
 
 ## Deploy
@@ -127,7 +152,7 @@ If we ever move to Cloudflare Pages, the form already works as-is (Worker is hos
 
 ## Sitemap (what visitors get)
 
-Every localized page lives under `/<lang>/…` for each locale in `localization.languages` (`/de/`, `/ja/`, `/pt/`, `/zh/`, `/id/`, `/es/`, `/fr/`, `/ar/`, `/it/`, `/tr/`, `/ru/`, `/uk/`); the table shows the EN path and its source.
+Every localized page lives under `/<lang>/…` for each locale in `localization.languages` (`/de/`, `/ja/`, `/pt/`, `/zh/`, `/id/`, `/es/`, `/fr/`, `/ar/`, `/it/`, `/tr/`, `/ru/`, `/uk/`, `/ko/`); the table shows the EN path and its source.
 
 | EN path | Source |
 | --- | --- |
@@ -135,7 +160,7 @@ Every localized page lives under `/<lang>/…` for each locale in `localization.
 | `/features/` | `FeaturesIndexRenderer` (lists all features for the locale); each feature card (here and on the home page) is a live 3D scene in hover mode, see `/scenes/` |
 | `/features/{slug}/` | `Content/Data/Features/{slug}{.<lang>}.yaml` via `FeaturePageRenderer` |
 | `/business-card/` | `Content/Pages/business-card{.<lang>}.md` via `MarketingPageRenderer`; pricing table from `Content/Data/Pricing/business-card{.<lang>}.yaml` via `PricingTableRenderer`; the hero is a live 3D scene (see `/scenes/`) |
-| `/business-card/partners/` | `Content/Pages/business-card-partners{.<lang>}.md` (all 13 locales; linked from every footer and every locale's Teams page). The partner programme page: hero with a **live founding count** (`partners/partners.mjs` fetches `https://business.nfc.cool/partners/founding.json` `{left,total,rate,founding_rate}` and swaps the static sentence for the page's `data-line`, e.g. `<left> of <total> founding deals left: 40% for as long as the team pays`; at `left` 0 or on any fetch error the static sentence stays, and it never names the total, which Nico can raise), an **earnings calculator** (a country of sale picked from a dropdown, the United States at 0% tax to start and never guessed from the browser; teams 1-50 starting at 20, people 2-100 starting at 25, monthly/yearly; the seat price is that country's from `prices.json`; Creem takes the country's standard VAT or sales tax (`TAX`, a copy of the service's `web/partners/vat.py`) out of the tax-inclusive price, then its 2% partner fee, and the share is taken from what is left, shown per person in the `data-breakdown` sentence; 20% standard and 40% founding, the founding column capped at the places left; the words around the price come from the calculator's `data-per-month`/`data-per-year`, and every figure is written the way the page's `<html lang>` writes numbers, grouping included, mirroring `LocaleNumber.swift`), how it works, eight partner kinds, the kit, questions. Tests: `node --test "Scripts/partners/tests/*.test.mjs"`. Join and demo links point at business.nfc.cool (the demo badge at the guided tour, `/demo/tour/`) |
+| `/business-card/partners/` | `Content/Pages/business-card-partners{.<lang>}.md` (all 13 locales; linked from every footer and every locale's Teams page). The partner programme page: hero with a **live founding count** (`partners/partners.mjs` fetches `https://business.nfc.cool/partners/founding.json` `{left,total,rate,founding_rate}` and swaps the static sentence for the page's `data-line`, e.g. `<left> of <total> founding deals left: 40% for as long as the team pays`; at `left` 0 or on any fetch error the static sentence stays, and it never names the total, which Nico can raise), an **earnings calculator** (a country of sale picked from a dropdown, the United States at 0% tax to start and never guessed from the browser; teams 1-50 starting at 20, people 2-100 starting at 25, monthly/yearly; the seat price is that country's from `prices.json`; team prices are without VAT since 2026-11-27 (the buyer pays the country's VAT or sales tax on top, so `TAX`, a copy of the service's `web/partners/vat.py`, now only supplies the countries the dropdown offers), Creem takes its 2% partner fee from the price, and the share is taken from what is left, shown per person in the `data-breakdown` sentence; 20% standard and 40% founding, the founding column capped at the places left; the words around the price come from the calculator's `data-per-month`/`data-per-year`, and every figure is written the way the page's `<html lang>` writes numbers, grouping included, mirroring `LocaleNumber.swift`), how it works, eight partner kinds, the kit, questions. Tests: `node --test "Scripts/partners/tests/*.test.mjs"`. Join and demo links point at business.nfc.cool (the demo badge at the guided tour, `/demo/tour/`) |
 | `/business-card/pages/` | `Content/Pages/business-card-pages.md` (EN only, `enOnly` in `i18n.yaml`), pricing from `Content/Data/Pricing/business-card-pages.yaml`. **Unlisted until Pages launches:** `noindex, follow`, out of the sitemap and `llms.txt`, linked from nowhere; to launch, drop the unlisting in `MarketingPageRenderer` / `LlmsTxtFeaturesProcessor` and add a nav link. Five live scenes in `Content/StaticFiles/scenes/bc/bc-scenes.mjs` (`PAGES`), props in `scenes/bc/props/` (Poly Haven CC0; `restaurant_table` is Sketchfab CC BY 4.0, credited at the page's foot: keep the credit while the model is used), phone screens in `scenes/bc/s/page-*.webp` captured from the service (the café ones from the demo page on demo@nfc.cool), stills in `scenes/bc/p/` from `render-poster.mjs <url> <out> 1000x800 <view>`. `?make=page` forwards to the Business Card app's store page (`/pages/make-page.mjs`) |
 | `/apps/` | `Content/Pages/Apps{.<lang>}.md` via `MarketingPageRenderer` - index of the "other apps" lineup (fully localized), linked from the footer only |
 | `/apps/{slug}/` | `Content/Pages/Apps*.md` per-app promo subpages (slugs `moments`, `qr-code-scanner`, `3d-scanner`, `flight-tracker`, `pokemon-quiz`, `ebike-monitor`, `mondego-move`) - EN-only via `enOnly` in `i18n.yaml`, localized URLs get fallback redirects; exception: `moments` (`AppsMoments{.<lang>}.md`) is fully localized; store URLs + JSON-LD ratings live in `Sources/Site/Helpers/AppCatalog.swift` |
@@ -223,7 +248,7 @@ The newsletter form posts cross-origin to a shared Cloudflare Worker; this repo 
 - **Pick a different color scheme or font pairing:** open `Plugin/themes/ThemePreview.html` from the SiteKit-Plugin repo, pick, then update `Theme/theme.yaml`.
 - **Add a language (deterministic):** the gate makes this repeatable - you cannot ship a half-translated locale.
   1. `python3 Scripts/scaffold-locale.py <lang>` - copies every default-language file the locale needs (derived from `i18n.yaml` roots, skipping `enOnly`) to a `.<lang>` sibling with a `⟦TODO:<lang>⟧` banner.
-  2. `SiteConfig.yaml`: append `<lang>` to `localization.languages`; add a `localeOverrides.<lang>` block (nav + footer titles; keep URLs). Also make the **two** per-language code edits, both easy to miss because neither fails a gate: a region row in `LocaleRegionProcessor.swift`'s `regions` table (e.g. `("pt", "pt-PT", "pt_PT", "🇵🇹", "")`) so `<html lang>` / `og:locale` / the lang-picker flag flash are correct, and a style row in `LocaleNumber.swift`'s `styles` table (e.g. `"it": Style(grouping: ".", decimal: ",", digits: nil)`) so the rating trust line groups digits the local way. `LocaleNumber` silently falls back to English separators for an unknown locale, so a missing row ships `4.5 · 70,660` to a reader who expects `4,5 · 70.660`.
+  2. `SiteConfig.yaml`: append `<lang>` to `localization.languages`; add a `localeOverrides.<lang>` block (nav + footer titles; keep URLs). Also make the **two** per-language code edits, both easy to miss because neither fails a gate: a region row in `LocaleRegionProcessor.swift`'s `regions` table (e.g. `("pt", "pt-PT", "pt_PT", "🇵🇹", "")`) so `<html lang>` / `og:locale` / the lang-picker flag flash are correct, and a style row in `LocaleNumber.swift`'s `styles` table (e.g. `"it": Style(grouping: ".", decimal: ",", digits: nil)`) so the rating trust line groups digits the local way. `LocaleNumber` silently falls back to English separators for an unknown locale, so a missing row ships `4.5 · 70,660` to a reader who expects `4,5 · 70.660`. Three more rows mirror those two and fail no gate either: a `formats` entry in `Content/StaticFiles/prices/prices.json` (how the locale writes a price), a `NUMBER_STYLES` entry in `Content/StaticFiles/partners/partners.mjs` (the calculator's grouping), and the locale's path in `LANGS` in `Scripts/prices/tests/built-pages.test.mjs`.
   3. `Strings/Localizable.json`: add a `<lang>` value to every key (and the real `langFlag` / `langName`). The language picker + nav-toggle pick these up via `LangPickerDataProcessor` - no JS edit needed.
   4. Translate every scaffolded file, then delete each `⟦TODO⟧` banner line. Conventions: no em/en dashes (use ` - `), no decorative emojis, Title Case for English titles only, Japanese typography for `.ja`, and feature/pricing tables mirror nfcreader's `PaywallFeatures.swift`.
   5. `swift run Site i18n-check` until it reports `0 error(s)`, then `swift run Site build` and spot-check `/<lang>/`.

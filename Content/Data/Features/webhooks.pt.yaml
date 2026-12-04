@@ -47,7 +47,7 @@ specs:
       - "HTTPS recomendado; HTTP permitido em desenvolvimento"
       - "POST com `Content-Type: application/json`"
       - "Autenticação HTTP Basic opcional (nome de utilizador + palavra-passe)"
-      - "Credenciais guardadas encriptadas no Keychain do iOS"
+      - "Credenciais guardadas encriptadas no dispositivo (Keychain do iOS, Keystore do Android)"
   - title: "Payload"
     items:
       - "`identifier` - UID da tag ou código lido"
@@ -82,7 +82,7 @@ faq:
   - question: "Quantos URLs posso configurar?"
     answer: "Um URL atualmente. O mesmo URL recebe todos os eventos de leitura, distinguidos pelos interruptores de fonte ativados e pelo tipo de payload."
   - question: "Que autenticação é suportada?"
-    answer: "Autenticação HTTP Basic - nome de utilizador + palavra-passe, guardados encriptados no Keychain do iOS. Tokens Bearer, cabeçalhos personalizados e assinatura HMAC não são atualmente suportados."
+    answer: "Autenticação HTTP Basic - nome de utilizador + palavra-passe, guardados encriptados no seu dispositivo, no Keychain do iOS ou no Keystore do Android. Tokens Bearer, cabeçalhos personalizados e assinatura HMAC não são atualmente suportados."
   - question: "O que acontece se o meu servidor estiver offline?"
     answer: "O POST falha e o evento fica registado no dispositivo. Hoje não existe fila de repetição automática; se o seu servidor puder ser instável, conceba o seu handler para ser idempotente na repetição e volte a disparar a partir do histórico de leituras."
   - question: "Existe um limite de tamanho do payload?"

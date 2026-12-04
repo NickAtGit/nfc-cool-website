@@ -15,7 +15,7 @@ image: "/assets/images/og-landing-v2.webp"
 
 # 在线 NFC 读取器
 
-我打造了这个工具，让你能直接从浏览器里读取 NFC 标签：无需 App，无需注册。轻触 *扫描标签*，把手机贴近标签，它的内容会立刻显示出来。切换到 *写入* 标签页，你也可以把一个链接或文本写到标签上。一切都在你的手机上运行，你扫描的任何内容都不会离开它。
+我打造了这个工具，让你能直接从浏览器里读取 NFC 标签：无需 App，无需注册。轻触 *读取 NFC*，把手机贴近标签，它的内容会立刻显示出来。切换到 *写入* 标签页，你也可以把一个链接或文本写到标签上。一切都在你的手机上运行，你扫描的任何内容都不会离开它。
 
 <div class="nfc-hero-reqs"><span class="platform-pill is-android"><svg class="platform-pill-icon" viewBox="2 2 20 20" fill="none" aria-hidden="true"><path d="M8.4 3 9.9 5.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M15.6 3 14.1 5.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M5.5 10.4a6.5 6.5 0 0 1 13 0Z" fill="currentColor"/><circle cx="9.6" cy="7.9" r="1" fill="#fff"/><circle cx="14.4" cy="7.9" r="1" fill="#fff"/><rect x="5.6" y="11.3" width="12.8" height="7.3" rx="1.5" fill="currentColor"/><rect x="2.4" y="11.6" width="2.4" height="6" rx="1.2" fill="currentColor"/><rect x="19.2" y="11.6" width="2.4" height="6" rx="1.2" fill="currentColor"/><rect x="7.9" y="18" width="2.4" height="3.9" rx="1.2" fill="currentColor"/><rect x="13.7" y="18" width="2.4" height="3.9" rx="1.2" fill="currentColor"/></svg><span class="platform-pill-label">Android 上的 Chrome</span></span></div>
 
@@ -297,7 +297,7 @@ Apple 在所有 iOS 浏览器中都封锁了 NFC，因此没有任何网站能�
 
 <details class="faq-item">
 <summary>不用 App 也能读写 NFC 标签吗？</summary>
-<p>可以，在 Android 手机的 Chrome 里就行。本页面使用浏览器内置的 Web NFC，所以无需安装任何东西：轻触扫描即可读取一个标签，或者用写入标签页把链接、文本、联系人、Wi-Fi 网络等内容写到标签上。</p>
+<p>可以，在 Android 手机的 Chrome 里就行。本页面使用浏览器内置的 Web NFC，所以无需安装任何东西：轻触“读取 NFC”即可读取一个标签，或者用写入标签页把链接、文本、联系人、Wi-Fi 网络等内容写到标签上。</p>
 </details>
 
 <details class="faq-item">

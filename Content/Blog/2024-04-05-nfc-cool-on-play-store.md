@@ -10,7 +10,7 @@ ogTitle: "NFC.cool is now on the Play Store"
 ogDescription: "NFC.cool Tools is live on Google Play - NFC scanning and tag writing on Android."
 image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
 ---
-> **Update, August 2026:** [NFC.cool Business Card](/business-card/) is now a dedicated app on Android as well - [get it on Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-en). Existing cards inside NFC.cool Tools keep working; new ones start in the dedicated app.
+> **Update, August 2026:** [NFC.cool Business Card](/business-card/) is now a dedicated app on Android as well - [get it on Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-en). Existing cards inside NFC.cool Tools keep working; new ones start in the dedicated app. The QR code and barcode scanner has come to Android since, so of the features below, only the 3D, room and document scanners are still iOS-only.
 
 **NFC.cool Tools** is now available on the [Google Play Store](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-en). After years on iOS, the Android version is live - and it ships with the bundled NFC.cool Business Card built in.
 
@@ -28,7 +28,7 @@ The Android version focuses on the core NFC surface that's shared across both pl
 
 ## What's iOS-only (for now)
 
-A few features in NFC.cool Tools rely on Apple hardware that has no Android counterpart - the LiDAR sensor for 3D scanning and room scanning, the Vision framework for document scanning, and the system QR scanner that lives behind the Camera app. Those stay iOS-only.
+A few features in NFC.cool Tools rely on Apple hardware that has no Android counterpart - the LiDAR sensor for 3D scanning and room scanning, the Vision framework for document scanning, and the system QR scanner that lives behind the Camera app. Those stayed iOS-only at launch.
 
 The NFC reading and writing surface, however, is identical. Anything you can do with a tag on iPhone, you can do on Android.
 

@@ -92,4 +92,4 @@ NFC.cool Tools 可以导出你后续真正需要的格式：
 
 对于它擅长的东西，结果是真正有用的，而不是玩具。对于其余的部分，要么准备在 Blender 里清理网格，要么接受它的局限。
 
-3D Scan 是 [NFC.cool Tools for iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-3d-scan-feature-en&mt=8) 的一部分。Apple 的 Object Capture 需要 LiDAR 传感器，因此它运行在 Pro 版 iPhone（iPhone 12 Pro 及之后）和 iPad Pro 机型（2020 年及之后）上。
+3D Scan 是 [NFC.cool Tools for iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-3d-scan-feature-zh&mt=8) 的一部分。Apple 的 Object Capture 需要 LiDAR 传感器，因此它运行在 Pro 版 iPhone（iPhone 12 Pro 及之后）和 iPad Pro 机型（2020 年及之后）上。

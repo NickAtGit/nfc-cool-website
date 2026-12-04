@@ -50,6 +50,8 @@ Bei allen habe ich auf dieselben Punkte geachtet:
 | Du kaufst für Messen | Popl | Ganz auf die Lead-Erfassung bei Events ausgelegt |
 | Du willst eine physische Karte, an die man sich erinnert | V1CE oder Mobilo | Karten aus Metall, Bambus oder im eigenen Design |
 
+Willst du NFC.cool mit einem einzelnen Konkurrenten vergleichen? Ich habe direkte Vergleichsseiten für [Blinq](/business-card/vs/blinq/), [HiHello](/business-card/vs/hihello/) und [Popl](/business-card/vs/popl/) geschrieben.
+
 ---
 
 ## Wenn du eine kostenlose digitale Visitenkarte willst

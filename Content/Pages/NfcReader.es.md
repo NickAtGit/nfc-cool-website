@@ -15,7 +15,7 @@ image: "/assets/images/og-landing-v2.webp"
 
 # Lector NFC Online
 
-Lo hice para que puedas leer una etiqueta NFC directamente desde tu navegador - sin app, sin registro. Toca *Escanear una etiqueta*, acerca el móvil a la etiqueta y su contenido aparece al instante. Cambia a la pestaña *Grabar* y también puedes poner un enlace o un texto en una etiqueta. Todo se ejecuta en tu móvil, y nada de lo que escaneas sale nunca de él.
+Lo hice para que puedas leer una etiqueta NFC directamente desde tu navegador - sin app, sin registro. Toca *Leer NFC*, acerca el móvil a la etiqueta y su contenido aparece al instante. Cambia a la pestaña *Grabar* y también puedes poner un enlace o un texto en una etiqueta. Todo se ejecuta en tu móvil, y nada de lo que escaneas sale nunca de él.
 
 <div class="nfc-hero-reqs"><span class="platform-pill is-android"><svg class="platform-pill-icon" viewBox="2 2 20 20" fill="none" aria-hidden="true"><path d="M8.4 3 9.9 5.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M15.6 3 14.1 5.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M5.5 10.4a6.5 6.5 0 0 1 13 0Z" fill="currentColor"/><circle cx="9.6" cy="7.9" r="1" fill="#fff"/><circle cx="14.4" cy="7.9" r="1" fill="#fff"/><rect x="5.6" y="11.3" width="12.8" height="7.3" rx="1.5" fill="currentColor"/><rect x="2.4" y="11.6" width="2.4" height="6" rx="1.2" fill="currentColor"/><rect x="19.2" y="11.6" width="2.4" height="6" rx="1.2" fill="currentColor"/><rect x="7.9" y="18" width="2.4" height="3.9" rx="1.2" fill="currentColor"/><rect x="13.7" y="18" width="2.4" height="3.9" rx="1.2" fill="currentColor"/></svg><span class="platform-pill-label">Chrome en Android</span></span></div>
 
@@ -297,7 +297,7 @@ Apple bloquea el NFC en todos los navegadores de iOS, así que ningún sitio web
 
 <details class="faq-item">
 <summary>¿Puedo leer y grabar etiquetas NFC sin una app?</summary>
-<p>Sí, en un móvil Android con Chrome. La página usa el Web NFC integrado en tu navegador, así que no hay nada que instalar - toca Escanear para leer una etiqueta, o usa la pestaña Grabar para poner en ella un enlace, texto, un contacto, una red Wi-Fi y mucho más.</p>
+<p>Sí, en un móvil Android con Chrome. La página usa el Web NFC integrado en tu navegador, así que no hay nada que instalar - toca Leer NFC para leer una etiqueta, o usa la pestaña Grabar para poner en ella un enlace, texto, un contacto, una red Wi-Fi y mucho más.</p>
 </details>
 
 <details class="faq-item">

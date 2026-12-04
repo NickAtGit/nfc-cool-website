@@ -73,7 +73,7 @@ Bize ulaşmanın en hızlı yolu e-posta. Her mesajı bizzat okuyor ve bir iş g
 
 <details class="faq-item">
 <summary>OCR hangi dilleri destekliyor?</summary>
-<p>Belge tarama Apple'ın Vision çerçevesini kullanıyor; şu anda İngilizce, Fransızca, İtalyanca, Almanca, İspanyolca, Portekizce ve Basitleştirilmiş Çince tanıyor. El yazısı tanıma iOS 16 ve sonrasında destekleniyor.</p>
+<p>Belge tarama Apple'ın Vision çerçevesini kullanıyor. Güncel iOS'ta 30'dan fazla dili tanıyor; aralarında İngilizce, İspanyolca, Fransızca, Almanca, İtalyanca, Portekizce, Felemenkçe, Lehçe, Türkçe, Rusça, Ukraynaca, Arapça, Çince, Japonca, Korece, Tayca, Vietnamca, Endonezce ve Hintçe var; eski iOS sürümleri daha az dil tanıyor. El yazısını da tanıyor.</p>
 </details>
 
 <details class="faq-item">

@@ -1,0 +1,190 @@
+slug: "nfc-reader-writer"
+backLinkText: "← 모든 기능"
+
+card:
+  title: "NFC 읽기 및 쓰기"
+  description: "어떤 NFC 태그든 읽고, 웹 링크, Wi-Fi, 명함, 단축어 등 25가지가 넘는 메시지를 태그에 써요. 태그를 잠그고, 비밀 정보는 NFC 금고로 암호화하세요."
+  imagePath: "/assets/images/Webflow/nfc-card.webp"
+  platforms: "iOS · Android"
+
+hero:
+  title: "NFC 읽기 및 쓰기"
+  subtitle: "iPhone과 Android에서 NFC 태그를 읽고 쓰세요. 갖다 대면 읽고, 링크와 연락처, Wi-Fi를 담아 쓰고, 아무도 못 바꾸게 잠글 수 있어요."
+  platforms: "iOS · Android"
+  heroImagePath: "/assets/images/Webflow/nfc-scan-tag.webp"
+
+capabilitiesTitle: "이런 걸 할 수 있어요"
+capabilities:
+  - title: "모든 NDEF 태그 읽기"
+    description: "NFC 태그에 갖다 대면 NDEF 레코드를 하나하나 보여 줘요. URL, 연락처, 일반 텍스트, MIME 데이터, 앱 실행, 사용자 지정 데이터는 물론 원시 바이트와 태그 기술 종류까지 확인할 수 있어요."
+  - title: "25가지가 넘는 메시지 쓰기"
+    description: "웹사이트, 전화번호, vCard, Wi-Fi 정보, PayPal, Cash App, Venmo, Spotify, YouTube, 단축어, Instagram, X, LinkedIn, TikTok, WhatsApp 등을 태그에 담아요."
+  - title: "잠금과 비밀번호 보호"
+    description: "태그를 영구 읽기 전용으로 만들거나, 비밀번호를 걸어 허가한 기기만 읽고 쓰게 하세요. 산업 현장에서 쓰는 수준으로 태그를 단단히 지켜요."
+  - title: "포맷, 일괄 쓰기, 복제"
+    description: "빈 태그를 포맷하고, 행사나 제품 출시 때는 같은 내용을 태그 여러 개에 한꺼번에 쓰세요. 한 태그의 내용을 다른 태그로 그대로 복제할 수도 있어요."
+  - title: "읽으면 바로 실행"
+    description: "태그에 갖다 대는 순간 iOS 단축어를 실행하고, 결과를 소리 내어 읽고, 웹훅을 보내고, 링크를 자동으로 열어요. 자동 동작 다섯 가지가 한 번 대기로 끝나요."
+
+subsectionsTitle: "흔한 NFC 앱보다 한 단계 더"
+subsections:
+  - title: "NFC 금고: 비밀 정보를 태그 안에서 암호화"
+    body: "<p>NFC 앱은 대부분 태그를 엽서처럼 다뤄요. 휴대폰만 있으면 누구나 읽을 수 있죠. NFC 금고는 태그를 봉인한 봉투처럼 다뤄요. 비밀번호, 복구 문구, 라이선스 키 같은 비밀 정보(어떤 텍스트든 돼요)는 태그에 닿기 전에 기기에서 AES-256으로 먼저 암호화돼요. 태그를 잃어버리거나 도난당해도, 낯선 사람에게 건네도 비밀번호가 없으면 그 내용은 의미 없는 잡음일 뿐이에요.</p><p>암호화 방식이 두 플랫폼에서 똑같아서 iPhone에서 잠근 비밀을 Android에서 열 수 있어요. 어떻게 암호화하는지 자세히 알고 싶다면 <a href=\"/ko/blog/nfc-safe-encrypted-secrets/\">블로그의 NFC 금고 심층 글을 읽어 보세요</a>.</p>"
+    imagePath: "/assets/images/Blog/nfc-safe-encrypted-secrets.webp"
+    imageAlt: "태그에 암호화해 저장한 NFC 금고 비밀 정보"
+    platforms: "iOS · Android"
+
+  - title: "탭 카운터: 태그 ID와 횟수로 태그마다 추적"
+    body: "<p>어떤 NFC 칩은 읽힌 횟수를 하드웨어에서 직접 세요. 탭 카운터는 이 기능을 활용해요. 태그를 설정해 두면, 읽힐 때마다 태그에 담긴 URL, 이메일, SMS, 단축어 끝에 지금까지의 횟수나 태그 고유 ID, 또는 둘 다를 붙여 줘요. 서버도, 인터넷도, 관리할 백엔드도 필요 없어요. 숫자를 세고 바꿔 넣는 일은 칩이 알아서 해요.</p><p>그래서 태그 하나로 어떤 스티커가 몇 번 읽혔는지 알 수 있고, 그 정보로 할 일을 정할 수 있어요. 처음 100번만 데모로 열어 주거나, 명함 반응을 추적하거나, 올라가기만 하는 숫자로 진품임을 증명할 수 있죠. 처음부터 끝까지 따라 해 보고 싶다면 <a href=\"/ko/blog/count-nfc-tag-scans/\">블로그의 탭 카운터 가이드를 읽어 보세요</a>. <a href=\"/ko/tap-counter/\">라이브 데모</a>에서는 태그에 갖다 대면 페이지의 숫자가 올라가는 걸 직접 볼 수 있어요.</p>"
+    imagePath: "/assets/images/Blog/count-nfc-tag-scans.webp"
+    imageAlt: "휴대폰을 NFC 태그에 갖다 대자 읽은 횟수가 올라가는 모습"
+    platforms: "iOS · Android"
+
+  - title: "OpenPrintTag: 3D 프린터 필라멘트 정보를 스풀에"
+    body: "<p>OpenPrintTag는 필라멘트 스풀 정보(소재, 색상, 제조사, UUID, 남은 길이)를 CBOR로 인코딩한 작은 NDEF 레코드에 담는 개방형 표준이에요. NFC.cool은 두 플랫폼 모두에서 이 형식을 그대로 읽고 써요. 그래서 호환 프린터는 스풀을 끼우는 순간 어떤 필라멘트인지 알아봐요. 이 형식이 처음이라면 <a href=\"/ko/blog/openprinttag-read-write-nfc-spools-phone/\">블로그 가이드에서 OpenPrintTag 스풀을 읽고 쓰는 법을 차근차근 설명해요</a>.</p><p><a href=\"/ko/features/webhooks/\">웹훅과 자동화</a> 페이지의 구조화된 웹훅 데이터도 같은 형식을 써요. 새 스풀을 감지하자마자 프린트 팜으로 POST 요청을 보내 보세요.</p>"
+    imagePath: "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp"
+    imageAlt: "휴대폰으로 OpenPrintTag NFC 스풀을 읽고 쓰는 모습"
+    platforms: "iOS · Android"
+
+  - title: "칫솔모 초기화"
+    body: "<p>Philips Sonicare 칫솔모에는 사용량을 기록하는 NFC 태그가 들어 있어서, 손잡이가 교체하라고 계속 알려 줘요. NFC.cool은 이 사용량을 초기화할 수 있어요. 태그 상태를 읽고, 초기화 과정을 안내하고, 새 상태를 태그에 다시 써요. 두 플랫폼에서 똑같이 돼요. 칩이 정확히 무엇을 기록하는지 궁금하다면 <a href=\"/ko/blog/reset-sonicare-brush-head-nfc/\">블로그의 Sonicare 칫솔모 가이드를 읽어 보세요</a>. (칫솔모를 만들지는 않아요. 쓰던 칫솔모가 체면을 지키며 한 달 더 버티게 도울 뿐이죠.)</p>"
+    imagePath: "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp"
+    imageAlt: "NFC로 Philips Sonicare 칫솔모를 초기화하는 모습"
+    platforms: "iOS · Android"
+
+  - title: "고급 사용자 모드"
+    body: "<p>칩에 실제로 무엇이 들어 있는지 알고 싶은 분을 위한 기능이에요. NFC.cool은 태그 메모리 전체를 16진수로 덤프하고, 칩 모델(NTAG213/215/216, NTAG424 DNA, MIFARE Classic/Ultralight, ISO 15693 계열, FeliCa 등)을 알아내고, 전체 바이트, 사용자 영역 바이트, 잠금 페이지, Capability Container까지 보여 줘요. 개발자와 메이커, 그리고 태그를 디버깅하는 모든 분을 위해 만들었어요.</p><p>iOS의 <strong>전문가 APDU 모드</strong>는 한 단계 더 들어가요. 태그에 ISO 7816 명령을 그대로 보내고 응답을 살펴볼 수 있어요. 특이한 리더기나 독자 프로토콜과 연동할 때, 아니면 그냥 칩이 어디까지 털어놓는지 보고 싶을 때 쓰세요.</p>"
+    imagePath: "/assets/images/Features/nfc-reader-writer-power-user-mode.webp"
+    imageAlt: "진단 패널로 NFC 태그 메모리를 살펴보는 iPhone"
+    platforms: "iOS · Android"
+
+  - title: "갖다 대면 암호화폐"
+    body: "<p>Bitcoin, Ethereum, Solana, Lightning 등 어떤 지갑 주소든 결제 URI 형식의 NDEF 레코드로 담아요. 콘퍼런스에서 고정 지갑 주소를 건네거나, 제품에 붙이는 스티커에 넣거나, 주소를 영구히 새긴 금속 카드를 나눠 줄 수 있어요. 반대로 암호화폐 태그를 읽으면 지갑 앱이 바로 열려요.</p>"
+    imagePath: "/assets/images/Features/nfc-reader-writer-cryptocurrency-tap.webp"
+    imageAlt: "NFC 태그로 암호화폐 지갑을 공유하는 iPhone"
+    platforms: "iOS · Android"
+
+  - title: "비밀번호 입력 없이 Wi-Fi 연결"
+    body: "<p>Wi-Fi 이름(SSID), 보안 방식, 비밀번호를 태그에 한 번만 써 두세요. 그다음부터는 누구든 태그에 휴대폰을 갖다 대면 네트워크에 연결돼요. 비밀번호를 한 글자씩 불러 줄 필요도, 에어비앤비 숙소에 포스트잇을 붙여 둘 필요도 없어요. 반대로 다른 집의 Wi-Fi 태그를 읽으면 OS가 연결할지 물어봐요.</p>"
+    imagePath: "/assets/images/Features/nfc-reader-writer-wifi-onboarding.webp"
+    imageAlt: "NFC 태그로 Wi-Fi에 연결하는 iPhone"
+    platforms: "iOS · Android"
+
+  - title: "소리 내어 읽기"
+    body: "<p>접근성 때문이든, 손을 쓸 수 없는 작업 때문이든, 그냥 좋아서든 음성 합성 동작을 켜 두면 태그에 갖다 대는 순간 내용을 소리 내어 읽어 줘요. 말하는 속도를 조절할 수 있고, VoiceOver 같은 보조 기술과 함께 써도 돼요.</p>"
+    imagePath: "/assets/images/Features/nfc-reader-writer-speak-aloud.webp"
+    imageAlt: "NFC 태그 내용을 소리 내어 읽는 iPhone과 음파"
+    platforms: "iOS"
+
+  - title: "CSV 일괄 쓰기"
+    body: "<p>Numbers, Excel, Google 스프레드시트에서 목록을 만들고 CSV 파일로 내보낸 다음 휴대폰에서 가져오세요. 한 행이 태그 하나가 되고, 열이 여러 개면 셀마다 그 태그의 레코드가 하나씩 생겨요. NFC.cool이 구분자를 알아서 찾고, 태그별 바이트 수를 미리 보여 준 다음, 태그를 휴대폰에 하나씩 갖다 대는 대로 차례차례 써요. 다 쓴 행은 파일에서 지워지니 언제든 멈췄다가 이어서 할 수 있어요. <a href=\"/ko/blog/batch-write-nfc-tags-csv/\">스프레드시트부터 마지막 태그까지, 전체 과정을 읽어 보세요</a>.</p>"
+    imagePath: "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp"
+    imageAlt: "스프레드시트 내용을 NFC 태그 여러 개에 일괄로 쓰는 iPhone"
+    platforms: "iOS · Android"
+
+  - title: "단축어와 App Intents"
+    body: "<p>NFC.cool은 iOS 단축어 앱에 바로 연결되는 동작을 기본으로 제공해요. 마지막으로 읽은 NFC 태그 가져오기, 태그에 메시지 쓰기, 스캐너 열기, 마지막으로 스캔한 QR 코드 가져오기가 있어요. 이 동작을 엮으면 태그를 읽고, 내용을 분석하고, 그다음 원하는 일을 실행하는 단축어를 만들 수 있어요. 자동화든, 기록이든, 일기든 뭐든 좋아요. iOS 17 이상의 잠금 화면 <strong>스캔 버튼</strong> 제어 항목도 같은 동작으로 움직여요.</p>"
+    imagePath: "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp"
+    imageAlt: "NFC 태그를 자동화 블록에 연결하는 iPhone"
+    platforms: "iOS"
+
+  - title: "iPhone, iPad, Mac 사이 iCloud 동기화"
+    body: "<p>스캔 기록, NFC 금고 항목, 쓰기 템플릿이 같은 iCloud 계정으로 로그인한 모든 기기에서 매끄럽게 동기화돼요. 주머니 속 iPhone으로 태그를 읽으면 잠시 뒤 iPad 보관함에도 그 기록이 보여요. 이제 NFC.cool은 <a href=\"/ko/blog/nfc-cool-comes-to-mac/\">Apple Silicon Mac에서도 실행되니</a>, 같은 보관함을 Mac에서도 볼 수 있어요.</p>"
+    imagePath: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
+    imageAlt: "iPhone, iPad, Mac에서 동기화되는 NFC.cool"
+    platforms: "iOS"
+
+specsTitle: "지원하는 태그와 기술"
+specs:
+  - title: "태그 계열"
+    items:
+      - "NFC Forum Type 1, 2, 3, 4, 5"
+      - "NTAG 213, 215, 216, 424 DNA, NTAG I²C 계열"
+      - "MIFARE Classic 1K/4K, MIFARE Ultralight, MIFARE DESFire"
+      - "ISO 14443 A/B, ISO 15693, FeliCa(iOS)"
+  - title: "레코드 종류"
+    items:
+      - "URI(웹, mailto, tel, sms, geo, 사용자 지정 스킴)"
+      - "텍스트(언어 태그 포함)"
+      - "vCard / 연락처"
+      - "Wi-Fi 정보, Bluetooth 페어링"
+      - "스마트 포스터(복합 레코드)"
+      - "앱 실행"
+      - "암호화폐 주소(URI 방식)"
+      - "OpenPrintTag(3D 프린터 필라멘트 정보)"
+      - "NFC 금고(암호화한 외부 타입, urn:nfc:ext:crypto)"
+      - "MIME, 외부 타입, 원시 바이트"
+  - title: "플랫폼별 참고 사항"
+    items:
+      - "iOS 16 이상(iPhone XS 이후 모델은 잠금 화면에서 백그라운드로 태그 읽기)"
+      - "Android 8.0 이상(API 26), 포그라운드에서 NFC 읽기"
+      - "iOS에서 태그를 쓰려면 Core NFC 권한이 필요해요. 앱에 이미 들어 있어요"
+      - "Android에서 NFC를 읽으려면 앱이 포그라운드에 있어야 해요"
+
+pricing:
+  title: "무료와 플래티넘 비교"
+  columns: ["무료", "플래티넘"]
+  rows:
+    - label: "NFC 태그 읽기"
+      values: ["✓", "✓"]
+    - label: "NFC 태그 분석"
+      values: ["✓", "✓"]
+    - label: "NFC 태그 쓰기"
+      values: ["limited", "✓"]
+    - label: "NFC 메시지 종류"
+      values: ["limited", "✓"]
+    - label: "NFC 태그 포맷"
+      values: ["✗", "✓"]
+    - label: "NFC 태그 비밀번호 보호"
+      values: ["✗", "✓"]
+    - label: "NFC 태그 잠금"
+      values: ["✗", "✓"]
+    - label: "NFC 금고"
+      values: ["✗", "✓"]
+    - label: "NFC 일괄 처리 모드"
+      values: ["✗", "✓"]
+    - label: "NFC CSV 쓰기"
+      values: ["✗", "✓"]
+    - label: "NFC 전문가 명령"
+      values: ["✗", "✓"]
+    - label: "NFC 탭 카운터"
+      values: ["✗", "✓"]
+    - label: "OpenPrintTag(3D 프린팅)"
+      values: ["✓", "✓"]
+
+featuredReviewsTitle: "NFC 기능 사용자 리뷰"
+featuredReviews:
+  - quote: "다른 NFC 앱과 달리 UX가 아름답고 완성도가 거의 흠잡을 데 없어요."
+    author: "garretthoyos"
+    location: "App Store · 2023년 3월"
+  - quote: "이 앱 정말 좋아요. 저처럼 NFC 태그를 거의 모르는 사람에게 딱이에요!"
+    author: "Dallasg479"
+    location: "App Store · 2020년 10월"
+
+faqTitle: "자주 묻는 질문"
+faq:
+  - question: "태그를 읽으려면 iPhone 잠금을 풀어야 하나요?"
+    answer: "대부분은 아니에요. iPhone XS 이후 모델은 잠금 화면에서도 백그라운드로 NDEF 태그를 읽을 수 있어서 앱을 열 필요가 없어요. Android에서는 앱이 포그라운드에 있어야 태그를 읽어요."
+  - question: "인터넷 연결 없이도 태그를 읽을 수 있나요?"
+    answer: "네. NFC 읽기와 쓰기는 모두 기기 안에서 이뤄지고, NFC.cool은 태그 내용을 받지 않아요. iPhone과 iPad에서 저장한 태그는 본인의 iCloud로 동기화되고, 웹훅을 켜면 직접 고른 서버로만 스캔 내용을 보내요."
+  - question: "NFC 태그에 써도 안전한가요?"
+    answer: "기본적으로 쓰기는 안전하고 되돌릴 수 있어요. 태그는 몇 번이든 다시 쓸 수 있거든요. 잠금 기능만은 확실할 때 쓰세요. 한 번 영구 잠금한 태그는 다시 쓸 수 없어요."
+  - question: "NFC 금고는 얼마나 안전한가요?"
+    answer: "NFC 금고는 AES-256-GCM으로 내용을 암호화해요. 키는 비밀번호에서 PBKDF2-HMAC-SHA256을 100,000번 반복해 만들고, 레코드마다 16바이트 무작위 솔트와 12바이트 논스를 써요. 비밀번호가 없으면 태그에 담긴 내용은 무작위 바이트와 구별할 수 없어요."
+  - question: "같은 NFC 금고 태그를 iOS와 Android에서 모두 쓸 수 있나요?"
+    answer: "네. 형식이 서로 호환돼요. 한쪽 플랫폼에서 암호화하고 다른 쪽에서 복호화하면 돼요. 비밀번호도 내용도 똑같아요."
+  - question: "Sonicare 칫솔모를 초기화하면 문제가 생기나요?"
+    answer: "태그에 기록된 사용량만 초기화해서 손잡이가 더는 교체 알림을 띄우지 않아요. 칫솔모는 초기화된 줄도 모르고 그냥 계속 닦아요. 칫솔모를 언제 바꿀지는 직접 판단하세요."
+
+relatedReadingTitle: "더 읽어 보기"
+relatedReading:
+  - title: "디지털 명함 앱"
+    url: "/ko/business-card/"
+  - title: "브라우저에서 NFC 태그 온라인으로 읽기"
+    url: "/ko/online-nfc-reader/"
+  - title: "NFC 태그 완벽 입문 가이드"
+    url: "/ko/blog/nfc-tags-beginners-guide/"
+  - title: "iPhone으로 NFC 태그 쓰는 법"
+    url: "/ko/blog/write-nfc-tags-iphone/"
+  - title: "iPhone에서 되는 NFC 태그 종류"
+    url: "/ko/blog/nfc-tag-types-for-iphones/"

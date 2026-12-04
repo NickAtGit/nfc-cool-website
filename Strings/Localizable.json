@@ -1,27 +1,27 @@
 {
    "blogBack": {
-      "localizations": { "en": "← Back", "de": "← Zurück", "ja": "← 戻る", "pt": "← Voltar", "zh": "← 返回", "id": "← Kembali", "es": "← Volver", "fr": "← Retour", "ar": "→ رجوع", "it": "← Indietro", "tr": "← Geri", "ru": "← Назад", "uk": "← Назад" }
+      "localizations": { "en": "← Back", "de": "← Zurück", "ja": "← 戻る", "pt": "← Voltar", "zh": "← 返回", "id": "← Kembali", "es": "← Volver", "fr": "← Retour", "ar": "→ رجوع", "it": "← Indietro", "tr": "← Geri", "ru": "← Назад", "uk": "← Назад", "ko": "← 뒤로" }
    },
    "blogBackTo": {
-      "localizations": { "en": "← Back to %@", "de": "← Zurück zu %@", "ja": "← %@に戻る", "pt": "← Voltar a %@", "zh": "← 返回 %@", "id": "← Kembali ke %@", "es": "← Volver a %@", "fr": "← Retour à %@", "ar": "→ العودة إلى %@", "it": "← Torna a %@", "tr": "← %@ sayfasına dön", "ru": "← Назад в раздел %@", "uk": "← Назад до розділу %@" }
+      "localizations": { "en": "← Back to %@", "de": "← Zurück zu %@", "ja": "← %@に戻る", "pt": "← Voltar a %@", "zh": "← 返回 %@", "id": "← Kembali ke %@", "es": "← Volver a %@", "fr": "← Retour à %@", "ar": "→ العودة إلى %@", "it": "← Torna a %@", "tr": "← %@ sayfasına dön", "ru": "← Назад в раздел %@", "uk": "← Назад до розділу %@", "ko": "← %@ 목록으로" }
    },
    "blogRelated": {
-      "localizations": { "en": "Related", "de": "Weitere Beiträge", "ja": "関連記事", "pt": "Relacionados", "zh": "相关文章", "id": "Artikel Terkait", "es": "Relacionados", "fr": "Articles liés", "ar": "مقالات ذات صلة", "it": "Articoli correlati", "tr": "İlgili yazılar", "ru": "Похожие статьи", "uk": "Схожі статті" }
+      "localizations": { "en": "Related", "de": "Weitere Beiträge", "ja": "関連記事", "pt": "Relacionados", "zh": "相关文章", "id": "Artikel Terkait", "es": "Relacionados", "fr": "Articles liés", "ar": "مقالات ذات صلة", "it": "Articoli correlati", "tr": "İlgili yazılar", "ru": "Похожие статьи", "uk": "Схожі статті", "ko": "관련 글" }
    },
    "blogNewerPost": {
-      "localizations": { "en": "Newer Post", "de": "Neuerer Beitrag", "ja": "新しい記事", "pt": "Artigo mais recente", "zh": "较新文章", "id": "Artikel Lebih Baru", "es": "Artículo más reciente", "fr": "Article plus récent", "ar": "مقال أحدث", "it": "Articolo più recente", "tr": "Sonraki yazı", "ru": "Следующая статья", "uk": "Наступна стаття" }
+      "localizations": { "en": "Newer Post", "de": "Neuerer Beitrag", "ja": "新しい記事", "pt": "Artigo mais recente", "zh": "较新文章", "id": "Artikel Lebih Baru", "es": "Artículo más reciente", "fr": "Article plus récent", "ar": "مقال أحدث", "it": "Articolo più recente", "tr": "Sonraki yazı", "ru": "Следующая статья", "uk": "Наступна стаття", "ko": "다음 글" }
    },
    "blogOlderPost": {
-      "localizations": { "en": "Older Post", "de": "Älterer Beitrag", "ja": "古い記事", "pt": "Artigo anterior", "zh": "较旧文章", "id": "Artikel Lebih Lama", "es": "Artículo anterior", "fr": "Article plus ancien", "ar": "مقال أقدم", "it": "Articolo precedente", "tr": "Önceki yazı", "ru": "Предыдущая статья", "uk": "Попередня стаття" }
+      "localizations": { "en": "Older Post", "de": "Älterer Beitrag", "ja": "古い記事", "pt": "Artigo anterior", "zh": "较旧文章", "id": "Artikel Lebih Lama", "es": "Artículo anterior", "fr": "Article plus ancien", "ar": "مقال أقدم", "it": "Articolo precedente", "tr": "Önceki yazı", "ru": "Предыдущая статья", "uk": "Попередня стаття", "ko": "이전 글" }
    },
    "blogPostNavigation": {
-      "localizations": { "en": "Post Navigation", "de": "Beitragsnavigation", "ja": "記事ナビゲーション", "pt": "Navegação de artigos", "zh": "文章导航", "id": "Navigasi Artikel", "es": "Navegación de artículos", "fr": "Navigation des articles", "ar": "التنقل بين المقالات", "it": "Navigazione degli articoli", "tr": "Yazılar arası gezinme", "ru": "Навигация по статьям", "uk": "Навігація між статтями" }
+      "localizations": { "en": "Post Navigation", "de": "Beitragsnavigation", "ja": "記事ナビゲーション", "pt": "Navegação de artigos", "zh": "文章导航", "id": "Navigasi Artikel", "es": "Navegación de artículos", "fr": "Navigation des articles", "ar": "التنقل بين المقالات", "it": "Navigazione degli articoli", "tr": "Yazılar arası gezinme", "ru": "Навигация по статьям", "uk": "Навігація між статтями", "ko": "글 탐색" }
    },
    "blogCtaBusinessCardTitle": {
-      "localizations": { "en": "Make Your Free Digital Business Card", "de": "Erstelle deine kostenlose digitale Visitenkarte", "ja": "無料のデジタル名刺を作ろう", "pt": "Crie o seu cartão de visita digital grátis", "zh": "免费制作你的电子名片", "id": "Buat kartu nama digital gratis Anda", "es": "Crea gratis tu tarjeta de visita digital", "fr": "Créez gratuitement votre carte de visite numérique", "ar": "أنشئ بطاقة عملك الرقمية مجانًا", "it": "Crea gratis il tuo biglietto da visita digitale", "tr": "Ücretsiz dijital kartvizitini oluştur", "ru": "Создай бесплатную цифровую визитку", "uk": "Створи безкоштовну цифрову візитівку" }
+      "localizations": { "en": "Make Your Free Digital Business Card", "de": "Erstelle deine kostenlose digitale Visitenkarte", "ja": "無料のデジタル名刺を作ろう", "pt": "Crie o seu cartão de visita digital grátis", "zh": "免费制作你的电子名片", "id": "Buat kartu nama digital gratis Anda", "es": "Crea gratis tu tarjeta de visita digital", "fr": "Créez gratuitement votre carte de visite numérique", "ar": "أنشئ بطاقة عملك الرقمية مجانًا", "it": "Crea gratis il tuo biglietto da visita digitale", "tr": "Ücretsiz dijital kartvizitini oluştur", "ru": "Создай бесплатную цифровую визитку", "uk": "Створи безкоштовну цифрову візитівку", "ko": "무료 디지털 명함 만들기" }
    },
    "blogRssFeed": {
-      "localizations": { "en": "RSS Feed", "de": "RSS-Feed", "ja": "RSSフィード", "pt": "Feed RSS", "zh": "RSS 订阅", "id": "Umpan RSS", "es": "Feed RSS", "fr": "Flux RSS", "ar": "خلاصة RSS", "it": "Feed RSS", "tr": "RSS Akışı", "ru": "RSS-лента", "uk": "RSS-стрічка" }
+      "localizations": { "en": "RSS Feed", "de": "RSS-Feed", "ja": "RSSフィード", "pt": "Feed RSS", "zh": "RSS 订阅", "id": "Umpan RSS", "es": "Feed RSS", "fr": "Flux RSS", "ar": "خلاصة RSS", "it": "Feed RSS", "tr": "RSS Akışı", "ru": "RSS-лента", "uk": "RSS-стрічка", "ko": "RSS 피드" }
    },
    "blogSubtitleBlog": {
       "localizations": {
@@ -37,7 +37,8 @@
          "it": "Guide, confronti e tutorial su tag NFC, codici QR, codici a barre e biglietti da visita digitali su iPhone e Android. Scritti dallo sviluppatore che c'è dietro NFC.cool.",
          "tr": "iPhone ve Android'de NFC tag'ler, QR kodlar, barkodlar ve dijital kartvizitler üzerine rehberler, karşılaştırmalar ve adım adım anlatımlar. NFC.cool'un arkasındaki geliştirici yazıyor.",
          "ru": "Руководства, сравнения и инструкции по NFC-меткам, QR-кодам, штрихкодам и цифровым визиткам на iPhone и Android. Пишет разработчик NFC.cool.",
-         "uk": "Посібники, порівняння та інструкції про NFC-мітки, QR-коди, штрихкоди й цифрові візитівки на iPhone і Android. Пише розробник NFC.cool."
+         "uk": "Посібники, порівняння та інструкції про NFC-мітки, QR-коди, штрихкоди й цифрові візитівки на iPhone і Android. Пише розробник NFC.cool.",
+         "ko": "iPhone과 Android에서 쓰는 NFC 태그, QR 코드, 바코드, 디지털 명함에 관한 가이드와 비교, 사용법을 모았어요. NFC.cool을 만든 개발자가 직접 써요."
       }
    },
    "blogSubtitleChangelog": {
@@ -54,11 +55,12 @@
          "it": "Note di rilascio di NFC.cool Tools (iOS + Android), dell'app Business Card e di questo sito - cosa è uscito, cosa è migliorato e cosa arriva dopo.",
          "tr": "NFC.cool Tools (iOS + Android), bağımsız Business Card uygulaması ve bu site için sürüm notları - neler çıktı, neler iyileşti, sırada ne var.",
          "ru": "Что нового в NFC.cool Tools (iOS + Android), в отдельном приложении Business Card и на этом сайте: что вышло, что стало лучше и что будет дальше.",
-         "uk": "Що нового в NFC.cool Tools (iOS + Android), в окремому застосунку Business Card і на цьому сайті: що вийшло, що стало краще і що буде далі."
+         "uk": "Що нового в NFC.cool Tools (iOS + Android), в окремому застосунку Business Card і на цьому сайті: що вийшло, що стало краще і що буде далі.",
+         "ko": "NFC.cool Tools(iOS와 Android), 별도 앱인 Business Card, 그리고 이 웹사이트의 릴리스 노트예요. 새로 나온 것, 나아진 것, 다음에 나올 것을 정리했어요."
       }
    },
    "tagsIndexHeading": {
-      "localizations": { "en": "Tags", "de": "Themen", "ja": "タグ", "pt": "Tópicos", "zh": "主题", "id": "Topik", "es": "Temas", "fr": "Thèmes", "ar": "المواضيع", "it": "Argomenti", "tr": "Etiketler", "ru": "Теги", "uk": "Теги" }
+      "localizations": { "en": "Tags", "de": "Themen", "ja": "タグ", "pt": "Tópicos", "zh": "主题", "id": "Topik", "es": "Temas", "fr": "Thèmes", "ar": "المواضيع", "it": "Argomenti", "tr": "Etiketler", "ru": "Теги", "uk": "Теги", "ko": "태그" }
    },
    "tagsIndexDescription": {
       "localizations": {
@@ -74,44 +76,45 @@
          "it": "Esplora gli articoli per argomento sul blog di NFC.cool - tag NFC, codici QR, codici a barre, scansione dei documenti, cattura 3D e biglietti da visita digitali per iPhone e Android.",
          "tr": "NFC.cool blogundaki yazılara konuya göre göz at - NFC tag'ler, QR kodlar, barkodlar, belge tarama, 3B yakalama ve iPhone ile Android için dijital kartvizitler.",
          "ru": "Статьи блога NFC.cool по темам: NFC-метки, QR-коды, штрихкоды, сканирование документов, 3D-съёмка и цифровые визитки для iPhone и Android.",
-         "uk": "Статті блогу NFC.cool за темами: NFC-мітки, QR-коди, штрихкоди, сканування документів, 3D-зйомка та цифрові візитівки для iPhone і Android."
+         "uk": "Статті блогу NFC.cool за темами: NFC-мітки, QR-коди, штрихкоди, сканування документів, 3D-зйомка та цифрові візитівки для iPhone і Android.",
+         "ko": "NFC.cool 블로그 글을 주제별로 찾아보세요. NFC 태그, QR 코드, 바코드, 문서 스캔, 3D 캡처, iPhone과 Android용 디지털 명함까지 다뤄요."
       }
    },
    "tagsBackAll": {
-      "localizations": { "en": "← All Tags", "de": "← Alle Themen", "ja": "← すべてのタグ", "pt": "← Todos os tópicos", "zh": "← 所有主题", "id": "← Semua Topik", "es": "← Todos los temas", "fr": "← Tous les thèmes", "ar": "→ كل المواضيع", "it": "← Tutti gli argomenti", "tr": "← Tüm etiketler", "ru": "← Все теги", "uk": "← Усі теги" }
+      "localizations": { "en": "← All Tags", "de": "← Alle Themen", "ja": "← すべてのタグ", "pt": "← Todos os tópicos", "zh": "← 所有主题", "id": "← Semua Topik", "es": "← Todos los temas", "fr": "← Tous les thèmes", "ar": "→ كل المواضيع", "it": "← Tutti gli argomenti", "tr": "← Tüm etiketler", "ru": "← Все теги", "uk": "← Усі теги", "ko": "← 모든 태그" }
    },
    "tagName_nfc-tags": {
-      "localizations": { "en": "NFC Tags", "de": "NFC-Tags", "ja": "NFC Tags", "pt": "Tags NFC", "zh": "NFC 标签", "id": "Tag NFC", "es": "Etiquetas NFC", "fr": "Tags NFC", "ar": "وسوم NFC", "it": "Tag NFC", "tr": "NFC Tag'ler", "ru": "NFC-метки", "uk": "NFC-мітки" }
+      "localizations": { "en": "NFC Tags", "de": "NFC-Tags", "ja": "NFC Tags", "pt": "Tags NFC", "zh": "NFC 标签", "id": "Tag NFC", "es": "Etiquetas NFC", "fr": "Tags NFC", "ar": "وسوم NFC", "it": "Tag NFC", "tr": "NFC Tag'ler", "ru": "NFC-метки", "uk": "NFC-мітки", "ko": "NFC 태그" }
    },
    "tagName_business-cards": {
-      "localizations": { "en": "Business Cards", "de": "Visitenkarten", "ja": "デジタル名刺", "pt": "Cartões de Visita", "zh": "电子名片", "id": "Kartu Nama", "es": "Tarjetas de Visita", "fr": "Cartes de visite", "ar": "بطاقات العمل", "it": "Biglietti da visita", "tr": "Kartvizitler", "ru": "Визитки", "uk": "Візитівки" }
+      "localizations": { "en": "Business Cards", "de": "Visitenkarten", "ja": "デジタル名刺", "pt": "Cartões de Visita", "zh": "电子名片", "id": "Kartu Nama", "es": "Tarjetas de Visita", "fr": "Cartes de visite", "ar": "بطاقات العمل", "it": "Biglietti da visita", "tr": "Kartvizitler", "ru": "Визитки", "uk": "Візитівки", "ko": "디지털 명함" }
    },
    "tagName_qr-codes": {
-      "localizations": { "en": "QR Codes", "de": "QR-Codes", "ja": "QR Codes", "pt": "Códigos QR", "zh": "二维码", "id": "Kode QR", "es": "Códigos QR", "fr": "QR codes", "ar": "رموز QR", "it": "Codici QR", "tr": "QR Kodlar", "ru": "QR-коды", "uk": "QR-коди" }
+      "localizations": { "en": "QR Codes", "de": "QR-Codes", "ja": "QR Codes", "pt": "Códigos QR", "zh": "二维码", "id": "Kode QR", "es": "Códigos QR", "fr": "QR codes", "ar": "رموز QR", "it": "Codici QR", "tr": "QR Kodlar", "ru": "QR-коды", "uk": "QR-коди", "ko": "QR 코드" }
    },
    "tagName_iphone": {
-      "localizations": { "en": "iPhone", "de": "iPhone", "ja": "iPhone", "pt": "iPhone", "zh": "iPhone", "id": "iPhone", "es": "iPhone", "fr": "iPhone", "ar": "iPhone", "it": "iPhone", "tr": "iPhone", "ru": "iPhone", "uk": "iPhone" }
+      "localizations": { "en": "iPhone", "de": "iPhone", "ja": "iPhone", "pt": "iPhone", "zh": "iPhone", "id": "iPhone", "es": "iPhone", "fr": "iPhone", "ar": "iPhone", "it": "iPhone", "tr": "iPhone", "ru": "iPhone", "uk": "iPhone", "ko": "iPhone" }
    },
    "tagName_android": {
-      "localizations": { "en": "Android", "de": "Android", "ja": "Android", "pt": "Android", "zh": "Android", "id": "Android", "es": "Android", "fr": "Android", "ar": "Android", "it": "Android", "tr": "Android", "ru": "Android", "uk": "Android" }
+      "localizations": { "en": "Android", "de": "Android", "ja": "Android", "pt": "Android", "zh": "Android", "id": "Android", "es": "Android", "fr": "Android", "ar": "Android", "it": "Android", "tr": "Android", "ru": "Android", "uk": "Android", "ko": "Android" }
    },
    "tagName_guides": {
-      "localizations": { "en": "Guides", "de": "Anleitungen", "ja": "ガイド", "pt": "Guias", "zh": "指南", "id": "Panduan", "es": "Guías", "fr": "Guides", "ar": "أدلة", "it": "Guide", "tr": "Rehberler", "ru": "Руководства", "uk": "Посібники" }
+      "localizations": { "en": "Guides", "de": "Anleitungen", "ja": "ガイド", "pt": "Guias", "zh": "指南", "id": "Panduan", "es": "Guías", "fr": "Guides", "ar": "أدلة", "it": "Guide", "tr": "Rehberler", "ru": "Руководства", "uk": "Посібники", "ko": "가이드" }
    },
    "tagName_privacy": {
-      "localizations": { "en": "Privacy", "de": "Datenschutz", "ja": "プライバシー", "pt": "Privacidade", "zh": "隐私", "id": "Privasi", "es": "Privacidad", "fr": "Confidentialité", "ar": "الخصوصية", "it": "Privacy", "tr": "Gizlilik", "ru": "Приватность", "uk": "Приватність" }
+      "localizations": { "en": "Privacy", "de": "Datenschutz", "ja": "プライバシー", "pt": "Privacidade", "zh": "隐私", "id": "Privasi", "es": "Privacidad", "fr": "Confidentialité", "ar": "الخصوصية", "it": "Privacy", "tr": "Gizlilik", "ru": "Приватность", "uk": "Приватність", "ko": "개인정보 보호" }
    },
    "tagName_networking": {
-      "localizations": { "en": "Networking", "de": "Networking", "ja": "ネットワーキング", "pt": "Networking", "zh": "人脉拓展", "id": "Networking", "es": "Networking", "fr": "Networking", "ar": "التواصل المهني", "it": "Networking", "tr": "Networking", "ru": "Нетворкинг", "uk": "Нетворкінг" }
+      "localizations": { "en": "Networking", "de": "Networking", "ja": "ネットワーキング", "pt": "Networking", "zh": "人脉拓展", "id": "Networking", "es": "Networking", "fr": "Networking", "ar": "التواصل المهني", "it": "Networking", "tr": "Networking", "ru": "Нетворкинг", "uk": "Нетворкінг", "ko": "네트워킹" }
    },
    "tagName_automation": {
-      "localizations": { "en": "Automation", "de": "Automatisierung", "ja": "自動化", "pt": "Automação", "zh": "自动化", "id": "Otomatisasi", "es": "Automatización", "fr": "Automatisation", "ar": "الأتمتة", "it": "Automazione", "tr": "Otomasyon", "ru": "Автоматизация", "uk": "Автоматизація" }
+      "localizations": { "en": "Automation", "de": "Automatisierung", "ja": "自動化", "pt": "Automação", "zh": "自动化", "id": "Otomatisasi", "es": "Automatización", "fr": "Automatisation", "ar": "الأتمتة", "it": "Automazione", "tr": "Otomasyon", "ru": "Автоматизация", "uk": "Автоматизація", "ko": "자동화" }
    },
    "tagName_industry": {
-      "localizations": { "en": "Industry", "de": "Branchen", "ja": "業界", "pt": "Setores", "zh": "行业", "id": "Industri", "es": "Sectores", "fr": "Secteurs", "ar": "القطاعات", "it": "Settori", "tr": "Sektörler", "ru": "Отрасли", "uk": "Галузі" }
+      "localizations": { "en": "Industry", "de": "Branchen", "ja": "業界", "pt": "Setores", "zh": "行业", "id": "Industri", "es": "Sectores", "fr": "Secteurs", "ar": "القطاعات", "it": "Settori", "tr": "Sektörler", "ru": "Отрасли", "uk": "Галузі", "ko": "업계 활용" }
    },
    "tagName_announcements": {
-      "localizations": { "en": "Announcements", "de": "Neuigkeiten", "ja": "お知らせ", "pt": "Novidades", "zh": "动态", "id": "Pengumuman", "es": "Novedades", "fr": "Actualités", "ar": "إعلانات", "it": "Novità", "tr": "Duyurular", "ru": "Анонсы", "uk": "Анонси" }
+      "localizations": { "en": "Announcements", "de": "Neuigkeiten", "ja": "お知らせ", "pt": "Novidades", "zh": "动态", "id": "Pengumuman", "es": "Novedades", "fr": "Actualités", "ar": "إعلانات", "it": "Novità", "tr": "Duyurular", "ru": "Анонсы", "uk": "Анонси", "ko": "공지" }
    },
    "tagDesc_nfc-tags": {
       "localizations": {
@@ -127,7 +130,8 @@
          "it": "Guide e tutorial sui tag NFC - scegliere il chip NTAG giusto, scrivere record NDEF e creare azioni affidabili che partono con un semplice avvicinamento, su iPhone e Android.",
          "tr": "NFC tag'ler üzerine rehberler ve adım adım anlatımlar - doğru NTAG çipini seçmek, NDEF kaydı yazmak ve iPhone ile Android'de okutunca tetiklenen eylemleri güvenilir biçimde kurmak.",
          "ru": "Руководства и инструкции по NFC-меткам: как выбрать подходящий чип NTAG, как записать NDEF-записи и как надёжно настроить действия по касанию на iPhone и Android.",
-         "uk": "Посібники та інструкції про NFC-мітки: як вибрати відповідний чип NTAG, як записати NDEF-записи і як надійно налаштувати дії одним дотиком на iPhone та Android."
+         "uk": "Посібники та інструкції про NFC-мітки: як вибрати відповідний чип NTAG, як записати NDEF-записи і як надійно налаштувати дії одним дотиком на iPhone та Android.",
+         "ko": "NFC 태그 가이드와 사용법을 모았어요. 알맞은 NTAG 칩 고르기, NDEF 레코드 쓰기, iPhone과 Android에서 안정적으로 작동하는 태그 동작 만들기까지 다뤄요."
       }
    },
    "tagProduct_business-cards": {
@@ -144,7 +148,8 @@
          "it": "Crea il tuo biglietto da visita digitale con NFC.cool Business Card",
          "tr": "NFC.cool Business Card ile kendi dijital kartvizitini oluştur",
          "ru": "Сделай свою цифровую визитку в NFC.cool Business Card",
-         "uk": "Створи власну цифрову візитівку в NFC.cool Business Card"
+         "uk": "Створи власну цифрову візитівку в NFC.cool Business Card",
+         "ko": "NFC.cool Business Card로 나만의 디지털 명함 만들기"
       }
    },
    "tagDesc_business-cards": {
@@ -161,7 +166,8 @@
          "it": "Tutto sui biglietti da visita digitali - condivisione via NFC, App Clip, profili modificabili e l'addio alle schede di carta alle conferenze, nei team e in ogni settore.",
          "tr": "Dijital kartvizit üzerine her şey - NFC okutma, App Clip'ler, düzenlenebilir profiller ve konferanslarda, ekiplerde, her sektörde kağıt kartın yerini alması.",
          "ru": "Всё о цифровых визитках: касание NFC, App Clip, редактируемые профили и замена бумажных карточек на конференциях, в командах и в любой отрасли.",
-         "uk": "Усе про цифрові візитівки: дотик NFC, App Clip, редаговані профілі та заміна паперових карток на конференціях, у командах і в будь-якій галузі."
+         "uk": "Усе про цифрові візитівки: дотик NFC, App Clip, редаговані профілі та заміна паперових карток на конференціях, у командах і в будь-якій галузі.",
+         "ko": "디지털 명함의 모든 것. NFC로 건네기, App Clip, 언제든 고칠 수 있는 프로필, 그리고 콘퍼런스와 팀, 모든 업계에서 종이 명함을 대신하는 방법을 다뤄요."
       }
    },
    "tagDesc_qr-codes": {
@@ -178,7 +184,8 @@
          "it": "Articoli su codici QR e codici a barre - come generarli, come progettare codici personalizzati che restano leggibili e quali formati di dati si nascondono dietro ogni scansione.",
          "tr": "QR kodlar ve barkodlar üzerine yazılar - kod üretmek, markana uyan ama yine de sorunsuz taranan kodlar tasarlamak ve her taramanın arkasındaki veri biçimleri.",
          "ru": "Статьи о QR-кодах и штрихкодах: как их создавать, как оформить код в фирменном стиле и не сломать считывание, какие форматы данных стоят за каждым сканированием.",
-         "uk": "Статті про QR-коди та штрихкоди: як їх створювати, як оформити код у фірмовому стилі й не зламати зчитування, які формати даних стоять за кожним скануванням."
+         "uk": "Статті про QR-коди та штрихкоди: як їх створювати, як оформити код у фірмовому стилі й не зламати зчитування, які формати даних стоять за кожним скануванням.",
+         "ko": "QR 코드와 바코드에 관한 글이에요. 코드를 만드는 법, 브랜드에 맞게 꾸며도 잘 읽히는 디자인, 그리고 스캔 하나하나에 담긴 데이터 형식까지 다뤄요."
       }
    },
    "tagDesc_iphone": {
@@ -195,7 +202,8 @@
          "it": "Lettura e scrittura dei tag NFC, scansione di codici QR e documenti e biglietto da visita digitale - tutto quello che l'app NFC.cool Tools sa fare su iPhone, iPad e Mac.",
          "tr": "NFC tag okuma ve yazma, QR ile belge tarama ve dijital kartvizit - NFC.cool Tools uygulamasının iPhone, iPad ve Mac'te yaptığı her şey.",
          "ru": "Чтение и запись NFC-меток, сканирование QR-кодов и документов, цифровая визитка: всё, что приложение NFC.cool Tools умеет на iPhone, iPad и Mac.",
-         "uk": "Читання і запис NFC-міток, сканування QR-кодів і документів, цифрова візитівка: усе, що застосунок NFC.cool Tools вміє на iPhone, iPad і Mac."
+         "uk": "Читання і запис NFC-міток, сканування QR-кодів і документів, цифрова візитівка: усе, що застосунок NFC.cool Tools вміє на iPhone, iPad і Mac.",
+         "ko": "NFC 태그 읽기와 쓰기, QR 코드와 문서 스캔, 디지털 명함까지. NFC.cool Tools 앱이 iPhone, iPad, Mac에서 하는 모든 것을 모았어요."
       }
    },
    "tagDesc_android": {
@@ -212,7 +220,8 @@
          "it": "Leggere e scrivere tag NFC su Android con NFC.cool Tools, insieme all'app NFC.cool Business Card - lo stesso marchio che conosci già su iPhone.",
          "tr": "NFC.cool Tools ile Android'de NFC tag okuma ve yazma, üstüne NFC.cool Business Card uygulaması - iPhone'dan tanıdığın markanın aynısı.",
          "ru": "Чтение и запись NFC-меток на Android в NFC.cool Tools, а рядом приложение NFC.cool Business Card: тот же бренд, который ты знаешь по iPhone.",
-         "uk": "Читання і запис NFC-міток на Android у NFC.cool Tools, а поруч застосунок NFC.cool Business Card: той самий бренд, знайомий тобі з iPhone."
+         "uk": "Читання і запис NFC-міток на Android у NFC.cool Tools, а поруч застосунок NFC.cool Business Card: той самий бренд, знайомий тобі з iPhone.",
+         "ko": "Android에서는 NFC.cool Tools로 NFC 태그를 읽고 쓰고, NFC.cool Business Card 앱으로 명함을 공유하세요. iPhone에서 알던 그 브랜드 그대로예요."
       }
    },
    "tagDesc_guides": {
@@ -229,7 +238,8 @@
          "it": "Tutorial passo passo per scansionare NFC, QR, codici a barre, documenti e oggetti 3D dal telefono - nati dallo sviluppo dell'app NFC.cool Tools, non da una scheda tecnica.",
          "tr": "Telefonunda NFC, QR, barkod, belge ve 3B tarama için adım adım anlatımlar - teknik dokümandan değil, NFC.cool Tools uygulamasını yazma deneyiminden çıktı.",
          "ru": "Пошаговые инструкции по NFC, QR-кодам, штрихкодам, документам и 3D-сканированию на телефоне: написаны по опыту разработки NFC.cool Tools, а не по техническому описанию.",
-         "uk": "Покрокові інструкції з NFC, QR-кодів, штрихкодів, документів і 3D-сканування на телефоні: написані з досвіду розробки NFC.cool Tools, а не з технічного опису."
+         "uk": "Покрокові інструкції з NFC, QR-кодів, штрихкодів, документів і 3D-сканування на телефоні: написані з досвіду розробки NFC.cool Tools, а не з технічного опису.",
+         "ko": "휴대폰으로 NFC, QR, 바코드, 문서, 3D를 스캔하는 단계별 가이드예요. 사양서를 옮긴 게 아니라 NFC.cool Tools를 만들면서 직접 겪은 경험으로 썼어요."
       }
    },
    "tagDesc_privacy": {
@@ -246,7 +256,8 @@
          "it": "Come NFC.cool tratta i tuoi dati - elaborazione sul dispositivo, crittografia, nessun tracciamento e biglietti da visita digitali che mettono la privacy al primo posto, nelle app come sul sito.",
          "tr": "NFC.cool verini nasıl işliyor - cihazda işleme, şifreleme, takip yok ve uygulamalarla sitede gizliliği önceleyen dijital kartvizitler.",
          "ru": "Как NFC.cool обращается с твоими данными: обработка на устройстве, шифрование, никакой слежки и цифровые визитки, где приватность на первом месте.",
-         "uk": "Як NFC.cool поводиться з твоїми даними: обробка на пристрої, шифрування, жодного стеження і цифрові візитівки, де приватність на першому місці."
+         "uk": "Як NFC.cool поводиться з твоїми даними: обробка на пристрої, шифрування, жодного стеження і цифрові візитівки, де приватність на першому місці.",
+         "ko": "NFC.cool이 데이터를 다루는 방식을 설명해요. 기기 안 처리, 암호화, 추적 없는 설계, 그리고 앱과 웹사이트 전반에서 개인정보를 우선하는 디지털 명함을 다뤄요."
       }
    },
    "tagDesc_networking": {
@@ -263,7 +274,8 @@
          "it": "Fare rete in modo più intelligente con l'NFC - condividere i contatti con un solo avvicinamento, App Clip che non richiedono installazioni e finalmente basta con i biglietti di carta agli eventi.",
          "tr": "NFC ile daha akıllı networking - tek okutmayla kişi paylaşmak, uygulama kurulumu gerektirmeyen App Clip'ler ve etkinliklerde kağıt kartviziti nihayet bırakmak.",
          "ru": "Нетворкинг с NFC: контакт передаётся одним касанием, App Clip работает без установки приложения, а бумажные визитки на мероприятиях наконец остаются дома.",
-         "uk": "Нетворкінг з NFC: контакт передається одним дотиком, App Clip працює без встановлення застосунку, а паперові візитівки на заходах нарешті лишаються вдома."
+         "uk": "Нетворкінг з NFC: контакт передається одним дотиком, App Clip працює без встановлення застосунку, а паперові візитівки на заходах нарешті лишаються вдома.",
+         "ko": "NFC로 더 똑똑하게 네트워킹하기. 한 번 대면 연락처가 공유되고, 앱 설치가 필요 없는 App Clip을 쓰고, 행사에서 드디어 종이 명함과 작별하는 방법을 다뤄요."
       }
    },
    "tagDesc_automation": {
@@ -280,7 +292,8 @@
          "it": "Usare i tag NFC per automatizzare casa, flussi di lavoro e dispositivi - dai comandi per la smart home e i Comandi Rapidi su iPhone fino al monitoraggio delle bobine di filamento per la stampa 3D.",
          "tr": "Evini, iş akışlarını ve cihazlarını NFC tag'lerle otomatikleştirmek - akıllı ev tetikleyicileri ve iPhone kısayollarından 3B yazıcı filament makaralarını takip etmeye kadar.",
          "ru": "Автоматизация дома, рабочих процессов и устройств с помощью NFC-меток: от сценариев умного дома и быстрых команд на iPhone до учёта катушек с филаментом для 3D-принтера.",
-         "uk": "Автоматизація дому, робочих процесів і пристроїв за допомогою NFC-міток: від сценаріїв розумного дому та Швидких команд на iPhone до обліку котушок з філаментом для 3D-принтера."
+         "uk": "Автоматизація дому, робочих процесів і пристроїв за допомогою NFC-міток: від сценаріїв розумного дому та Швидких команд на iPhone до обліку котушок з філаментом для 3D-принтера.",
+         "ko": "NFC 태그로 집과 업무, 기기를 자동화하는 방법을 소개해요. 스마트 홈 트리거와 iPhone 단축어부터 3D 프린터 필라멘트 스풀 관리까지 다뤄요."
       }
    },
    "tagDesc_industry": {
@@ -297,7 +310,8 @@
          "it": "Come agenti immobiliari, consulenti, professionisti sanitari e molti altri usano NFC.cool sul campo ogni giorno - casi d'uso reali, non teoria.",
          "tr": "Emlakçılar, danışmanlar, sağlık çalışanları ve daha birçok alan NFC.cool'u sahada her gün nasıl kullanıyor - teori değil, gerçek kullanım örnekleri.",
          "ru": "Как риелторы, консультанты, врачи и специалисты из других сфер каждый день используют NFC.cool в работе: реальные сценарии, а не теория.",
-         "uk": "Як ріелтори, консультанти, лікарі та фахівці з інших сфер щодня використовують NFC.cool у роботі: реальні сценарії, а не теорія."
+         "uk": "Як ріелтори, консультанти, лікарі та фахівці з інших сфер щодня використовують NFC.cool у роботі: реальні сценарії, а не теорія.",
+         "ko": "부동산 중개인, 컨설턴트, 의료 종사자 등 여러 분야에서 NFC.cool을 현장에서 매일 어떻게 쓰는지 소개해요. 이론이 아닌 실제 사례예요."
       }
    },
    "tagDesc_announcements": {
@@ -314,11 +328,12 @@
          "it": "Le novità di prodotto di NFC.cool - nuove versioni delle app, arrivi su altre piattaforme, aggiornamenti delle funzioni e uno sguardo sincero dietro le quinte su cosa stiamo costruendo.",
          "tr": "NFC.cool'dan ürün haberleri - yeni sürümler, platform lansmanları, özellik güncellemeleri ve sırada ne yaptığımıza dair dürüst, perde arkası bir bakış.",
          "ru": "Новости NFC.cool: свежие релизы, запуски на новых платформах, обновления функций и честный рассказ о том, что мы делаем и что выпустим дальше.",
-         "uk": "Новини NFC.cool: свіжі релізи, запуски на нових платформах, оновлення функцій і чесна розповідь про те, що ми робимо і що випустимо далі."
+         "uk": "Новини NFC.cool: свіжі релізи, запуски на нових платформах, оновлення функцій і чесна розповідь про те, що ми робимо і що випустимо далі.",
+         "ko": "NFC.cool 제품 소식이에요. 새 앱 출시, 플랫폼 확장, 기능 업데이트, 그리고 지금 만들고 있는 것과 다음에 내놓을 것의 솔직한 뒷이야기를 전해요."
       }
    },
    "featuresHubTitle": {
-      "localizations": { "en": "NFC.cool Features", "de": "NFC.cool-Funktionen", "ja": "NFC.coolの機能", "pt": "Funcionalidades NFC.cool", "zh": "NFC.cool 功能", "id": "Fitur NFC.cool", "es": "Funciones de NFC.cool", "fr": "Fonctionnalités NFC.cool", "ar": "ميزات NFC.cool", "it": "Le funzioni di NFC.cool", "tr": "NFC.cool Özellikleri", "ru": "Возможности NFC.cool", "uk": "Можливості NFC.cool" }
+      "localizations": { "en": "NFC.cool Features", "de": "NFC.cool-Funktionen", "ja": "NFC.coolの機能", "pt": "Funcionalidades NFC.cool", "zh": "NFC.cool 功能", "id": "Fitur NFC.cool", "es": "Funciones de NFC.cool", "fr": "Fonctionnalités NFC.cool", "ar": "ميزات NFC.cool", "it": "Le funzioni di NFC.cool", "tr": "NFC.cool Özellikleri", "ru": "Возможности NFC.cool", "uk": "Можливості NFC.cool", "ko": "NFC.cool 기능" }
    },
    "featuresHubSubtitle": {
       "localizations": {
@@ -334,74 +349,75 @@
          "it": "Leggi, scrivi e decodifica i tag NFC. Scansiona codici QR e codici a barre. Cattura documenti, oggetti 3D e ambienti. Inoltra ogni scansione al tuo webhook - una sola app, tutti gli scanner che il telefono può diventare.",
          "tr": "NFC tag'leri oku, yaz ve çöz. QR kodları ve barkodları tara. Belgeleri, 3B nesneleri ve odaları yakala. Her taramayı kendi webhook'una gönder - tek uygulama, telefonunun olabileceği her tarayıcı.",
          "ru": "Считывай, записывай и разбирай NFC-метки. Сканируй QR-коды и штрихкоды. Снимай документы, объёмные предметы и помещения. Отправляй каждое сканирование в свой вебхук. Одно приложение вместо всех сканеров, какими может стать телефон.",
-         "uk": "Зчитуй, записуй і розбирай NFC-мітки. Скануй QR-коди та штрихкоди. Знімай документи, об'ємні предмети й приміщення. Надсилай кожне сканування у свій вебхук. Один застосунок замість усіх сканерів, якими може стати телефон."
+         "uk": "Зчитуй, записуй і розбирай NFC-мітки. Скануй QR-коди та штрихкоди. Знімай документи, об'ємні предмети й приміщення. Надсилай кожне сканування у свій вебхук. Один застосунок замість усіх сканерів, якими може стати телефон.",
+         "ko": "NFC 태그를 읽고, 쓰고, 해독하세요. QR 코드와 바코드를 스캔하고, 문서와 3D 객체, 방을 담아 보세요. 모든 스캔을 직접 만든 웹훅으로 보낼 수도 있어요. 앱 하나로 휴대폰이 어떤 스캐너든 돼요."
       }
    },
    "featuresLabel": {
-      "localizations": { "en": "Features", "de": "Funktionen", "ja": "機能", "pt": "Funcionalidades", "zh": "功能", "id": "Fitur", "es": "Funciones", "fr": "Fonctionnalités", "ar": "الميزات", "it": "Funzioni", "tr": "Özellikler", "ru": "Возможности", "uk": "Можливості" }
+      "localizations": { "en": "Features", "de": "Funktionen", "ja": "機能", "pt": "Funcionalidades", "zh": "功能", "id": "Fitur", "es": "Funciones", "fr": "Fonctionnalités", "ar": "الميزات", "it": "Funzioni", "tr": "Özellikler", "ru": "Возможности", "uk": "Можливості", "ko": "기능" }
    },
    "featuresBackAll": {
-      "localizations": { "en": "← All features", "de": "← Alle Funktionen", "ja": "← すべての機能", "pt": "← Todas as funcionalidades", "zh": "← 所有功能", "id": "← Semua fitur", "es": "← Todas las funciones", "fr": "← Toutes les fonctionnalités", "ar": "→ كل الميزات", "it": "← Tutte le funzioni", "tr": "← Tüm özellikler", "ru": "← Все возможности", "uk": "← Усі можливості" }
+      "localizations": { "en": "← All features", "de": "← Alle Funktionen", "ja": "← すべての機能", "pt": "← Todas as funcionalidades", "zh": "← 所有功能", "id": "← Semua fitur", "es": "← Todas las funciones", "fr": "← Toutes les fonctionnalités", "ar": "→ كل الميزات", "it": "← Tutte le funzioni", "tr": "← Tüm özellikler", "ru": "← Все возможности", "uk": "← Усі можливості", "ko": "← 모든 기능" }
    },
    "pricingIncluded": {
-      "localizations": { "en": "included", "de": "enthalten", "ja": "対応", "pt": "incluído", "zh": "包含", "id": "termasuk", "es": "incluido", "fr": "inclus", "ar": "متوفّر", "it": "incluso", "tr": "dahil", "ru": "включено", "uk": "входить" }
+      "localizations": { "en": "included", "de": "enthalten", "ja": "対応", "pt": "incluído", "zh": "包含", "id": "termasuk", "es": "incluido", "fr": "inclus", "ar": "متوفّر", "it": "incluso", "tr": "dahil", "ru": "включено", "uk": "входить", "ko": "포함" }
    },
    "pricingNotIncluded": {
-      "localizations": { "en": "not included", "de": "nicht enthalten", "ja": "非対応", "pt": "não incluído", "zh": "不包含", "id": "tidak termasuk", "es": "no incluido", "fr": "non inclus", "ar": "غير متوفّر", "it": "non incluso", "tr": "dahil değil", "ru": "не включено", "uk": "не входить" }
+      "localizations": { "en": "not included", "de": "nicht enthalten", "ja": "非対応", "pt": "não incluído", "zh": "不包含", "id": "tidak termasuk", "es": "no incluido", "fr": "non inclus", "ar": "غير متوفّر", "it": "non incluso", "tr": "dahil değil", "ru": "не включено", "uk": "не входить", "ko": "미포함" }
    },
    "pricingLimited": {
-      "localizations": { "en": "limited", "de": "eingeschränkt", "ja": "一部対応", "pt": "limitado", "zh": "部分支持", "id": "terbatas", "es": "limitado", "fr": "limité", "ar": "محدود", "it": "limitato", "tr": "sınırlı", "ru": "ограниченно", "uk": "обмежено" }
+      "localizations": { "en": "limited", "de": "eingeschränkt", "ja": "一部対応", "pt": "limitado", "zh": "部分支持", "id": "terbatas", "es": "limitado", "fr": "limité", "ar": "محدود", "it": "limitato", "tr": "sınırlı", "ru": "ограниченно", "uk": "обмежено", "ko": "일부 포함" }
    },
    "pricingNotApplicable": {
-      "localizations": { "en": "not applicable", "de": "nicht zutreffend", "ja": "対象外", "pt": "não aplicável", "zh": "不适用", "id": "tidak berlaku", "es": "no aplicable", "fr": "non applicable", "ar": "لا ينطبق", "it": "non applicabile", "tr": "geçerli değil", "ru": "неприменимо", "uk": "не застосовується" }
+      "localizations": { "en": "not applicable", "de": "nicht zutreffend", "ja": "対象外", "pt": "não aplicável", "zh": "不适用", "id": "tidak berlaku", "es": "no aplicable", "fr": "non applicable", "ar": "لا ينطبق", "it": "non applicabile", "tr": "geçerli değil", "ru": "неприменимо", "uk": "не застосовується", "ko": "해당 없음" }
    },
    "pricingComingSoon": {
-      "localizations": { "en": "Coming soon", "de": "Demnächst verfügbar", "ja": "近日対応", "pt": "Em breve", "zh": "即将推出", "id": "Segera hadir", "es": "Próximamente", "fr": "Bientôt disponible", "ar": "قريبًا", "it": "Prossimamente", "tr": "Yakında", "ru": "Скоро", "uk": "Незабаром" }
+      "localizations": { "en": "Coming soon", "de": "Demnächst verfügbar", "ja": "近日対応", "pt": "Em breve", "zh": "即将推出", "id": "Segera hadir", "es": "Próximamente", "fr": "Bientôt disponible", "ar": "قريبًا", "it": "Prossimamente", "tr": "Yakında", "ru": "Скоро", "uk": "Незабаром", "ko": "출시 예정" }
    },
    "teamButtonKicker": {
-      "localizations": { "en": "For companies", "de": "Für Unternehmen", "ja": "企業向け", "pt": "Para empresas", "zh": "面向企业", "id": "Untuk perusahaan", "es": "Para empresas", "fr": "Pour les entreprises", "ar": "للشركات", "it": "Per le aziende", "tr": "Şirketler için", "ru": "Для компаний", "uk": "Для компаній" }
+      "localizations": { "en": "For companies", "de": "Für Unternehmen", "ja": "企業向け", "pt": "Para empresas", "zh": "面向企业", "id": "Untuk perusahaan", "es": "Para empresas", "fr": "Pour les entreprises", "ar": "للشركات", "it": "Per le aziende", "tr": "Şirketler için", "ru": "Для компаний", "uk": "Для компаній", "ko": "기업용" }
    },
    "teamButtonLabel": {
-      "localizations": { "en": "Start a team", "de": "Team starten", "ja": "チームで始める", "pt": "Criar uma equipa", "zh": "创建团队", "id": "Buat tim", "es": "Crear un equipo", "fr": "Créer une équipe", "ar": "أنشئ فريقًا", "it": "Crea un team", "tr": "Ekip kur", "ru": "Создать команду", "uk": "Створити команду" }
+      "localizations": { "en": "Start a team", "de": "Team starten", "ja": "チームで始める", "pt": "Criar uma equipa", "zh": "创建团队", "id": "Buat tim", "es": "Crear un equipo", "fr": "Créer une équipe", "ar": "أنشئ فريقًا", "it": "Crea un team", "tr": "Ekip kur", "ru": "Создать команду", "uk": "Створити команду", "ko": "팀으로 시작하기" }
    },
    "partnerButtonKicker": {
-      "localizations": { "en": "Free to join", "de": "Kostenlos mitmachen", "ja": "参加無料", "pt": "Adesão gratuita", "zh": "免费加入", "id": "Gratis bergabung", "es": "Unirte es gratis", "fr": "Inscription gratuite", "ar": "الانضمام مجاني", "it": "Partecipazione gratuita", "tr": "Katılım ücretsiz", "ru": "Участие бесплатное", "uk": "Участь безкоштовна" }
+      "localizations": { "en": "Free to join", "de": "Kostenlos mitmachen", "ja": "参加無料", "pt": "Adesão gratuita", "zh": "免费加入", "id": "Gratis bergabung", "es": "Unirte es gratis", "fr": "Inscription gratuite", "ar": "الانضمام مجاني", "it": "Partecipazione gratuita", "tr": "Katılım ücretsiz", "ru": "Участие бесплатное", "uk": "Участь безкоштовна", "ko": "무료 가입" }
    },
    "partnerButtonLabel": {
-      "localizations": { "en": "Become a partner", "de": "Partner werden", "ja": "パートナーになる", "pt": "Tornar-se parceiro", "zh": "成为合作伙伴", "id": "Jadi mitra", "es": "Hazte partner", "fr": "Devenir partenaire", "ar": "كن شريكًا", "it": "Diventa partner", "tr": "İş ortağı ol", "ru": "Стать партнёром", "uk": "Стати партнером" }
+      "localizations": { "en": "Become a partner", "de": "Partner werden", "ja": "パートナーになる", "pt": "Tornar-se parceiro", "zh": "成为合作伙伴", "id": "Jadi mitra", "es": "Hazte partner", "fr": "Devenir partenaire", "ar": "كن شريكًا", "it": "Diventa partner", "tr": "İş ortağı ol", "ru": "Стать партнёром", "uk": "Стати партнером", "ko": "파트너 되기" }
    },
    "promoPartnerBadge": {
-      "localizations": { "en": "40%", "de": "40 %", "ja": "40%", "pt": "40%", "zh": "40%", "id": "40%", "es": "40%", "fr": "40 %", "ar": "40٪", "it": "40%", "tr": "%40", "ru": "40%", "uk": "40%" }
+      "localizations": { "en": "40%", "de": "40 %", "ja": "40%", "pt": "40%", "zh": "40%", "id": "40%", "es": "40%", "fr": "40 %", "ar": "40٪", "it": "40%", "tr": "%40", "ru": "40%", "uk": "40%", "ko": "40%" }
    },
    "promoPartnerLead": {
-      "localizations": { "en": "Set up NFC for businesses?", "de": "Richtest du NFC für Firmen ein?", "ja": "企業のNFC導入を手がけていますか？", "pt": "Configura NFC para empresas?", "zh": "在为企业部署 NFC？", "id": "Memasang NFC untuk bisnis?", "es": "¿Configuras NFC para empresas?", "fr": "Vous installez du NFC pour des entreprises ?", "ar": "تجهّز NFC للشركات؟", "it": "Configuri NFC per le aziende?", "tr": "İşletmeler için NFC kuruyor musun?", "ru": "Настраиваешь NFC для компаний?", "uk": "Налаштовуєш NFC для компаній?" }
+      "localizations": { "en": "Set up NFC for businesses?", "de": "Richtest du NFC für Firmen ein?", "ja": "企業のNFC導入を手がけていますか？", "pt": "Configura NFC para empresas?", "zh": "在为企业部署 NFC？", "id": "Memasang NFC untuk bisnis?", "es": "¿Configuras NFC para empresas?", "fr": "Vous installez du NFC pour des entreprises ?", "ar": "تجهّز NFC للشركات؟", "it": "Configuri NFC per le aziende?", "tr": "İşletmeler için NFC kuruyor musun?", "ru": "Настраиваешь NFC для компаний?", "uk": "Налаштовуєш NFC для компаній?", "ko": "기업에 NFC를 구축하고 있나요?" }
    },
    "promoPartnerText": {
-      "localizations": { "en": "Earn with every team you bring.", "de": "Verdiene an jedem Team mit, das du bringst.", "ja": "紹介したチームごとに報酬を受け取れます。", "pt": "Ganhe com cada equipa que trouxer.", "zh": "你带来的每个团队都会为你带来收入。", "id": "Dapatkan penghasilan dari setiap tim yang Anda bawa.", "es": "Gana con cada equipo que traigas.", "fr": "Gagnez sur chaque équipe que vous apportez.", "ar": "اربح من كل فريق تجلبه.", "it": "Guadagna con ogni team che porti.", "tr": "Getirdiğin her ekipten kazan.", "ru": "Зарабатывай на каждой команде, которую приводишь.", "uk": "Заробляй на кожній команді, яку приводиш." }
+      "localizations": { "en": "Earn with every team you bring.", "de": "Verdiene an jedem Team mit, das du bringst.", "ja": "紹介したチームごとに報酬を受け取れます。", "pt": "Ganhe com cada equipa que trouxer.", "zh": "你带来的每个团队都会为你带来收入。", "id": "Dapatkan penghasilan dari setiap tim yang Anda bawa.", "es": "Gana con cada equipo que traigas.", "fr": "Gagnez sur chaque équipe que vous apportez.", "ar": "اربح من كل فريق تجلبه.", "it": "Guadagna con ogni team che porti.", "tr": "Getirdiğin her ekipten kazan.", "ru": "Зарабатывай на каждой команде, которую приводишь.", "uk": "Заробляй на кожній команді, яку приводиш.", "ko": "소개한 팀마다 수익을 받아요." }
    },
    "demoButtonKicker": {
-      "localizations": { "en": "No sign-up", "de": "Ohne Anmeldung", "ja": "登録不要", "pt": "Sem registo", "zh": "无需注册", "id": "Tanpa daftar", "es": "Sin registro", "fr": "Sans inscription", "ar": "دون تسجيل", "it": "Senza registrazione", "tr": "Kayıt gerekmez", "ru": "Без регистрации", "uk": "Без реєстрації" }
+      "localizations": { "en": "No sign-up", "de": "Ohne Anmeldung", "ja": "登録不要", "pt": "Sem registo", "zh": "无需注册", "id": "Tanpa daftar", "es": "Sin registro", "fr": "Sans inscription", "ar": "دون تسجيل", "it": "Senza registrazione", "tr": "Kayıt gerekmez", "ru": "Без регистрации", "uk": "Без реєстрації", "ko": "가입 없이" }
    },
    "demoButtonLabel": {
-      "localizations": { "en": "See the demo", "de": "Demo ansehen", "ja": "デモを見る", "pt": "Ver a demonstração", "zh": "查看演示", "id": "Lihat demo", "es": "Ver la demo", "fr": "Voir la démo", "ar": "شاهد العرض التجريبي", "it": "Guarda la demo", "tr": "Demoya göz at", "ru": "Посмотреть демо", "uk": "Переглянути демо" }
+      "localizations": { "en": "See the demo", "de": "Demo ansehen", "ja": "デモを見る", "pt": "Ver a demonstração", "zh": "查看演示", "id": "Lihat demo", "es": "Ver la demo", "fr": "Voir la démo", "ar": "شاهد العرض التجريبي", "it": "Guarda la demo", "tr": "Demoya göz at", "ru": "Посмотреть демо", "uk": "Переглянути демо", "ko": "데모 보기" }
    },
    "navToggle": {
-      "localizations": { "en": "Toggle navigation menu", "de": "Navigationsmenü umschalten", "ja": "ナビゲーションメニューを開閉", "pt": "Alternar menu de navegação", "zh": "切换导航菜单", "id": "Alihkan menu navigasi", "es": "Alternar el menú de navegación", "fr": "Afficher ou masquer le menu de navigation", "ar": "تبديل قائمة التنقل", "it": "Apri o chiudi il menu di navigazione", "tr": "Gezinme menüsünü aç veya kapat", "ru": "Открыть или закрыть меню", "uk": "Відкрити або закрити меню" }
+      "localizations": { "en": "Toggle navigation menu", "de": "Navigationsmenü umschalten", "ja": "ナビゲーションメニューを開閉", "pt": "Alternar menu de navegação", "zh": "切换导航菜单", "id": "Alihkan menu navigasi", "es": "Alternar el menú de navegación", "fr": "Afficher ou masquer le menu de navigation", "ar": "تبديل قائمة التنقل", "it": "Apri o chiudi il menu di navigazione", "tr": "Gezinme menüsünü aç veya kapat", "ru": "Открыть или закрыть меню", "uk": "Відкрити або закрити меню", "ko": "탐색 메뉴 열고 닫기" }
    },
    "themeToggle": {
-      "localizations": { "en": "Toggle light or dark theme", "de": "Zwischen hellem und dunklem Design wechseln", "ja": "ライトテーマとダークテーマを切り替える", "pt": "Alternar entre tema claro e escuro", "zh": "切换浅色或深色主题", "id": "Beralih antara tema terang dan gelap", "es": "Cambiar entre tema claro y oscuro", "fr": "Basculer entre le thème clair et sombre", "ar": "التبديل بين المظهر الفاتح والداكن", "it": "Alterna tema chiaro e scuro", "tr": "Açık veya koyu temayı değiştir", "ru": "Переключить светлую или тёмную тему", "uk": "Перемкнути світлу або темну тему" }
+      "localizations": { "en": "Toggle light or dark theme", "de": "Zwischen hellem und dunklem Design wechseln", "ja": "ライトテーマとダークテーマを切り替える", "pt": "Alternar entre tema claro e escuro", "zh": "切换浅色或深色主题", "id": "Beralih antara tema terang dan gelap", "es": "Cambiar entre tema claro y oscuro", "fr": "Basculer entre le thème clair et sombre", "ar": "التبديل بين المظهر الفاتح والداكن", "it": "Alterna tema chiaro e scuro", "tr": "Açık veya koyu temayı değiştir", "ru": "Переключить светлую или тёмную тему", "uk": "Перемкнути світлу або темну тему", "ko": "밝은 테마와 어두운 테마 전환" }
    },
    "langFlag": {
-      "localizations": { "en": "🇺🇸", "de": "🇩🇪", "ja": "🇯🇵", "pt": "🇵🇹", "zh": "🇨🇳", "id": "🇮🇩", "es": "🇪🇸", "fr": "🇫🇷", "ar": "🇸🇦", "it": "🇮🇹", "tr": "🇹🇷", "ru": "🇷🇺", "uk": "🇺🇦" }
+      "localizations": { "en": "🇺🇸", "de": "🇩🇪", "ja": "🇯🇵", "pt": "🇵🇹", "zh": "🇨🇳", "id": "🇮🇩", "es": "🇪🇸", "fr": "🇫🇷", "ar": "🇸🇦", "it": "🇮🇹", "tr": "🇹🇷", "ru": "🇷🇺", "uk": "🇺🇦", "ko": "🇰🇷" }
    },
    "langName": {
-      "localizations": { "en": "English", "de": "Deutsch", "ja": "日本語", "pt": "Português", "zh": "简体中文", "id": "Bahasa Indonesia", "es": "Español", "fr": "Français", "ar": "العربية", "it": "Italiano", "tr": "Türkçe", "ru": "Русский", "uk": "Українська" }
+      "localizations": { "en": "English", "de": "Deutsch", "ja": "日本語", "pt": "Português", "zh": "简体中文", "id": "Bahasa Indonesia", "es": "Español", "fr": "Français", "ar": "العربية", "it": "Italiano", "tr": "Türkçe", "ru": "Русский", "uk": "Українська", "ko": "한국어" }
    },
    "trustRatings": {
-      "localizations": { "en": "ratings", "de": "Bewertungen", "ja": "件の評価", "pt": "avaliações", "zh": "个评分", "id": "ulasan", "es": "valoraciones", "fr": "notes", "ar": "تقييم", "it": "valutazioni", "tr": "değerlendirme", "ru": "оценок", "uk": "оцінок" }
+      "localizations": { "en": "ratings", "de": "Bewertungen", "ja": "件の評価", "pt": "avaliações", "zh": "个评分", "id": "ulasan", "es": "valoraciones", "fr": "notes", "ar": "تقييم", "it": "valutazioni", "tr": "değerlendirme", "ru": "оценок", "uk": "оцінок", "ko": "개 평가" }
    },
    "trustRatingsWorldwide": {
-      "localizations": { "en": "ratings worldwide", "de": "Bewertungen weltweit", "ja": "件の評価（全世界）", "pt": "avaliações em todo o mundo", "zh": "个评分（全球）", "id": "ulasan di seluruh dunia", "es": "valoraciones en todo el mundo", "fr": "notes dans le monde entier", "ar": "تقييم حول العالم", "it": "valutazioni in tutto il mondo", "tr": "değerlendirme (dünya geneli)", "ru": "оценок по всему миру", "uk": "оцінок у всьому світі" }
+      "localizations": { "en": "ratings worldwide", "de": "Bewertungen weltweit", "ja": "件の評価（全世界）", "pt": "avaliações em todo o mundo", "zh": "个评分（全球）", "id": "ulasan di seluruh dunia", "es": "valoraciones en todo el mundo", "fr": "notes dans le monde entier", "ar": "تقييم حول العالم", "it": "valutazioni in tutto il mondo", "tr": "değerlendirme (dünya geneli)", "ru": "оценок по всему миру", "uk": "оцінок у всьому світі", "ko": "개 평가(전 세계)" }
    },
    "blogOnThisPage": {
       "localizations": { "en": "On this page", "de": "Auf dieser Seite", "ja": "このページの内容", "pt": "Nesta página", "zh": "本页内容", "id": "Di halaman ini", "es": "En esta página", "fr": "Sur cette page", "ar": "في هذه الصفحة", "it": "In questa pagina", "tr": "Bu sayfada", "ru": "На этой странице", "uk": "На цій сторінці", "ko": "이 페이지의 내용" }
@@ -420,5 +436,11 @@
    },
    "footerGroupLegal": {
       "localizations": { "en": "Legal", "de": "Rechtliches", "ja": "法的情報", "pt": "Jurídico", "zh": "法律信息", "id": "Hukum", "es": "Aviso legal", "fr": "Mentions légales", "ar": "قانوني", "it": "Note legali", "tr": "Yasal", "ru": "Правовая информация", "uk": "Правова інформація", "ko": "법적 고지" }
+   },
+   "errorPageTitle": {
+      "localizations": { "en": "Page not found", "de": "Seite nicht gefunden", "ja": "ページが見つかりません", "pt": "Página não encontrada", "zh": "找不到页面", "id": "Halaman tidak ditemukan", "es": "Página no encontrada", "fr": "Page introuvable", "ar": "الصفحة غير موجودة", "it": "Pagina non trovata", "tr": "Sayfa bulunamadı", "ru": "Страница не найдена", "uk": "Сторінку не знайдено", "ko": "페이지를 찾을 수 없어요" }
+   },
+   "errorPageMessage": {
+      "localizations": { "en": "We couldn't find that page. Here's where you might be looking:", "de": "Diese Seite gibt es nicht (mehr). Vielleicht hilft einer dieser Links weiter:", "ja": "お探しのページは存在しないか、移動した可能性があります。以下のリンクが役立つかもしれません。", "pt": "Não encontrámos esta página. Talvez encontre o que procura aqui:", "zh": "这个页面不存在或已被移动。下面这些链接也许能帮到你：", "id": "Halaman ini tidak kami temukan. Mungkin yang Anda cari ada di sini:", "es": "No hemos encontrado esta página. Quizá buscabas algo de esto:", "fr": "Cette page n'existe pas ou a été déplacée. Vous cherchiez peut-être ceci :", "ar": "لم نعثر على هذه الصفحة. ربما تجد ما تبحث عنه هنا:", "it": "Questa pagina non esiste o è stata spostata. Forse cercavi una di queste:", "tr": "Bu sayfa yok ya da taşınmış. Aradığın şey şunlardan biri olabilir:", "ru": "Такой страницы нет или она переехала. Возможно, ты ищешь что-то из этого:", "uk": "Такої сторінки немає або її перенесено. Можливо, ти шукаєш щось із цього:", "ko": "페이지가 없거나 다른 곳으로 옮겨졌어요. 아래에서 찾아보세요." }
    }
 }

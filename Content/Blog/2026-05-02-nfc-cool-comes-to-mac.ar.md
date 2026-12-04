@@ -110,6 +110,6 @@ iPhone خاصتك هو الماسح. وMac خاصتك هو أداة التصفّ
 
 إذا كان لديك NFC.cool أصلًا على iPhone أو iPad، فهو بانتظارك في Mac App Store - الاشتراك نفسه، والحساب نفسه، والمكتبة نفسها.
 
-[نزّل NFC.cool Tools لـiPhone وiPad وMac](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-cool-comes-to-mac-en&mt=8)
+[نزّل NFC.cool Tools لـiPhone وiPad وMac](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-cool-comes-to-mac-ar&mt=8)
 
-مستخدم Android؟ [NFC.cool لنظام Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-comes-to-mac-en) يغطّي احتياجاتك أيضًا.
+مستخدم Android؟ [NFC.cool لنظام Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-comes-to-mac-ar) يغطّي احتياجاتك أيضًا.

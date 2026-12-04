@@ -91,7 +91,7 @@ Isto é opcional, mas causa uma grande impressão:
 - **Cartão ou autocolante NFC** - Um cartão NFC físico que liga ao seu perfil digital dá-lhe o melhor dos dois mundos. Entrega fisicamente algo a alguém (o ritual familiar), mas isso abre instantaneamente o seu cartão digital no telemóvel da pessoa. Sem instalação de app. Sem digitar. Apenas um toque.
 - **Capa de telemóvel com autocolante NFC** - Ainda mais simples. Cole uma tag NFC na parte de trás da capa do seu telemóvel que ligue ao seu cartão. Quando alguém lhe pede a sua informação, basta dizer "encoste o seu telemóvel à parte de trás do meu".
 
-#### Coloque o seu código QR no ecrã de bloqueio (iOS)
+#### Coloque o seu código QR no ecrã de bloqueio
 
 O Modo Conferência do NFC.cool Business Card fixa o código QR do seu cartão diretamente no ecrã de bloqueio durante um dia inteiro de evento - no iPhone, funciona como uma Live Activity, e o Android tem o mesmo modo. Este é o método de partilha mais rápido nas conferências:
 
@@ -186,7 +186,7 @@ Aqui fica tudo o que precisa de fazer, por ordem:
 - [ ] **Transferir uma app de cartão de visita digital** (recomendamos o [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-pt&mt=8) - gratuito no [iOS](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-pt&mt=8) e no [Android](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-replace-paper-business-cards-conference-pt))
 - [ ] **Criar o seu cartão** com nome, título, empresa, informação de contacto e ligações
 - [ ] **Adicionar a sua fotografia** - ajuda as pessoas a lembrarem-se de si depois do evento
-- [ ] **Guardar o seu código QR no Apple Wallet (iOS)** para acesso rápido a partir do ecrã de bloqueio
+- [ ] **Adicionar o seu cartão ao Apple Wallet (iPhone) ou ao Google Wallet (Android)** para acesso rápido
 - [ ] **Opcional: Encomendar um cartão ou autocolante NFC** para a experiência do toque físico
 - [ ] **Personalizar o seu cartão para o evento específico** (detalhes da palestra, CTA especial)
 - [ ] **Praticar o fluxo de toque/QR** uma vez antes do evento para que pareça natural

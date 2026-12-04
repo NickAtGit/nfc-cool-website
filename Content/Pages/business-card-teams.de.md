@@ -95,6 +95,8 @@ Die anderen verglichenen Unternehmen haben andere Preismodelle:
 - **Uniqode** nennt für seinen Team-Plan 6 $ pro Nutzer im Monat.
 - **Popl** nennt Preise nur im Rahmen einer Demo.
 
+Einzelne Anbieter im Detail vergleichen: [NFC.cool vs. Blinq](/business-card/vs/blinq/), [vs. HiHello](/business-card/vs/hihello/), [vs. Popl](/business-card/vs/popl/).
+
 </section>
 
 <section class="page-section">

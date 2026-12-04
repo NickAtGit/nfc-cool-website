@@ -1,0 +1,108 @@
+hero:
+  title: "NFC 태그 읽기, 쓰기, 스캔 - NFC.cool Tools"
+  subtitle: "iPhone과 Android에서 NFC 태그를 무료로 읽고 쓰고, QR 코드와 바코드도 스캔하세요. iPhone에서는 문서, 3D 모델, 방까지 스캔할 수 있어요."
+
+trust:
+  price: "무료"
+
+description: "iPhone과 Android용 무료 NFC 앱. 갖다 대면 NFC 태그를 읽고, 링크와 Wi-Fi, 연락처를 태그에 써요. QR 코드, 바코드, 문서 스캔까지 앱 하나로 해결하세요."
+
+heroImagePath: "/assets/images/Landing/NFCTags-v14.webp"
+heroImageWidth: 480
+heroImageHeight: 480
+heroImageAlt: "휴대폰이 NFC 태그를 하나씩 읽으며 칩 이름을 보여 주는 모습"
+heroScene: "nfctags"
+heroScenePosterFrame: 104
+
+ogImage: "/assets/images/og-landing-v2.webp"
+ogImageAlt: "NFC.cool - NFC 태그, QR 코드, 바코드, 문서, 3D 객체, 방 스캔"
+
+featuresTitle: "스캔에 필요한 모든 것"
+
+featureBanner:
+  title: "NFC.cool Business Card"
+  subtitle: "iPhone과 Android용 디지털 명함 전용 앱이에요. NFC로 갖다 대거나 QR 코드로 건네고, iPhone에서는 App Clip과 Apple 지갑으로도 공유할 수 있어요. 몇 명이 명함을 저장했는지 확인하고, 받은 연락처를 정리하고, 행사장에서는 회의 모드를 켜 보세요."
+  teamLine: "팀 전체의 명함이 필요하세요? <a href=\"/ko/business-card/teams/\">NFC.cool Business Card for Teams</a>는 모든 명함에 브랜드를 고정하고, 수집한 연락처를 공유 받은편지함 하나에 모아 줘요."
+  imagePath: "/assets/images/BusinessCard/LanyardScene-v2.webp"
+  imageAlt: "목걸이 명찰의 NFC.cool Business Card 배지에 휴대폰을 갖다 대자 연락처가 뜨는 모습"
+  scene: "bizcardroom"
+  scenePosterFrame: 40
+  sceneFrameFill: 0.5
+
+appStoreReviewsTitle: "사용자 리뷰"
+appStoreReviews:
+  - quote: "다른 NFC 앱과 달리 UX가 아름답고 완성도가 거의 흠잡을 데 없어요."
+    author: "garretthoyos"
+    location: "App Store · 미국"
+  - quote: "룸 매퍼가 정말 대단해요. 태그 쓰기 말고도 할 수 있는 게 훨씬 많은 앱이에요."
+    author: "rockphikapps"
+    location: "App Store · 미국"
+  - quote: "잘 만들었고 기능이 가득해요. 질문을 보냈더니 개발자가 바로 답해 줬어요. 아직도 기능을 하나하나 익히는 중이에요."
+    author: "PhotoBomber_69"
+    location: "App Store · 미국"
+  - quote: "불만 사항을 보냈더니 개발자에게서 직접 이메일이 왔어요. 일주일도 안 돼서 제 요청을 반영한 업데이트가 나왔고요. 요즘 세상에 보기 드문 일이에요."
+    author: "LGLB"
+    location: "App Store · 미국"
+  - quote: "개발자의 열정만으로도 별 다섯 개예요. 업데이트가 잦고, 진심이고, 초보자에게도 친절해요."
+    author: "HellRazorCustoms"
+    location: "App Store · 미국"
+  - quote: "이 앱 정말 좋아요. 저처럼 NFC 태그를 거의 모르는 사람에게 딱이에요!"
+    author: "Dallasg479"
+    location: "App Store · 미국"
+  - quote: "방금 받았는데, 시간 들여 이것저것 써 볼 가치가 충분해요!"
+    author: "User 220220"
+    location: "App Store · 미국"
+  - quote: "저를 알리는 새로운 방법이 정말 마음에 들어요. 고마워요."
+    author: "Super.Sanchez"
+    location: "App Store · 미국"
+  - quote: "처음엔 이 앱이 이렇게 많은 걸 하는 줄 몰랐어요. 흔한 NFC 리더인 줄 알았거든요. 써 보니 자동화와 정리 기능이 기가 막혀요. NFC 금고 하나만 해도…"
+    author: "EBBEElbi"
+    location: "App Store · 독일"
+  - quote: "구독 앱은 별로 안 좋아해요. 돈값 하는 앱이 드물거든요. 그런데 이 앱은 그럴 만해요. 몇 년째 제 기본 NFC 리더였는데, 이제는 진짜 만능 앱이 됐어요."
+    author: "Warum_sind_alle_Namen_weg?"
+    location: "App Store · 독일"
+  - quote: "시대를 앞서가는 것과 미니멀한 생활을 좋아한다면 이 앱을 추천해요."
+    author: "HPS. h"
+    location: "App Store · 일본"
+  - quote: "태그를 감지할 때마다 계속 읽어 주는 연속 읽기 모드가 정말 유용해요."
+    author: "com1038"
+    location: "App Store · 일본"
+
+faqTitle: "자주 묻는 질문"
+faq:
+  - question: "NFC.cool은 무료인가요?"
+    answer: "네. NFC.cool Tools와 NFC.cool Business Card는 무료로 받을 수 있어요. NFC 태그 읽기, QR 코드와 바코드 스캔, OCR 문서 스캔, 3D 및 방 스캔도 모두 무료예요. 선택 사항인 플래티넘 구독을 하면 NFC 금고(256비트 AES로 암호화한 비밀 정보), 고급 NFC 제어(포맷, 비밀번호 보호, 잠금, 일괄 처리 모드, CSV 쓰기, 전문가 명령, 탭 카운터), QR 고급 기능(워터마크 제거, 일괄 읽기), 문서 PDF 내보내기와 iCloud 자동 내보내기, 3D 면적 계산과 모델 및 사진 내보내기, iOS 단축어와 위젯, 제어 센터, 웹훅, 음성 합성기, 프리미엄 앱 아이콘과 색상, 광고 제거와 우선 지원까지 쓸 수 있어요."
+  - question: "어떤 플랫폼을 지원하나요?"
+    answer: "NFC.cool Tools는 iPhone, iPad, Android에서 작동해요. NFC.cool Business Card는 별도 앱이고 iPhone과 Android에서 작동해요. iPad에는 NFC 하드웨어가 없어서 NFC 읽기와 쓰기에는 iPhone이 필요하지만, 카메라 기능(QR, 바코드, 문서, 3D, 방 스캔)은 iPad에서도 모두 돼요."
+  - question: "NFC.cool은 어떻게 시작하나요?"
+    answer: "App Store나 Google Play에서 NFC.cool Tools를 받은 다음 탭을 하나씩 둘러보세요. NFC 탭에서는 태그를 읽고 쓰고, QR 탭에서는 QR 코드와 바코드를, 문서 탭에서는 종이 문서를 PDF로, 3D 탭에서는 물건과 방을 스캔해요. 계정은 필요 없고, 읽기와 쓰기, 스캔은 모두 기기 안에서 이뤄져요."
+  - question: "첫 NFC 태그는 어떻게 읽나요?"
+    answer: "NFC.cool Tools를 열고 “NFC 읽기”를 탭한 다음 iPhone 윗부분을 NFC 태그에 갖다 대세요. 그러면 NFC.cool이 태그 내용을 보기 좋게 정리해서 보여 줘요. 앱 설치 말고는 따로 설정할 게 없어요. Android 휴대폰이라면 설치 없이 <a href=\"/ko/online-nfc-reader/\">온라인 NFC 리더</a>로 바로 시험해 볼 수도 있어요."
+  - question: "첫 NFC 태그는 어떻게 쓰나요?"
+    answer: "NFC.cool Tools를 열고 NFC 탭에서 “NFC 쓰기”를 고른 다음, 메시지 종류(URL, Wi-Fi 정보, 연락처, iOS 단축어 등)를 선택하고 내용을 입력하세요. 그리고 iPhone 윗부분을 빈 NTAG216 태그(또는 NDEF를 지원하는 다른 태그)에 갖다 대면 끝이에요. 이제 누구든 그 태그에 휴대폰을 대면 정해 둔 동작이 실행돼요. NDEF 태그는 <a href=\"/ko/affiliate-links/\">NFC 태그 페이지</a>에 있는 판매처에서 살 수 있어요."
+  - question: "NFC.cool은 오프라인에서도 되나요?"
+    answer: "네. NFC 태그 읽기와 쓰기, QR 코드와 바코드 스캔, 문서 OCR, 3D 및 방 스캔은 모두 기기 안에서만 처리돼요. iCloud 동기화, 직접 운영하는 서버로 보내는 웹훅, Amiibo 조회처럼 온라인 서비스를 쓰는 기능은 인터넷 연결이 필요하고, iCloud 동기화는 다시 연결되면 바로 이어서 진행돼요."
+  - question: "어떤 NFC 태그를 쓸 수 있나요?"
+    answer: "NDEF를 지원하는 NFC 태그라면 다 돼요. NTAG213, NTAG215, NTAG216, MIFARE Ultralight, ICODE SLIX 등 대부분의 태그가 여기에 해당해요. 일반적인 용도라면 NTAG216을 추천해요. 용량이 888바이트로 넉넉하고 iPhone, Android와 두루 호환되거든요. 직접 테스트한 판매처는 <a href=\"/ko/affiliate-links/\">NFC 태그 페이지</a>에 모아 뒀어요."
+  - question: "NFC.cool로 QR 코드와 바코드도 스캔할 수 있나요?"
+    answer: "네, iPhone과 Android 모두 돼요. iPhone에서는 카메라로, 또는 사진 보관함의 어떤 사진에서든 19가지 코드 형식을 인식해요. 2차원 코드 6가지(QR Code, Micro QR, Aztec, Data Matrix, PDF417, Micro PDF417)와 1차원 바코드 13가지(EAN-13, EAN-8, UPC-E, Mod 43을 포함한 Code 39, Code 93, Code 128, Codabar, Interleaved 2 of 5, ITF-14, GS1 DataBar 세 종류)예요. UPC-A는 앞에 0이 붙은 EAN-13으로 읽혀요. Android 카메라는 QR Code, Aztec, Data Matrix, PDF417, EAN-13, EAN-8, UPC-A, UPC-E, Code 128, Code 39, Code 93, ITF, Codabar까지 13가지 형식을 읽어요. 두 플랫폼 모두 일괄 모드를 켜면 카메라가 계속 열려 있어서 재고 조사나 행사 체크인에 편해요."
+  - question: "iPhone으로 NFC 태그를 쓸 수 있나요?"
+    answer: "네. iPhone 7 이후의 모든 iPhone은 NFC.cool Tools로 NFC 태그를 읽고 쓸 수 있어요. URL, Wi-Fi 정보, 연락처(vCard), iOS 단축어, 결제, SNS 프로필 등 25가지가 넘는 메시지 종류 중에서 고르세요. 비밀 정보는 NFC 금고(256비트 AES)로 먼저 암호화해 두면, 태그에 갖다 대는 것만으로 잠금을 푸는 흐름을 만들 수 있어요."
+  - question: "NFC.cool은 iOS 단축어와 동작 버튼을 지원하나요?"
+    answer: "네, 플래티넘 등급에서 지원해요. NFC.cool Tools에는 App Intents, iOS 단축어 동작, 잠금 화면과 홈 화면 위젯, 동작 버튼 연동, 제어 센터 바로 실행이 들어 있어요. 스캔을 직접 만든 자동화로 엮거나 버튼 하나로 실행할 수 있죠. 무료 등급에서도 기본적인 스캔과 공유는 되고, 단축어, 위젯, 동작 버튼은 선택 사항인 플래티넘 구독에 포함돼요."
+  - question: "NFC.cool Business Card는 앱 없이 어떻게 명함을 공유하나요?"
+    answer: "Apple App Clip(다운로드 없이 바로 열리고, 받는 사람은 시스템 팝업에서 명함을 봐요), QR 코드, Apple 지갑 패스, 공개 웹 프로필 URL로 공유해요. 받는 사람은 탭 한 번으로 연락처를 저장할 수 있고, NFC.cool을 설치하거나 계정을 만들 필요가 없어요."
+  - question: "NFC.cool은 다른 NFC 앱과 뭐가 다른가요?"
+    answer: "NFC 앱은 대부분 읽기나 쓰기 중 하나에 집중해요. NFC.cool Tools는 둘 다 하고, QR 코드, 바코드, 문서 OCR, 3D 캡처, 방 스캔까지 앱 하나에 담았어요. 그 밖에도 세 가지가 달라요. 첫째는 개인정보 보호예요. 스캔한 내용은 기기에서 처리되고, NFC.cool은 그 내용을 받지 않아요. 둘째, iOS와 깊이 연동돼요(App Intents, 단축어, 잠금 화면 위젯, 동작 버튼, 웹훅). 스캔이 앱 안에 갇히지 않고 직접 만든 자동화를 실행하죠. 셋째, 개발자가 빠르게 답해요. 모든 이메일을 직접 읽고, 며칠 안에 수정 버전을 내놓거든요."
+
+newsletter:
+  title: "새 소식 받기"
+  subtitle: "흥미로운 기능이 나오면 짧은 이메일로 알려 드려요. 새 기능, 연동, 베타 초대 소식을 한 달에 한 번쯤 보내고, 스팸은 없어요."
+  placeholder: "you@example.com"
+  buttonText: "구독하기"
+  successText: "고마워요! 받은편지함에서 구독을 확인해 주세요."
+  errorText: "문제가 생겼어요. 다시 시도해 주세요."
+  consent: "구독하면 가끔 업데이트 소식을 받는 데 동의하게 돼요. 모든 이메일에 있는 링크 하나로 언제든 구독을 해지할 수 있어요."
+
+cta:
+  title: "이제 스캔해 볼까요?"

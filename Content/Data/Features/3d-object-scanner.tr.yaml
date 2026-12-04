@@ -30,8 +30,8 @@ subsections:
     body: "<p>USDZ, Apple'ın kendi AR biçimi. Taradığın nesneyi iMessage ya da AirDrop ile paylaş, karşındaki onu döndürsün, kendi odasına yerleştirsin, ekran görüntüsünü alsın. Hepsi mesaj önizlemesinden, uygulama kurmadan. Ürün önizlemeleri, heykel belgelemesi ya da sırf hava atmak için birebir.</p>"
     platforms: "iOS"
 
-  - title: "Kısayollar ve App Intents"
-    body: "<p>NFC.cool, hazır eylemleriyle doğrudan iOS Kısayollar uygulamasına bağlanır: son okunan NFC tag'ini al, tag'e mesaj yaz, tarayıcıyı aç ya da son okunan QR kodu getir. Bunları zincirleyip tag okuyan, içeriğini çözen ve sonrasında ne istersen onu başlatan kısayollar kur: otomasyon, kayıt tutma, günlük, aklına ne gelirse. Aynı eylemler iOS 17 ve sonrasındaki kilit ekranı <strong>Tarama Düğmesi</strong> denetimini de besler.</p>"
+  - title: "Kestirmeler ve App Intents"
+    body: "<p>NFC.cool, hazır eylemleriyle doğrudan iOS Kestirmeler uygulamasına bağlanır: son okunan NFC tag'ini al, tag'e mesaj yaz, tarayıcıyı aç ya da son okunan QR kodu getir. Bunları zincirleyip tag okuyan, içeriğini çözen ve sonrasında ne istersen onu başlatan kestirmeler kur: otomasyon, kayıt tutma, günlük, aklına ne gelirse. Aynı eylemler iOS 17 ve sonrasındaki kilit ekranı <strong>Tarama Düğmesi</strong> denetimini de besler.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp"
     imageAlt: "NFC tag'ini otomasyon bloklarına bağlayan iPhone"
     platforms: "iOS"
@@ -75,7 +75,7 @@ faq:
   - question: "Bir tarama ne kadar sürer?"
     answer: "Nesnenin etrafında birkaç dakika dolaşmak, ardından cihazda birkaç dakikalık yeniden kurulum. Daha büyük ya da daha dokulu nesneler daha uzun sürer."
   - question: "Sonucu 3B yazıcıda basabilir miyim?"
-    answer: "OBJ olarak dışa aktarıp Blender, MeshLab ya da herhangi bir standart 3B araçta STL'ye çevirebilirsin. Model kalitesi en çok orta boy, dokusu belirgin nesnelerde iyi sonuç verir."
+    answer: "Evet. Platinum ile modeli STL olarak dışa aktar ve dilimleyici yazılımında aç. Model kalitesi en çok orta boy, dokusu belirgin nesnelerde iyi sonuç verir."
   - question: "Bunun Oda Tarayıcı'dan farkı ne?"
     answer: "Object Capture (bu özellik) tek bir nesnenin 3B modelini kurar. Oda Tarayıcı ise LiDAR ile Apple'ın RoomPlan'ını kullanıp mekanın kat planını çıkarır: duvarlar, kapılar, mobilyalar. İkisi de LiDAR ister ama farklı sorulara yanıt verir."
 

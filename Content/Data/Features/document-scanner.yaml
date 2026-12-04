@@ -59,7 +59,7 @@ specs:
   - title: "Recognition"
     items:
       - "iOS Vision framework OCR"
-      - "Latin, Cyrillic, Greek scripts"
+      - "Latin, Cyrillic, Arabic, Chinese, Japanese, Korean, Thai and Devanagari scripts"
       - "Handwriting recognition"
       - "Multi-language detection"
       - "Recognised text is editable after the scan"
@@ -96,7 +96,7 @@ faq:
   - question: "Does the OCR work offline?"
     answer: "Yes. iOS Vision handles OCR entirely on-device. You can scan and OCR documents on a plane, in the bush, anywhere."
   - question: "What languages does OCR support?"
-    answer: "iOS Vision currently recognises English, French, Italian, German, Spanish, Portuguese, and simplified Chinese. Handwriting recognition is supported in addition."
+    answer: "On current iOS, Apple's Vision framework recognises more than 30 languages, among them English, Spanish, French, German, Italian, Portuguese, Dutch, Polish, Turkish, Russian, Ukrainian, Arabic, Chinese, Japanese, Korean, Thai, Vietnamese, Indonesian and Hindi. Older iOS versions recognise fewer. Handwriting is recognised too."
   - question: "How accurate is the OCR?"
     answer: "Very high for printed text. Handwriting accuracy depends on neatness and contrast. You can edit any recognised text after the scan."
   - question: "Where are scanned documents stored?"

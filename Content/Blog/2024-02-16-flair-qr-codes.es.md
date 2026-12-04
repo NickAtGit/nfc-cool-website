@@ -64,4 +64,4 @@ Los códigos QR personalizados no son solo estética - son reconocibles. Un cód
 
 Para eso está QR Studio: códigos bonitos que siguen escaneándose, listos para integrar en cualquier diseño.
 
-Disponible en [NFC.cool Tools para iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-flair-qr-codes-en&mt=8) y en [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-flair-qr-codes-en).
+Disponible en [NFC.cool Tools para iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-flair-qr-codes-es&mt=8) y en [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-flair-qr-codes-es).

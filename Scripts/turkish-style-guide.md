@@ -61,7 +61,7 @@ emojis in any locale, ever.
 | device | **cihaz** | |
 | password | **parola** | Apple Türkiye's word, not *şifre* |
 | encryption / key | **şifreleme** / **anahtar** | |
-| Shortcuts (the app) | **Kısayollar** | Apple Türkiye's name; one shortcut = `kısayol` |
+| Shortcuts (the app) | **Kestirmeler** | Apple Türkiye's name (iOS and macOS, checked in Apple's own string tables 2026-12-03); one shortcut = `kestirme`. Front vowels: `Kestirmeler'i`, `Kestirmeler'de`, `kestirmeyi`, `kestirmesi`. Never `Kısayollar`/`kısayol`, which Apple does not use |
 | Apple Wallet | **Apple Wallet** | brand kept; a pass = `Apple Wallet kartı` |
 | App Store / Play Store | keep English | `App Store'da`, `Play Store'dan` |
 | QR code | **QR kod** | plural `QR kodlar`, possessive `QR kodu` |

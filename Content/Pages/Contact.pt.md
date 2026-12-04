@@ -73,7 +73,7 @@ A forma mais rápida de nos contactar é por email. Lemos cada mensagem pessoalm
 
 <details class="faq-item">
 <summary>Que idiomas de OCR são suportados?</summary>
-<p>A digitalização de documentos usa a framework Vision da Apple, que atualmente reconhece inglês, francês, italiano, alemão, espanhol, português e chinês simplificado. O reconhecimento de escrita manual é suportado no iOS 16 e posteriores.</p>
+<p>A digitalização de documentos usa a framework Vision da Apple. No iOS atual, reconhece mais de 30 idiomas, entre eles inglês, espanhol, francês, alemão, italiano, português, neerlandês, polaco, turco, russo, ucraniano, árabe, chinês, japonês, coreano, tailandês, vietnamita, indonésio e hindi; versões mais antigas do iOS reconhecem menos. A escrita manual também é reconhecida.</p>
 </details>
 
 <details class="faq-item">

@@ -95,6 +95,8 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 - **Uniqode**は、Teamプランを1ユーザーあたり月$6と掲載しています。
 - **Popl**は、デモを通じて見積もりを提示しています。
 
+競合との詳しい比較：[NFC.cool vs Blinq](/business-card/vs/blinq/)、[vs HiHello](/business-card/vs/hihello/)、[vs Popl](/business-card/vs/popl/)
+
 </section>
 
 <section class="page-section">

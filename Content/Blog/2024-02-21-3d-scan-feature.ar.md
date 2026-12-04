@@ -92,4 +92,4 @@ image: "/assets/images/Blog/3d-scan-feature.webp"
 
 في الأشياء التي يجيدها، تكون النتيجة مفيدة حقًا - لا مجرد لعبة. أما في ما عدا ذلك، فتوقّع أن تنظّف الشبكة في Blender أو أن تقبل بالحدود.
 
-المسح ثلاثي الأبعاد جزء من [NFC.cool Tools لأجهزة iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-3d-scan-feature-en&mt=8). تحتاج تقنية Object Capture من Apple إلى مستشعر LiDAR، لذا تعمل على أجهزة iPhone من فئة Pro (iPhone 12 Pro وما بعده) وطُرز iPad Pro (إصدار 2020 وما بعده).
+المسح ثلاثي الأبعاد جزء من [NFC.cool Tools لأجهزة iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-3d-scan-feature-ar&mt=8). تحتاج تقنية Object Capture من Apple إلى مستشعر LiDAR، لذا تعمل على أجهزة iPhone من فئة Pro (iPhone 12 Pro وما بعده) وطُرز iPad Pro (إصدار 2020 وما بعده).

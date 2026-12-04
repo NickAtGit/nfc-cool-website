@@ -10,7 +10,7 @@ ogTitle: "NFC.cool вийшов у Play Store"
 ogDescription: "NFC.cool Tools доступний у Google Play: зчитування і запис NFC-міток на Android."
 image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
 ---
-> **Доповнення, серпень 2026:** [NFC.cool Business Card](/uk/business-card/) тепер окремий застосунок і на Android, [бери його в Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-uk). Картки, створені всередині NFC.cool Tools, працюють далі, а нові заводяться вже в окремому застосунку.
+> **Доповнення, серпень 2026:** [NFC.cool Business Card](/uk/business-card/) тепер окремий застосунок і на Android, [бери його в Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-uk). Картки, створені всередині NFC.cool Tools, працюють далі, а нові заводяться вже в окремому застосунку. Сканер QR-кодів і штрихкодів відтоді з'явився й на Android, тож з усього описаного нижче лише на iOS лишилися 3D-сканер, сканер приміщень і сканер документів.
 
 **NFC.cool Tools** з'явився в [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-uk). Після кількох років на iOS вийшла версія для Android, і в неї вбудована NFC.cool Business Card.
 
@@ -28,7 +28,7 @@ image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
 
 ## Що поки що лише на iOS
 
-Частина функцій NFC.cool Tools спирається на залізо Apple, якому немає пари на Android: датчик LiDAR для 3D-сканування і сканування приміщень, Vision для розпізнавання документів і системний сканер QR, вбудований у застосунок «Камера». Усе це лишається на iOS.
+Частина функцій NFC.cool Tools спирається на залізо Apple, якому немає пари на Android: датчик LiDAR для 3D-сканування і сканування приміщень, Vision для розпізнавання документів і системний сканер QR, вбудований у застосунок «Камера». На момент запуску все це лишилося тільки на iOS.
 
 А от зчитування і запис NFC влаштовані однаково. Усе, що можна зробити з міткою на iPhone, робиться і на Android.
 

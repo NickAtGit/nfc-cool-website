@@ -47,7 +47,7 @@ specs:
       - "HTTPS empfohlen; HTTP für Dev erlaubt"
       - "POST mit `Content-Type: application/json`"
       - "Optional HTTP Basic Auth (Benutzername + Passwort)"
-      - "Zugangsdaten verschlüsselt im iOS-Keychain"
+      - "Zugangsdaten verschlüsselt auf dem Gerät (iOS-Keychain, Android Keystore)"
   - title: "Payload"
     items:
       - "`identifier` - Tag-UID oder gescannter Code"
@@ -82,7 +82,7 @@ faq:
   - question: "Wie viele URLs kann ich konfigurieren?"
     answer: "Heute eine URL. Dieselbe URL empfängt alle Scan-Events, unterschieden durch die aktivierten Quell-Schalter und den Payload-Typ."
   - question: "Welche Authentifizierung wird unterstützt?"
-    answer: "HTTP Basic Auth - Benutzername + Passwort, verschlüsselt im iOS-Keychain. Bearer-Token, Custom-Header und HMAC-Signaturen werden derzeit nicht unterstützt."
+    answer: "HTTP Basic Auth - Benutzername + Passwort, verschlüsselt auf deinem Gerät, im iOS-Keychain oder im Android Keystore. Bearer-Token, Custom-Header und HMAC-Signaturen werden derzeit nicht unterstützt."
   - question: "Was passiert, wenn mein Server offline ist?"
     answer: "Der POST schlägt fehl und das Ereignis wird auf dem Gerät geloggt. Eine automatische Retry-Queue gibt es heute nicht; baue deinen Handler idempotent und triggere im Zweifel aus dem Scan-Verlauf neu."
   - question: "Gibt es ein Payload-Größenlimit?"

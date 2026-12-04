@@ -175,7 +175,7 @@ NFC في الواقع مجموعة فرعية من RFID (التعريف بترد
 ### ما تحتاج إليه
 
 1. هاتف يدعم NFC
-2. تطبيق لكتابة NFC (مثل **NFC.cool Tools** - متوفّر لـ[iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) و[Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-en))
+2. تطبيق لكتابة NFC (مثل **NFC.cool Tools** - متوفّر لـ[iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-ar&mt=8) و[Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-ar))
 3. وسم NFC فارغ أو قابل لإعادة الكتابة
 
 ### كيف تكتب وسماً
@@ -229,7 +229,7 @@ NFC في الواقع مجموعة فرعية من RFID (التعريف بترد
 ### في العمل
 
 **٦. بطاقات العمل الرقمية**
-أكثر استخدامات NFC شيوعاً في مجال الأعمال. فبدلاً من البطاقات الورقية، تشارك بطاقة العمل التي تعتمد NFC بيانات تواصلك بلمسة واحدة. يتيح لك [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) بناء بطاقة رقمية احترافية وكتابة عنوان URL الخاص بها على أي وسم NFC من طرف ثالث - فمستقبِلو iOS يرون App Clip أصلياً، ومستقبِلو Android يفتحون موقعاً على نطاق nfc.cool، وكلاهما يمكنه حفظ جهة اتصالك بلمسة واحدة.
+أكثر استخدامات NFC شيوعاً في مجال الأعمال. فبدلاً من البطاقات الورقية، تشارك بطاقة العمل التي تعتمد NFC بيانات تواصلك بلمسة واحدة. يتيح لك [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-nfc-tags-beginners-guide-ar&mt=8) بناء بطاقة رقمية احترافية وكتابة عنوان URL الخاص بها على أي وسم NFC من طرف ثالث - فمستقبِلو iOS يرون App Clip أصلياً، ومستقبِلو Android يفتحون موقعاً على نطاق nfc.cool، وكلاهما يمكنه حفظ جهة اتصالك بلمسة واحدة.
 
 **٧. تسجيل الدخول إلى قاعة الاجتماعات**
 ضع وسماً خارج قاعات الاجتماعات. ولمسه يفتح تقويمك أو يسجّل الحضور - أبسط من أي نظام حجز.
@@ -327,7 +327,7 @@ NFC في الواقع مجموعة فرعية من RFID (التعريف بترد
 **المشروع: وسم لمشاركة Wi-Fi في منزلك**
 
 1. **اشترِ الوسوم:** احصل على علبة من [ملصقات NTAG216](/ar/affiliate-links/) (نحو $١٠ مقابل ٢٥)
-2. **نزّل NFC.cool Tools:** لـ[iOS](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) أو [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-en)
+2. **نزّل NFC.cool Tools:** لـ[iOS](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-ar&mt=8) أو [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-ar)
 3. **اكتب بيانات اعتماد Wi-Fi:** افتح التطبيق، واختر «كتابة»، ثم Wi-Fi، وأدخل اسم شبكتك وكلمة المرور، وقرّب هاتفك من الوسم
 4. **ضع الوسم:** في مكان ظاهر - قرب الباب الأمامي، أو على الثلّاجة، أو في غرفة الضيوف
 5. **اختبره:** المس بهاتف آخر، ومن المفترض أن تظهر لك مطالبة بالانضمام إلى الشبكة
@@ -342,6 +342,6 @@ NFC في الواقع مجموعة فرعية من RFID (التعريف بترد
 
 لقد بنيتُ عملي حول هذه الرقائق الصغيرة، وما زلتُ أكتشف لها استخدامات جديدة. وسواء أردتَ أتمتة صباحك، أو مشاركة بيانات تواصلك، أو بناء شيء مرح - فالوسم هو الجسر بين لمسة هاتف وحدوث شيء ما في العالم الحقيقي.
 
-**هل أنت مستعد للبدء في برمجة وسوم NFC؟** نزّل [NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) لـiPhone أو [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-en) - فهو أسهل طريقة أعرفها لقراءة وسوم NFC وكتابتها وإدارتها.
+**هل أنت مستعد للبدء في برمجة وسوم NFC؟** نزّل [NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-ar&mt=8) لـiPhone أو [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-ar) - فهو أسهل طريقة أعرفها لقراءة وسوم NFC وكتابتها وإدارتها.
 
-**أتريد بطاقة عمل رقمية تعمل بـNFC؟** ألقِ نظرة على [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) - شارك جهة اتصالك بلمسة واحدة. وواجهة التطبيق وApp Clip متوفّرة بـ٣٥ لغة.
+**أتريد بطاقة عمل رقمية تعمل بـNFC؟** ألقِ نظرة على [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-nfc-tags-beginners-guide-ar&mt=8) - شارك جهة اتصالك بلمسة واحدة. وواجهة التطبيق وApp Clip متوفّرة بـ٣٥ لغة.

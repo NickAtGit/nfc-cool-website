@@ -292,6 +292,11 @@
    "digits": null,
    "after": []
   },
+  "ko": {
+   "decimal": ".",
+   "digits": null,
+   "after": []
+  },
   "id": {
    "decimal": ",",
    "digits": null,

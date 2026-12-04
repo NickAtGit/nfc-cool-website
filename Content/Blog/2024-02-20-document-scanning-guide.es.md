@@ -77,4 +77,4 @@ Podrías simplemente hacerle una foto al documento. Las razones para usar un esc
 
 Para tickets, contratos, formularios firmados, documentos de trabajo - escanea, no fotografíes.
 
-El escáner de documentos es parte de [NFC.cool Tools para iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-document-scanning-guide-en&mt=8) (la versión Android se centra en NFC; el escáner de documentos necesita el framework Vision de Apple).
+El escáner de documentos es parte de [NFC.cool Tools para iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-document-scanning-guide-es&mt=8) (la versión Android se centra en NFC; el escáner de documentos necesita el framework Vision de Apple).

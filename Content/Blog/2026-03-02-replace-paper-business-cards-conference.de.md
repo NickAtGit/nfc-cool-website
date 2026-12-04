@@ -91,7 +91,7 @@ Das ist optional, macht aber Eindruck:
 - **NFC-Karte oder NFC-Sticker** - Eine physische NFC-Karte, die auf dein digitales Profil zeigt, verbindet das Beste aus beiden Welten. Du gibst deinem Gegenüber etwas in die Hand (das vertraute Ritual), aber auf seinem Handy öffnet sich sofort deine digitale Karte. Keine App, kein Abtippen. Nur kurz dranhalten.
 - **NFC-Sticker auf der Handyhülle** - Noch einfacher: Kleb einen NFC-Tag mit dem Link zu deiner Karte hinten auf deine Handyhülle. Wenn jemand deine Daten will, sagst du nur: „Halt dein Handy mal an die Rückseite von meinem.“
 
-#### Leg deinen QR-Code auf den Sperrbildschirm (iOS)
+#### Leg deinen QR-Code auf den Sperrbildschirm
 
 Der Konferenzmodus von NFC.cool Business Card legt den QR-Code deiner Karte für einen ganzen Konferenztag direkt auf den Sperrbildschirm - auf dem iPhone läuft das als Live Activity, Android hat denselben Modus. Auf Konferenzen ist das der schnellste Weg überhaupt:
 
@@ -186,7 +186,7 @@ Das ist alles, was du tun musst, in dieser Reihenfolge:
 - [ ] **Lade dir eine App für digitale Visitenkarten** (ich empfehle [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-de&mt=8) - kostenlos für [iOS](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-de&mt=8) und [Android](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-replace-paper-business-cards-conference-de))
 - [ ] **Leg deine Karte an** mit Name, Titel, Firma, Kontaktdaten und Links
 - [ ] **Füge dein Foto hinzu** - so erinnern sich die Leute nach dem Event an dich
-- [ ] **Speichere deinen QR-Code in Apple Wallet (iOS)**, damit du ihn schnell vom Sperrbildschirm aus zeigen kannst
+- [ ] **Füge deine Karte zu Apple Wallet (iPhone) oder Google Wallet (Android) hinzu**, damit du sie schnell zur Hand hast
 - [ ] **Optional: Bestell eine NFC-Karte oder einen Sticker**, wenn du deinem Gegenüber etwas in die Hand geben willst
 - [ ] **Passe die Karte an das jeweilige Event an** (Vortragsdetails, eine passende Einladung)
 - [ ] **Geh den Ablauf mit NFC und QR-Code einmal durch**, bevor es losgeht, damit es locker aussieht

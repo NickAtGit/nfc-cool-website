@@ -17,7 +17,7 @@ image: "/assets/images/og-landing-v2.webp"
 
 # オンラインNFCリーダー
 
-ブラウザからそのままNFCタグを読み取れるように、私がこれを作りました。アプリも登録も不要です。*タグをスキャン* をタップして、スマートフォンをタグに当てると、その中身がすぐに表示されます。*書き込み* タブに切り替えれば、タグにリンクやテキストを書き込むこともできます。すべての処理はお使いのスマートフォン上で行われ、スキャンした内容が外部に送信されることは一切ありません。
+ブラウザからそのままNFCタグを読み取れるように、私がこれを作りました。アプリも登録も不要です。*NFCを読み取る* をタップして、スマートフォンをタグに当てると、その中身がすぐに表示されます。*書き込み* タブに切り替えれば、タグにリンクやテキストを書き込むこともできます。すべての処理はお使いのスマートフォン上で行われ、スキャンした内容が外部に送信されることは一切ありません。
 
 <div class="nfc-hero-reqs"><span class="platform-pill is-android"><svg class="platform-pill-icon" viewBox="2 2 20 20" fill="none" aria-hidden="true"><path d="M8.4 3 9.9 5.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M15.6 3 14.1 5.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M5.5 10.4a6.5 6.5 0 0 1 13 0Z" fill="currentColor"/><circle cx="9.6" cy="7.9" r="1" fill="#fff"/><circle cx="14.4" cy="7.9" r="1" fill="#fff"/><rect x="5.6" y="11.3" width="12.8" height="7.3" rx="1.5" fill="currentColor"/><rect x="2.4" y="11.6" width="2.4" height="6" rx="1.2" fill="currentColor"/><rect x="19.2" y="11.6" width="2.4" height="6" rx="1.2" fill="currentColor"/><rect x="7.9" y="18" width="2.4" height="3.9" rx="1.2" fill="currentColor"/><rect x="13.7" y="18" width="2.4" height="3.9" rx="1.2" fill="currentColor"/></svg><span class="platform-pill-label">AndroidのChrome</span></span></div>
 
@@ -299,7 +299,7 @@ AppleはすべてのiOSブラウザでNFCをブロックしているため、ど
 
 <details class="faq-item">
 <summary>アプリなしでNFCタグを読み書きできますか？</summary>
-<p>はい、AndroidスマートフォンのChromeでできます。このページはブラウザに組み込まれたWeb NFCを使うため、インストールするものは何もありません。スキャンをタップしてタグを読み取ったり、書き込みタブを使ってリンク、テキスト、連絡先、Wi-Fiネットワークなどをタグに記録したりできます。</p>
+<p>はい、AndroidスマートフォンのChromeでできます。このページはブラウザに組み込まれたWeb NFCを使うため、インストールするものは何もありません。「NFCを読み取る」をタップしてタグを読み取ったり、書き込みタブを使ってリンク、テキスト、連絡先、Wi-Fiネットワークなどをタグに記録したりできます。</p>
 </details>
 
 <details class="faq-item">

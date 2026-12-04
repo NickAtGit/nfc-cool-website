@@ -47,7 +47,7 @@ specs:
       - "推荐使用 HTTPS；开发环境下允许 HTTP"
       - "带 `Content-Type: application/json` 的 POST"
       - "可选的 HTTP Basic 认证（用户名 + 密码）"
-      - "凭据以加密形式存储在 iOS 钥匙串中"
+      - "凭据以加密形式存储在设备上（iOS 钥匙串、Android Keystore）"
   - title: "负载"
     items:
       - "`identifier`：标签 UID 或扫描到的码"
@@ -82,7 +82,7 @@ faq:
   - question: "我可以配置多少个 URL？"
     answer: "目前只能配置一个 URL。所有扫描事件都会发送到这同一个 URL，并通过已启用的来源开关和负载类型加以区分。"
   - question: "支持哪些认证方式？"
-    answer: "HTTP Basic 认证：用户名 + 密码，以加密形式存储在 iOS 钥匙串中。目前暂不支持 Bearer 令牌、自定义请求头和 HMAC 签名。"
+    answer: "HTTP Basic 认证：用户名 + 密码，以加密形式存储在你的设备上，即 iOS 钥匙串或 Android Keystore 中。目前暂不支持 Bearer 令牌、自定义请求头和 HMAC 签名。"
   - question: "如果我的服务器离线了会怎样？"
     answer: "POST 会失败，该事件会被记录在设备上。目前还没有自动重试队列；如果你的服务器可能不稳定，请把处理逻辑设计为可在重试时幂等执行，并从扫描历史中重新触发。"
   - question: "负载大小有限制吗？"

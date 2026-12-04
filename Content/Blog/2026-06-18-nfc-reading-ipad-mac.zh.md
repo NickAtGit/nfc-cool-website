@@ -51,9 +51,11 @@ ogDescription: "你的 iPad 或 Mac 里没有 NFC 芯片？配上一个外接 US
 这是目前我知道能配合 NFC.cool 使用的所有读卡器：
 
 - **HID OMNIKEY 5022 CL** - 我围绕它来构建、并从头到尾测试过的那一款（[Amazon](https://amzn.to/3SNPi46)）
-- **HID OMNIKEY 5422** - 有用户报告可用（[Amazon](https://amzn.to/4xZVEwe)）
-- **ACS ACR1552U-M1** - 有用户报告可用（[Amazon](https://amzn.to/4xZVEwe)）
-- **ACS ACR1255U-J1** - 有用户报告可用（[Amazon](https://amzn.to/4xZVEwe)）
+- **HID OMNIKEY 5422** - 有用户报告可用
+- **ACS ACR1552U-M1** - 有用户报告可用
+- **ACS ACR1255U-J1** - 有用户报告可用
+
+想比较其他读卡器的价格，可以看看这个 [Amazon 外置 NFC 读卡器搜索](https://amzn.to/4xZVEwe)。
 
 谢谢每一位写信告诉我的人。市面上的读卡器我没法一一买来测试，所以第一款之后的每一款能出现在这个列表里，都是因为有人自己买了、试了，还花时间告诉了我。如果你在用的读卡器不在这里，[告诉我](/zh/contact/)它好不好用，或者在哪里出了问题，我会把它加进这篇文章。
 

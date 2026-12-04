@@ -73,7 +73,7 @@ description: "联系 NFC.cool：有问题就发邮件，每条消息都有人亲
 
 <details class="faq-item">
 <summary>支持哪些 OCR 语言？</summary>
-<p>文档扫描使用 Apple 的 Vision 框架，目前可识别英语、法语、意大利语、德语、西班牙语、葡萄牙语和简体中文。iOS 16 及之后版本支持手写识别。</p>
+<p>文档扫描使用 Apple 的 Vision 框架。在当前的 iOS 上，它可识别 30 多种语言，包括英语、西班牙语、法语、德语、意大利语、葡萄牙语、荷兰语、波兰语、土耳其语、俄语、乌克兰语、阿拉伯语、中文、日语、韩语、泰语、越南语、印度尼西亚语和印地语；较早的 iOS 版本可识别的语言更少。手写文字同样可以识别。</p>
 </details>
 
 <details class="faq-item">

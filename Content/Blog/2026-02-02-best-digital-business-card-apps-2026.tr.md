@@ -50,6 +50,8 @@ Her birinde aynı şeylere baktım:
 | Fuarlar için alıyorsun | Popl | Etkinlikte müşteri adayı toplama üzerine kurulu |
 | Akılda kalan fiziksel kart istiyorsun | V1CE ya da Mobilo | Metal, bambu ve özel kartlar |
 
+NFC.cool'u tek bir rakiple mi karşılaştırıyorsun? [Blinq](/business-card/vs/blinq/), [HiHello](/business-card/vs/hihello/) ve [Popl](/business-card/vs/popl/) için yan yana karşılaştırma sayfaları yazdım.
+
 ---
 
 ## Ücretsiz dijital kartvizit istiyorsan

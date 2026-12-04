@@ -91,7 +91,7 @@ Non è indispensabile, ma fa il suo effetto:
 - **Una tessera o un adesivo NFC** - Una tessera NFC fisica che rimanda al profilo digitale unisce i due mondi. Consegni davvero qualcosa a qualcuno, il rituale di sempre, ma quel qualcosa apre all'istante il biglietto digitale sul telefono dell'altra persona. Niente app da installare, niente da digitare: basta avvicinare.
 - **Una custodia con adesivo NFC** - Ancora più semplice. Attacca sul retro della custodia un tag NFC che rimanda al biglietto. Quando qualcuno ti chiede i contatti, ti basta dire: "avvicina il telefono al retro del mio".
 
-#### Metti il codice QR nella schermata di blocco (iOS)
+#### Metti il codice QR nella schermata di blocco
 
 La Modalità Conferenza di NFC.cool Business Card fissa il codice QR del biglietto nella schermata di blocco per un'intera giornata di evento: su iPhone gira come attività in tempo reale, e su Android c'è la stessa modalità. Alle conferenze è il modo più rapido di condividere:
 
@@ -186,7 +186,7 @@ Ecco tutto quello che serve fare, nell'ordine giusto:
 - [ ] **Scarica un'app per il biglietto da visita digitale** (io consiglio [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-it&mt=8), gratis su [iOS](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-it&mt=8) e [Android](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-replace-paper-business-cards-conference-it))
 - [ ] **Crea il biglietto** con nome, ruolo, azienda, contatti e link
 - [ ] **Aggiungi la foto**: aiuta le persone a ricordarsi di te a evento finito
-- [ ] **Salva il codice QR in Apple Wallet (iOS)** per averlo a portata di schermata di blocco
+- [ ] **Aggiungi il biglietto ad Apple Wallet (iPhone) o a Google Wallet (Android)** per averlo sempre a portata di mano
 - [ ] **Se vuoi, ordina una tessera o un adesivo NFC** per lo scambio fisico
 - [ ] **Adatta il biglietto all'evento** (dettagli dell'intervento, invito all'azione dedicato)
 - [ ] **Fai una prova con avvicinamento e codice QR** prima dell'evento, così ti viene naturale

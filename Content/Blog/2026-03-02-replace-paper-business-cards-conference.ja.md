@@ -91,7 +91,7 @@ ogDescription: "ゴミになる500枚の名刺を印刷するのをやめまし�
 - **NFCカードまたはステッカー** - デジタルプロフィールにリンクする物理NFCカードで、両方のいいとこ取り。何かを物理的に渡し（おなじみの儀式）、タップすると即座に相手のスマホでデジタルカードが開きます。アプリのインストール不要。入力不要。タップするだけ。
 - **スマホケースにNFCステッカー** - さらに簡単。スマホケースの裏にカードにリンクするNFCタグを貼るだけ。情報を求められたら「私のスマホの裏にタップしてください」と言うだけ。
 
-#### ロック画面にQRコードを表示する（iOS）
+#### ロック画面にQRコードを表示する
 
 NFC.cool Business Cardのカンファレンスモードは、イベント当日はカードのQRコードをロック画面に一日中ピン留めしておけます - iPhoneではLive Activityとして動作し、Androidにも同じモードがあります。カンファレンスでの最速の共有方法です。
 
@@ -186,7 +186,7 @@ NFC.coolの有料プランでは、カードを閲覧した人と保存した人
 - [ ] **デジタル名刺アプリをダウンロード**（[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-ja&mt=8)がおすすめ - [iOS](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-ja&mt=8)と[Android](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-replace-paper-business-cards-conference-ja)で無料）
 - [ ] **カードを作成** - 名前、肩書き、会社名、連絡先、リンクを入力
 - [ ] **写真を追加** - イベント後に思い出してもらうため
-- [ ] **QRコードをApple Walletに保存（iOS）** - ロック画面からすぐにアクセス
+- [ ] **カードをApple Wallet（iPhone）またはGoogle Wallet（Android）に追加** - すぐにアクセスできるように
 - [ ] **任意：NFCカードやステッカーを注文** - 物理的なタップ体験のために
 - [ ] **イベントに合わせてカードをカスタマイズ**（講演詳細、特別なCTA）
 - [ ] **イベント前にタップ/QRのフローを1回練習** - 自然に感じられるように

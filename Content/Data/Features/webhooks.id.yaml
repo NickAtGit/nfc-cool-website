@@ -47,7 +47,7 @@ specs:
       - "HTTPS direkomendasikan; HTTP diizinkan dalam pengembangan"
       - "POST dengan `Content-Type: application/json`"
       - "HTTP Basic auth opsional (nama pengguna + kata sandi)"
-      - "Kredensial tersimpan terenkripsi di iOS Keychain"
+      - "Kredensial tersimpan terenkripsi di perangkat (iOS Keychain, Android Keystore)"
   - title: "Payload"
     items:
       - "`identifier` - UID tag atau kode yang dipindai"
@@ -82,7 +82,7 @@ faq:
   - question: "Berapa banyak URL yang bisa saya konfigurasikan?"
     answer: "Satu URL saat ini. URL yang sama menerima semua acara pemindaian, dibedakan oleh sakelar sumber yang diaktifkan dan jenis payload."
   - question: "Autentikasi apa yang didukung?"
-    answer: "HTTP Basic auth - nama pengguna + kata sandi, tersimpan terenkripsi di iOS Keychain. Bearer token, header khusus, dan penandatanganan HMAC saat ini tidak didukung."
+    answer: "HTTP Basic auth - nama pengguna + kata sandi, tersimpan terenkripsi di perangkat Anda, di iOS Keychain atau Android Keystore. Bearer token, header khusus, dan penandatanganan HMAC saat ini tidak didukung."
   - question: "Apa yang terjadi jika server saya offline?"
     answer: "POST gagal dan acara dicatat di perangkat. Saat ini tidak ada antrean percobaan ulang otomatis; jika server Anda mungkin tidak stabil, rancang handler Anda agar idempoten saat percobaan ulang dan picu ulang dari riwayat pemindaian."
   - question: "Apakah ada batas ukuran payload?"

@@ -95,6 +95,8 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 - **Uniqode** تدرج خطة Team لديها بسعر $٦ للمستخدم في الشهر.
 - **Popl** تقدّم عروض الأسعار من خلال عرض توضيحي.
 
+قارن بالتفصيل مع منافس واحد: [NFC.cool مقابل Blinq](/business-card/vs/blinq/)، [مقابل HiHello](/business-card/vs/hihello/)، [مقابل Popl](/business-card/vs/popl/).
+
 </section>
 
 <section class="page-section">
