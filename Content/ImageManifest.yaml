@@ -20,6 +20,14 @@ roles:
   # width:auto at every breakpoint, so it never renders wider than ~220 CSS px.
   # 200 gives a density srcset of 200w (1x) + 400w (2x); the 200w 1x is a ~1.1x
   # upscale of the 220 px slot (imperceptible) and 400w keeps retina sharp.
+  # The first card leads the features bento (Theme/css/refine.css) and shows
+  # its picture up to ~560 CSS px wide on desktop. Listed before feature-card
+  # so it matches first.
+  - name: feature-card-lead
+    selector: "img.landing-feature-image.is-lead"
+    desktopWidth: 560
+    mobileWidth: 360
+
   - name: feature-card
     selector: "img.landing-feature-image"
     desktopWidth: 200
@@ -60,6 +68,14 @@ roles:
   # px on desktop and tablet, widening to ~600 px only once the grid collapses
   # to a single column on narrow phones. 320 covers the 1x desktop card; 640
   # covers the widest single-column mobile case.
+  # The newest post on /blog/ leads as a wide card (Theme/css/refine.css): its
+  # picture renders at ~650 CSS px on desktop. Listed before blog-card so it
+  # matches first.
+  - name: blog-card-featured
+    selector: ".blog-card.is-featured .blog-card-image > img"
+    desktopWidth: 680
+    mobileWidth: 640
+
   - name: blog-card
     selector: ".blog-card-image > img"
     desktopWidth: 320

@@ -28,7 +28,6 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 {{TEAM_BUTTON}}
 </div>
 
-
 </div>
 
 <div class="page-hero-visual is-scene is-boxed">
@@ -44,31 +43,6 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 ## ما هي بطاقة العمل الرقمية؟
 
 بطاقة العمل الرقمية هي بيانات اتصالك في رابط واحد: الاسم والوظيفة والهاتف والبريد الإلكتروني والموقع الإلكتروني وحساباتك على مواقع التواصل، كلها في صفحة واحدة. فبدلًا من تسليم بطاقة ورقية، تشاركها بلمسة NFC أو برمز QR، فيحفظك الشخص الآخر في جهات اتصاله بلمسة واحدة، ولا يحتاج إلى أي تطبيق. وعندما يتغيّر رقمك أو وظيفتك، تعدّل البطاقة مرة واحدة، فتعرض كل الوسوم ورموز QR التي شاركتها البيانات الجديدة.
-
-</section>
-
-<section class="page-section">
-
-## كيف تنشئ بطاقة العمل الرقمية الخاصة بك
-
-<div class="page-cards-grid promo-steps">
-<article class="page-card"><span class="promo-step">1</span><h3>نزّل التطبيق</h3><p>تطبيق NFC.cool Business Card مجاني على <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ar&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> و<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-ar" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
-<article class="page-card"><span class="promo-step">2</span><h3>املأ بطاقتك</h3><p>أدخل بياناتك أو استورد جهة اتصال موجودة لديك، ثم أضف شعارك وألوانك.</p></article>
-<article class="page-card"><span class="promo-step">3</span><h3>شارك بطاقتك</h3><p>يقرّب الشخص الآخر هاتفه من بطاقة NFC الخاصة بك، أو يمسح رمز QR، أو يفتح رابطك. ويمكنك أيضًا إضافتها إلى Apple Wallet على iPhone أو Google Wallet على Android.</p></article>
-</div>
-
-</section>
-
-<section class="page-section">
-
-## NFC أم QR؟
-
-<div class="page-cards-grid">
-<article class="page-card"><h3>لمسة NFC</h3><p>الطريقة الأسرع. يقرّب الشخص الآخر هاتفه من بطاقتك أو وسمك فتُفتح بطاقتك.</p></article>
-<article class="page-card"><h3>رمز QR</h3><p>يعمل على أي هاتف فيه كاميرا، حتى الهواتف التي لا تدعم NFC.</p></article>
-</div>
-
-استخدم الاثنين. أقارن بين الطريقتين في مقالي [بطاقة العمل NFC مقابل رمز QR](/ar/blog/nfc-business-card-vs-qr-code/).
 
 </section>
 
@@ -96,6 +70,31 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 </div>
 </section>
 </div>
+
+<section class="page-section">
+
+## كيف تنشئ بطاقة العمل الرقمية الخاصة بك
+
+<div class="page-cards-grid promo-steps">
+<article class="page-card"><span class="promo-step">1</span><h3>نزّل التطبيق</h3><p>تطبيق NFC.cool Business Card مجاني على <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ar&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> و<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-ar" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
+<article class="page-card"><span class="promo-step">2</span><h3>املأ بطاقتك</h3><p>أدخل بياناتك أو استورد جهة اتصال موجودة لديك، ثم أضف شعارك وألوانك.</p></article>
+<article class="page-card"><span class="promo-step">3</span><h3>شارك بطاقتك</h3><p>يقرّب الشخص الآخر هاتفه من بطاقة NFC الخاصة بك، أو يمسح رمز QR، أو يفتح رابطك. ويمكنك أيضًا إضافتها إلى Apple Wallet على iPhone أو Google Wallet على Android.</p></article>
+</div>
+
+</section>
+
+<section class="page-section">
+
+## NFC أم QR؟
+
+<div class="page-cards-grid">
+<article class="page-card"><h3>لمسة NFC</h3><p>الطريقة الأسرع. يقرّب الشخص الآخر هاتفه من بطاقتك أو وسمك فتُفتح بطاقتك.</p></article>
+<article class="page-card"><h3>رمز QR</h3><p>يعمل على أي هاتف فيه كاميرا، حتى الهواتف التي لا تدعم NFC.</p></article>
+</div>
+
+استخدم الاثنين. أقارن بين الطريقتين في مقالي [بطاقة العمل NFC مقابل رمز QR](/ar/blog/nfc-business-card-vs-qr-code/).
+
+</section>
 
 <section class="page-section">
 

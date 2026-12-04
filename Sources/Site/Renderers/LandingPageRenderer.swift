@@ -82,7 +82,7 @@ struct LandingPageRenderer: Renderer {
       sections.append(self.renderHero(data, trust: trustLine, appStoreURL: homeAppStore, googlePlayURL: homeGooglePlay))
       let features = try loadFeatures(context: context)
       if !features.isEmpty {
-         sections.append(self.renderFeatureGrid(features, title: data.featuresTitle, basePath: context.router.homePath()))
+         sections.append(self.renderFeatureGrid(features, title: data.featuresTitle, basePath: context.router.homePath(), projectDirectory: context.projectDirectory))
       }
       if let banner = data.featureBanner {
          sections.append(self.renderFeatureBanner(banner, locale: locale))
@@ -257,8 +257,8 @@ struct LandingPageRenderer: Renderer {
       """
    }
 
-   private func renderFeatureGrid(_ features: [(slug: String, data: FeatureData)], title: String?, basePath: String) -> String {
-      let cards = renderFeatureCards(features, basePath: basePath)
+   private func renderFeatureGrid(_ features: [(slug: String, data: FeatureData)], title: String?, basePath: String, projectDirectory: URL) -> String {
+      let cards = renderFeatureCards(features, basePath: basePath, projectDirectory: projectDirectory)
       let heading = (title ?? "").isEmpty ? "" : "<h2 class=\"landing-section-title\">\(title!.htmlEscaped)</h2>"
       return """
       <section id="features" class="landing-feature-grid">

@@ -28,7 +28,6 @@ NFC.cool Business Card adalah kartu nama digital dan kartu nama NFC gratis di po
 {{TEAM_BUTTON}}
 </div>
 
-
 </div>
 
 <div class="page-hero-visual is-scene is-boxed">
@@ -44,31 +43,6 @@ NFC.cool Business Card adalah kartu nama digital dan kartu nama NFC gratis di po
 ## Apa itu kartu nama digital?
 
 Kartu nama digital adalah data kontak Anda dalam satu tautan: nama, jabatan, nomor telepon, email, situs web, dan profil media sosial di satu halaman. Alih-alih memberikan kartu kertas, Anda membagikannya dengan ketukan NFC atau kode QR, lalu orang lain menyimpan kontak Anda dengan sekali ketuk. Mereka tidak perlu memasang aplikasi apa pun. Saat nomor atau jabatan Anda berubah, cukup edit kartunya sekali, dan setiap tag serta kode QR yang sudah Anda bagikan akan menampilkan data terbaru.
-
-</section>
-
-<section class="page-section">
-
-## Cara membuat kartu nama digital Anda
-
-<div class="page-cards-grid promo-steps">
-<article class="page-card"><span class="promo-step">1</span><h3>Unduh aplikasinya</h3><p>NFC.cool Business Card gratis di <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-id&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> dan <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-id" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
-<article class="page-card"><span class="promo-step">2</span><h3>Isi kartu Anda</h3><p>Masukkan data Anda atau impor kontak yang sudah ada, lalu tambahkan logo dan warna Anda.</p></article>
-<article class="page-card"><span class="promo-step">3</span><h3>Bagikan kartu Anda</h3><p>Orang lain cukup mendekatkan ponsel ke kartu NFC Anda, memindai kode QR, atau membuka tautan Anda. Anda juga bisa menambahkannya ke Apple Wallet di iPhone atau Google Wallet di Android.</p></article>
-</div>
-
-</section>
-
-<section class="page-section">
-
-## NFC atau QR?
-
-<div class="page-cards-grid">
-<article class="page-card"><h3>Ketukan NFC</h3><p>Cara tercepat. Mereka cukup mendekatkan ponsel ke kartu atau tag Anda, dan kartu Anda langsung terbuka.</p></article>
-<article class="page-card"><h3>Kode QR</h3><p>Bisa dipindai oleh ponsel apa pun yang punya kamera, termasuk yang tidak mendukung NFC.</p></article>
-</div>
-
-Gunakan keduanya. Saya membandingkan keduanya di [kartu nama NFC vs kode QR](/id/blog/nfc-business-card-vs-qr-code/).
 
 </section>
 
@@ -96,6 +70,31 @@ Gunakan keduanya. Saya membandingkan keduanya di [kartu nama NFC vs kode QR](/id
 </div>
 </section>
 </div>
+
+<section class="page-section">
+
+## Cara membuat kartu nama digital Anda
+
+<div class="page-cards-grid promo-steps">
+<article class="page-card"><span class="promo-step">1</span><h3>Unduh aplikasinya</h3><p>NFC.cool Business Card gratis di <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-id&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> dan <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-id" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
+<article class="page-card"><span class="promo-step">2</span><h3>Isi kartu Anda</h3><p>Masukkan data Anda atau impor kontak yang sudah ada, lalu tambahkan logo dan warna Anda.</p></article>
+<article class="page-card"><span class="promo-step">3</span><h3>Bagikan kartu Anda</h3><p>Orang lain cukup mendekatkan ponsel ke kartu NFC Anda, memindai kode QR, atau membuka tautan Anda. Anda juga bisa menambahkannya ke Apple Wallet di iPhone atau Google Wallet di Android.</p></article>
+</div>
+
+</section>
+
+<section class="page-section">
+
+## NFC atau QR?
+
+<div class="page-cards-grid">
+<article class="page-card"><h3>Ketukan NFC</h3><p>Cara tercepat. Mereka cukup mendekatkan ponsel ke kartu atau tag Anda, dan kartu Anda langsung terbuka.</p></article>
+<article class="page-card"><h3>Kode QR</h3><p>Bisa dipindai oleh ponsel apa pun yang punya kamera, termasuk yang tidak mendukung NFC.</p></article>
+</div>
+
+Gunakan keduanya. Saya membandingkan keduanya di [kartu nama NFC vs kode QR](/id/blog/nfc-business-card-vs-qr-code/).
+
+</section>
 
 <section class="page-section">
 

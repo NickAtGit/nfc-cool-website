@@ -109,6 +109,13 @@
       inline link from 3.99:1 down to 2.60:1 on hover. */
    --color-link-hover: #1754B5;
    --color-link-light: rgba(26, 96, 206, 0.12);
+   /* The design kit's main-button fill (nfc-cool-design src/brands/nfccool.css), for the
+      kit's chosen chip (marketing.css .choice-chip): solid blue here, a soft tint in dark. */
+   --btn-primary-bg: #128CF0;
+   --btn-primary-fg: #FFFFFF;
+   --btn-primary-border: #128CF0;
+   --btn-primary-bg-hover: #0F76CA;
+   --btn-primary-border-hover: #0F76CA;
 }
 
 /* Dark-mode hero - match the page bg (#161B22 = --color-bg in dark mode)
@@ -122,6 +129,11 @@
    --color-link: var(--color-accent);
    --color-link-hover: var(--color-accent-hover);
    --color-link-light: var(--color-accent-light);
+   --btn-primary-bg: rgba(255, 199, 0, 0.14);
+   --btn-primary-fg: #FFC700;
+   --btn-primary-border: rgba(255, 199, 0, 0.45);
+   --btn-primary-bg-hover: rgba(255, 199, 0, 0.22);
+   --btn-primary-border-hover: #FFC700;
 }
 /* Suppress the light-mode white-tint radial highlight + grain on every
    brand-gradient section in dark mode. The bright top-right glow that

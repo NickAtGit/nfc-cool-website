@@ -1025,6 +1025,28 @@
 }
 .segmented button[aria-pressed="true"] { background: var(--color-bg-card); color: var(--color-text); box-shadow: var(--elev-0); }
 .segmented button:focus-visible { outline: 2px solid var(--color-link); outline-offset: 1px; }
+/* The design kit's choice chips (nfc-cool-design .choice-chip): capsules, the chosen one filled
+   as the main button is, solid in light and the soft tint in dark. Here the chips can also be
+   links to pages, chosen by aria-current (the blog's topic row). */
+.choice-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.choice-chip {
+   display: inline-flex; align-items: center; gap: 0.5rem;
+   padding: 0.5rem 1rem;
+   border-radius: var(--radius-control);
+   border: 1px solid var(--color-border); background: transparent;
+   color: var(--color-text-secondary);
+   font: inherit; font-size: 0.8125rem; font-weight: 600; line-height: 1.4;
+   text-decoration: none;
+   cursor: pointer;
+   transition: background-color var(--transition), border-color var(--transition), color var(--transition);
+}
+@media (hover: hover) {
+   .choice-chip:hover { border-color: var(--color-link); color: var(--color-text); }
+}
+.choice-chip:is([aria-pressed="true"], [aria-current="page"]) { background: var(--btn-primary-bg); border-color: var(--btn-primary-border); color: var(--btn-primary-fg); }
+@media (hover: hover) {
+   .choice-chip:is([aria-pressed="true"], [aria-current="page"]):hover { background: var(--btn-primary-bg-hover); border-color: var(--btn-primary-border-hover); color: var(--btn-primary-fg); }
+}
 /* How teams pay: the whole width of the calculator's card. */
 .partner-calc .segmented { display: grid; margin-top: 1.25rem; }
 .partner-calc-results { display: grid; gap: 1rem; align-content: start; }

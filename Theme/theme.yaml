@@ -18,6 +18,10 @@ css:
    - "css/blog.css"
    - "css/features.css"
    - "css/phone-figure.css"
+   # The Apple-design pass (2026-12-03): card discipline, grids without a lone
+   # last card, press feedback, symmetric menus, materials. Before rtl.css so
+   # the RTL flips still win.
+   - "css/refine.css"
    # RTL overrides last: same-specificity flips must win the cascade. Only
    # bite on /ar/ pages (html[dir="rtl"] / html[lang="ar"]).
    - "css/rtl.css"

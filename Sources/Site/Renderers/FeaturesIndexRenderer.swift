@@ -30,7 +30,7 @@ struct FeaturesIndexRenderer: Renderer {
       let newsletterHTML = NewsletterForm.section(for: context)
 
       let basePath = context.router.homePath()
-      let cards = renderFeatureCards(features, basePath: basePath)
+      let cards = renderFeatureCards(features, basePath: basePath, projectDirectory: context.projectDirectory)
       let pagePath = "\(basePath)features/"
 
       // (title, slug) list for the JSON-LD ItemList - uses the card title so

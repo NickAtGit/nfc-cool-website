@@ -64,8 +64,10 @@ try {
   const dataURL = await evaluate(`(async () => {
     const started = Date.now();
     while (window.liveScenes?.views?.[${Number(view)}]?.state !== 'ready') {
-      // A scene loads once it is on screen, so bring the asked-for one into view.
+      // A scene loads once it is on screen, so bring the asked-for one into view (a hover scene
+      // also waits for its first hover).
       window.liveScenes?.views?.[${Number(view)}]?.img?.scrollIntoView?.({ block: 'center' });
+      window.liveScenes?.arm?.(${Number(view)});
       if (Date.now() - started > 30000) throw new Error('scene not ready: ' + (window.liveScenes?.views?.[${Number(view)}]?.state ?? 'no live scene ${Number(view)} on the page'));
       await new Promise(resolve => setTimeout(resolve, 200));
     }

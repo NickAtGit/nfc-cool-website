@@ -71,6 +71,8 @@ import SiteKit
          .processor(LiveSceneScriptProcessor())
          .processor(RegionPriceScriptProcessor())
          .processor(PhoneFigureProcessor())
+         .processor(DesignRefinementProcessor())
+         .processor(PromoPillProcessor())
          .processor(LocalizedLinksProcessor())
          .processor(AssetMinifier())
          .run()

@@ -100,6 +100,8 @@ identicalAllowlist:
     # Italian uses the English loanword "Privacy" (as Apple Italy does); there is
     # no idiomatic native alternative a reader would expect on a tag chip.
     - tagName_privacy
+    # The promo pill's rate badge: only the percent sign moves ("40 %", "%40", "40٪").
+    - promoPartnerBadge
   # Pricing-cell sentinel glyphs / tokens, never translated.
   pricingCellTokens: ["✓", "✗", "-", "~"]
 

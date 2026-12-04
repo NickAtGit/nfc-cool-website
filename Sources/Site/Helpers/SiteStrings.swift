@@ -23,6 +23,37 @@ enum SiteStringKey: String, CaseIterable {
    case trustRatings, trustRatingsWorldwide
    case teamButtonKicker, teamButtonLabel
    case partnerButtonKicker, partnerButtonLabel, demoButtonKicker, demoButtonLabel
+   case promoPartnerBadge, promoPartnerLead, promoPartnerText
+}
+
+/// `Strings/Localizable.json` for output processors, which run on the built HTML and have no
+/// `context.uiStrings`. The language comes from the page's own `<html lang>`.
+struct StringCatalog {
+   private let entries: [String: [String: String]]
+
+   init?(projectDirectory: URL) {
+      let url = projectDirectory.appendingPathComponent("Strings/Localizable.json")
+      guard let data = try? Data(contentsOf: url),
+            let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any]
+      else { return nil }
+      entries = json.compactMapValues { ($0 as? [String: Any])?["localizations"] as? [String: String] }
+   }
+
+   /// The value for `lang`, else English, else the key itself.
+   func string(_ key: String, _ lang: String) -> String {
+      let values = entries[key] ?? [:]
+      return values[lang] ?? values["en"] ?? key
+   }
+
+   func string(_ key: SiteStringKey, _ lang: String) -> String { string(key.rawValue, lang) }
+
+   /// The two-letter language of a built page, from `<html lang="pt-PT">` and the like.
+   static func language(of html: String) -> String {
+      guard let range = html.range(of: #"<html[^>]*\slang="([a-zA-Z]+)"#, options: .regularExpression) else { return "en" }
+      let tag = String(html[range])
+      guard let quote = tag.range(of: "lang=\"") else { return "en" }
+      return String(tag[quote.upperBound...]).lowercased()
+   }
 }
 
 extension BuildContext {

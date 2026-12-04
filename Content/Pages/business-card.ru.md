@@ -28,7 +28,6 @@ NFC.cool Business Card даёт тебе бесплатную цифровую �
 {{TEAM_BUTTON}}
 </div>
 
-
 </div>
 
 <div class="page-hero-visual is-scene is-boxed">
@@ -44,31 +43,6 @@ NFC.cool Business Card даёт тебе бесплатную цифровую �
 ## Что такое цифровая визитка?
 
 Цифровая визитка превращает контакты в ссылку: имя, должность, телефон, почта, сайт и профили в соцсетях на одной странице. Бумажную карточку больше не протягиваешь: делишься визиткой касанием NFC или через QR-код, а собеседник сохраняет тебя в контакты одним нажатием. Приложение ему не нужно. Номер или должность поменялись? Исправляешь визитку один раз, и каждая метка и каждый QR-код, которые ты уже раздаёшь, показывают новые данные.
-
-</section>
-
-<section class="page-section">
-
-## Как сделать цифровую визитку
-
-<div class="page-cards-grid promo-steps">
-<article class="page-card"><span class="promo-step">1</span><h3>Установи приложение</h3><p>NFC.cool Business Card бесплатно на <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ru&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> и <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-ru" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
-<article class="page-card"><span class="promo-step">2</span><h3>Заполни визитку</h3><p>Впиши свои данные или импортируй готовый контакт, а потом добавь логотип и цвета.</p></article>
-<article class="page-card"><span class="promo-step">3</span><h3>Поделись визиткой</h3><p>Собеседник подносит телефон к NFC-карте, сканирует QR-код или открывает ссылку. А ещё визитку можно добавить в Apple Wallet на iPhone или в Google Wallet на Android.</p></article>
-</div>
-
-</section>
-
-<section class="page-section">
-
-## NFC или QR?
-
-<div class="page-cards-grid">
-<article class="page-card"><h3>Касание NFC</h3><p>Самый быстрый способ. Собеседник подносит телефон к карте или метке, и визитка открывается.</p></article>
-<article class="page-card"><h3>QR-код</h3><p>Работает на любом телефоне с камерой, даже без NFC.</p></article>
-</div>
-
-Используй оба. Подробно я сравниваю их в статье [NFC-визитка или QR-код](/ru/blog/nfc-business-card-vs-qr-code/).
 
 </section>
 
@@ -96,6 +70,31 @@ NFC.cool Business Card даёт тебе бесплатную цифровую �
 </div>
 </section>
 </div>
+
+<section class="page-section">
+
+## Как сделать цифровую визитку
+
+<div class="page-cards-grid promo-steps">
+<article class="page-card"><span class="promo-step">1</span><h3>Установи приложение</h3><p>NFC.cool Business Card бесплатно на <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ru&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> и <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-ru" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
+<article class="page-card"><span class="promo-step">2</span><h3>Заполни визитку</h3><p>Впиши свои данные или импортируй готовый контакт, а потом добавь логотип и цвета.</p></article>
+<article class="page-card"><span class="promo-step">3</span><h3>Поделись визиткой</h3><p>Собеседник подносит телефон к NFC-карте, сканирует QR-код или открывает ссылку. А ещё визитку можно добавить в Apple Wallet на iPhone или в Google Wallet на Android.</p></article>
+</div>
+
+</section>
+
+<section class="page-section">
+
+## NFC или QR?
+
+<div class="page-cards-grid">
+<article class="page-card"><h3>Касание NFC</h3><p>Самый быстрый способ. Собеседник подносит телефон к карте или метке, и визитка открывается.</p></article>
+<article class="page-card"><h3>QR-код</h3><p>Работает на любом телефоне с камерой, даже без NFC.</p></article>
+</div>
+
+Используй оба. Подробно я сравниваю их в статье [NFC-визитка или QR-код](/ru/blog/nfc-business-card-vs-qr-code/).
+
+</section>
 
 <section class="page-section">
 

@@ -108,14 +108,14 @@ struct TagListingRenderer: Renderer {
       let heroHTML = renderPageHero(
          modifier: "blog-index-hero",
          text: heroText,
-         visual: Self.brandVisual(alt: displayName)
+         visual: BlogIndexRenderer.heroVisual(alt: displayName.htmlEscaped)
       )
       let body = """
       <main class="sk-main blog-index">
          \(heroHTML)
          <section class="blog-index-grid-section">
             <div class="landing-container">
-               <div class="blog-card-grid">\(cards)</div>
+               \(Self.topicsNav(current: tag, context: context))<div class="blog-card-grid">\(cards)</div>
             </div>
          </section>
       </main>
@@ -123,6 +123,31 @@ struct TagListingRenderer: Renderer {
 
       let html = helper.renderPageShell(head: head, bodyClass: "sk-page-tag blog-listing", content: body)
       return Self.outputFile(for: tagPath, html: html, outputDirectory: context.outputDirectory)
+   }
+
+   // MARK: - Topic row
+
+   /// The row of topics above the posts on the blog index and on every tag page, so a reader can
+   /// switch topics from either: "All posts", then every tag the blog's posts carry, most used
+   /// first. `current` is the tag page's tag, `nil` on the blog index; that link is marked
+   /// `aria-current`. Styled as the design kit's choice chips (`.choice-chip`).
+   static func topicsNav(current: String?, context: BuildContext) -> String {
+      guard let blog = context.sections.first(where: { $0.config.slug == "blog" }) else { return "" }
+      let sources = Set(blog.pages.map(\.sourcePath))
+      let counts = context.tags.compactMapValues { pages -> Int? in
+         let count = pages.filter { sources.contains($0.sourcePath) }.count
+         return count > 0 ? count : nil
+      }
+      guard counts.count > 1 else { return "" }
+      func link(_ href: String, _ label: String, isCurrent: Bool) -> String {
+         "<a class=\"choice-chip\" href=\"\(href)\"\(isCurrent ? " aria-current=\"page\"" : "")>\(label.htmlEscaped)</a>"
+      }
+      let all = context.uiStrings.string(forRawKey: "blogAllPosts") ?? "All posts"
+      let topics = counts.sorted { $0.value != $1.value ? $0.value > $1.value : $0.key < $1.key }.map { tag, _ in
+         link(context.router.tagPath(for: tag), displayName(for: tag, strings: context.uiStrings), isCurrent: tag == current)
+      }.joined()
+      let allLink = link(context.router.sectionListingPath(for: blog.config), all, isCurrent: current == nil)
+      return "<nav class=\"blog-topics choice-chips\" aria-label=\"\(context.s(.tagsIndexHeading).htmlEscaped)\">\(allLink)\(topics)</nav>"
    }
 
    // MARK: - Tags index
@@ -174,7 +199,7 @@ struct TagListingRenderer: Renderer {
       let heroHTML = renderPageHero(
          modifier: "blog-index-hero",
          text: heroText,
-         visual: Self.brandVisual(alt: heading)
+         visual: BlogIndexRenderer.heroVisual(alt: heading.htmlEscaped)
       )
       let body = """
       <main class="sk-main blog-index">
@@ -244,14 +269,6 @@ struct TagListingRenderer: Renderer {
    }
 
    // MARK: - Helpers
-
-   private static func brandVisual(alt: String) -> PageHeroVisual {
-      PageHeroVisual(
-         src: "/assets/theme/images/nfc-secondary-logo-white.webp",
-         alt: alt.htmlEscaped,
-         isBrand: true
-      )
-   }
 
    private static func outputFile(for path: String, html: String, outputDirectory: URL) -> OutputFile {
       let relPath = String(path.dropFirst())

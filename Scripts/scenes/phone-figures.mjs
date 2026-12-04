@@ -111,15 +111,38 @@ function setUp(figure) {
   // Touch: swipe sideways or tap the phone to step; vertical moves stay the page's (pan-y).
   const swipe = createSwipe({ rtl });
   let touch = null;
+  // While a sideways swipe is under way the phone follows the finger, with resistance that grows
+  // the further it goes (it can never be pulled off its stage), and springs home on release.
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const follow = dx => {
+    if (calm) return;
+    const width = device.clientWidth || 300;
+    const x = (dx * width * 0.55) / (width + 0.55 * Math.abs(dx)) * 0.45;
+    device.style.transition = 'none';
+    device.style.translate = `${x}px 0`;
+  };
+  const settle = () => {
+    if (!device.style.translate) return;
+    device.style.transition = 'translate 0.45s cubic-bezier(0.22, 1, 0.36, 1)';
+    device.style.translate = '';
+  };
   device.addEventListener('pointerdown', event => {
     if (event.pointerType === 'mouse') return;
-    touch = { x: event.clientX, y: event.clientY, t: performance.now(), id: event.pointerId };
+    touch = { x: event.clientX, y: event.clientY, t: performance.now(), id: event.pointerId, sideways: null };
   });
-  device.addEventListener('pointercancel', () => { touch = null; });
+  device.addEventListener('pointermove', event => {
+    if (!touch || event.pointerId !== touch.id) return;
+    const dx = event.clientX - touch.x;
+    const dy = event.clientY - touch.y;
+    if (touch.sideways === null) touch.sideways = swipe.isHorizontal({ dx, dy });
+    if (touch.sideways) follow(dx);
+  });
+  device.addEventListener('pointercancel', () => { touch = null; settle(); });
   device.addEventListener('pointerup', event => {
     if (!touch || event.pointerId !== touch.id) return;
     const gesture = swipe.classify({ dx: event.clientX - touch.x, dy: event.clientY - touch.y, ms: performance.now() - touch.t });
     touch = null;
+    settle();
     if (gesture === 'next' || gesture === 'tap') view.steps.next({ user: true });
     else if (gesture === 'prev') view.steps.prev({ user: true });
   });

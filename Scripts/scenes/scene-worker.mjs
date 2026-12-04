@@ -48,6 +48,14 @@ self.addEventListener('message', ({ data }) => {
       views.get(data.id).holding = false;
       wake();
       break;
+    case 'play': {
+      // A hover scene: true while its card is hovered. Once false it plays on to its poster's
+      // frame and rests there.
+      const view = views.get(data.id);
+      if (view) view.playing = data.playing;
+      wake();
+      break;
+    }
     case 'shown':
       awaitingShown = false;
       break;
@@ -60,6 +68,8 @@ self.addEventListener('message', ({ data }) => {
     case 'theme':
       theme = data.theme;
       applyThemes();
+      views.forEach(view => { view.dirty = true; });
+      wake();
       break;
     case 'hidden':
       hidden = data.hidden;
@@ -114,11 +124,17 @@ function start() {
 }
 
 // ---- what the page tells us about a view ----
-function updateView({ id, key, frameFill, posterFrame, visible, width, height }) {
+function updateView({ id, key, frameFill, posterFrame, visible, width, height, hover }) {
   let view = views.get(id);
   if (!view) {
     view = {
       id, key, frameFill, posterFrame,
+      // A hover scene rests on its poster's frame and plays its whole story while hovered; let
+      // go, it plays on to that frame, so it never rests on an empty or half-moved frame.
+      hover: Boolean(hover),
+      playing: false,
+      resting: true,
+      dirty: true, // one frame to draw even at rest (a new size, a theme change)
       // The scene holds on the poster's frame until the poster has faded out.
       holding: true,
       state: 'idle', // idle → loading → ready | failed
@@ -130,6 +146,7 @@ function updateView({ id, key, frameFill, posterFrame, visible, width, height })
     views.set(id, view);
   }
   const wasVisible = view.visible;
+  if (width !== view.width || height !== view.height) view.dirty = true;
   Object.assign(view, { visible, width, height });
   maybeLoad(view);
   // A code-built scene gives its textures back while it is off screen (a long page would run out).
@@ -160,7 +177,8 @@ function pump() {
         view.scene = scene;
         view.state = 'ready';
         log(`${view.key} ready in ${Math.round(performance.now() - started)} ms`);
-        self.postMessage({ t: 'ready', id: view.id });
+        view.dirty = true;
+        self.postMessage({ t: 'ready', id: view.id, duration: scene.duration });
         wake();
       })
       .catch(error => {
@@ -421,8 +439,33 @@ let frameInterval = 0; // 0 = every display frame; 1/30 s once the device strugg
 // animation carries on from where it was once the page can show it.
 let awaitingShown = false;
 
-const needsFrame = view => view.visible && view.state === 'ready';
+// A resting hover scene draws nothing: its canvas keeps the last frame it was given.
+const moving = view => !view.hover || view.playing || !view.resting;
+const needsFrame = view => view.visible && view.state === 'ready' && (view.dirty || moving(view));
 const anyNeedsFrame = () => { for (const view of views.values()) if (needsFrame(view)) return true; return false; };
+
+// A hover scene's step: plays while hovered; let go, it stops on its poster's frame when it next
+// reaches it (and tells the page, which pauses the screen video there).
+function stepHover(view, dt) {
+  const entry = view.scene;
+  if (view.playing) {
+    view.resting = false;
+    step(entry, dt);
+    return;
+  }
+  if (view.resting) return;
+  const rest = (view.posterFrame - 1) / entry.fps;
+  const before = entry.time;
+  step(entry, dt);
+  const after = entry.time;
+  const passed = after >= before ? before < rest && rest <= after : rest > before || rest <= after;
+  if (passed) {
+    entry.time = rest;
+    step(entry, 0);
+    view.resting = true;
+    self.postMessage({ t: 'rested', id: view.id, time: rest });
+  }
+}
 
 // A tab switch leaves a frame callback pending, so each run of the loop carries its own token.
 let loop = null;
@@ -446,7 +489,9 @@ function frame(now, run) {
     const frames = [];
     for (const view of views.values()) {
       if (!needsFrame(view)) continue;
-      if (!view.holding) step(view.scene, accumulated);
+      if (view.hover) stepHover(view, accumulated);
+      else if (!view.holding) step(view.scene, accumulated);
+      view.dirty = false;
       const bitmap = draw(view);
       if (bitmap) frames.push({ id: view.id, bitmap });
     }

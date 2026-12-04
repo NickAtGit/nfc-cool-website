@@ -28,7 +28,6 @@ NFC.cool Business Card дає тобі безкоштовну цифрову т�
 {{TEAM_BUTTON}}
 </div>
 
-
 </div>
 
 <div class="page-hero-visual is-scene is-boxed">
@@ -44,31 +43,6 @@ NFC.cool Business Card дає тобі безкоштовну цифрову т�
 ## Що таке цифрова візитівка?
 
 Цифрова візитівка збирає твої контакти в одне посилання: ім'я, посада, телефон, пошта, сайт і профілі в соцмережах на одній сторінці. Паперову картку більше не простягаєш: ділишся візитівкою дотиком NFC або через QR-код, а співрозмовник зберігає тебе в контакти одним натисканням. Застосунок йому не потрібен. Змінився номер чи посада? Редагуєш візитівку один раз, і кожна мітка й кожен QR-код, які ти вже роздаєш, показують нові дані.
-
-</section>
-
-<section class="page-section">
-
-## Як створити цифрову візитівку
-
-<div class="page-cards-grid promo-steps">
-<article class="page-card"><span class="promo-step">1</span><h3>Встанови застосунок</h3><p>NFC.cool Business Card безкоштовний на <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-uk&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> і <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-uk" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
-<article class="page-card"><span class="promo-step">2</span><h3>Заповни візитівку</h3><p>Впиши свої дані або імпортуй контакт, який уже маєш, а потім додай логотип і кольори.</p></article>
-<article class="page-card"><span class="promo-step">3</span><h3>Поділися візитівкою</h3><p>Співрозмовник підносить телефон до NFC-картки, сканує QR-код або відкриває посилання. А ще візитівку можна додати в Apple Wallet на iPhone або в Google Wallet на Android.</p></article>
-</div>
-
-</section>
-
-<section class="page-section">
-
-## NFC чи QR?
-
-<div class="page-cards-grid">
-<article class="page-card"><h3>Дотик NFC</h3><p>Найшвидший спосіб. Співрозмовник підносить телефон до твоєї картки чи мітки, і візитівка відкривається.</p></article>
-<article class="page-card"><h3>QR-код</h3><p>Працює на будь-якому телефоні з камерою, навіть без NFC.</p></article>
-</div>
-
-Використовуй обидва. Детально я порівнюю їх у статті [NFC-візитівка чи QR-код](/uk/blog/nfc-business-card-vs-qr-code/).
 
 </section>
 
@@ -96,6 +70,31 @@ NFC.cool Business Card дає тобі безкоштовну цифрову т�
 </div>
 </section>
 </div>
+
+<section class="page-section">
+
+## Як створити цифрову візитівку
+
+<div class="page-cards-grid promo-steps">
+<article class="page-card"><span class="promo-step">1</span><h3>Встанови застосунок</h3><p>NFC.cool Business Card безкоштовний на <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-uk&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> і <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-uk" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
+<article class="page-card"><span class="promo-step">2</span><h3>Заповни візитівку</h3><p>Впиши свої дані або імпортуй контакт, який уже маєш, а потім додай логотип і кольори.</p></article>
+<article class="page-card"><span class="promo-step">3</span><h3>Поділися візитівкою</h3><p>Співрозмовник підносить телефон до NFC-картки, сканує QR-код або відкриває посилання. А ще візитівку можна додати в Apple Wallet на iPhone або в Google Wallet на Android.</p></article>
+</div>
+
+</section>
+
+<section class="page-section">
+
+## NFC чи QR?
+
+<div class="page-cards-grid">
+<article class="page-card"><h3>Дотик NFC</h3><p>Найшвидший спосіб. Співрозмовник підносить телефон до твоєї картки чи мітки, і візитівка відкривається.</p></article>
+<article class="page-card"><h3>QR-код</h3><p>Працює на будь-якому телефоні з камерою, навіть без NFC.</p></article>
+</div>
+
+Використовуй обидва. Детально я порівнюю їх у статті [NFC-візитівка чи QR-код](/uk/blog/nfc-business-card-vs-qr-code/).
+
+</section>
 
 <section class="page-section">
 

@@ -13,7 +13,7 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # Earn With Every Team You Bring to NFC.cool
 
-Recommend NFC.cool for Teams to the businesses you work with, and earn from every team that pays on the web. Joining is free.
+Recommend NFC.cool Business Card for Teams to the businesses you work with, and earn from every team that pays on the web. Joining is free.
 
 <div class="landing-store-buttons partner-actions">{{PARTNER_BUTTON}}{{DEMO_BUTTON}}</div>
 
@@ -106,7 +106,7 @@ Each partner gets a sales guide written for the way they work.
 
 <details class="faq-item">
 <summary>Who pays me?</summary>
-<p>Creem, the company that sells NFC.cool for Teams on the web. It pays your share straight to you.</p>
+<p>Creem, the company that sells NFC.cool Business Card for Teams on the web. It pays your share straight to you.</p>
 </details>
 
 <details class="faq-item">
