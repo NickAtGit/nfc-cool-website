@@ -127,7 +127,7 @@ NFC.cool Business Card for Teams는 회사 모든 구성원에게 회사 브랜�
 
 ## 팀을 소개하고 수익을 나누세요
 
-함께 일하는 회사에 NFC.cool for Teams를 추천하면, 그 회사가 웹에서 결제하는 금액의 20%를 결제가 이어지는 동안 계속 받아요. 파트너가 처음 데려오는 팀들은 40%예요. [파트너 프로그램 보기](/ko/business-card/partners/)
+함께 일하는 회사에 NFC.cool Business Card for Teams를 추천하면, 그 회사가 웹에서 결제하는 금액의 20%를 결제가 이어지는 동안 계속 받아요. 파트너가 처음 데려오는 팀들은 40%예요. [파트너 프로그램 보기](/ko/business-card/partners/)
 
 </section>
 

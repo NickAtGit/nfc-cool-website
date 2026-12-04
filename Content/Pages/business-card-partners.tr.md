@@ -106,7 +106,7 @@ Her iş ortağı, kendi çalışma biçimine göre yazılmış satış rehberi a
 
 <details class="faq-item">
 <summary>Bana kim öder?</summary>
-<p>NFC.cool'un ekip planını web'de satan şirket olan Creem. Payını doğrudan sana öder.</p>
+<p>NFC.cool Business Card for Teams'i web'de satan şirket olan Creem. Payını doğrudan sana öder.</p>
 </details>
 
 <details class="faq-item">

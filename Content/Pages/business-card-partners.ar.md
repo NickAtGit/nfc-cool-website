@@ -106,7 +106,7 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 <details class="faq-item">
 <summary>من يدفع لي؟</summary>
-<p>Creem، الشركة التي تبيع NFC.cool للفرق على الويب. وهي تدفع حصتك لك مباشرة.</p>
+<p>Creem، الشركة التي تبيع NFC.cool Business Card for Teams على الويب. وهي تدفع حصتك لك مباشرة.</p>
 </details>
 
 <details class="faq-item">

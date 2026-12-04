@@ -106,7 +106,7 @@ Jeder Partner bekommt einen Verkaufsleitfaden, der zu seiner Arbeitsweise passt.
 
 <details class="faq-item">
 <summary>Wer zahlt mich aus?</summary>
-<p>Creem, das Unternehmen, das NFC.cool für Teams im Web verkauft. Creem zahlt deinen Anteil direkt an dich aus.</p>
+<p>Creem, das Unternehmen, das NFC.cool Business Card for Teams im Web verkauft. Creem zahlt deinen Anteil direkt an dich aus.</p>
 </details>
 
 <details class="faq-item">

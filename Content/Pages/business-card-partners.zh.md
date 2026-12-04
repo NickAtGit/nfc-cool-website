@@ -106,7 +106,7 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 <details class="faq-item">
 <summary>谁给我付款？</summary>
-<p>Creem，也就是在网页端销售 NFC.cool 团队版的公司。它会把你的分成直接付给你。</p>
+<p>Creem，也就是在网页端销售 NFC.cool Business Card for Teams 的公司。它会把你的分成直接付给你。</p>
 </details>
 
 <details class="faq-item">

@@ -106,7 +106,7 @@ Setiap mitra mendapat panduan penjualan yang ditulis sesuai cara kerjanya.
 
 <details class="faq-item">
 <summary>Siapa yang membayar saya?</summary>
-<p>Creem, perusahaan yang menjual NFC.cool untuk tim di web. Creem membayar bagian Anda langsung kepada Anda.</p>
+<p>Creem, perusahaan yang menjual NFC.cool Business Card for Teams di web. Creem membayar bagian Anda langsung kepada Anda.</p>
 </details>
 
 <details class="faq-item">

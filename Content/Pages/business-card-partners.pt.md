@@ -106,7 +106,7 @@ Cada parceiro recebe um guia de vendas escrito para a sua forma de trabalhar.
 
 <details class="faq-item">
 <summary>Quem me paga?</summary>
-<p>A Creem, a empresa que vende o NFC.cool para equipas na web. Paga a sua parte diretamente a si.</p>
+<p>A Creem, a empresa que vende o NFC.cool Business Card for Teams na web. Paga a sua parte diretamente a si.</p>
 </details>
 
 <details class="faq-item">

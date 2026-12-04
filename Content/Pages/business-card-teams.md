@@ -127,7 +127,7 @@ Compare one rival in detail: [NFC.cool vs Blinq](/business-card/vs/blinq/), [vs 
 
 ## Bring Teams, Earn a Share
 
-Recommend NFC.cool for Teams to the businesses you work with and earn 20% of every web payment they make, for as long as they pay. The first teams partners bring earn 40%. [See the partner programme](/business-card/partners/).
+Recommend NFC.cool Business Card for Teams to the businesses you work with and earn 20% of every web payment they make, for as long as they pay. The first teams partners bring earn 40%. [See the partner programme](/business-card/partners/).
 
 </section>
 

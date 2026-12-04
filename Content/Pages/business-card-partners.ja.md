@@ -106,7 +106,7 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 <details class="faq-item">
 <summary>報酬は誰が支払いますか？</summary>
-<p>Web上でNFC.coolのチームプランを販売しているCreemです。報酬はCreemから直接支払われます。</p>
+<p>Web上でNFC.cool Business Card for Teamsを販売しているCreemです。報酬はCreemから直接支払われます。</p>
 </details>
 
 <details class="faq-item">

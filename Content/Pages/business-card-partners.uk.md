@@ -106,7 +106,7 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 <details class="faq-item">
 <summary>Хто мені платить?</summary>
-<p>Creem, компанія, яка продає NFC.cool для команд на сайті. Частку вона перераховує напряму тобі.</p>
+<p>Creem, компанія, яка продає NFC.cool Business Card for Teams на сайті. Частку вона перераховує напряму тобі.</p>
 </details>
 
 <details class="faq-item">
