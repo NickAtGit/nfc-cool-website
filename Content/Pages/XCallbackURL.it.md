@@ -55,13 +55,13 @@ NFC.cool passa in primo piano, mostra chi riceverà l'ID del tag e avvia la scan
 
 <article class="page-card">
 <h3><code>x-post</code></h3>
-<p>NFC.cool invia qui il risultato in JSON con una richiesta POST.</p>
+<p>NFC.cool invia qui il risultato in JSON con una richiesta POST. Qui arriva subito ogni esito, errori e annullamenti compresi.</p>
 <p><strong>Obbligatorio:</strong> <code>x-get</code>, <code>x-post</code> o <code>x-success</code></p>
 </article>
 
 <article class="page-card">
 <h3><code>x-success</code></h3>
-<p>Si apre dopo una lettura riuscita, con <code>uid</code>, <code>ndef</code> e <code>state</code> aggiunti in coda. Insieme a <code>x-get</code> o <code>x-post</code> riceve solo <code>state</code>: l'UID va al server mostrato alla persona e a nessun altro.</p>
+<p>Si apre dopo una lettura riuscita, con <code>uid</code>, <code>ndef</code> e <code>state</code> aggiunti in coda. Insieme a <code>x-get</code> o <code>x-post</code> si apre esattamente com'è, senza nulla in coda: l'UID e <code>state</code> vanno solo al server mostrato alla persona. Usalo per riportare la persona nella tua app.</p>
 <p><strong>Obbligatorio:</strong> <code>x-get</code>, <code>x-post</code> o <code>x-success</code></p>
 </article>
 
@@ -171,7 +171,16 @@ Content-Type: application/json
 {"uid":"04A1B2C3D4E5F6","state":"7f3c9a","readAt":"2026-11-19T09:30:00Z","ndef":"0QEFVAJkZUhp"}
 ```
 
-Rispondi con uno stato 2xx qualsiasi entro 20 secondi. Ogni altra risposta conta come errore: la persona può inviare di nuovo il risultato e, quando chiude NFC.cool, a `x-error` arriva `delivery-failed`. Usa `x-post` quando la pagina che ha avviato la lettura non si può riaprire tramite URL, per esempio una web view dentro un'altra app; la persona ci torna con il link che iOS mostra nell'angolo in alto a sinistra.
+```
+POST https://your-server.example/api/uid
+Content-Type: application/json
+
+{"error":"business-plan-required","state":"7f3c9a"}
+```
+
+Anche errori e annullamenti arrivano con un POST, con gli stessi codici di `x-get` più `delivery-failed`, inviato quando la persona chiude NFC.cool dopo che non è stato possibile inviare un UID. Ogni tentativo riceve esattamente un POST. Dopo `cancelled` o `scan-failed` la persona può riprovare, e una lettura riuscita invia poi l'`uid`: considera valido l'ultimo POST ricevuto per uno `state`. Un POST di errore non riuscito non viene ripetuto.
+
+Rispondi con uno stato 2xx qualsiasi entro 20 secondi. Ogni altra risposta conta come errore: la persona può inviare di nuovo il risultato e, quando chiude NFC.cool, a `x-error` arriva `delivery-failed`. Usa `x-post` quando la pagina che ha avviato la lettura non si può riaprire tramite URL, per esempio una web view dentro un'altra app; la persona ci torna con `x-success`, se l'hai impostato, altrimenti con il link che iOS mostra nell'angolo in alto a sinistra.
 
 NFC.cool non invia cookie con `x-get` né con `x-post`. Riconosci la richiesta dallo `state` monouso che hai messo nel link.
 

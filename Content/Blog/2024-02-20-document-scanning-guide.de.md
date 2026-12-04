@@ -44,7 +44,7 @@ Ein paar Tipps, mit denen das Ergebnis spürbar besser wird:
 Nach der Aufnahme landest du in der Nachbearbeitung. Zwei Dinge lohnen sich dort wirklich:
 
 - **Ecken nachziehen.** Die automatische Erkennung ist gut, aber nicht perfekt. Hebt sich die Seite kaum von der Unterlage ab, setz die Ecken von Hand genau auf den Rand.
-- **Farbmodus.** Drei Möglichkeiten: Farbe (Fotos, farbige Dokumente), Graustufen (Text auf weißem Papier, liefert das schärfste Ergebnis für die Texterkennung) und Schwarzweiß (Handschrift, Belege, so sauber wie es geht).
+- **Farbmodus.** Drei Möglichkeiten: Farbe (Fotos, farbige Dokumente), Graustufen (Text auf weißem Papier, liefert das schärfste Ergebnis für die Texterkennung) und Schwarzweiß (Handschrift, Belege, so sauber, wie es geht).
 
 Für den üblichen Papierkram, also Rechnungen, Belege, Verträge, ist der Graustufenmodus der beste Kompromiss aus Dateigröße und Genauigkeit der Texterkennung.
 

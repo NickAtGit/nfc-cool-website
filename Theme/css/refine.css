@@ -1,0 +1,440 @@
+/* ============================================================
+   The Apple-design pass (2026-12-03), as chosen
+
+   One file for every rule the pass added, loaded after the component sheets
+   (and before rtl.css), so the whole pass can be read, tuned or reverted in
+   one place. Only the changes picked on the comparison page are here; the
+   card flattening, review, FAQ, newsletter and banner changes were declined
+   (boxes are kept: they carry the hierarchy).
+
+   1. Response: press feedback, hover lifts only for a real pointer
+   4. Home features as a bento with NFC leading
+   5. Fewer blue bands on the Online NFC Reader
+   6. Business Card: the feature rows as a two-up grid
+   7. Blog: topics row, featured latest post, "On this page"
+   8. Navigation and footer: where am I, a footer you can scan
+   9. Light and dark cross-fade
+  10. Dark mode: a neutral shadow under the 3D scenes
+  11. Language picker: a globe, no flags
+  12. FAQ rows open and close animated
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   1. Response
+   ------------------------------------------------------------ */
+
+/* Feedback lives on the press: a small, quick shrink the moment a finger or
+   button goes down. Big surfaces shrink less, so the motion reads the same. */
+:is(.landing-store-button, .landing-cta-button, .sk-theme-toggle, .sk-nav-toggle,
+    .sk-lang-btn, .choice-chip, .segmented button, .promo-code-copy,
+    .phone-figure-dots button, .page-carousel-nav button) {
+   transition-property: transform, background-color, border-color, color, box-shadow, opacity;
+   transition-duration: 0.2s;
+   transition-timing-function: ease;
+}
+:is(.landing-store-button, .landing-cta-button, .sk-theme-toggle, .sk-nav-toggle,
+    .sk-lang-btn, .choice-chip, .segmented button, .promo-code-copy,
+    .page-carousel-nav button):active:not(:disabled) {
+   transform: scale(0.96);
+   transition-duration: 0.08s;
+}
+:is(a.landing-feature-card, a.blog-card, a.feature-related-card, a.app-card,
+    .error-action-card, [data-scene-zoom]):active {
+   transform: scale(0.985);
+   transition-duration: 0.08s;
+}
+.faq-item summary:active { opacity: 0.6; transition: opacity 0.08s ease; }
+
+/* A lift on hover is a pointer affordance. On a touch screen it sticks after
+   the tap, so it only exists where there is a real hover. */
+@media (hover: none) {
+   :is(.landing-feature-card, .landing-review-card, .feature-subsection, .page-card,
+       .blog-card, .faq-item, .feature-related-card, .landing-store-button,
+       .landing-cta-button, .error-action-card, .landing-testimonial-card,
+       .feature-capability-card, .social-link, .social-card):hover {
+      transform: none;
+   }
+}
+
+/* ------------------------------------------------------------
+   4. Home features: a bento where NFC leads
+   ------------------------------------------------------------ */
+
+.landing-feature-num { display: none; }
+.landing-feature-card {
+   border: 0;
+   border-radius: var(--radius-xl);
+   box-shadow: 0 1px 3px var(--color-shadow);
+}
+@media (min-width: 900px) {
+   .landing-features {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 1.25rem;
+   }
+   /* NFC leads at a bit over half the width; the two beside it get the rest. */
+   .landing-feature-card { grid-column: span 5; padding: 2rem; }
+   .landing-feature-card:first-child {
+      grid-column: span 7;
+      grid-row: span 2;
+      justify-content: space-between;
+   }
+   /* The picture takes the room the tall card has (the two cards beside it set its height), so
+      no gap opens above the text. */
+   .landing-feature-card:first-child .landing-feature-image {
+      flex: 1 1 0;
+      width: 100%;
+      height: 0;
+      min-height: 0;
+      margin-block: 0.5rem 1.5rem;
+   }
+   .landing-feature-card:first-child .landing-feature-title {
+      font-size: clamp(1.75rem, 2.6vw, 2.25rem);
+      letter-spacing: -0.02em;
+   }
+   .landing-feature-card:first-child .landing-feature-desc {
+      font-size: 1.125rem;
+      max-width: 38ch;
+   }
+   /* The rest pair up as wide rows: picture beside text. */
+   .landing-feature-card:nth-child(n+4) {
+      grid-column: span 6;
+      display: grid;
+      grid-template-columns: 140px minmax(0, 1fr);
+      align-items: center;
+      gap: 1.5rem;
+   }
+   .landing-feature-card:nth-child(n+4) .landing-feature-image {
+      width: 140px;
+      height: auto;
+      margin: 0;
+   }
+   /* An odd card out among them spans the row. */
+   .landing-feature-card:nth-child(n+4):last-child:nth-child(even) { grid-column: 1 / -1; }
+}
+@media (min-width: 600px) and (max-width: 899px) {
+   .landing-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+   .landing-feature-card:first-child { grid-column: 1 / -1; }
+   .landing-feature-card:last-child:nth-child(even) { grid-column: 1 / -1; }
+}
+
+/* ------------------------------------------------------------
+   5. Fewer blue bands on the Online NFC Reader
+   ------------------------------------------------------------ */
+
+/* On the Online NFC Reader page, every mid-page band but the closing one is
+   plain page: the tool and the closing ask stay the only blue. */
+.page-hero.nfc-reader-cta:has(~ .nfc-reader-cta) {
+   background: var(--color-bg-card);
+   color: var(--color-text);
+   border-block: 1px solid var(--color-border-light);
+}
+.page-hero.nfc-reader-cta:has(~ .nfc-reader-cta)::before,
+.page-hero.nfc-reader-cta:has(~ .nfc-reader-cta)::after { display: none; }
+.page-hero.nfc-reader-cta:has(~ .nfc-reader-cta) h2 { color: var(--color-text); }
+.page-hero.nfc-reader-cta:has(~ .nfc-reader-cta) p { color: var(--color-text-secondary); }
+.page-hero.nfc-reader-cta:has(~ .nfc-reader-cta) a:not([class]) { color: var(--color-link); }
+
+/* ------------------------------------------------------------
+   6. Business Card: the feature rows as a two-up grid
+   ------------------------------------------------------------ */
+
+@media (min-width: 900px) {
+   [data-slug="business-card"] .feature-subsections .landing-container {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(2.5rem, 4vw, 3.5rem) clamp(1.5rem, 3vw, 2.5rem);
+   }
+   [data-slug="business-card"] .feature-subsections .landing-section-title { grid-column: 1 / -1; margin-bottom: 0; }
+   [data-slug="business-card"] .feature-subsection {
+      grid-template-columns: 1fr;
+      align-content: start;
+      gap: 1.25rem;
+      background: var(--color-bg-card);
+      border-radius: var(--radius-xl);
+      padding: clamp(1.25rem, 2.5vw, 2rem);
+   }
+   [data-slug="business-card"] .feature-subsection + .feature-subsection { margin-top: 0; }
+   [data-slug="business-card"] .feature-subsection-visual { order: -1; justify-content: center; }
+   [data-slug="business-card"] .feature-subsection-visual img { max-height: 300px; width: auto; max-width: 100%; margin-inline: auto; }
+   [data-slug="business-card"] .feature-subsection-text h3 { font-size: clamp(1.25rem, 1.8vw, 1.5rem); }
+   /* The heading is the grid's first child, so an odd number of tiles ends on
+      an even child: that last tile takes the row, picture beside text. */
+   [data-slug="business-card"] .feature-subsection:last-child:nth-child(even) {
+      grid-column: 1 / -1;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      align-items: center;
+   }
+}
+
+/* ------------------------------------------------------------
+   7. Blog
+   ------------------------------------------------------------ */
+
+/* The topic row (blog index and every tag page) is the kit's choice chips
+   (marketing.css .choice-chips); it only needs room below it. */
+.blog-topics { margin: 0 0 clamp(1.75rem, 3vw, 2.5rem); }
+
+/* The newest post leads, wide, picture beside text. */
+@media (min-width: 900px) {
+   .blog-card-grid.has-featured { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+   .blog-card-grid.has-featured > .blog-card:first-child,
+   .blog-card-grid.has-featured > .blog-card:last-child:nth-child(3n+2),
+   .blog-card-grid:not(.has-featured) > .blog-card:last-child:nth-child(3n+1) {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      align-items: center;
+   }
+   .blog-card-grid.has-featured > .blog-card:first-child .blog-card-image,
+   .blog-card-grid.has-featured > .blog-card:last-child:nth-child(3n+2) .blog-card-image,
+   .blog-card-grid:not(.has-featured) > .blog-card:last-child:nth-child(3n+1) .blog-card-image { height: 100%; }
+   .blog-card-grid.has-featured > .blog-card:first-child .blog-card-body { padding: clamp(1.5rem, 3vw, 2.5rem); }
+   .blog-card-grid.has-featured > .blog-card:first-child .blog-card-title {
+      font-size: clamp(1.5rem, 2.4vw, 2rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+   }
+   .blog-card-grid.has-featured > .blog-card:first-child .blog-card-summary {
+      font-size: 1.0625rem;
+      -webkit-line-clamp: 4;
+   }
+}
+@media (min-width: 600px) and (max-width: 899px) {
+   .blog-card-grid.has-featured { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+   .blog-card-grid.has-featured > .blog-card:first-child { grid-column: 1 / -1; }
+   /* After the featured card, an even count of the rest leaves the last alone. */
+   .blog-card-grid.has-featured > .blog-card:last-child:nth-child(even) { grid-column: 1 / -1; }
+}
+
+/* "On this page": a quiet list under a hairline, two columns when there is room. */
+.post-contents {
+   margin: 2rem 0 0;
+   padding: 1.25rem 0 0.75rem;
+   border-top: 1px solid var(--color-border);
+}
+.post-contents-title {
+   margin: 0 0 0.75rem;
+   font-size: 0.8125rem;
+   font-weight: 700;
+   letter-spacing: 0.06em;
+   text-transform: uppercase;
+   color: var(--color-text-muted);
+}
+.post-contents ol {
+   margin: 0;
+   padding: 0;
+   list-style: none;
+   counter-reset: contents;
+   columns: 2 16rem;
+   column-gap: 2rem;
+}
+.post-contents li {
+   counter-increment: contents;
+   break-inside: avoid;
+   margin: 0 0 0.5rem;
+   padding-inline-start: 1.75rem;
+   position: relative;
+   line-height: 1.4;
+}
+.post-contents li::before {
+   content: counter(contents);
+   position: absolute;
+   inset-inline-start: 0;
+   color: var(--color-text-muted);
+   font-variant-numeric: tabular-nums;
+}
+.post-contents a { color: var(--color-text); text-decoration: none; }
+.post-contents a:hover { color: var(--color-link); text-decoration: underline; }
+html[lang^="ar"] .post-contents-title { letter-spacing: normal; }
+/* Anchored headings clear the sticky header. */
+.blog-post-body h2[id] { scroll-margin-top: calc(var(--header-height) + 1rem); }
+
+/* ------------------------------------------------------------
+   8. Navigation and footer
+   ------------------------------------------------------------ */
+
+.sk-nav-item a[aria-current="page"] {
+   color: var(--color-text);
+   background: var(--color-link-light);
+}
+
+.sk-footer-right { justify-self: stretch; width: 100%; }
+.sk-footer-groups {
+   display: grid;
+   grid-template-columns: repeat(4, minmax(0, 1fr));
+   gap: 2rem;
+   max-width: 880px;
+   margin: 1rem auto 0;
+   text-align: start;
+}
+.sk-footer-group-title {
+   margin: 0 0 0.75rem;
+   font-size: 0.8125rem;
+   font-weight: 700;
+   letter-spacing: 0.06em;
+   text-transform: uppercase;
+   color: var(--color-text);
+}
+html[lang^="ar"] .sk-footer-group-title { letter-spacing: normal; }
+.sk-footer-groups .sk-footer-links {
+   display: flex;
+   flex-direction: column;
+   align-items: flex-start;
+   justify-content: flex-start;
+   gap: 0.55rem;
+   margin: 0;
+   padding: 0;
+}
+.sk-footer-groups .sk-footer-links a { font-size: 0.9375rem; }
+@media (max-width: 767px) {
+   .sk-footer-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 1.5rem; padding-inline: 0.5rem; }
+}
+
+/* Menus leave the way they came (Theme/js/theme.js adds .is-closing). */
+@keyframes refineMenuOut {
+   from { opacity: 1; transform: translateY(0); }
+   to   { opacity: 0; transform: translateY(-8px); }
+}
+@keyframes refineMenuIn {
+   from { opacity: 0; transform: translateY(-6px) scale(0.98); }
+   to   { opacity: 1; transform: none; }
+}
+.sk-nav-list.sk-nav-open.is-closing { animation: refineMenuOut 0.16s ease forwards; }
+.sk-lang-picker.is-open .sk-lang-menu {
+   transform-origin: top right;
+   animation: refineMenuIn 0.16s ease both;
+}
+html[dir="rtl"] .sk-lang-picker.is-open .sk-lang-menu { transform-origin: top left; }
+.sk-lang-picker.is-open.is-closing .sk-lang-menu { animation: refineMenuOut 0.14s ease forwards; }
+@media (prefers-reduced-motion: reduce) {
+   .sk-nav-list.sk-nav-open,
+   .sk-nav-list.sk-nav-open.is-closing,
+   .sk-lang-picker.is-open .sk-lang-menu,
+   .sk-lang-picker.is-open.is-closing .sk-lang-menu { animation-name: none; }
+}
+
+/* ------------------------------------------------------------
+   9. Light and dark cross-fade
+   ------------------------------------------------------------ */
+
+/* Switching light and dark eases over a quarter second instead of a jump
+   (Theme/js/theme.js sets the class for the length of the fade). */
+html.is-theme-fading,
+html.is-theme-fading *,
+html.is-theme-fading *::before,
+html.is-theme-fading *::after {
+   transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, fill 0.25s ease !important;
+}
+
+/* ------------------------------------------------------------
+   10. Dark mode: a neutral shadow under the 3D scenes
+   ------------------------------------------------------------ */
+
+/* Under the scene boxes: a neutral shadow, so the only yellow left is the
+   one that asks for a tap. */
+[data-theme="dark"] .page-hero-visual.is-scene.is-boxed,
+[data-theme="dark"] .landing-feature-banner-scene {
+   box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+/* ------------------------------------------------------------
+   11. Language picker: a globe, no flags
+   ------------------------------------------------------------ */
+
+/* SiteKit already puts a globe icon in the button (theme.css hid it in favour
+   of a flag). The globe shows, the label stays for screen readers only via
+   the button's aria-label. */
+.sk-lang-btn svg { display: block; width: 18px; height: 18px; }
+.sk-lang-current { display: none; }
+@media (max-width: 480px) {
+   .sk-lang-btn { padding: 0; }
+}
+.sk-lang-item-code { display: none; }
+.sk-lang-item { justify-content: flex-start; }
+.sk-lang-item.is-current::after {
+   content: "";
+   margin-inline-start: auto;
+   width: 0.45rem;
+   height: 0.8rem;
+   border: solid currentColor;
+   border-width: 0 2px 2px 0;
+   transform: translateY(-0.1rem) rotate(45deg);
+}
+
+/* ------------------------------------------------------------
+   12. FAQ rows open and close animated
+   ------------------------------------------------------------ */
+
+/* Theme/js/theme.js animates the height; the row stays [open] until it has
+   shut, so while it closes the arrow already turns back and the open accent
+   lets go. */
+.faq-item summary::after { transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1); }
+.faq-item.is-closing summary::after { transform: none; }
+.faq-item.is-closing { border-color: var(--color-border); }
+
+/* 13. Promo pill: one promotion at the top of every blue hero, under the nav
+   (PromoPillProcessor writes it). A solid pill with a soft halo so it reads on the
+   gradient; the badge is filled as the kit's main button is (solid blue, the soft
+   yellow tint in dark).
+   The hero gets the pill's height on top of its own padding, whatever page it is. */
+.page-hero:has(> .promo-pill) { padding-top: calc(clamp(4rem, 9vw, 7rem) + 2.75rem); }
+.page-hero > .promo-pill {
+   position: absolute;
+   top: 1.25rem;
+   inset-inline: 0;
+   z-index: 2;
+   max-width: none;
+   margin: 0;
+   display: flex;
+   justify-content: center;
+   text-align: center;
+   font-size: 1rem;
+   line-height: 1.35;
+}
+.promo-pill a {
+   display: inline-flex;
+   align-items: center;
+   gap: 0.75rem;
+   padding: 0.45rem 1.25rem 0.45rem 0.45rem;
+   border-radius: 999px;
+   background: #FFFFFF;
+   color: #1d2126;
+   text-decoration: none;
+   text-align: start;
+   box-shadow: 0 10px 30px -8px rgba(10, 30, 80, 0.45), 0 0 0 4px rgba(255, 255, 255, 0.22);
+   transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
+}
+.promo-pill a:hover {
+   transform: translateY(-1px);
+   box-shadow: 0 14px 34px -8px rgba(10, 30, 80, 0.5), 0 0 0 6px rgba(255, 255, 255, 0.28);
+}
+.promo-pill a:active { transform: scale(0.98); transition-duration: 0.1s; }
+.promo-pill-badge {
+   flex: none;
+   font-family: var(--font-heading);
+   font-weight: 700;
+   font-size: 1.0625rem;
+   line-height: 1;
+   padding: 0.45rem 0.8rem;
+   border-radius: 999px;
+   border: 1px solid var(--btn-primary-border);
+   background: var(--btn-primary-bg);
+   color: var(--btn-primary-fg);
+   white-space: nowrap;
+}
+.promo-pill strong { color: var(--color-link); white-space: nowrap; }
+.promo-pill strong::after { content: " \2192"; }
+[dir="rtl"] .promo-pill strong::after { content: " \2190"; }
+[data-theme="dark"] .promo-pill a {
+   background: #1d2126;
+   color: #FFFFFF;
+   box-shadow: 0 10px 30px -8px rgba(0, 0, 0, 0.6), 0 0 0 1px var(--btn-primary-border);
+}
+@media (max-width: 600px) {
+   .page-hero:has(> .promo-pill) { padding-top: calc(clamp(4rem, 9vw, 7rem) + 3.5rem); }
+   .page-hero > .promo-pill { top: 1rem; padding-inline: 1rem; font-size: 0.9375rem; }
+   .promo-pill a { gap: 0.6rem; }
+   .promo-pill-lead { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+   .promo-pill a, .promo-pill a:hover, .promo-pill a:active { transition: none; transform: none; }
+}

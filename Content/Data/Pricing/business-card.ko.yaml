@@ -1,0 +1,37 @@
+# Plan comparison for /ko/business-card/. Rendered by PricingTableRenderer via the
+# {{PRICING_TABLE:business-card}} token in Content/Pages/business-card.ko.md.
+columns: ["Free", "Personal", "Pro", "Team"]
+columnPills: [is-free, is-personal, is-pro, is-team]
+rows:
+  - label: "요금"
+    values: ["**$0**", "**연 $19.99**", "**연 $49.99**", "1인당 연 {{PRICE:seat:year}}, 또는 월 {{PRICE:seat:month}}"]
+  - label: "명함"
+    values: ["1", "1", "10", "1인당 최대 10장"]
+  - label: "공유, Apple 지갑과 Google 월렛, 회의 모드 QR, PIN, 데이터 내보내기"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "명함의 연락처 저장 버튼"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "명함에 “Made with NFC.cool” 표시 없음"
+    values: ["✗", "✓", "✓", "✓"]
+  - label: "리드 확보"
+    values: ["✗", "✓", "✓", "✓"]
+  - label: "통계: 조회, 저장, 링크 탭"
+    values: ["✗", "✓", "✓", "✓"]
+  - label: "잠금 화면의 실시간 숫자와 새 리드"
+    values: ["✗", "✓", "✓", "✓"]
+  - label: "모든 명함에 고정되는 회사 브랜드"
+    values: ["✗", "✗", "✗", "✓"]
+  - label: "역할과 초대 기능이 있는 웹 대시보드"
+    values: ["✗", "✗", "✗", "✓"]
+  - label: "공유 연락처 받은편지함"
+    values: ["✗", "✗", "✗", "✓"]
+  - label: "명함별 팀 인사이트"
+    values: ["✗", "✗", "✗", "✓"]
+  - label: "HubSpot과 웹훅"
+    values: ["✗", "✗", "✗", "✓"]
+  - label: "브랜드를 담은 자동 후속 이메일"
+    values: ["✗", "✗", "✗", "✓"]
+  - label: "AI 어시스턴트 연결"
+    values: ["✗", "✗", "✗", "✓"]
+  - label: "구매처"
+    values: ["앱에서", "앱에서", "앱에서", "웹에서, 14일 무료 체험"]

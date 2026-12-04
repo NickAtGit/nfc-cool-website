@@ -61,7 +61,7 @@ Ich öffne den Networking-Tab in NFC.cool Business Card und sehe auf einen Blick
 
 Der Networking-Tab geht von den Kontakten auf deinem Handy aus. Es ist also egal, wie jemand in dein Adressbuch gekommen ist: per Scan seiner Karte, per QR-Code auf einer lauten Konferenz oder über eine Papierkarte, die du selbst abgetippt hast.
 
-Free und Personal enthalten eine Karte, Pro bis zu 10 (für unterschiedliche Rollen, Events oder Versionen von dir) und ein Team bis zu 10 pro Person. Der Kontext bleibt beim Kontakt, du behältst ihn also, egal welche Karte du geteilt hast.
+Free und Personal enthalten eine Karte, Pro bis zu 10 (für unterschiedliche Rollen, Events oder Versionen von dir) und [ein Team](/de/business-card/teams/) bis zu 10 pro Person. Der Kontext bleibt beim Kontakt, du behältst ihn also, egal welche Karte du geteilt hast.
 
 ---
 

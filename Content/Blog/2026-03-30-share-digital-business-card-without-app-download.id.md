@@ -92,7 +92,7 @@ Ketika seseorang menerima kartu nama NFC.cool Anda:
 
 - **Tanpa iklan:** halaman profil tidak menampilkan iklan pihak ketiga. Kartu Free memuat baris kecil "Made with NFC.cool" di bagian bawah, dan paket berbayar menghilangkannya
 - **Tanpa pengalihan pelacakan:** tautan Anda adalah tautan Anda yang sebenarnya, tidak dibungkus dalam URL analitik
-- **Tanpa pemasaran dari NFC.cool:** NFC.cool tidak mengirim pemasaran kepada orang yang melihat kartu Anda. Di paket Team, tim Anda bisa mengirim email tindak lanjut kepada orang yang meninggalkan datanya lewat formulir prospek Anda
+- **Tanpa pemasaran dari NFC.cool:** NFC.cool tidak mengirim pemasaran kepada orang yang melihat kartu Anda. Di [paket Team](/id/business-card/teams/), tim Anda bisa mengirim email tindak lanjut kepada orang yang meninggalkan datanya lewat formulir prospek Anda
 - **Tidak menjual data:** NFC.cool tidak menjual data Anda maupun data orang yang melihat kartu Anda
 
 Ini lebih penting dari yang disadari kebanyakan orang. Kartu nama Anda sering kali merupakan kesan pertama seseorang tentang Anda. Jika mengetuk kartu Anda mengarah ke halaman yang berantakan dengan banner iklan atau mengirimkan email spam kepada penerima keesokan harinya, itu mencerminkan Anda, bukan hanya aplikasinya.

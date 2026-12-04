@@ -57,7 +57,7 @@ Zum Beschreiben von Tags braucht dein iPhone eine App. Das Lesen übernimmt iOS 
 
 An genau diesem Teil arbeite ich seit Jahren, also sage ich es gleich dazu: Ich bin hier nicht neutral. **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-de&mt=8)** habe ich genau dafür gebaut, für iPhone und [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-de). Die App schreibt alle gängigen NDEF-Datensatztypen - URLs, Text, WLAN-Konfigurationen, Kontakte und mehr - und zeigt dir dabei übersichtlich, wie viel vom Speicher des Tags du gerade belegst. Außerdem kannst du Tags sperren, technische Details auslesen und das Schreiben über iOS-Kurzbefehle automatisieren. Die komplette Funktionsliste steht auf der [Seite zum NFC-Reader und -Writer](/de/features/nfc-reader-writer/).
 
-Es gibt auch andere Wege (Apples Kurzbefehle-App etwa schreibt einfache URLs), aber mit einer eigenen NFC-App hast du deutlich mehr in der Hand: was du schreibst und wie.
+Es gibt auch andere NFC-Apps, aber eine brauchst du in jedem Fall: Apples Kurzbefehle-App kann von sich aus keine Tags schreiben, und mit einer eigenen NFC-App hast du in der Hand, was du schreibst und wie.
 
 ---
 
@@ -99,7 +99,7 @@ Der häufigste Einsatz und der, den ich selbst am meisten nutze. Schreib eine be
 
 **Typische Einsätze:**
 - Speisekarte per Link auf einem Tag am Tisch
-- Portfolio oder LinkedIn-Profil auf einer Visitenkarte
+- Portfolio oder LinkedIn-Profil auf einer [Visitenkarte](/de/business-card/)
 - Produktseite auf einem Tag am Ladenregal
 - Feedback-Formular am Empfang
 
@@ -173,25 +173,25 @@ Manche Apps schreiben eigene NDEF-Datensätze, die eine bestimmte Aktion in der 
 </ol>
 </figure>
 
-Hier fängt für mich der Spaß erst richtig an. Apples **Kurzbefehle**-App kann von Haus aus NFC-Tags schreiben, und NFC.cool Tools legt mit eigenen Kurzbefehl-Aktionen noch einiges obendrauf.
+Hier fängt für mich der Spaß erst richtig an. Apples **Kurzbefehle**-App kann auf einen NFC-Tag reagieren, hat aber keine Aktion, die einen beschreibt. Das Schreiben übernimmt NFC.cool Tools mit eigenen Kurzbefehl-Aktionen.
 
-### Einfache URLs mit Kurzbefehlen schreiben
+### Einen Kurzbefehl per NFC-Tag starten
 
-1. Öffne die **Kurzbefehle**-App
-2. Leg einen neuen Kurzbefehl an
-3. Such die Aktion **„NFC-Tag festlegen“** (unter Skripting → NFC)
-4. Stell ein, was geschrieben werden soll (URL, Text usw.)
-5. Führ den Kurzbefehl aus und halte einen Tag ans iPhone
+1. Öffne die **Kurzbefehle**-App und wechsle zu **Automation**
+2. Tippe auf **+** und wähle **NFC**
+3. Tippe auf **Scannen**, halte dein iPhone an den Tag und gib ihm einen Namen
+4. Wähle den Kurzbefehl oder die Aktionen, die ausgeführt werden sollen
+5. Schalte **Sofort ausführen** ein, wenn du nicht jedes Mal bestätigen willst
 
-Praktisch, wenn du mehrere Tags hintereinander mit denselben Daten beschreiben willst.
+iOS erkennt den Tag an seiner Seriennummer und schreibt nie etwas darauf. Das funktioniert also mit jedem Tag, auch mit einem, auf dem schon Daten liegen.
 
 ### Die Kurzbefehl-Aktionen von NFC.cool Tools
 
 NFC.cool Tools bringt eigene Kurzbefehl-Aktionen mit, die dir mehr Möglichkeiten geben:
 
-- **Tag schreiben** - schreibt jeden unterstützten Datensatztyp automatisiert
-- **Tag lesen** - scannt einen Tag und gibt die Daten an deinen Kurzbefehl zurück
-- **Scan-Verlauf** - greift auf deine letzten Scan-Ergebnisse zu
+- **NFC-Tag schreiben** - schreibt Text oder einen Link auf einen Tag; Links, Telefonnummern, E-Mail-Adressen, Kontakte und WLAN-Netzwerke landen in dem Format, das auch andere Telefone verstehen
+- **Scannen und zurückgeben** - liest einen Tag und gibt seinen Inhalt und seine Seriennummer an deinen Kurzbefehl weiter
+- **Zuletzt gescanntes NFC-Tag abrufen** - liefert den Inhalt des Tags, den du zuletzt gescannt hast
 
 Damit lassen sich ganze Abläufe automatisieren. Du könntest zum Beispiel einen Kurzbefehl bauen, der:
 1. nach einem Produktnamen fragt
@@ -330,11 +330,11 @@ Auf **2-4 cm** (etwa 1-2 Zoll). Die NFC-Antenne sitzt an der oberen Kante des iP
 
 ### Kann ich NFC-Tags auch ohne App beschreiben?
 
-Die Kurzbefehle-App von iOS hat die Aktion „NFC-Tag festlegen“ für einfache Fälle (URLs, Text) eingebaut. Für WLAN-Zugangsdaten, Kontakte und komplexere Datensätze brauchst du aber eine App wie NFC.cool Tools.
+Nicht mit iOS allein. Die Kurzbefehle-App kann eine Automation starten, wenn du das iPhone an einen Tag hältst, hat aber keine Aktion, die einen Tag beschreibt. Für einen Link, Text, WLAN-Zugangsdaten oder einen Kontakt brauchst du eine App wie NFC.cool Tools.
 
 ### Brauchen NFC-Tags Batterien?
 
-Nein. NFC-Tags sind **passiv**: Sie haben keine Batterie und holen sich beim Scannen ihren Strom aus dem NFC-Reader deines Handys. Deshalb halten Tags auch **10 Jahre und länger**, es kann schlicht nichts leer werden.
+Nein. NFC-Tags sind **passiv**: Sie haben keine Batterie und holen sich beim Scannen ihren Strom aus dem NFC-Feld deines Handys. Deshalb halten Tags auch **10 Jahre und länger**, es kann schlicht nichts leer werden.
 
 ### Kann ich einen NFC-Tag mit einem Passwort schützen?
 
@@ -356,7 +356,7 @@ Jetzt weißt du, wie man NFC-Tags beschreibt, und ab hier steht dir so ziemlich 
 
 Wenn du eine leistungsfähige NFC-Schreib-App suchst, die trotzdem einfach zu bedienen ist: **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-de&mt=8)** ist die App, die ich genau dafür gebaut habe, von der simplen URL bis zur erweiterten Tag-Verwaltung, mit iOS-Kurzbefehl-Anbindung für Automatisierungen.
 
-Und wenn du aus NFC-Tags professionelle digitale Visitenkarten machen willst: Mit **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-de&mt=8)** legst du dir ein schickes Kartenprofil an und schreibst dessen URL auf jeden NFC-Tag. Die App-Oberfläche und der App Clip gibt es auf iOS in 35 Sprachen, Android-Empfänger sehen eine Website auf der nfc.cool-Domain (derzeit nur auf Englisch).
+Und wenn du aus NFC-Tags professionelle digitale Visitenkarten machen willst: Mit **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-de&mt=8)** legst du dir ein schickes Kartenprofil an und schreibst dessen URL auf jeden NFC-Tag. Die App-Oberfläche und den App Clip gibt es auf iOS in 35 Sprachen, Android-Empfänger sehen eine Website auf der nfc.cool-Domain (derzeit nur auf Englisch).
 
 **NFC.cool Tools laden:** [App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-de&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-de)
 

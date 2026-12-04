@@ -109,6 +109,13 @@
       inline link from 3.99:1 down to 2.60:1 on hover. */
    --color-link-hover: #1754B5;
    --color-link-light: rgba(26, 96, 206, 0.12);
+   /* The design kit's main-button fill (nfc-cool-design src/brands/nfccool.css), for the
+      kit's chosen chip (marketing.css .choice-chip): solid blue here, a soft tint in dark. */
+   --btn-primary-bg: #128CF0;
+   --btn-primary-fg: #FFFFFF;
+   --btn-primary-border: #128CF0;
+   --btn-primary-bg-hover: #0F76CA;
+   --btn-primary-border-hover: #0F76CA;
 }
 
 /* Dark-mode hero - match the page bg (#161B22 = --color-bg in dark mode)
@@ -122,6 +129,11 @@
    --color-link: var(--color-accent);
    --color-link-hover: var(--color-accent-hover);
    --color-link-light: var(--color-accent-light);
+   --btn-primary-bg: rgba(255, 199, 0, 0.14);
+   --btn-primary-fg: #FFC700;
+   --btn-primary-border: rgba(255, 199, 0, 0.45);
+   --btn-primary-bg-hover: rgba(255, 199, 0, 0.22);
+   --btn-primary-border-hover: #FFC700;
 }
 /* Suppress the light-mode white-tint radial highlight + grain on every
    brand-gradient section in dark mode. The bright top-right glow that
@@ -142,14 +154,31 @@
 
 /* Japanese locale: Titillium Web has no CJK coverage. Prepend OS-native
    JA families so glyphs render correctly. Slightly looser line-height
-   for CJK readability. */
-html[lang="ja"] {
+   for CJK readability. `[lang^=]` because LocaleRegionProcessor rewrites
+   the tag to ja-JP: an exact `[lang="ja"]` never matched a built page.
+   The mono stack keeps real monospace faces first, so code stays aligned,
+   with Hiragino behind them for the kana a code span may contain. */
+html[lang^="ja"] {
    --font-sans: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", "Titillium Web", -apple-system, BlinkMacSystemFont, sans-serif;
    --font-heading: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", "Titillium Web", -apple-system, BlinkMacSystemFont, sans-serif;
-   --font-mono: "Hiragino Sans", "Yu Gothic", "SF Mono", "Fira Code", Menlo, monospace;
+   --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Hiragino Sans", "Yu Gothic", monospace;
 }
-html[lang="ja"] body { line-height: 1.7; }
-html[lang="ja"] p { line-height: 1.75; }
+html[lang^="ja"] body { line-height: 1.7; }
+html[lang^="ja"] p { line-height: 1.75; }
+
+/* Korean locale. Titillium Web stays first so the Latin words Korean prose is
+   full of (NFC, iPhone, NFC.cool) keep the brand face; Hangul has no glyphs in
+   it, so each syllable falls through to the OS Korean family. `keep-all` is the
+   one rule a Korean reader notices missing: without it the browser breaks lines
+   inside a word, between any two syllables. `overflow-wrap` keeps a long URL or
+   UID from overflowing once words no longer break. `[lang^=]` because
+   LocaleRegionProcessor rewrites the tag to ko-KR. */
+html[lang^="ko"] {
+   --font-sans: "Titillium Web", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", -apple-system, BlinkMacSystemFont, sans-serif;
+   --font-heading: "Titillium Web", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+html[lang^="ko"] body { word-break: keep-all; overflow-wrap: break-word; line-height: 1.7; }
+html[lang^="ko"] p { line-height: 1.75; }
 
 /* ============================================================
    Typography baseline

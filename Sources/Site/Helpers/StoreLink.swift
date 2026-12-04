@@ -23,12 +23,16 @@ enum StoreLink {
    /// Provider Token for App Store campaign attribution (constant across the brand).
    private static let appleProviderToken = "106913804"
 
-   static func appStore(app: App, page: String, locale: String) -> String {
-      let appID: String
+   /// The app's App Store id (the Smart App Banner's `app-id`).
+   static func appStoreID(_ app: App) -> String {
       switch app {
-      case .tools: appID = "1249686798"
-      case .businessCard: appID = "6502926572"
+      case .tools: return "1249686798"
+      case .businessCard: return "6502926572"
       }
+   }
+
+   static func appStore(app: App, page: String, locale: String) -> String {
+      let appID = self.appStoreID(app)
       let campaign = "\(page)-\(locale)"
       return "https://apps.apple.com/app/apple-store/id\(appID)?pt=\(appleProviderToken)&ct=\(campaign)&mt=8"
    }

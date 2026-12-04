@@ -92,4 +92,4 @@ Tem dificuldades com:
 
 Para aquilo em que é boa, o resultado é genuinamente útil - não é um brinquedo. Para o resto, conte com ter de limpar a malha no Blender ou aceitar os limites.
 
-A 3D Scan faz parte do [NFC.cool Tools para iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-3d-scan-feature-en&mt=8). A Object Capture da Apple precisa de um sensor LiDAR, pelo que corre nos iPhones Pro (iPhone 12 Pro e posteriores) e nos modelos iPad Pro (2020 e posteriores).
+A 3D Scan faz parte do [NFC.cool Tools para iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-3d-scan-feature-pt&mt=8). A Object Capture da Apple precisa de um sensor LiDAR, pelo que corre nos iPhones Pro (iPhone 12 Pro e posteriores) e nos modelos iPad Pro (2020 e posteriores).

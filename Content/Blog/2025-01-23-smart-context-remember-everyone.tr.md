@@ -61,7 +61,7 @@ NFC.cool Business Card'da Networking sekmesini açıyorum ve görüyorum: kimle 
 
 Networking sekmesi telefonundaki kişilerden yola çıkıyor, yani birinin rehberine nasıl girdiği fark etmiyor: kartını okutarak, gürültülü bir konferansta QR kodla ya da kendi elinle yazdığın kağıt bir karttan.
 
-Free ve Personal'da tek kart, Pro'da 10 karta kadar (farklı roller, farklı etkinlikler, senin farklı sürümlerin), ekipte kişi başı 10 karta kadar var. Bağlam kişiyle birlikte duruyor, yani hangi kartı paylaşmış olursan ol kaybolmuyor.
+Free ve Personal'da tek kart, Pro'da 10 karta kadar (farklı roller, farklı etkinlikler, senin farklı sürümlerin), [ekipte](/tr/business-card/teams/) kişi başı 10 karta kadar var. Bağlam kişiyle birlikte duruyor, yani hangi kartı paylaşmış olursan ol kaybolmuyor.
 
 ---
 

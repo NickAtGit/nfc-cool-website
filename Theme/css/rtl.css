@@ -110,6 +110,12 @@ html[lang="ar"] .sk-lang-current {
 [dir="rtl"] .blog-post-nav-older .blog-post-nav-label::before { content: "\2192 "; }
 [dir="rtl"] .blog-post-nav-newer .blog-post-nav-label::after { content: " \2190"; }
 
+/* The tag page's link to its product page points the reading way. */
+[dir="rtl"] .tag-product-arrow { display: inline-block; transform: scaleX(-1); }
+
+/* The 404's link cards point the reading way too. */
+[dir="rtl"] .error-action-arrow { display: inline-block; transform: scaleX(-1); }
+
 /* ============================================================
    Landing (landing.css)
    ============================================================ */
@@ -154,9 +160,6 @@ html[lang="ar"] .sk-lang-current {
    padding-right: calc(var(--container-padding) + 2rem);
 }
 [dir="rtl"] .tap-demo-card { text-align: right; }
-
-/* "Your store" badge pins to the opposite top corner of its tile. */
-[dir="rtl"] .affiliate-country-badge { right: auto; left: -0.4rem; }
 
 /* ============================================================
    Online NFC Reader tool (nfc-reader.css)

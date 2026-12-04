@@ -91,7 +91,7 @@ Ini opsional tetapi memberikan kesan yang kuat:
 - **Kartu atau stiker NFC** - Kartu NFC fisik yang menautkan ke profil digital Anda memberikan yang terbaik dari keduanya. Anda secara fisik memberikan sesuatu kepada seseorang (ritual yang familiar), tetapi langsung membuka kartu digital di ponsel mereka. Tidak perlu instal aplikasi. Tidak perlu mengetik. Cukup tempelkan.
 - **Casing ponsel dengan stiker NFC** - Bahkan lebih sederhana. Tempelkan tag NFC di bagian belakang casing ponsel yang menautkan ke kartu Anda. Saat seseorang meminta info Anda, Anda cukup berkata "tempelkan ponsel Anda ke bagian belakang ponsel saya."
 
-#### Tampilkan kode QR Anda di layar kunci (iOS)
+#### Tampilkan kode QR Anda di layar kunci
 
 Mode Konferensi di NFC.cool Business Card menyematkan kode QR kartu Anda langsung di layar kunci sepanjang hari acara - di iPhone berjalan sebagai Live Activity, dan Android memiliki mode yang sama. Ini adalah metode berbagi tercepat di konferensi:
 
@@ -186,7 +186,7 @@ Ini semua yang perlu Anda lakukan, secara berurutan:
 - [ ] **Unduh aplikasi kartu nama digital** (kami merekomendasikan [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-id&mt=8) - gratis di [iOS](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-id&mt=8) dan [Android](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-replace-paper-business-cards-conference-id))
 - [ ] **Buat kartu Anda** dengan nama, jabatan, perusahaan, info kontak, dan tautan
 - [ ] **Tambahkan foto Anda** - membantu orang mengingat Anda setelah acara
-- [ ] **Simpan kode QR Anda ke Apple Wallet (iOS)** untuk akses cepat di layar kunci
+- [ ] **Tambahkan kartu Anda ke Apple Wallet (iPhone) atau Google Wallet (Android)** untuk akses cepat
 - [ ] **Opsional: Pesan kartu atau stiker NFC** untuk pengalaman ketukan fisik
 - [ ] **Sesuaikan kartu Anda untuk acara tertentu** (detail presentasi, CTA khusus)
 - [ ] **Latih alur ketukan/kode QR** sekali sebelum acara agar terasa alami

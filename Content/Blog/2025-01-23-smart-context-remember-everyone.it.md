@@ -61,7 +61,7 @@ Apro la scheda Networking di NFC.cool Business Card e vedo: chi ho conosciuto e 
 
 La scheda Networking parte dai contatti che hai sul telefono, quindi non importa come una persona sia finita in rubrica: avvicinando il telefono al suo biglietto, con un codice QR in mezzo al frastuono di una conferenza o con un biglietto di carta che hai ricopiato a mano.
 
-Free e Personal comprendono un biglietto, Pro fino a 10 (ruoli diversi, eventi diversi, versioni diverse di te) e un team fino a 10 a persona. Il contesto resta legato al contatto, quindi lo conservi qualunque biglietto tu abbia condiviso.
+Free e Personal comprendono un biglietto, Pro fino a 10 (ruoli diversi, eventi diversi, versioni diverse di te) e [un team](/it/business-card/teams/) fino a 10 a persona. Il contesto resta legato al contatto, quindi lo conservi qualunque biglietto tu abbia condiviso.
 
 ---
 

@@ -3,6 +3,7 @@ id: "google-review-nfc-stand-2026-10"
 title: "Come creare da te un espositore NFC per le recensioni Google"
 date: "2026-10-15"
 tags: ["guides", "nfc-tags", "business-cards"]
+ctaApps: "tools, businessCard"
 summary: "Quei piccoli espositori per le recensioni Google sui banconi dei bar non sono altro che un tag NFC e un codice QR che puntano a un link. Ti mostro come crearne uno da te, e perché sui tavoli del Piano Negro c'è l'intero biglietto da visita del locale, fatto con NFC.cool Business Card, e non solo il link per le recensioni."
 image: "/assets/images/Blog/google-review-nfc-stand.webp"
 imageAlt: "Un espositore in plexiglass trasparente sul tavolino di un bar, con un cartoncino che mostra cinque stelle dorate, il simbolo NFC e un codice QR, accanto a un iPhone con una schermata di recensione a cinque stelle"

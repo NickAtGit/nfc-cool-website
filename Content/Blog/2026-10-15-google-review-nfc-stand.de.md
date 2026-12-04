@@ -3,6 +3,7 @@ id: "google-review-nfc-stand-2026-10"
 title: "Google-Bewertungsaufsteller mit NFC selbst bauen"
 date: "2026-10-15"
 tags: ["guides", "nfc-tags", "business-cards"]
+ctaApps: "tools, businessCard"
 summary: "Die kleinen Aufsteller für Google-Bewertungen auf Café-Theken sind nur ein NFC-Tag und ein QR-Code mit einem Link dahinter. Ich zeige dir, wie du dir selbst einen baust, und warum auf den Tischen im Piano Negro gleich die ganze NFC.cool Business Card der Bar steht und nicht nur der Bewertungslink."
 image: "/assets/images/Blog/google-review-nfc-stand.webp"
 imageAlt: "Ein durchsichtiger Acrylaufsteller auf einem Café-Tisch mit einer Karte mit fünf goldenen Sternen, einem NFC-Symbol und einem QR-Code, daneben ein iPhone mit einer Fünf-Sterne-Bewertung"
@@ -72,7 +73,7 @@ Die Einkaufsliste ist angenehm kurz:
 
 - **NFC-Tags.** Ein einfacher NTAG213-Sticker reicht völlig, die Links aus diesem Beitrag passen locker darauf. Falls du dir bei den Tag-Typen unsicher bist, erklärt mein [Ratgeber zu NFC-Tags fürs iPhone](/de/blog/nfc-tag-types-for-iphones/) die Unterschiede.
 - **Durchsichtige Acrylaufsteller**, in die du eine gedruckte Karte einschiebst. Die werden als Menükarten- oder Schilderhalter verkauft und kosten ein paar Euro das Stück.
-- **Einen Farbdrucker.**
+- **Ein Farbdrucker.**
 - **[NFC.cool Business Card](/de/business-card/)** für die Tischaufsteller.
 - **NFC.cool Tools** für den Bewertungslink und um deine Tags mit einem Passwort zu schützen, fürs [iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-google-review-nfc-stand-de&mt=8) und für [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-google-review-nfc-stand-de).
 

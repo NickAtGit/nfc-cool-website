@@ -1,6 +1,7 @@
 ---
-title: "Ekipler için dijital kartvizit: tek marka, tüm müşteri adayları tek yerde"
+title: "Ekipler için dijital kartvizit: tek marka, tek gelen kutusu"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Ekipler için dijital kartvizit: iki kullanıcıdan başlar, 14 gün deneme. Kilitli tek marka, ortak müşteri adayı kutusu, HubSpot ve webhook'lar."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---
@@ -15,7 +16,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 NFC.cool Business Card for Teams, şirketindeki herkese kendi markanla dijital kartvizit verir ve topladıkları her müşteri adayını tek yerde tutar. Fuardaki ya da müşteri görüşmesindeki her sohbet, ekibinin hemen takip edebileceği bir kişiye dönüşür; biri ayrıldığında da müşteri adayları şirkette kalır.
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
+
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> iPhone'da NFC.cool Business Card, dünya genelinde ({{RATINGS_BUSINESS_CARD_COUNT}} değerlendirme)<span class="sep">·</span><a href="https://www.g2.com/products/nfc-cool-digital-business-card/reviews" target="_blank" rel="noopener">G2'de NFC.cool</a></p>
 
 </div>
 
@@ -53,7 +56,7 @@ NFC.cool Business Card for Teams, şirketindeki herkese kendi markanla dijital k
 <article class="page-card"><h3>Ücretli kartta olan her şey</h3><p>NFC okutarak, QR kodla ya da bağlantıyla paylaşım, Apple Wallet, Konferans Modu, müşteri adayı toplama ve istatistikler. Kartta "Made with NFC.cool" yazısı da yok. <a href="/tr/business-card/">Business Card uygulamasının neler yaptığına</a> bak.</p></article>
 </div>
 
-Tek oturum açma (SSO) ve dizin eşitlemesi (SCIM) talep üzerine kurulur. Şirketinin ne kullandığını yazıp [bize ulaş](/tr/contact/).
+Tek oturum açma (SSO) ve dizin eşitlemesi (SCIM) yol haritamızda. Şirketinin ne kullandığını yazıp [bize ulaş](/tr/contact/).
 
 Ekibinin verilerini ve topladığı müşteri adaylarını nasıl işlediğimizi [gizlilik politikası](/privacy/business-card/) anlatıyor.
 
@@ -63,7 +66,7 @@ Ekibinin verilerini ve topladığı müşteri adaylarını nasıl işlediğimizi
 
 ## Ne kadar tutar
 
-Ekipler kişi başına yıllık ya da aylık öder. Fiyatlara KDV dahildir.
+Ekipler kişi başına yıllık ya da aylık öder.
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>Kişi başı yılda {{PRICE:seat:year}}</h3><p>Ya da ayda {{PRICE:seat:month}}. Yıllık ödersen kişi başı {{PRICE:seat:saving}} kazançlı çıkarsın.</p></article>
@@ -83,7 +86,7 @@ Yalnızca kendin için mi? Personal ve Pro uygulamadan alınır. [Tüm planları
 
 <div class="pricing-table-mount">{{PRICING_TABLE:business-card-teams}}</div>
 
-Fiyatlar, her şirketin 5 Kasım 2026'da kendi fiyat sayfasında gösterdiği gibidir. Bizimkilere KDV dahildir.
+Fiyatlar, her şirketin 5 Kasım 2026'da kendi fiyat sayfasında gösterdiği gibidir.
 
 Karşılaştırdığımız diğer şirketler planlarını farklı fiyatlandırıyor:
 
@@ -91,6 +94,32 @@ Karşılaştırdığımız diğer şirketler planlarını farklı fiyatlandırı
 - **V1CE** kart başına bir kez ücret alıyor, €74'ten başlıyor, abonelik yok.
 - **Uniqode** Team planını kullanıcı başına ayda $6 olarak listeliyor.
 - **Popl** fiyatı tanıtım görüşmesinde veriyor.
+
+Tek bir rakiple ayrıntılı karşılaştır: [NFC.cool ve Blinq](/business-card/vs/blinq/), [HiHello](/business-card/vs/hihello/), [Popl](/business-card/vs/popl/).
+
+</section>
+
+<section class="page-section">
+
+## Kullanıcılar uygulama hakkında ne diyor
+
+<div class="landing-reviews-grid">
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">Kartvizit oluşturmak sezgisel, destekle iletişim de hızlı ve keyifliydi.</blockquote>
+<div class="landing-review-author"><div><strong>ktyllet</strong><span>App Store · Estonya</span></div></div>
+</div>
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">Profesyonel kullanım için harika bir uygulama, hem çok pratik hem kolay.</blockquote>
+<div class="landing-review-author"><div><strong>Sergio CABA</strong><span>App Store · Arjantin · çeviri</span></div></div>
+</div>
+
+</div>
+
+[Tüm yorumlar](/tr/reviews/)
 
 </section>
 
@@ -115,7 +144,7 @@ NFC.cool Business Card for Teams'i birlikte çalıştığın işletmelere öner,
 
 <details class="faq-item">
 <summary>Ne kadar tutuyor?</summary>
-<p>Kişi başı yılda {{PRICE:seat:year}} ya da ayda {{PRICE:seat:month}}. Fiyatlara KDV dahildir. En küçük ekip iki kullanıcıdır, yani yılda {{PRICE:seat:year:2}} ya da ayda {{PRICE:seat:month:2}}.</p>
+<p>Kişi başı yılda {{PRICE:seat:year}} ya da ayda {{PRICE:seat:month}}. En küçük ekip iki kullanıcıdır, yani yılda {{PRICE:seat:year:2}} ya da ayda {{PRICE:seat:month:2}}.</p>
 </details>
 
 <details class="faq-item">
@@ -140,7 +169,7 @@ NFC.cool Business Card for Teams'i birlikte çalıştığın işletmelere öner,
 
 <details class="faq-item">
 <summary>Tek oturum açma ve dizin eşitlemesi kullanabilir miyiz?</summary>
-<p>Tek oturum açma (SSO) ve dizin eşitlemesi (SCIM) talep üzerine kurulur. Şirketinin ne kullandığını yazıp <a href="/tr/contact/">bize ulaş</a>.</p>
+<p>Henüz yok. Tek oturum açma (SSO) ve dizin eşitlemesi (SCIM) yol haritamızda. Şirketinin ne kullandığını yazıp <a href="/tr/contact/">bize ulaş</a>.</p>
 </details>
 
 <details class="faq-item">
@@ -182,7 +211,7 @@ NFC.cool Business Card for Teams'i birlikte çalıştığın işletmelere öner,
 
 <h2 class="landing-cta-title">Ekibini kurmaya hazır mısın?</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
 
 </div>
 </section>

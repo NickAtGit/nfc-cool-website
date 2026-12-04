@@ -60,8 +60,8 @@ QR Studio mengekspor PNG tajam hingga 4096×4096 piksel, sehingga Anda tidak per
 
 ## Di mana kepribadian benar-benar terbayar
 
-Kode QR yang dikustomisasi bukan hanya soal estetika - mereka mudah dikenali. Kode QR bermerek di museum, menu restoran, label produk, atau kartu nama memberitahu pemirsa "ini konten yang dikurasi, bukan spam". 0,5 detik kepercayaan yang diperoleh adalah perbedaan antara pemindaian dan penolakan.
+Kode QR yang dikustomisasi bukan hanya soal estetika - mereka mudah dikenali. Kode QR bermerek di museum, menu restoran, label produk, atau [kartu nama](/id/business-card/) memberitahu pemirsa "ini konten yang dikurasi, bukan spam". 0,5 detik kepercayaan yang diperoleh adalah perbedaan antara pemindaian dan penolakan.
 
 Itulah yang QR Studio dibangun untuk: kode yang menarik dan tetap bisa dipindai, siap untuk ditempatkan dalam desain apa pun.
 
-Tersedia di dalam [NFC.cool Tools untuk iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-flair-qr-codes-en&mt=8) dan [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-flair-qr-codes-en).
+Tersedia di dalam [NFC.cool Tools untuk iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-flair-qr-codes-id&mt=8) dan [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-flair-qr-codes-id).

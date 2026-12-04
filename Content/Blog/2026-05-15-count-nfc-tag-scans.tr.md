@@ -53,7 +53,7 @@ Kendini sayan bir tag, gerçek bir sorunla eşleşene kadar hoş bir numara gibi
 
 **Ücretsiz erişimi sınırla.** Sayı her okutmayla birlikte geldiği için ona göre davranabilirsin. İlk yüz okumanın demo sürümünü, sonrakilerin başka bir yeri gördüğü bir kampanya yürüt. Sınırlı bir üretim, sayaç senin belirlediğin eşiği geçene kadar tam ödülü dağıtabilir. Tag, arkasında bir kayıt sistemi olmadan "ilk gelen alır" kuralını uyguluyor.
 
-**İlgiyi ölç.** Tag'i kartvizite, afişe, ürün kutusuna ya da vitrine yapıştır, sayaç sessiz bir ilgi ölçütüne dönüşsün. Bir kartın iki kez mi iki yüz kez mi okutulduğunu, bunun için analitik altyapısı kurmadan görebiliyorsun.
+**İlgiyi ölç.** Tag'i [kartvizite](/tr/business-card/), afişe, ürün kutusuna ya da vitrine yapıştır, sayaç sessiz bir ilgi ölçütüne dönüşsün. Bir kartın iki kez mi iki yüz kez mi okutulduğunu, bunun için analitik altyapısı kurmadan görebiliyorsun.
 
 **Gerçekliği kanıtla.** Sayaç yalnızca artıyor, geri sarılamıyor. Yalnızca artabilen bir sayıyı inandırıcı biçimde taklit etmek zor; sınırlı üretim ürünlerinde ve sahtecilik denetiminde yerini bu yüzden hak ettiğini düşünüyorum. Gerçek tag'in makul, tırmanan bir geçmişi olur; kopyasının olmaz. NFC'nin bu yanı ilgini çekiyorsa [NFC şifreli sırları nasıl güvende tutuyor](/tr/blog/nfc-safe-encrypted-secrets/) yazısında daha ileri gittim.
 
@@ -66,8 +66,8 @@ Bunlardan birkaçını birleştirince şöyle bir şey çıkıyor: bir zanaatkar
 Özellik NFC.cool Tools'ta, hem iPhone hem Android'de. Pro (Platinum) aboneliğinin parçası, yani sayaç açık tag yazmak için ona ihtiyacın var. Daha önce hiç tag yazmadıysan [iPhone'da NFC tag nasıl yazılır](/tr/blog/write-nfc-tags-iphone/) yazım önce temelleri anlatıyor.
 
 1. NFC.cool Tools'u aç, **NFC Araçları** bölümüne git ve **NFC Okutma Sayacı**'na dokun.
-2. Tag'in ne teslim edeceğini seç: **URL**, **E-posta**, **SMS** ya da **Kısayol**. (Kısayol yalnızca iOS'ta, çünkü Kısayollar bir Apple uygulaması; URL, E-posta ve SMS iki platformda da çalışıyor.)
-3. O içeriği her zamanki gibi hazırla: bağlantıyı yaz, mesajı kur, kısayolu seç.
+2. Tag'in ne teslim edeceğini seç: **URL**, **E-posta**, **SMS** ya da **Kestirme**. (Kestirme yalnızca iOS'ta, çünkü Kestirmeler bir Apple uygulaması; URL, E-posta ve SMS iki platformda da çalışıyor.)
+3. O içeriği her zamanki gibi hazırla: bağlantıyı yaz, mesajı kur, kestirmeyi seç.
 4. İstediğin anahtarları aç: **NFC Okutma Sayacı** anlık sayıyı ekliyor, **NFC Tag Kimliği** ise tag'in seri numarasını. Birini ya da ikisini birden kullanabilirsin.
 5. Aynı içerikle bir yığın tag programlıyorsan **Toplu yazma**'yı aç, tarayıcı açık kalsın ve tag'leri arka arkaya yazabil.
 6. **Önizleme**'yi denetle. Örnek değerlerle çıktıyı gösteriyor, yani onaylamadan önce sayının ve kimliğin tam olarak nereye düşeceğini görüyorsun.
@@ -95,7 +95,7 @@ Değerlerin nereye düşeceği seçtiğin içerik türüne bağlı. İki anahtar
 - **URL:** `https://example.com/page` şuna dönüşüyor: `https://example.com/page?nfc=049F50824F1390x000007`
 - **E-posta gövdesi:** `Merhaba, kartım burada.` şuna dönüşüyor: `Merhaba, kartım burada. 049F50824F1390x000007`
 - **SMS gövdesi:** `Sipariş onaylandı!` şuna dönüşüyor: `Sipariş onaylandı! 049F50824F1390x000007`
-- **Kısayol girdisi:** `log-entry` şuna dönüşüyor: `log-entry 049F50824F1390x000007`
+- **Kestirme girdisi:** `log-entry` şuna dönüşüyor: `log-entry 049F50824F1390x000007`
 
 Değerler temiz biçimde ekleniyor, yani içeriğinin geri kalanı normal çalışmayı sürdürüyor. Bir anahtarı kapatırsan yalnızca diğerini alıyorsun: ya sadece sayı (`000007`) ya da sadece tag kimliği (`049F50824F1390`).
 

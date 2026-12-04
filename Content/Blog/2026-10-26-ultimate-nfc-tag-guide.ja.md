@@ -246,7 +246,7 @@ GET_VERSIONを持たないチップもあります。初代Ultralight、Ultralig
 | 10 | telnet:// | 22 | urn:epc: |
 | 11 | imap: | 23 | urn:nfc: |
 
-つまり`https://nfc.cool/`は、バイト04に続けて`nfc.cool/`として保存されます。17文字のURLが9バイトのペイロードになるわけです。NXP自身のNTAG 5のデータシートには、`D1 01 0C 55 01`に続いて`nxp.com/nfc`という例が載っていて、これは`http://www.nxp.com/nfc`にデコードされます。
+つまり`https://nfc.cool/`は、バイト04に続けて`nfc.cool/`として保存されます。17文字のURLが10バイトのペイロードになるわけです。NXP自身のNTAG 5のデータシートには、`D1 01 0C 55 01`に続いて`nxp.com/nfc`という例が載っていて、これは`http://www.nxp.com/nfc`にデコードされます。
 
 ### レコードを包む封筒
 

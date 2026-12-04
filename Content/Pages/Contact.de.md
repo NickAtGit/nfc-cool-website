@@ -46,7 +46,7 @@ Am schnellsten erreichst du uns per E-Mail. Wir lesen jede Nachricht persönlich
 
 <details class="faq-item">
 <summary>Worin unterscheiden sich die iOS- und Android-App?</summary>
-<p>Die iPhone-App ist ein vollwertiges Scan-Toolkit - NFC, QR &amp; Barcodes, Dokumente (mit OCR), 3D- und Raumscan. Die Android-App konzentriert sich auf NFC-Lesen und -Schreiben. Die übrigen Tools sind auf der Android-Roadmap. Die digitale Visitenkarte ist auf beiden Plattformen eine eigene App.</p>
+<p>Die iPhone-App ist ein vollwertiges Scan-Toolkit - NFC, QR &amp; Barcodes, Dokumente (mit OCR), 3D- und Raumscan. Die Android-App kann NFC lesen und schreiben, scannt QR-Codes und Barcodes und bringt das QR Code Studio mit. Dokument-, 3D- und Raumscan gibt es nur auf dem iPhone. Die digitale Visitenkarte ist auf beiden Plattformen eine eigene App.</p>
 </details>
 
 <details class="faq-item">
@@ -73,7 +73,7 @@ Am schnellsten erreichst du uns per E-Mail. Wir lesen jede Nachricht persönlich
 
 <details class="faq-item">
 <summary>Welche OCR-Sprachen werden unterstützt?</summary>
-<p>Das Dokumenten-Scannen nutzt Apples Vision-Framework, das aktuell Englisch, Französisch, Italienisch, Deutsch, Spanisch, Portugiesisch und vereinfachtes Chinesisch erkennt. Handschrifterkennung ist ab iOS 16 verfügbar.</p>
+<p>Das Dokumenten-Scannen nutzt Apples Vision-Framework. Unter aktuellem iOS erkennt es mehr als 30 Sprachen, darunter Englisch, Spanisch, Französisch, Deutsch, Italienisch, Portugiesisch, Niederländisch, Polnisch, Türkisch, Russisch, Ukrainisch, Arabisch, Chinesisch, Japanisch, Koreanisch, Thai, Vietnamesisch, Indonesisch und Hindi; ältere iOS-Versionen erkennen weniger. Handschrift wird ebenfalls erkannt.</p>
 </details>
 
 <details class="faq-item">

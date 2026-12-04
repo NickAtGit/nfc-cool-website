@@ -47,13 +47,13 @@ NFC sebenarnya adalah bagian dari RFID (Radio-Frequency Identification / Identif
 
 | | NFC | RFID |
 |---|---|---|
-| **Frekuensi** | 13,56 MHz saja | 125 KHz - 960 MHz |
+| **Frekuensi** | 13,56 MHz saja | 125 kHz - 960 MHz |
 | **Jangkauan** | Hingga ~4 cm | Hingga beberapa meter |
 | **Komunikasi** | Dua arah | Biasanya satu arah |
 | **Terstandarisasi** | ISO 14443 / ISO 18092 | Berbagai standar |
 | **Penggunaan konsumen** | Tinggi (ponsel, pembayaran) | Sebagian besar industri |
 
-Semua NFC adalah RFID, tetapi tidak semua RFID adalah NFC. Kartu yang Anda gesek untuk masuk ke kantor sering berjalan pada 125 KHz, dan ponsel Anda tidak dapat membacanya. Tag NFC menggunakan frekuensi 13,56 MHz yang didukung ponsel. "Mengapa ponsel saya tidak bisa membaca lencana kerja saya?" adalah salah satu pertanyaan yang paling sering saya terima, dan ini hampir selalu jawabannya. (Jika Anda sedang mendalami topik itu, saya menulis seluruh artikel tentang [mengapa iPhone Anda tidak bisa membuka pintu RFID](/id/blog/iphone-rfid-condo-doors/).)
+Semua NFC adalah RFID, tetapi tidak semua RFID adalah NFC. Kartu yang Anda gesek untuk masuk ke kantor sering berjalan pada 125 kHz, dan ponsel Anda tidak dapat membacanya. Tag NFC menggunakan frekuensi 13,56 MHz yang didukung ponsel. "Mengapa ponsel saya tidak bisa membaca lencana kerja saya?" adalah salah satu pertanyaan yang paling sering saya terima, dan ini hampir selalu jawabannya. (Jika Anda sedang mendalami topik itu, saya menulis seluruh artikel tentang [mengapa iPhone Anda tidak bisa membuka pintu RFID](/id/blog/iphone-rfid-condo-doors/).)
 
 ---
 
@@ -101,7 +101,7 @@ Memori terbesar dalam lini NTAG konsumen, dan tag yang akan saya pilih jika Anda
 | Kasus Penggunaan | Tag yang Direkomendasikan | Alasan |
 |---|---|---|
 | URL situs web | NTAG213 | Data minimal, termurah |
-| Kartu nama digital | NTAG213 atau NTAG215 | Tautan URL membutuhkan ~100 karakter |
+| [Kartu nama digital](/id/business-card/) | NTAG213 atau NTAG215 | Tautan URL membutuhkan ~100 karakter |
 | Berbagi Wi-Fi | NTAG215 | Kredensial bisa cukup panjang |
 | vCard lengkap tersimpan di tag | NTAG216 | Membutuhkan lebih banyak memori |
 | Pemicu rumah pintar | NTAG213 | Hanya membutuhkan ID unik |
@@ -175,7 +175,7 @@ Inilah bagian yang menurut saya benar-benar menyenangkan. Menulis ke tag berarti
 ### Yang Anda butuhkan
 
 1. Ponsel dengan NFC
-2. Aplikasi penulisan NFC (seperti **NFC.cool Tools** - tersedia untuk [iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) dan [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-en))
+2. Aplikasi penulisan NFC (seperti **NFC.cool Tools** - tersedia untuk [iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-id&mt=8) dan [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-id))
 3. Tag NFC kosong atau yang dapat ditulis ulang
 
 ### Cara menulis tag
@@ -229,7 +229,7 @@ Tempatkan tag pada botol pil. Memindainya mencatat stempel waktu ke catatan atau
 ### Di tempat kerja
 
 **6. Kartu nama digital**
-Kasus penggunaan NFC paling populer dalam bisnis. Alih-alih kartu kertas, kartu nama NFC berbagi detail kontak Anda hanya dengan satu ketukan. [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) memungkinkan Anda membuat kartu digital profesional dan menulis URL-nya ke tag NFC pihak ketiga mana pun - penerima iOS melihat App Clip asli, penerima Android membuka situs web di domain nfc.cool, dan keduanya dapat menyimpan kontak Anda hanya dengan satu ketukan.
+Kasus penggunaan NFC paling populer dalam bisnis. Alih-alih kartu kertas, kartu nama NFC berbagi detail kontak Anda hanya dengan satu ketukan. [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-nfc-tags-beginners-guide-id&mt=8) memungkinkan Anda membuat kartu digital profesional dan menulis URL-nya ke tag NFC pihak ketiga mana pun - penerima iOS melihat App Clip asli, penerima Android membuka situs web di domain nfc.cool, dan keduanya dapat menyimpan kontak Anda hanya dengan satu ketukan.
 
 **7. Check-in ruang konferensi**
 Tempel tag di luar ruang rapat. Mengetuknya membuka kalender Anda atau mencatat kehadiran - lebih sederhana dari sistem pemesanan mana pun.
@@ -327,12 +327,12 @@ Ingin mencobanya? Ini adalah proyek lima menit yang akan saya rekomendasikan kep
 **Proyek: tag berbagi Wi-Fi untuk rumah Anda**
 
 1. **Beli tag:** ambil satu paket [stiker NTAG216](/id/affiliate-links/) (sekitar $10 untuk 25 buah)
-2. **Unduh NFC.cool Tools:** untuk [iOS](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) atau [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-en)
+2. **Unduh NFC.cool Tools:** untuk [iOS](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-id&mt=8) atau [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-id)
 3. **Tulis kredensial Wi-Fi Anda:** buka aplikasi, pilih Tulis, lalu Wi-Fi, masukkan nama jaringan dan kata sandi Anda, dan dekatkan ponsel ke tag
 4. **Tempatkan tag:** di tempat yang terlihat - di dekat pintu depan, di lemari es, di kamar tamu
 5. **Uji coba:** ketuk dengan ponsel lain dan Anda akan mendapat prompt untuk bergabung dengan jaringan
 
-Total biaya: sekitar $0,30 dan dua menit. Setiap tamu yang berkunjung akan berterima kasih kepada Anda.
+Total biaya: sekitar $0,40 dan lima menit. Setiap tamu yang berkunjung akan berterima kasih kepada Anda.
 
 ---
 
@@ -342,6 +342,6 @@ Tag NFC adalah salah satu teknologi yang terdengar rumit namun ternyata sangat s
 
 Saya telah membangun pekerjaan saya di sekitar chip-chip kecil ini, dan saya masih terus menemukan penggunaan baru untuk mereka. Apakah Anda ingin mengotomasi pagi hari Anda, berbagi detail kontak, atau membangun sesuatu yang menyenangkan - tag adalah jembatan antara mengetuk ponsel dan membuat sesuatu terjadi di dunia nyata.
 
-**Siap mulai memprogram tag NFC?** Unduh [NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) untuk iPhone atau [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-en) - ini adalah cara termudah yang saya ketahui untuk membaca, menulis, dan mengelola tag NFC.
+**Siap mulai memprogram tag NFC?** Unduh [NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-tags-beginners-guide-id&mt=8) untuk iPhone atau [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-tags-beginners-guide-id) - ini adalah cara termudah yang saya ketahui untuk membaca, menulis, dan mengelola tag NFC.
 
-**Ingin kartu nama digital berbasis NFC?** Lihat [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-nfc-tags-beginners-guide-en&mt=8) - bagikan kontak Anda hanya dengan satu ketukan. Antarmuka aplikasi dan App Clip tersedia dalam 35 bahasa.
+**Ingin kartu nama digital berbasis NFC?** Lihat [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-nfc-tags-beginners-guide-id&mt=8) - bagikan kontak Anda hanya dengan satu ketukan. Antarmuka aplikasi dan App Clip tersedia dalam 35 bahasa.

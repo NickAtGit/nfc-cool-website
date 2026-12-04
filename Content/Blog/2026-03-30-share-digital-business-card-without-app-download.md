@@ -92,7 +92,7 @@ When someone receives your NFC.cool business card:
 
 - **No ads:** the profile page shows no third-party ads. A Free card carries a small "Made with NFC.cool" line at the bottom, and paid plans leave it off
 - **No tracking redirects:** your links are your actual links, not wrapped in analytics URLs
-- **No marketing from NFC.cool:** NFC.cool doesn't send marketing to people who view your card. On the Team plan, your team can send follow-up emails to people who leave their details through your lead form
+- **No marketing from NFC.cool:** NFC.cool doesn't send marketing to people who view your card. On the [Team plan](/business-card/teams/), your team can send follow-up emails to people who leave their details through your lead form
 - **No data selling:** NFC.cool doesn't sell your data or the data of the people who view your card
 
 This matters more than most people realize. Your business card is often someone's first impression of you. If tapping your card leads to a cluttered page with banner ads or sends the recipient spam emails the next day, that reflects on you, not just the app.

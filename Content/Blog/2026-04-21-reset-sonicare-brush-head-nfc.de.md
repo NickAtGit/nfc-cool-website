@@ -33,7 +33,7 @@ Reverse-engineert habe ich davon nichts selbst. Cyrill Künzi hat [das Protokoll
 - **Herstellungscode** - auf `0x21-0x23`, Produktionsdatum und Fertigungslinie als ASCII, etwa `241206 31K` (gefertigt am 6. Dezember 2024 auf Linie 31K). Derselbe Code steht auch auf dem Stiel
 - **Bisherige Putzzeit** - in den ersten zwei Bytes auf Seite `0x24` steht als 16-Bit-Wert, wie viele Sekunden der Kopf insgesamt in Benutzung war. Bei `0xFFFF` (65.535 Sekunden, rund 18 Stunden Putzen am Stück) bleibt der Zähler stehen. Ein fabrikneuer Kopf startet mit `00:00:02:00`: Die ersten zwei Bytes sind null (noch nicht benutzt), was die letzten zwei bedeuten, weiß bisher niemand
 - **Zuletzt genutzte Intensität und Modus** - ebenfalls auf `0x24`: Low/Med/High und Clean/White+/Gum Health/Deep Clean+
-- **Eine URL** - `philips.com/nfcbrushheadtap`, die aufgeht, wenn du den Kopf mit einem ganz normalen NFC-Reader scannst
+- **Eine URL** - `philips.com/nfcbrushheadtap`, die aufgeht, wenn du den Kopf mit einem ganz normalen NFC-Lesegerät scannst
 
 Sobald die Putzzeit über der Soll-Laufzeit (21.600 Sekunden) liegt, fängt die gelbe LED am Handstück an zu blinken. Da meldet sich der Chip, nicht die Borsten.
 

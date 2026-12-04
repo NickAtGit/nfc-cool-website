@@ -19,6 +19,12 @@
 // This is the source: Scripts/scenes/build.sh --js minifies it to Content/StaticFiles/scenes/,
 // which is what the site serves (AssetMinifier skips .mjs).
 //
+// data-scene-play="hover" makes a scene that rests on its still's frame and plays its whole
+// animation while its card (the nearest link, or [data-scene-trigger]) is hovered or keyboard-
+// focused, looping while it stays; let go, it plays on to the still's frame and rests there. Its
+// files load on the first hover, so a grid of them costs nothing until one is wanted. Where
+// nothing hovers (phones), it plays one loop the first time it scrolls into view.
+//
 // data-frame-fill sets how much of the app's square frame the image shows (1 = all of it; the
 // Business Card hero uses 0.5, because its lanyard set runs well past the app's frame).
 // ?debug logs timings and exposes window.liveScenes, which render-poster.mjs drives.
@@ -72,17 +78,55 @@ function start() {
     pipe: null,
     framePending: false,
     held: true, // on the poster's frame until the poster has faded out
+    hover: img.dataset.scenePlay === 'hover',
+    armed: img.dataset.scenePlay !== 'hover', // a hover scene loads once first wanted
+    playing: false,
   }));
 
   // What the worker needs to know about a view, from when it first comes near the viewport.
   const sync = view => {
+    if (!view.armed) return;
     if (!view.visible && view.state === 'idle') return;
     if (view.state === 'idle') view.state = 'loading';
     worker.postMessage({
       t: 'view', id: view.id, key: view.key, frameFill: view.frameFill, posterFrame: view.posterFrame,
-      visible: view.visible, width: view.width, height: view.height,
+      visible: view.visible, width: view.width, height: view.height, hover: view.hover,
     });
   };
+
+  // ---- hover scenes ----
+  const setPlaying = (view, playing) => {
+    view.playing = playing;
+    if (!view.armed) {
+      view.armed = true;
+      measure(view);
+      sync(view);
+    }
+    if (view.state !== 'ready') return;
+    worker.postMessage({ t: 'play', id: view.id, playing });
+    if (playing && view.visible) play(view);
+  };
+  for (const view of views.filter(v => v.hover)) {
+    const trigger = view.img.closest('a, [data-scene-trigger]') ?? view.img;
+    trigger.addEventListener('pointerenter', event => { if (event.pointerType !== 'touch') setPlaying(view, true); });
+    trigger.addEventListener('pointerleave', event => { if (event.pointerType !== 'touch') setPlaying(view, false); });
+    trigger.addEventListener('focusin', () => { if (trigger.matches(':focus-visible, :has(:focus-visible)')) setPlaying(view, true); });
+    trigger.addEventListener('focusout', () => setPlaying(view, false));
+  }
+  // No hover here: each plays one loop, back to its still, the first time most of it is on screen.
+  if (!matchMedia('(hover: hover)').matches) {
+    const once = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        once.unobserve(entry.target);
+        const view = views.find(v => v.img === entry.target);
+        view.playOnce = true;
+        setPlaying(view, true);
+        if (view.state === 'ready') setTimeout(() => setPlaying(view, false), 300);
+      }
+    }, { threshold: 0.6 });
+    views.filter(v => v.hover).forEach(view => once.observe(view.img));
+  }
 
   worker.postMessage({ t: 'init', debug, theme: currentTheme() });
 
@@ -161,10 +205,26 @@ function start() {
         for (const { id, bitmap } of data.frames) show(views[id], bitmap);
         worker.postMessage({ t: 'shown' });
         break;
-      case 'ready':
-        views[data.id].state = 'ready';
-        if (views[data.id].visible) play(views[data.id]);
+      case 'ready': {
+        const view = views[data.id];
+        view.state = 'ready';
+        if (view.hover) {
+          worker.postMessage({ t: 'play', id: view.id, playing: view.playing });
+          if (view.playOnce) setTimeout(() => setPlaying(view, false), 300);
+        }
+        if (view.visible) play(view);
         break;
+      }
+      case 'rested': {
+        // A hover scene back on its still's frame: its screen video waits there too.
+        const view = views[data.id];
+        pause(view);
+        if (view.video) {
+          view.video.currentTime = data.time;
+          view.video.addEventListener('seeked', () => pushFrame(view), { once: true });
+        }
+        break;
+      }
       case 'failed':
         views[data.id].state = 'failed';
         break;
@@ -272,6 +332,7 @@ function start() {
 
   function play(view) {
     if (view.held || !view.video) return;
+    if (view.hover && !view.playing) return; // resting, or playing on to its still: see 'rested'
     view.video.play().catch(() => {});
     pipeFrames(view);
   }
@@ -358,6 +419,8 @@ function start() {
   if (debug) {
     window.liveScenes = {
       views,
+      // Loads a hover scene, which otherwise waits for its first hover.
+      arm: index => { if (views[index]?.hover && !views[index].armed) setPlaying(views[index], false); },
       // A still of a loaded view at a frame (the poster's unless given), as a Blob.
       snapshot: (index, { frame, width, height, type = 'image/webp', quality = 0.9 }) => {
         pause(views[index]);

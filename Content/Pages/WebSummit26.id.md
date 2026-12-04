@@ -41,7 +41,7 @@ Kasih semua orang di timmu kartu nama digital dengan merekmu sendiri, dan kumpul
 <article class="page-card promo-plan"><span class="promo-plan-name">Personal</span><h3>Gratis 1 tahun</h3><p>Di iPhone. Di Android, gratis 90 hari. Setelah itu $19,99 per tahun. Prospek, analitik, dan tanpa "Made with NFC.cool" di kartumu. <a href="#personal">Cara menukarnya</a></p></article>
 </div>
 
-Kode ini berlaku sampai 30 November 2026. Harga tim sudah termasuk PPN, dan dalam euro angkanya sama. Batalkan sebelum masa gratis berakhir, dan kamu tidak bayar sepeser pun.
+Kode ini berlaku sampai 30 November 2026. Dalam euro, angka harga tim tetap sama. Batalkan sebelum masa gratis berakhir, dan kamu tidak bayar sepeser pun.
 
 </section>
 

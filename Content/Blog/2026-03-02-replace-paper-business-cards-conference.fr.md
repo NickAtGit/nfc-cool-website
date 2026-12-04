@@ -91,7 +91,7 @@ C'est optionnel, mais ça fait grande impression :
 - **Une carte ou un autocollant NFC** - Une carte NFC physique qui renvoie vers votre profil numérique vous offre le meilleur des deux mondes. Vous tendez physiquement quelque chose à quelqu'un (le rituel familier), mais cela ouvre instantanément votre carte numérique sur son téléphone. Aucune installation d'app. Aucune saisie. Un simple geste.
 - **Une coque de téléphone avec un autocollant NFC** - Encore plus simple. Collez un tag NFC au dos de votre coque, renvoyant vers votre carte. Quand quelqu'un demande vos coordonnées, vous n'avez qu'à dire « approchez votre téléphone du dos du mien ».
 
-#### Mettez votre QR code sur votre écran verrouillé (iOS)
+#### Mettez votre QR code sur votre écran verrouillé
 
 Le mode Conférence de NFC.cool Business Card épingle le QR code de votre carte directement sur votre écran verrouillé pour toute une journée d'événement - sur iPhone, il prend la forme d'une activité en direct, et Android dispose du même mode. C'est la méthode de partage la plus rapide en conférence :
 
@@ -186,7 +186,7 @@ Voici tout ce que vous avez à faire, dans l'ordre :
 - [ ] **Téléchargez une app de carte de visite numérique** (nous recommandons [NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-fr&mt=8) - gratuite sur [iOS](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-replace-paper-business-cards-conference-fr&mt=8) et [Android](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-replace-paper-business-cards-conference-fr))
 - [ ] **Créez votre carte** avec nom, titre, entreprise, coordonnées et liens
 - [ ] **Ajoutez votre photo** - elle aide les gens à se souvenir de vous après l'événement
-- [ ] **Enregistrez votre QR code dans Apple Wallet (iOS)** pour un accès rapide depuis l'écran verrouillé
+- [ ] **Ajoutez votre carte à Apple Wallet (iPhone) ou Google Wallet (Android)** pour y accéder rapidement
 - [ ] **Optionnel : commandez une carte ou un autocollant NFC** pour l'expérience du partage physique
 - [ ] **Personnalisez votre carte pour l'événement précis** (détails de l'intervention, appel à l'action spécial)
 - [ ] **Répétez le flux geste/QR** une fois avant l'événement pour que ça paraisse naturel

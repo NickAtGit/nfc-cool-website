@@ -61,7 +61,7 @@ I open the Networking tab in NFC.cool Business Card and see: who I met where, wh
 
 The Networking tab starts from the contacts on your phone, so it doesn't matter how someone got into your address book: a tap on their card, a QR code at a noisy conference, or a paper card you typed in yourself.
 
-Free and Personal include one card, Pro up to 10 (different roles, different events, different versions of you), and a team up to 10 per person. The context stays with the contact, so you keep it whichever card you shared.
+Free and Personal include one card, Pro up to 10 (different roles, different events, different versions of you), and [a team](/business-card/teams/) up to 10 per person. The context stays with the contact, so you keep it whichever card you shared.
 
 ---
 

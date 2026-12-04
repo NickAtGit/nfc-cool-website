@@ -24,7 +24,7 @@ capabilities:
   - title: "Tarama geçmişi ve paylaşım"
     description: "Her tarama zaman damgasıyla saklanır. Önemli olanları favorile, birine kendi başlığını ver, geçmiş görünümünden doğrudan paylaş."
   - title: "Okuyunca otomatik çalışsın"
-    description: "Bağlantılar tarandığı anda kendiliğinden açılabilir, hem iPhone'da hem Android'de. iPhone'da tarama ayrıca kısayol çalıştırabilir, webhook tetikleyebilir ya da sonucu sesli okuyabilir. NFC ve QR'ı da besleyen aynı beş kancalı otomasyon."
+    description: "Bağlantılar tarandığı anda kendiliğinden açılabilir, hem iPhone'da hem Android'de. iPhone'da tarama ayrıca kestirme çalıştırabilir, webhook tetikleyebilir ya da sonucu sesli okuyabilir. NFC ve QR'ı da besleyen aynı beş kancalı otomasyon."
 
 subsectionsTitle: "Yüksek hacimli tarama için"
 subsections:
@@ -38,8 +38,8 @@ subsections:
     body: "<p>Barkod tarayıcıyı kendi arka ofis sistemine doğrult. Okunan her barkod senin adresine webhook gönderir, böylece kamera ilerledikçe stok veritabanın, katılımcı sistemin ya da kütüphane kataloğun anlık güncellenir. JSON yükünün biçimi ve örnek sunucu için <a href=\"/tr/features/webhooks/\">Webhook ve Otomasyon</a> sayfasına bak.</p>"
     platforms: "iOS"
 
-  - title: "Kısayollar ve App Intents"
-    body: "<p>NFC.cool, hazır eylemleriyle doğrudan iOS Kısayollar uygulamasına bağlanır: son okunan NFC tag'ini al, tag'e mesaj yaz, tarayıcıyı aç ya da son okunan QR kodu getir. Bunları zincirleyip tag okuyan, içeriğini çözen ve sonrasında ne istersen onu başlatan kısayollar kur: otomasyon, kayıt tutma, günlük, aklına ne gelirse. Aynı eylemler iOS 17 ve sonrasındaki kilit ekranı <strong>Tarama Düğmesi</strong> denetimini de besler.</p>"
+  - title: "Kestirmeler ve App Intents"
+    body: "<p>NFC.cool, hazır eylemleriyle doğrudan iOS Kestirmeler uygulamasına bağlanır: son okunan NFC tag'ini al, tag'e mesaj yaz, tarayıcıyı aç ya da son okunan QR kodu getir. Bunları zincirleyip tag okuyan, içeriğini çözen ve sonrasında ne istersen onu başlatan kestirmeler kur: otomasyon, kayıt tutma, günlük, aklına ne gelirse. Aynı eylemler iOS 17 ve sonrasındaki kilit ekranı <strong>Tarama Düğmesi</strong> denetimini de besler.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp"
     imageAlt: "NFC tag'ini otomasyon bloklarına bağlayan iPhone"
     platforms: "iOS"

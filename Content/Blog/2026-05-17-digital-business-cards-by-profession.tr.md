@@ -152,7 +152,7 @@ NFC.cool Business Card, iPhone ve Android'de bağımsız bir [dijital kartvizit 
 - **Gizlilik**: NFC.cool verini satmıyor, uygulamada reklam yok, konuşma kaydetmiyor ve her şeyi ZIP olarak dışa aktarabiliyorsun. NFC.cool kartına bakanlara pazarlama göndermiyor. Team planında ekibin, müşteri adayı formundan bilgi bırakan kişilere takip e-postası gönderebilir.
 - **Her NFC tag çalışıyor.** Donanım satmıyorum; kartını zaten elindeki bir etikete yaz.
 - **Fiyatlandırma:** tek kartlı Free plan, sonra yılda $19,99 Personal (1 kart), yılda $49,99 Pro (10 kart) ve kişi başı yılda $50 ya da ayda $5 [Team](/tr/business-card/teams/) (kişi başı 10 karta kadar). Ekip fiyatı euro olarak da aynı rakamdır.
-- **Ekipler için**: Team planı HubSpot'a bağlanıyor, müşteri adaylarını webhook'la her yere gönderiyor, roller ve davetlerle web panosu sunuyor. Tek oturum açma ve dizin eşitlemesi [talep üzerine](/tr/contact/) kuruluyor.
+- **Ekipler için**: Team planı HubSpot'a bağlanıyor, müşteri adaylarını webhook'la her yere gönderiyor, roller ve davetlerle web panosu sunuyor. Tek oturum açma ve dizin eşitlemesi [yol haritamda](/tr/contact/).
 - **Yerel uygulamalar ve kurucu desteği**: iPhone ve Android için yerel olarak yazıldı, arkasında girişim sermayesi yok ve bir şey sorduğunda yanıtı benden alıyorsun.
 
 Bir emlakçı, bir hekim ya da tek başına çalışan biri için günlük olarak önemli olan, paylaşmanın hızlı olması, kartın *sana* benzemesi ve sonradan seni utandıracak bir şey olmaması. Onu bunun için yazdım.

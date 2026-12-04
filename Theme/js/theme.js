@@ -1,3 +1,27 @@
+// Removes `openClass` from `holder` after its menu has played the closing
+// animation (.is-closing in refine.css). Instant when the menu is not on
+// screen or the visitor asked for less motion. Reopening removes .is-closing,
+// which cancels the pending close.
+function closeAnimated(holder, animated, openClass) {
+   if (!holder.classList.contains(openClass) || holder.classList.contains('is-closing')) return;
+   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+   if (still || !animated.getClientRects().length) {
+      holder.classList.remove(openClass);
+      return;
+   }
+   holder.classList.add('is-closing');
+   let fallback = 0;
+   const done = function(event) {
+      if (event && event.target !== animated) return;
+      animated.removeEventListener('animationend', done);
+      clearTimeout(fallback);
+      if (!holder.classList.contains('is-closing')) return; // reopened meanwhile
+      holder.classList.remove('is-closing', openClass);
+   };
+   fallback = setTimeout(done, 400);
+   animated.addEventListener('animationend', done);
+}
+
 document.addEventListener('DOMContentLoaded', function() {
    /* __LANG_DATA_START__ */
    // Per-locale UI strings consumed below (language picker + nav toggle).
@@ -72,10 +96,19 @@ document.addEventListener('DOMContentLoaded', function() {
       // SiteKit hardcodes aria-label="Theme" on this button, so the localized
       // label is applied here from the catalog-driven map above.
       toggle.setAttribute('aria-label', themeToggleLabels[CURRENT_LANG] || themeToggleLabels.en || 'Toggle light or dark theme');
+      let fadeTimer = 0;
       toggle.addEventListener('click', function() {
-         const current = document.documentElement.getAttribute('data-theme');
+         const root = document.documentElement;
+         const current = root.getAttribute('data-theme');
          const next = current === 'dark' ? 'light' : 'dark';
-         document.documentElement.setAttribute('data-theme', next);
+         // Ease the switch instead of jumping every pixel's brightness at once
+         // (refine.css). Skipped for reduced motion.
+         if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            root.classList.add('is-theme-fading');
+            clearTimeout(fadeTimer);
+            fadeTimer = setTimeout(function() { root.classList.remove('is-theme-fading'); }, 300);
+         }
+         root.setAttribute('data-theme', next);
          localStorage.setItem('theme', next);
       });
    }
@@ -119,28 +152,34 @@ document.addEventListener('DOMContentLoaded', function() {
       // regenerated from the string catalog at build time). Flag emojis render
       // via Segoe UI Emoji / system emoji fonts - no Twemoji dependency needed.
 
-      // Set the button label to the current locale.
-      if (labelEl) labelEl.textContent = labels[currentLang] || currentLang.toUpperCase();
+      // The button is a globe (refine.css shows SiteKit's icon and hides the
+      // label), so the current language is read out, not shown as a flag.
+      if (labelEl) labelEl.textContent = '';
       btn.setAttribute('aria-haspopup', 'menu');
       btn.setAttribute('aria-expanded', 'false');
 
       // Populate the menu with one item per locale.
       menu.textContent = '';
       menu.setAttribute('role', 'menu');
-      locales.sort(function(a, b) { return a.lang.localeCompare(b.lang); });
+      // English first, then every other language alphabetically by its own
+      // name (Latin scripts first, then Cyrillic, Arabic and CJK, per the
+      // Unicode collation order).
+      const collator = new Intl.Collator('en');
+      const nameOf = function(item) { return names[item.lang] || item.lang; };
+      locales.sort(function(a, b) {
+         if (a.lang === 'en' || b.lang === 'en') return a.lang === 'en' ? -1 : 1;
+         return collator.compare(nameOf(a), nameOf(b));
+      });
       locales.forEach(function(item) {
          const a = document.createElement('a');
          a.href = item.href;
          a.setAttribute('hreflang', item.lang);
          a.setAttribute('role', 'menuitem');
          a.className = 'sk-lang-item' + (item.lang === currentLang ? ' is-current' : '');
-         const code = document.createElement('span');
-         code.className = 'sk-lang-item-code';
-         code.textContent = labels[item.lang] || item.lang.toUpperCase();
+         if (item.lang === currentLang) a.setAttribute('aria-current', 'true');
          const name = document.createElement('span');
          name.className = 'sk-lang-item-name';
-         name.textContent = names[item.lang] || item.lang;
-         a.appendChild(code);
+         name.textContent = nameOf(item);
          a.appendChild(name);
          a.addEventListener('click', function() {
             try { localStorage.setItem('preferredLang', item.lang); } catch (e) {}
@@ -148,10 +187,11 @@ document.addEventListener('DOMContentLoaded', function() {
          menu.appendChild(a);
       });
 
-      // Toggle menu on button click.
+      // Toggle menu on button click. It closes the way it opened.
       function setOpen(open) {
-         picker.classList.toggle('is-open', open);
          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+         if (open) { picker.classList.remove('is-closing'); picker.classList.add('is-open'); return; }
+         closeAnimated(picker, menu, 'is-open');
       }
       btn.addEventListener('click', function(event) {
          event.preventDefault();
@@ -168,7 +208,59 @@ document.addEventListener('DOMContentLoaded', function() {
       });
    });
 
-   // FAQ accordion - details/summary handles this natively
+   // FAQ accordion: native <details>, given an animated open and close. One
+   // handler for every `.faq-item` on the site. The row's height follows
+   // from wherever it is, so a second tap mid-motion turns it around instead
+   // of waiting it out. Reduced motion keeps the native instant toggle.
+   (function animateFaq() {
+      const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const EASE = 'cubic-bezier(0.22, 1, 0.36, 1)';
+      document.querySelectorAll('details.faq-item').forEach(function(item) {
+         const summary = item.querySelector('summary');
+         if (!summary) return;
+         let motion = null;
+         let opening = false;
+         summary.addEventListener('click', function(event) {
+            if (calm.matches || typeof item.animate !== 'function') return;
+            event.preventDefault();
+            const from = item.getBoundingClientRect().height;
+            const closed = summary.getBoundingClientRect().height
+               + parseFloat(getComputedStyle(item).borderTopWidth)
+               + parseFloat(getComputedStyle(item).borderBottomWidth);
+            // Turning around mid-motion counts by where it is heading, not by `open`.
+            opening = motion ? !opening : !item.open;
+            if (motion) motion.cancel();
+            item.open = true; // measure (and show) the answer while it moves
+            const full = item.scrollHeight
+               + parseFloat(getComputedStyle(item).borderTopWidth)
+               + parseFloat(getComputedStyle(item).borderBottomWidth);
+            const to = opening ? full : closed;
+            const ms = Math.round(Math.min(380, Math.max(200, Math.abs(to - from) * 0.9)));
+            item.classList.toggle('is-closing', !opening);
+            motion = item.animate(
+               [{ height: from + 'px' }, { height: to + 'px' }],
+               { duration: ms, easing: EASE }
+            );
+            const answer = Array.from(item.children).filter(function(child) { return child !== summary; });
+            answer.forEach(function(part) {
+               part.getAnimations().forEach(function(a) { a.cancel(); });
+               part.animate(
+                  opening ? [{ opacity: 0, transform: 'translateY(-4px)' }, { opacity: 1, transform: 'none' }]
+                          : [{ opacity: 1 }, { opacity: 0 }],
+                  { duration: opening ? ms : ms * 0.6, easing: 'ease', fill: opening ? 'none' : 'forwards' }
+               );
+            });
+            const run = motion;
+            run.onfinish = function() {
+               if (run !== motion) return;
+               motion = null;
+               item.classList.remove('is-closing');
+               if (!opening) item.open = false;
+               answer.forEach(function(part) { part.getAnimations().forEach(function(a) { a.cancel(); }); });
+            };
+         });
+      });
+   })();
 
    // Mobile burger menu - SiteKit doesn't emit a toggle button, so we inject
    // one and wire it to the existing `.sk-nav-list` / `.sk-nav-open` pattern.
@@ -217,7 +309,10 @@ document.addEventListener('DOMContentLoaded', function() {
       nav.appendChild(toggle);
 
       function setOpen(open) {
-         navList.classList.toggle('sk-nav-open', open);
+         // Closing plays the opening slide in reverse; reopening mid-close
+         // simply takes it back.
+         if (open) { navList.classList.remove('is-closing'); navList.classList.add('sk-nav-open'); }
+         else if (navList.classList.contains('sk-nav-open')) closeAnimated(navList, navList, 'sk-nav-open');
          toggle.classList.toggle('is-open', open);
          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
          document.body.classList.toggle('sk-mobile-menu-open', open);
@@ -333,34 +428,6 @@ document.addEventListener('DOMContentLoaded', function() {
       if (rawEl) rawEl.textContent = raw;
       demo.classList.add('is-active');
    })();
-});
-
-// Affiliate country picker: mark the visitor's most likely local Amazon store
-// with a small badge so they don't have to hunt for their flag. Pure progressive
-// enhancement - the grid works without JS, and this only reads navigator.language
-// (no network, no tracking). The badge label comes from data-badge-label so each
-// locale can translate it without touching this script.
-document.addEventListener('DOMContentLoaded', function () {
-   var grids = document.querySelectorAll('.affiliate-country-grid');
-   if (!grids.length) return;
-   var lang = (navigator.language || '').trim();
-   if (!lang) return;
-   var parts = lang.split('-');
-   var region = (parts[1] || '').toUpperCase();
-   if (!region) {
-      var langToRegion = { en: 'US', de: 'DE', fr: 'FR', it: 'IT', es: 'ES', nl: 'NL', sv: 'SE', pl: 'PL' };
-      region = langToRegion[(parts[0] || '').toLowerCase()] || '';
-   }
-   if (!region) return;
-   grids.forEach(function (grid) {
-      var tile = grid.querySelector('[data-region="' + region + '"]');
-      if (!tile) return;
-      tile.classList.add('is-local');
-      var badge = document.createElement('span');
-      badge.className = 'affiliate-country-badge';
-      badge.textContent = grid.getAttribute('data-badge-label') || 'Your store';
-      tile.appendChild(badge);
-   });
 });
 
 // A small line icon for the site's icon buttons.

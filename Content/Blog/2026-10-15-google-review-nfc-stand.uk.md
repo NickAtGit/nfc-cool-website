@@ -3,6 +3,7 @@ id: "google-review-nfc-stand-2026-10"
 title: "Як зробити власну NFC-табличку для відгуків у Google"
 date: "2026-10-15"
 tags: ["guides", "nfc-tags", "business-cards"]
+ctaApps: "tools, businessCard"
 summary: "Маленькі таблички для відгуків у Google на прилавках кав'ярень влаштовані просто: NFC-мітка і QR-код, які відкривають посилання. Покажу, як зробити таку власноруч, і поясню, чому на столах у Piano Negro стоїть ціла візитівка NFC.cool Business Card, а не саме посилання на відгук."
 image: "/assets/images/Blog/google-review-nfc-stand.webp"
 imageAlt: "Прозора акрилова підставка на столику в кав'ярні з карткою, на якій п'ять золотих зірок, значок NFC і QR-код, а поруч iPhone з екраном відгуку на п'ять зірок"

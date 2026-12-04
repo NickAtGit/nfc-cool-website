@@ -53,7 +53,7 @@ Tag yang bisa menghitung diri sendiri terdengar seperti trik yang menarik sampai
 
 **Batasi akses gratis.** Karena jumlah berjalan bersama setiap ketukan, Anda dapat menggunakannya. Jalankan promosi di mana seratus pemindaian pertama mendapatkan versi demo dan pemindaian berikutnya dialihkan ke tempat lain. Cetakan edisi terbatas dapat memberikan hadiah penuh sampai counter melewati ambang yang Anda tentukan. Tag menegakkan "siapa cepat dia beruntung" tanpa sistem pendaftaran di baliknya.
 
-**Lacak keterlibatan.** Tempelkan tag pada kartu nama, poster, kotak produk, atau etalase toko, dan counter menjadi metrik keterlibatan yang diam. Anda bisa melihat apakah sebuah kartu telah diketuk dua kali atau dua ratus kali tanpa membangun pipeline analitik untuk itu.
+**Lacak keterlibatan.** Tempelkan tag pada [kartu nama](/id/business-card/), poster, kotak produk, atau etalase toko, dan counter menjadi metrik keterlibatan yang diam. Anda bisa melihat apakah sebuah kartu telah diketuk dua kali atau dua ratus kali tanpa membangun pipeline analitik untuk itu.
 
 **Buktikan keaslian.** Counter hanya bisa naik - tidak bisa diputar kembali. Angka yang hanya bisa meningkat sulit dipalsukan secara meyakinkan, itulah mengapa menurut saya ia mendapat tempat pada barang edisi terbatas dan pemeriksaan anti-pemalsuan. Tag asli memiliki riwayat yang masuk akal dan terus meningkat; klonan tidak. Jika sisi NFC itu menarik bagi Anda, saya membahasnya lebih jauh di [cara NFC menjaga rahasia terenkripsi tetap aman](/id/blog/nfc-safe-encrypted-secrets/).
 
@@ -133,4 +133,4 @@ Selama sebagian besar tahun saya bekerja dengan NFC, menghitung ketukan berarti 
 
 Ingin melihatnya bekerja sebelum menulis satu tag pun? [Demo tap counter langsung](/id/tap-counter/) kami adalah halaman yang melakukan persis apa yang dijelaskan tulisan ini - tulislah tag yang mengarah ke sana, berikan ketukan, dan halaman menampilkan jumlah pemindaian dan ID tag yang baru saja diserahkan chip. Tidak ada server dalam prosesnya, hanya URL.
 
-Ini tersedia sekarang di NFC.cool Tools, di [iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-count-nfc-tag-scans-en&mt=8) dan [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-count-nfc-tag-scans-en). Untuk melihat toolkit NFC lengkap yang telah saya bangun, lihat [fitur pembaca dan penulis NFC](/id/features/nfc-reader-writer/).
+Ini tersedia sekarang di NFC.cool Tools, di [iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-count-nfc-tag-scans-id&mt=8) dan [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-count-nfc-tag-scans-id). Untuk melihat toolkit NFC lengkap yang telah saya bangun, lihat [fitur pembaca dan penulis NFC](/id/features/nfc-reader-writer/).

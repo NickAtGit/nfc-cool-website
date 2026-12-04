@@ -43,7 +43,7 @@ test('no {{PRICE: token is left in any built page', { skip: !built }, () => {
   assert.deepEqual(left, []);
 });
 
-const LANGS = ['', 'de/', 'ja/', 'pt/', 'zh/', 'id/', 'es/', 'fr/', 'ar/', 'it/', 'tr/', 'ru/', 'uk/'];
+const LANGS = ['', 'de/', 'ja/', 'pt/', 'zh/', 'id/', 'es/', 'fr/', 'ar/', 'it/', 'tr/', 'ru/', 'uk/', 'ko/'];
 // The "in euros it is the same number" sentence each language had, now that the page shows the
 // visitor's own currency (the first words of each are enough to find it).
 const SAME_NUMBER = ['the same number', 'dieselbe Zahl', 'チーム料金の数字は同じ', 'mantém o mesmo número', '团队价格的数字相同',
@@ -87,7 +87,7 @@ test('the Pages page is built, unlisted and priced', { skip: !built }, () => {
   const columns = [...table.split('</thead>')[0].matchAll(/platform-pill-label">([^<]*)</g)].map(m => m[1]);
   assert.deepEqual(columns, ['Free', 'Page', 'Page Plus', 'Page Pro']);
   for (const product of ['page', 'page_pro', 'page_ordering']) assert.match(html, new RegExp(`data-price="${product}"`), product);
-  assert.match(html, /href="https:\/\/business\.nfc\.cool\/org\/start\/page\/"/);
+  assert.match(html, /href="https:\/\/business\.nfc\.cool\/org\/start\/page\/\?src=web-business-card-pages-en"/);
   assert.match(html, /<script type="module" src="\/pages\/make-page\.mjs"><\/script>/);
   assert.ok(!html.includes('Page Ordering'), 'legacy plan name');
 });
@@ -104,7 +104,7 @@ test('every page loads partner-visit.mjs once (a partner\'s ?p goes on to every 
 test('the Teams page\'s Start a team buttons carry data-team-start', { skip: !built }, () => {
   for (const path of ['business-card/teams/index.html', 'de/business-card/teams/index.html', 'business-card/index.html']) {
     const html = read(path);
-    const starts = [...html.matchAll(/<a href="https:\/\/business\.nfc\.cool\/org\/start\/"([^>]*)>/g)];
+    const starts = [...html.matchAll(/<a href="https:\/\/business\.nfc\.cool\/org\/start\/(?:\?[^"]*)?"([^>]*)>/g)];
     assert.ok(starts.length > 0, `${path} has no Start a team button`);
     for (const [, rest] of starts) assert.match(rest, /data-team-start/, `${path}: a Start a team link without data-team-start`);
   }

@@ -16,7 +16,7 @@ hero:
 capabilitiesTitle: "Was du tun kannst"
 capabilities:
   - title: "Automatische Kantenerkennung"
-    description: "Richte auf eine Seite - NFC.cool findet die Ecken und löst automatisch aus. Mehrseitige Scans erfassen einen ganzen Stapel in einer Session."
+    description: "Richte die Kamera auf eine Seite - NFC.cool findet die Ecken und löst automatisch aus. Mehrseitige Scans erfassen einen ganzen Stapel in einer Session."
   - title: "Perspektiv-Korrektur"
     description: "Schiefer Schuss? NFC.cool richtet die Seite zu einem sauberen Rechteck aus, entfernt Schatten und verstärkt den Kontrast - das Ergebnis sieht wie ein Flachbett-Scan aus."
   - title: "On-Device-OCR"
@@ -42,8 +42,8 @@ subsections:
     body: "<p>PDFs vom Handy können aufgebläht ausfallen, wenn man nicht aufpasst. NFC.cool macht die Kompressionsrate zur Einstellung - wähle zwischen Archiv-Qualität und mailbarem Format, ohne neu scannen zu müssen.</p>"
     platforms: "iOS"
 
-  - title: "Shortcuts & App Intents"
-    body: "<p>NFC.cool klinkt sich mit eingebauten Aktionen direkt in die iOS-Kurzbefehle-App ein: den zuletzt gescannten NFC-Tag abrufen, eine Nachricht auf einen Tag schreiben, den Scanner öffnen oder den zuletzt gescannten QR-Code holen. Verkette sie zu Shortcuts, die einen Tag scannen, die Payload parsen und dann tun, was immer du willst - Automatisierung, Logging, Journaling, alles. Dieselben Aktionen treiben den <strong>Scan-Button</strong> auf dem Lockscreen unter iOS 17+ an.</p>"
+  - title: "Kurzbefehle & App Intents"
+    body: "<p>NFC.cool klinkt sich mit eingebauten Aktionen direkt in die iOS-Kurzbefehle-App ein: den zuletzt gescannten NFC-Tag abrufen, eine Nachricht auf einen Tag schreiben, den Scanner öffnen oder den zuletzt gescannten QR-Code holen. Verkette sie zu Kurzbefehlen, die einen Tag scannen, die Nutzdaten auswerten und dann tun, was immer du willst - Automatisierung, Logging, Journaling, alles. Dieselben Aktionen treiben den <strong>Scan-Button</strong> auf dem Sperrbildschirm unter iOS 17+ an.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp"
     imageAlt: "iPhone verbindet NFC-Tag mit Automationsblöcken"
     platforms: "iOS"
@@ -59,7 +59,7 @@ specs:
   - title: "Erkennung"
     items:
       - "iOS-Vision-Framework-OCR"
-      - "Lateinische, kyrillische, griechische Schriften"
+      - "Lateinische, kyrillische, arabische, chinesische, japanische, koreanische und thailändische Schrift sowie Devanagari"
       - "Handschrift-Erkennung"
       - "Mehrsprachige Erkennung"
       - "Erkannter Text ist nach dem Scan editierbar"
@@ -96,7 +96,7 @@ faq:
   - question: "Funktioniert OCR offline?"
     answer: "Ja. iOS Vision macht OCR vollständig auf dem Gerät. Im Flugzeug, im Wald, überall."
   - question: "Welche Sprachen unterstützt OCR?"
-    answer: "iOS Vision erkennt derzeit Englisch, Französisch, Italienisch, Deutsch, Spanisch, Portugiesisch und vereinfachtes Chinesisch. Handschrift-Erkennung kommt zusätzlich dazu."
+    answer: "Unter aktuellem iOS erkennt Apples Vision-Framework mehr als 30 Sprachen, darunter Englisch, Spanisch, Französisch, Deutsch, Italienisch, Portugiesisch, Niederländisch, Polnisch, Türkisch, Russisch, Ukrainisch, Arabisch, Chinesisch, Japanisch, Koreanisch, Thai, Vietnamesisch, Indonesisch und Hindi. Ältere iOS-Versionen erkennen weniger. Handschrift wird ebenfalls erkannt."
   - question: "Wie genau ist die OCR?"
     answer: "Sehr genau bei gedrucktem Text. Handschrift-Genauigkeit hängt von Sauberkeit und Kontrast ab. Du kannst jeden erkannten Text nach dem Scan bearbeiten."
   - question: "Wo werden gescannte Dokumente gespeichert?"

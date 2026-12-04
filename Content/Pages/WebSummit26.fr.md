@@ -41,7 +41,7 @@ Offre à chaque membre de ton équipe une carte de visite numérique à ton imag
 <article class="page-card promo-plan"><span class="promo-plan-name">Personal</span><h3>1 an offert</h3><p>Sur iPhone. Sur Android, c'est 90 jours. Ensuite 19,99 $ par an. Les prospects, les statistiques, et une carte sans « Made with NFC.cool ». <a href="#personal">Comment en profiter</a></p></article>
 </div>
 
-Le code est valable jusqu'au 30 novembre 2026. Les prix Team incluent la TVA, et en euros le tarif équipe affiche le même chiffre. Résilie avant la fin de la période gratuite et tu ne paies rien.
+Le code est valable jusqu'au 30 novembre 2026. En euros, le tarif équipe affiche le même chiffre. Résilie avant la fin de la période gratuite et tu ne paies rien.
 
 </section>
 

@@ -57,7 +57,7 @@ All'iPhone serve un'app per scrivere i dati sui tag. Il supporto NFC integrato d
 
 È la parte su cui ho lavorato per anni, quindi metto le mani avanti sulla mia parzialità: **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-it&mt=8)** nasce esattamente per questo, sia su iPhone sia su [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-it). Scrive tutti i tipi di record NDEF standard - indirizzi web, testo, configurazioni Wi-Fi, contatti e altro ancora - con un'interfaccia pulita che mostra quanta memoria del tag stai occupando. Permette anche di bloccare i tag, di leggerne i dettagli tecnici e di automatizzare la scrittura con i Comandi Rapidi di iOS. L'elenco completo delle funzioni è nella [pagina del lettore e scrittore NFC](/it/features/nfc-reader-writer/).
 
-Ci sono anche altre strade, per esempio i Comandi Rapidi di Apple per la scrittura di un semplice indirizzo, ma un'app NFC dedicata dà molto più controllo su cosa scrivi e su come lo scrivi.
+Esistono anche altre app NFC, ma una ti serve comunque: i Comandi Rapidi di Apple da soli non scrivono i tag, e un'app NFC dedicata ti lascia il controllo su cosa scrivi e su come lo scrivi.
 
 ---
 
@@ -99,7 +99,7 @@ I tag NFC usano un formato chiamato **NDEF** (NFC Data Exchange Format), che def
 
 **Usi concreti:**
 - Il link al menu su un tag al tavolo del ristorante
-- Il portfolio o il profilo LinkedIn su un biglietto da visita
+- Il portfolio o il profilo LinkedIn su un [biglietto da visita](/it/business-card/)
 - Il link alla scheda prodotto sui tag degli scaffali
 - Il link al modulo per i commenti alla reception
 
@@ -173,25 +173,25 @@ Certe app scrivono record NDEF personalizzati capaci di avviare al loro interno 
 </ol>
 </figure>
 
-È qui che la cosa si fa divertente, almeno per me. L'app **Comandi Rapidi** di Apple sa già scrivere i tag NFC per conto suo, e NFC.cool Tools la estende con azioni proprie.
+È qui che la cosa si fa divertente, almeno per me. L'app **Comandi Rapidi** di Apple sa reagire a un tag NFC, ma non ha nessuna azione per scriverlo. La scrittura la aggiunge NFC.cool Tools con azioni proprie.
 
-### Scrivere un indirizzo con i Comandi Rapidi
+### Avviare un comando rapido avvicinando un tag
 
-1. Apri l'app **Comandi Rapidi**
-2. Crea un nuovo comando rapido
-3. Cerca l'azione **"Imposta tag NFC"** (in Scripting → NFC)
-4. Imposta cosa scrivere (indirizzo, testo e così via)
-5. Avvia il comando e avvicina il telefono a un tag
+1. Apri l'app **Comandi Rapidi** e vai su **Automazioni**
+2. Tocca **+** e scegli **NFC**
+3. Tocca **Scansiona**, avvicina l'iPhone al tag e dagli un nome
+4. Scegli il comando rapido o le azioni da eseguire
+5. Attiva **Esegui immediatamente** se non vuoi confermare ogni volta
 
-Comodo per scrivere in serie tanti tag con gli stessi dati.
+iOS riconosce il tag dal numero di serie e non ci scrive mai sopra, quindi funziona con qualsiasi tag, anche con uno che contiene già dei dati.
 
 ### L'integrazione tra NFC.cool Tools e i Comandi Rapidi
 
 NFC.cool Tools aggiunge le proprie azioni per i Comandi Rapidi e allarga le possibilità:
 
-- **Scrivi tag** - Scrive qualsiasi tipo di record supportato senza passare dall'interfaccia
-- **Leggi tag** - Scansiona un tag e restituisce i dati al comando rapido
-- **Cronologia scansioni** - Recupera i risultati delle ultime scansioni
+- **Scrivi il tag NFC** - scrive un testo o un link su un tag; link, numeri di telefono, indirizzi email, contatti e reti Wi-Fi finiscono nel formato che leggono anche gli altri telefoni
+- **Scansiona e restituisci** - legge un tag e passa al comando rapido il contenuto e il numero di serie
+- **Ottieni l'ultimo tag NFC scansionato** - restituisce il contenuto dell'ultimo tag scansionato
 
 Da qui si aprono parecchie automazioni. Puoi creare, per esempio, un comando rapido che:
 1. Chiede il nome di un prodotto
@@ -330,7 +330,7 @@ Entro **2-4 cm**. L'antenna NFC sta sul bordo superiore dell'iPhone: per il coll
 
 ### Si possono scrivere i tag NFC senza un'app?
 
-I Comandi Rapidi di iOS hanno un'azione integrata, "Imposta tag NFC", che basta per le scritture semplici come indirizzi e testo. Ma per le credenziali Wi-Fi, i contatti e i record più articolati serve un'app come NFC.cool Tools.
+Non con iOS da solo. L'app Comandi Rapidi può avviare un'automazione quando avvicini l'iPhone a un tag, ma non ha nessuna azione per scriverlo. Per scrivere un link, un testo, le credenziali Wi-Fi o un contatto serve un'app come NFC.cool Tools.
 
 ### I tag NFC hanno bisogno di una batteria?
 

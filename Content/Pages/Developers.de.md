@@ -72,11 +72,11 @@ Ein Webhook ist einfach ein JSON-`POST` an eine URL deiner Wahl - alles, was HTT
 
 ## Häufige Workflow-Muster
 
-- **Inventur + Audit-Trail.** Tippe einen Tag auf einem Artikel an, NFC.cool POSTet in eine Tabelle oder ein Warehouse-System; eine Zeile erscheint mit Zeitstempel + Tag-Identifier + Payload.
-- **Lead-Erfassung auf Events.** Tippe einen Tag auf deinem Messebanner an, dein CRM sendet automatisch eine Follow-up-E-Mail.
-- **Smart-Home-Trigger.** Tippe einen Tag an der Haustür an, um „Ich bin zu Hause“ zu markieren - Home Assistant / Homey / Hubitat empfängt es per Webhook.
-- **Asset-Tracking.** Wartungspersonal tippt Tags auf Geräten an, um Inspektionen zu protokollieren; das Backend baut das Compliance-Log.
-- **Konferenz-Check-ins.** Tippe das NFC-Badge eines Gastes an; der Webhook aktualisiert deine Event-Plattform in Echtzeit.
+- **Inventur + Audit-Trail.** Halte dein Telefon an den Tag auf einem Artikel, NFC.cool POSTet in eine Tabelle oder ein Warehouse-System; eine Zeile erscheint mit Zeitstempel + Tag-Identifier + Payload.
+- **Lead-Erfassung auf Events.** Besucher scannen den Tag auf deinem Messebanner, und dein CRM sendet automatisch eine Follow-up-E-Mail.
+- **Smart-Home-Trigger.** Scanne einen Tag an der Haustür, um „Ich bin zu Hause“ zu markieren - Home Assistant / Homey / Hubitat empfängt es per Webhook.
+- **Asset-Tracking.** Wartungspersonal scannt Tags an Geräten, um Inspektionen zu protokollieren; das Backend baut das Compliance-Log.
+- **Konferenz-Check-ins.** Scanne das NFC-Badge eines Gastes; der Webhook aktualisiert deine Event-Plattform in Echtzeit.
 
 </section>
 
@@ -125,9 +125,9 @@ Strukturierte Tags (aktuell OpenPrintTag) fügen zwei weitere Felder hinzu:
 
 Feld-Referenz:
 
-- `identifier` - Bei NFC-Scans die Hardware-UID des Tags als doppelpunktgetrennter Hex-String in Großbuchstaben (z. B. `04:A2:7F:1B:5E:80:00`). Pro Tag stabil, also gut für Deduplizierung. Bei QR- & Barcode-Scans dagegen ein frisch generiertes UUID pro Scan - keine stabile Code-Kennung. In älteren iOS-NFC-Kompatibilitätsmodi, in denen die UID nicht ausgelesen werden kann, steht hier der String `NoIdentifierInCompatibilityMode`.
+- `identifier` - Bei NFC-Scans die Hardware-UID des Tags als doppelpunktgetrennter Hex-String in Großbuchstaben (z. B. `04:A2:7F:1B:5E:80:00`). Pro Tag stabil, also gut für Deduplizierung. Bei QR- & Barcode-Scans dagegen eine frisch generierte UUID pro Scan - keine stabile Code-Kennung. In älteren iOS-NFC-Kompatibilitätsmodi, in denen die UID nicht ausgelesen werden kann, steht hier der String `NoIdentifierInCompatibilityMode`.
 - `date` - ISO 8601, Zeitpunkt des Scans auf dem Gerät.
-- `content` - Dekodierter Inhalt. Bei NFC der NDEF-Record-Wert (URI oder Text), bei QR/Barcode der rohe dekodierte String.
+- `content` - Dekodierter Inhalt. Bei NFC der Wert des NDEF-Datensatzes (URI oder Text), bei QR/Barcode der rohe dekodierte String.
 - `tagType` - Bei einfachen Scans ausgelassen. Bei OpenPrintTag-Scans `"openPrintTag"`.
 - `structured` - Bei einfachen Scans ausgelassen. Geparste strukturierte Payload, wenn `tagType` gesetzt ist.
 
@@ -249,7 +249,7 @@ NFC.cool Tools auf **iOS** stellt eine Handvoll App Intents bereit, die du in di
 
 </div>
 
-Die iOS-18-Varianten (`NFC Scan`, `QR Scan`, `Document Scan`, `Object Scan`, `Room Scan`) erscheinen direkt in Spotlight und im Action-Button-Picker.
+Die iOS-18-Varianten (`NFC Scan`, `QR Scan`, `Document Scan`, `Object Scan`, `Room Scan`) erscheinen direkt in Spotlight und in der Auswahl für die Aktionstaste.
 
 </section>
 
@@ -257,7 +257,7 @@ Die iOS-18-Varianten (`NFC Scan`, `QR Scan`, `Document Scan`, `Object Scan`, `Ro
 
 ## URL-Schemata
 
-Für Deep-Links aus anderen iOS-Apps, Widgets oder Home-Screen-Shortcuts registriert NFC.cool Tools diese URLs:
+Für Deep-Links aus anderen iOS-Apps, Widgets oder Kurzbefehlen auf dem Home-Bildschirm registriert NFC.cool Tools diese URLs:
 
 ```
 nfcforiphone://scan-nfc
@@ -328,6 +328,6 @@ Auffindbare Feeds für Tooling, Suchmaschinen und KI-Agenten:
 
 </div>
 
-Du baust auf NFC.cool auf, oder kennst einen Integrations-Partner, der hier stehen sollte? [Schreib uns](mailto:info@nfc.cool?subject=NFC.cool%20Support).
+Du baust auf NFC.cool auf oder kennst einen Integrations-Partner, der hier stehen sollte? [Schreib uns](mailto:info@nfc.cool?subject=NFC.cool%20Support).
 
 </section>

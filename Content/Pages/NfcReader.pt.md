@@ -15,7 +15,7 @@ image: "/assets/images/og-landing-v2.webp"
 
 # Leitor NFC online
 
-Criei isto para que possa ler uma tag NFC diretamente do seu navegador - sem app, sem registo. Toque em *Ler uma tag*, encoste o telemóvel à tag e o conteúdo aparece logo. Mude para o separador *Gravar* e também pode colocar uma ligação ou texto numa tag. Tudo corre no seu telemóvel e nada do que ler sai dele.
+Criei isto para que possa ler uma tag NFC diretamente do seu navegador - sem app, sem registo. Toque em *Ler NFC*, encoste o telemóvel à tag e o conteúdo aparece logo. Mude para o separador *Gravar* e também pode colocar uma ligação ou texto numa tag. Tudo corre no seu telemóvel e nada do que ler sai dele.
 
 <div class="nfc-hero-reqs"><span class="platform-pill is-android"><svg class="platform-pill-icon" viewBox="2 2 20 20" fill="none" aria-hidden="true"><path d="M8.4 3 9.9 5.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M15.6 3 14.1 5.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M5.5 10.4a6.5 6.5 0 0 1 13 0Z" fill="currentColor"/><circle cx="9.6" cy="7.9" r="1" fill="#fff"/><circle cx="14.4" cy="7.9" r="1" fill="#fff"/><rect x="5.6" y="11.3" width="12.8" height="7.3" rx="1.5" fill="currentColor"/><rect x="2.4" y="11.6" width="2.4" height="6" rx="1.2" fill="currentColor"/><rect x="19.2" y="11.6" width="2.4" height="6" rx="1.2" fill="currentColor"/><rect x="7.9" y="18" width="2.4" height="3.9" rx="1.2" fill="currentColor"/><rect x="13.7" y="18" width="2.4" height="3.9" rx="1.2" fill="currentColor"/></svg><span class="platform-pill-label">Chrome no Android</span></span></div>
 
@@ -297,7 +297,7 @@ A Apple bloqueia o NFC em todos os navegadores do iOS, por isso nenhum site cons
 
 <details class="faq-item">
 <summary>Posso ler e gravar tags NFC sem uma app?</summary>
-<p>Sim, num telemóvel Android no Chrome. A página usa o Web NFC integrado no seu navegador, por isso não há nada para instalar - toque em Ler para ler uma tag, ou use o separador Gravar para colocar nela uma ligação, texto, contacto, rede Wi-Fi e muito mais.</p>
+<p>Sim, num telemóvel Android no Chrome. A página usa o Web NFC integrado no seu navegador, por isso não há nada para instalar - toque em Ler NFC para ler uma tag, ou use o separador Gravar para colocar nela uma ligação, texto, contacto, rede Wi-Fi e muito mais.</p>
 </details>
 
 <details class="faq-item">

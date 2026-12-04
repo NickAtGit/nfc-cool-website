@@ -22,7 +22,7 @@ QR-Codes müssen keine schlichten Schwarz-Weiß-Quadrate sein. Die Fehlerkorrekt
 </ol>
 </figure>
 
-Im QR Studio kannst du für den Vordergrund (die Module) und den Hintergrund jede beliebige Farbe wählen. Du kannst den Code an deine Markenfarben anpassen, ihn auf eine Kampagne abstimmen oder einfach dafür sorgen, dass er auf einem Plakat nicht so ins Auge sticht.
+Im QR Studio kannst du für den Vordergrund (die Module) und den Hintergrund jede beliebige Farbe wählen. Du kannst den Code an deine Markenfarben anpassen, ihn auf eine Kampagne abstimmen oder einfach dafür sorgen, dass er auf einem Plakat nicht wie ein Fremdkörper wirkt.
 
 Eine harte Regel gibt es aber: **Kontrast**. Ein QR-Scanner tastet Pixel ab und entscheidet für jeden, ob er „dunkel“ oder „hell“ ist. Liegen Vordergrund und Hintergrund in der Helligkeit zu nah beieinander, gibt der Scanner auf, auch wenn der Code fürs menschliche Auge völlig in Ordnung aussieht.
 
@@ -60,7 +60,7 @@ Das QR Studio exportiert gestochen scharfe PNGs mit bis zu 4096×4096 Pixeln, Pi
 
 ## Wo sich Persönlichkeit wirklich auszahlt
 
-Individuell gestaltete QR-Codes sehen nicht nur besser aus, man erkennt sie auch wieder. Ein QR-Code im Look der Marke, ob im Museum, auf der Speisekarte, auf einem Produktetikett oder einer Visitenkarte, signalisiert: „Hier steckt gepflegter Inhalt dahinter, kein Spam.“ Die halbe Sekunde Vertrauen, die man damit gewinnt, entscheidet darüber, ob jemand scannt oder weitergeht.
+Individuell gestaltete QR-Codes sehen nicht nur besser aus, man erkennt sie auch wieder. Ein QR-Code im Look der Marke, ob im Museum, auf der Speisekarte, auf einem Produktetikett oder einer [Visitenkarte](/de/business-card/), signalisiert: „Hier steckt gepflegter Inhalt dahinter, kein Spam.“ Die halbe Sekunde Vertrauen, die man damit gewinnt, entscheidet darüber, ob jemand scannt oder weitergeht.
 
 Genau dafür habe ich das QR Studio gebaut: schöne Codes, die trotzdem lesbar bleiben und sich in jedes Design einfügen.
 

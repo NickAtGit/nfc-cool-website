@@ -178,7 +178,7 @@ Bevor du dich bei irgendeinem Anbieter für digitale Visitenkarten anmeldest, ge
 - ✓ **DSGVO-Konformität**, wenn du in Europa (oder mit Europäern) Geschäfte machst
 - ✓ **Transparentes Geschäftsmodell** - du verstehst, womit die Plattform ihr Geld verdient
 
-Fällt eine Plattform bei mehr als ein oder zwei Punkten durch, überleg dir gut, ob dir die Bequemlichkeit das wert ist.
+Fällt eine Plattform bei mehr als einem oder zwei Punkten durch, überleg dir gut, ob dir die Bequemlichkeit das wert ist.
 
 ---
 

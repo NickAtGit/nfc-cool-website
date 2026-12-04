@@ -17,7 +17,7 @@ Altri sviluppatori di app mi scrivono regolarmente per chiedermi di entrare in q
 
 Non troverai una classifica, perché il biglietto giusto dipende da chi lo compra. Troverai invece un elenco di situazioni e, per ognuna, il prodotto che guarderei per primo. Per la maggior parte dei professionisti e dei piccoli team io scelgo NFC.cool, e alla fine ti spiego perché.
 
-> **Aggiornato il 5 novembre 2026.** In quella data ho ricontrollato tutti i prezzi e i piani citati qui. Linq non è più nell'elenco, perché nel frattempo si è spostata su altro (ne parlo più avanti).
+> **Aggiornato il 2 dicembre 2026.** In quella data ho riletto le pagine di Blinq, HiHello e Popl e tutte le schede dell'App Store. Gli altri prezzi sono quelli del 5 novembre 2026. Linq non è più nell'elenco, perché nel frattempo si è spostata su altro (ne parlo più avanti).
 
 ---
 
@@ -46,9 +46,11 @@ Per ognuna ho guardato le stesse cose:
 | Vuoi l'NFC sui tag che hai già | NFC.cool o HiHello | Entrambe dicono che puoi scrivere il biglietto su qualsiasi tag |
 | Hai un team da 2 a 4 persone e vuoi la sincronizzazione con il CRM | NFC.cool Team | $100 all'anno per 2 posti |
 | Vuoi risposte rapide dal fondatore | NFC.cool | Scrivi direttamente a chi la sviluppa |
-| Ti servono l'SSO o la sincronizzazione della directory | NFC.cool Team, oppure HiHello, Blinq e Wave | Su richiesta con NFC.cool, compresi in un piano nelle altre |
+| Ti servono l'SSO o la sincronizzazione della directory | HiHello, Blinq o Wave | Compresi in un piano, nella mia roadmap per NFC.cool |
 | Compri per le fiere | Popl | Nata attorno alla raccolta dei lead agli eventi |
 | Vuoi un biglietto fisico che resti impresso | V1CE o Mobilo | Tessere in metallo, in bambù e personalizzate |
+
+Vuoi confrontare NFC.cool con un singolo concorrente? Ho scritto pagine di confronto dirette per [Blinq](/business-card/vs/blinq/), [HiHello](/business-card/vs/hihello/) e [Popl](/business-card/vs/popl/).
 
 ---
 
@@ -74,7 +76,7 @@ Con la fatturazione annuale, le altre arrivano a $72 per HiHello Professional (8
 
 ## Se lavori in più lingue
 
-La [scheda di NFC.cool sull'App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-it&mt=8) mostra 35 lingue. Lo stesso giorno quella di HiHello ne indicava 3, mentre quelle di Blinq, Popl, Wave e Mobilo indicavano solo l'inglese. Anche l'App Clip è tradotta, quindi chi apre il tuo biglietto su iPhone vede pulsanti ed etichette nella propria lingua.
+La [scheda di NFC.cool sull'App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-it&mt=8) mostra 35 lingue. Il 2 dicembre 2026 quella di HiHello ne indicava 3 e quella di Popl 5, mentre quelle di Blinq, Wave e Mobilo indicavano solo l'inglese. Anche l'App Clip è tradotta, quindi chi apre il tuo biglietto su iPhone vede pulsanti ed etichette nella propria lingua.
 
 ---
 
@@ -84,7 +86,7 @@ NFC.cool funziona con qualsiasi tag NFC scrivibile, con tutti i piani, Free comp
 
 [HiHello dice la stessa cosa](https://www.hihello.com/features/nfc-business-cards): non vende hardware e puoi scrivere il biglietto su qualsiasi tag NFC che hai già. La sua pagina dei prezzi, però, elenca la programmazione delle tessere NFC sotto il piano a pagamento Professional, quindi controlla quale delle due indicazioni vale per te.
 
-Blinq, Wave, Mobilo e V1CE vendono tutte le proprie tessere. Nelle pagine che ho letto nessuna documenta l'uso di tag di terze parti, il che non prova che non si possa fare.
+Blinq, Wave, Mobilo e V1CE vendono tutte le proprie tessere. [Secondo Blinq](https://blinq.me/) puoi mettere il tuo link Blinq anche su una tessera NFC di un'altra azienda. Nelle pagine che ho letto né Wave, né Mobilo, né V1CE documentano l'uso di tag di terze parti, il che non prova che non si possa fare.
 
 ---
 
@@ -109,13 +111,13 @@ Blinq, Wave, Mobilo e V1CE vendono tutte le proprie tessere. Nelle pagine che ho
 
 Altre due strutturano i prezzi in modo diverso, perciò non compaiono in quella tabella. [La colonna Pro di Mobilo](https://www.mobilocard.com/pricing-3) indica una licenza utente gratuita "up to 5 users", tessere da $4,99 una tantum e un componente aggiuntivo CRM da $20 all'anno. [V1CE](https://v1ce.co/pricing) fa pagare una tantum a tessera, da €74, con uno sconto fino al 30% da 5 tessere in su. Le loro pagine non specificano quali strumenti di amministrazione del team siano compresi, quindi chiedilo a loro.
 
-Ecco cosa ti dà [NFC.cool Business Card for Teams](/it/business-card/teams/): un biglietto per ogni persona (fino a 10 a persona), il brand aziendale bloccato su ogni biglietto, una dashboard web con ruoli e inviti, una casella condivisa dei lead, gli insights biglietto per biglietto, HubSpot e webhook, email di follow-up automatiche e con il tuo brand e un modo per collegare il tuo assistente IA. Quando qualcuno se ne va, i suoi lead restano al team. La [prova di 14 giorni](https://business.nfc.cool/org/start/) richiede una carta di pagamento.
+Ecco cosa ti dà [NFC.cool Business Card for Teams](/it/business-card/teams/): un biglietto per ogni persona (fino a 10 a persona), il brand aziendale bloccato su ogni biglietto, una dashboard web con ruoli e inviti, una casella condivisa dei lead, gli insights biglietto per biglietto, HubSpot e webhook, email di follow-up automatiche e con il tuo brand e un modo per collegare il tuo assistente IA. Quando qualcuno se ne va, i suoi lead restano al team. La [prova di 14 giorni](https://business.nfc.cool/org/start/?src=blog-best-digital-business-card-apps-2026-it) richiede una carta di pagamento.
 
 ---
 
 ## Se la tua azienda ha bisogno dell'SSO o della sincronizzazione della directory
 
-**NFC.cool Team può aggiungerli entrambi su richiesta.** [Dimmi che cosa usa la tua azienda](/it/contact/) e configuro per te il single sign-on e la sincronizzazione della directory.
+**NFC.cool Team non li ha ancora.** Sono nella mia roadmap. [Dimmi che cosa usa la tua azienda](/it/contact/), così so da cosa partire.
 
 Ecco come li indicano le altre:
 
@@ -132,7 +134,7 @@ Ecco come li indicano le altre:
 
 Il rovescio della medaglia è il prezzo. Con le sue parole, "we quote pricing over a meeting instead of publishing it on our website". Quello che promette è l'assenza di costi per posto e di costi di utilizzo. Se ti serve una cifra prima di parlare con qualcuno, Popl non può dartela. Ha anche [un piano gratuito e piani Pro per i singoli](https://popl.co/pages/digital-business-card), ma è evidente che la sua attenzione va ai team.
 
-Anche Wave, Blinq e HiHello scansionano i badge, con prezzi diversi. Wave vende crediti, a $2,50 l'uno nel pacchetto che la sua pagina dei prezzi mostra di default, e un badge ne consuma quattro. Blinq indica $9,99 per ogni lead acquisito e arricchito. HiHello Business comprende 50 scansioni a utente al mese, condivise in tutto il team.
+Anche Wave, Blinq e HiHello scansionano i badge, con prezzi diversi. Wave vende crediti, a $2,50 l'uno nel pacchetto che la sua pagina dei prezzi mostra di default, e un badge ne consuma quattro. Blinq Business comprende acquisizione di lead e scansione dei badge illimitate, e per le fiere Blinq vende un [componente aggiuntivo Event Lead Capture](https://blinq.me/pricing) a $500 per evento o $4.999 per eventi illimitati. HiHello Business comprende 50 scansioni a utente al mese, condivise in tutto il team.
 
 NFC.cool funziona al contrario: la Modalità Conferenza fissa il tuo codice QR sulla schermata di blocco, su iPhone e Android, così le persone scansionano *te* senza che tu debba sbloccare il telefono. Con i piani a pagamento, visualizzazioni, salvataggi e nuovi lead si aggiornano proprio lì, e puoi taggare tutti i lead di un evento.
 
@@ -220,6 +222,6 @@ Nessuno paga per esserci e non scambio una citazione con un link di ritorno. Se 
 
 Il biglietto giusto dipende da chi lo compra. Wave ha un piano gratuito generoso, Popl è fatta per le fiere e V1CE crea oggetti bellissimi.
 
-Per la maggior parte dei professionisti e dei piccoli team, io sceglierei NFC.cool Business Card. Ha l'abbonamento pubblicato più basso di questo elenco per una persona e il piano team in abbonamento più economico che ho trovato per 2-4 persone con la sincronizzazione del CRM. Hai app native su iPhone e Android, nessuno vende i tuoi dati, non ci sono investitori di venture capital alle spalle e quando hai una domanda il fondatore risponde in fretta. Se la tua azienda ha bisogno del single sign-on, [chiedimelo](/it/contact/) e lo configuro.
+Per la maggior parte dei professionisti e dei piccoli team, io sceglierei NFC.cool Business Card. Ha l'abbonamento pubblicato più basso di questo elenco per una persona e il piano team in abbonamento più economico che ho trovato per 2-4 persone con la sincronizzazione del CRM. Hai app native su iPhone e Android, nessuno vende i tuoi dati, non ci sono investitori di venture capital alle spalle e quando hai una domanda il fondatore risponde in fretta. Se alla tua azienda serve il single sign-on già oggi, scegli una delle altre qui sopra. È nella mia roadmap.
 
-Puoi [leggere i dettagli del biglietto da visita digitale di NFC.cool e dei piani](/it/business-card/), [creare un team con 14 giorni di prova](https://business.nfc.cool/org/start/) oppure scaricare l'app dall'[App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-it&mt=8) o da [Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-best-digital-business-card-apps-2026-it).
+Puoi [leggere i dettagli del biglietto da visita digitale di NFC.cool e dei piani](/it/business-card/), [creare un team con 14 giorni di prova](https://business.nfc.cool/org/start/?src=blog-best-digital-business-card-apps-2026-it) oppure scaricare l'app dall'[App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-it&mt=8) o da [Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-best-digital-business-card-apps-2026-it).

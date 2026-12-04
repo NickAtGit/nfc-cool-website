@@ -61,7 +61,7 @@ Abro o separador Networking no NFC.cool Business Card e vejo: quem conheci e ond
 
 O separador Networking parte dos contactos do seu telemóvel, por isso não importa como alguém chegou à sua agenda: um toque no cartão da pessoa, um código QR numa conferência barulhenta ou um cartão em papel que introduziu à mão.
 
-O Free e o Personal incluem um cartão, o Pro até 10 (funções diferentes, eventos diferentes, versões diferentes de si) e uma equipa até 10 por pessoa. O contexto fica com o contacto, por isso mantém-no seja qual for o cartão que partilhou.
+O Free e o Personal incluem um cartão, o Pro até 10 (funções diferentes, eventos diferentes, versões diferentes de si) e [uma equipa](/pt/business-card/teams/) até 10 por pessoa. O contexto fica com o contacto, por isso mantém-no seja qual for o cartão que partilhou.
 
 ---
 

@@ -29,7 +29,22 @@ func loadFeatures(context: BuildContext) throws -> [(slug: String, data: Feature
 /// landing page and the features index. Returns the joined `<a>` markup only -
 /// the caller wraps it in `<div class="landing-features">`. Every card links
 /// into its `/features/{slug}/` detail page.
-func renderFeatureCards(_ features: [(slug: String, data: FeatureData)], basePath: String) -> String {
+/// The live 3D scene behind each feature card (an NFCcoolScenes scene, exported by
+/// `Scripts/scenes/build.sh`) and the frame its still shows. The card rests on that still and
+/// plays the scene while it is hovered (`data-scene-play="hover"`, `Scripts/scenes/live-scenes.mjs`).
+/// The still is `Content/Assets/images/Features/Scenes/<scene>-v1.webp`, rendered by
+/// `Scripts/scenes/render-poster.mjs`; until it exists the card keeps its YAML image.
+private let featureCardScenes: [String: (scene: String, frame: Int)] = [
+   "nfc-reader-writer": ("nfc", 102),
+   "qr-scanner": ("qrstudio", 108),
+   "barcode-scanner": ("barcode", 102),
+   "document-scanner": ("document", 99),
+   "3d-object-scanner": ("object3d", 137),
+   "room-scanner": ("room", 126),
+   "webhooks": ("webhook", 158),
+]
+
+func renderFeatureCards(_ features: [(slug: String, data: FeatureData)], basePath: String, projectDirectory: URL? = nil) -> String {
    features.enumerated().map { index, entry in
       let card = entry.data.card
       let num = String(format: "%02d", index + 1)
@@ -38,10 +53,18 @@ func renderFeatureCards(_ features: [(slug: String, data: FeatureData)], basePat
          guard let platforms = card.platforms else { return "" }
          return PlatformBadge.render(platforms: platforms, wrapperClass: "landing-feature-platforms")
       }()
+      var image = card.imagePath
+      var sceneAttributes = ""
+      if let scene = featureCardScenes[entry.slug] {
+         let still = "/assets/images/Features/Scenes/\(scene.scene)-v1.webp"
+         let stillFile = projectDirectory?.appendingPathComponent("Content\(still.replacingOccurrences(of: "/assets/", with: "/Assets/"))")
+         if let stillFile, FileManager.default.fileExists(atPath: stillFile.path) { image = still }
+         sceneAttributes = " data-scene=\"\(scene.scene)\" data-poster-frame=\"\(scene.frame)\" data-scene-play=\"hover\""
+      }
       return """
       <a class="landing-feature-card is-linked" href="\(href)">
          <span class="landing-feature-num" aria-hidden="true">\(num)</span>
-         <img src="\(card.imagePath)" alt="\((card.imageAlt ?? card.title).htmlEscaped)" loading="lazy" class="landing-feature-image"/>
+         <img src="\(image)" alt="\((card.imageAlt ?? card.title).htmlEscaped)" loading="lazy" class="landing-feature-image\(index == 0 ? " is-lead" : "")"\(sceneAttributes)/>
          <div class="landing-feature-card-text">
             <h3 class="landing-feature-title">\(card.title.htmlEscaped)</h3>
             \(platformsHTML)

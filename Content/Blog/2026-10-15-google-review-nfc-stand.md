@@ -3,6 +3,7 @@ id: "google-review-nfc-stand-2026-10"
 title: "How to Build Your Own Google Review Stand with NFC"
 date: "2026-10-15"
 tags: ["guides", "nfc-tags", "business-cards"]
+ctaApps: "tools, businessCard"
 summary: "Those little Google review stands on café counters are just an NFC tag and a QR code pointing at a link. I'll show you how to build your own, and why the stands on Piano Negro's tables carry their whole NFC.cool Business Card instead of just the review link."
 image: "/assets/images/Blog/google-review-nfc-stand.webp"
 imageAlt: "A clear acrylic stand on a café table holding a card with five gold stars, an NFC symbol and a QR code, next to an iPhone showing a five-star review screen"

@@ -41,42 +41,42 @@ NFC.cool Tools et l'app Business Card sont le cœur du sujet, mais pas la seule 
 <span class="app-card-platforms"><span class="platform-pill is-android"><span class="platform-pill-label">Android</span></span><span class="platform-pill is-ios"><span class="platform-pill-label">iOS</span></span></span>
 </a>
 
-<a class="page-card app-card" href="/fr/apps/flight-tracker/">
+<a class="page-card app-card" href="/apps/flight-tracker/">
 <img class="app-card-icon" src="/assets/images/Apps/flight-tracker/icon.webp" alt="Icône de l'app 1st Class Flight Tracker" width="64" height="64" loading="lazy"/>
 <h3>1st Class - Flight Tracker</h3>
 <p>Suivez vos vols, tamponnez un passeport holographique et revivez chaque voyage. Un carnet de voyage qui fonctionne hors ligne.</p>
 <span class="app-card-platforms"><span class="platform-pill is-ios"><span class="platform-pill-label">iOS</span></span></span>
 </a>
 
-<a class="page-card app-card" href="/fr/apps/qr-code-scanner/">
+<a class="page-card app-card" href="/apps/qr-code-scanner/">
 <img class="app-card-icon" src="/assets/images/Apps/qr-code-scanner/icon.webp" alt="Icône de l'app QR Code Scanner by NFC.cool" width="64" height="64" loading="lazy"/>
 <h3>QR Code Scanner by NFC.cool</h3>
 <p>Scanner, créer et organiser des QR codes sans le reste de la boîte à outils. L'app dédiée uniquement au QR.</p>
 <span class="app-card-platforms"><span class="platform-pill is-ios"><span class="platform-pill-label">iOS</span></span></span>
 </a>
 
-<a class="page-card app-card" href="/fr/apps/3d-scanner/">
+<a class="page-card app-card" href="/apps/3d-scanner/">
 <img class="app-card-icon" src="/assets/images/Apps/3d-scanner/icon.webp" alt="Icône de l'app 3D Object & Room Scanner" width="64" height="64" loading="lazy"/>
 <h3>3D Object &amp; Room Scanner</h3>
 <p>Transformez objets réels et pièces entières en modèles 3D grâce au capteur LiDAR des iPhone et iPad Pro.</p>
 <span class="app-card-platforms"><span class="platform-pill is-ios"><span class="platform-pill-label">iOS</span></span></span>
 </a>
 
-<a class="page-card app-card" href="/fr/apps/ebike-monitor/">
+<a class="page-card app-card" href="/apps/ebike-monitor/">
 <img class="app-card-icon" src="/assets/images/Apps/ebike-monitor/icon.webp" alt="Icône de l'app eBike Monitor for Shimano" width="64" height="64" loading="lazy"/>
 <h3>eBike Monitor for Shimano</h3>
 <p>Batterie, vitesse et cadence de votre système e-bike Shimano en direct, sur l'écran de verrouillage.</p>
 <span class="app-card-platforms"><span class="platform-pill is-ios"><span class="platform-pill-label">iOS</span></span></span>
 </a>
 
-<a class="page-card app-card" href="/fr/apps/pokemon-quiz/">
+<a class="page-card app-card" href="/apps/pokemon-quiz/">
 <img class="app-card-icon" src="/assets/images/Apps/pokemon-quiz/icon.webp" alt="Icône de l'app PvP Trainer Pokémon Quiz Game" width="64" height="64" loading="lazy"/>
 <h3>PvP Trainer Pokémon Quiz Game</h3>
 <p>Apprenez tous les matchups de types en jouant. Un quiz et une référence des forces, faiblesses et résistances.</p>
 <span class="app-card-platforms"><span class="platform-pill is-ios"><span class="platform-pill-label">iOS</span></span></span>
 </a>
 
-<a class="page-card app-card" href="/fr/apps/mondego-move/">
+<a class="page-card app-card" href="/apps/mondego-move/">
 <img class="app-card-icon" src="/assets/images/Apps/mondego-move/icon-v2.webp" alt="Icône de l'app Mondego Move" width="64" height="64" loading="lazy"/>
 <h3>Mondego Move</h3>
 <p>Un compagnon indépendant pour le réseau Metro Mondego dans la région de Coimbra : planificateur de trajets, plan du réseau et tarifs.</p>

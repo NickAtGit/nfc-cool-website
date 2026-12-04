@@ -36,8 +36,8 @@ subsections:
     body: "<p>Her tarama bir oda. Mutfağı tara, salonu tara, yatak odalarını tara: hepsi kitaplığında yan yana durur, dilediğin 3B düzenleyici bunları çok odalı tek bir USDZ'de birleştirebilir. Özellikle emlak ilanlarında, tadilat planlamasında ya da sigorta belgelemesinde işe yarar.</p>"
     platforms: "iOS"
 
-  - title: "Kısayollar ve App Intents"
-    body: "<p>NFC.cool, hazır eylemleriyle doğrudan iOS Kısayollar uygulamasına bağlanır: son okunan NFC tag'ini al, tag'e mesaj yaz, tarayıcıyı aç ya da son okunan QR kodu getir. Bunları zincirleyip tag okuyan, içeriğini çözen ve sonrasında ne istersen onu başlatan kısayollar kur: otomasyon, kayıt tutma, günlük, aklına ne gelirse. Aynı eylemler iOS 17 ve sonrasındaki kilit ekranı <strong>Tarama Düğmesi</strong> denetimini de besler.</p>"
+  - title: "Kestirmeler ve App Intents"
+    body: "<p>NFC.cool, hazır eylemleriyle doğrudan iOS Kestirmeler uygulamasına bağlanır: son okunan NFC tag'ini al, tag'e mesaj yaz, tarayıcıyı aç ya da son okunan QR kodu getir. Bunları zincirleyip tag okuyan, içeriğini çözen ve sonrasında ne istersen onu başlatan kestirmeler kur: otomasyon, kayıt tutma, günlük, aklına ne gelirse. Aynı eylemler iOS 17 ve sonrasındaki kilit ekranı <strong>Tarama Düğmesi</strong> denetimini de besler.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp"
     imageAlt: "NFC tag'ini otomasyon bloklarına bağlayan iPhone"
     platforms: "iOS"

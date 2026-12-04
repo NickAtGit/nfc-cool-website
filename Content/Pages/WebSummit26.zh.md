@@ -41,7 +41,7 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 <article class="page-card promo-plan"><span class="promo-plan-name">Personal</span><h3>免费 1 年</h3><p>适用于 iPhone，Android 上为 90 天。之后每年 $19.99。包含线索和数据分析，名片上也不会出现“Made with NFC.cool”。<a href="#personal">如何兑换</a></p></article>
 </div>
 
-优惠码有效期至 2026 年 11 月 30 日。团队价格已含增值税，以欧元计价时数字相同。在免费期结束前取消，不收取任何费用。
+优惠码有效期至 2026 年 11 月 30 日。团队价格以欧元计价时数字相同。在免费期结束前取消，不收取任何费用。
 
 </section>
 

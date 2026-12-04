@@ -46,7 +46,7 @@ Cara tercepat untuk menghubungi kami adalah melalui email. Kami membaca setiap p
 
 <details class="faq-item">
 <summary>Apa perbedaan aplikasi iOS dan Android?</summary>
-<p>Aplikasi iPhone adalah toolkit pemindaian lengkap - NFC, QR &amp; Barcode, Dokumen (dengan OCR), Pemindaian 3D dan Ruangan. Aplikasi Android berfokus pada membaca dan menulis NFC. Alat lainnya ada dalam roadmap Android. Kartu Nama Digital adalah aplikasi tersendiri di kedua platform.</p>
+<p>Aplikasi iPhone adalah toolkit pemindaian lengkap - NFC, QR &amp; Barcode, Dokumen (dengan OCR), Pemindaian 3D dan Ruangan. Aplikasi Android membaca dan menulis NFC, memindai kode QR dan barcode, serta menyertakan QR Code Studio. Pemindaian Dokumen, 3D, dan Ruangan hanya tersedia di iPhone. Kartu Nama Digital adalah aplikasi tersendiri di kedua platform.</p>
 </details>
 
 <details class="faq-item">
@@ -73,7 +73,7 @@ Cara tercepat untuk menghubungi kami adalah melalui email. Kami membaca setiap p
 
 <details class="faq-item">
 <summary>Bahasa OCR apa yang didukung?</summary>
-<p>Pemindaian Dokumen menggunakan framework Vision Apple, yang saat ini mengenali bahasa Inggris, Prancis, Italia, Jerman, Spanyol, Portugis, dan Mandarin Sederhana. Pengenalan tulisan tangan didukung di iOS 16 dan yang lebih baru.</p>
+<p>Pemindaian Dokumen menggunakan framework Vision Apple. Di iOS terbaru, framework ini mengenali lebih dari 30 bahasa, di antaranya bahasa Inggris, Spanyol, Prancis, Jerman, Italia, Portugis, Belanda, Polandia, Turki, Rusia, Ukraina, Arab, Mandarin, Jepang, Korea, Thai, Vietnam, Indonesia, dan Hindi; versi iOS yang lebih lama mengenali lebih sedikit. Tulisan tangan juga dikenali.</p>
 </details>
 
 <details class="faq-item">

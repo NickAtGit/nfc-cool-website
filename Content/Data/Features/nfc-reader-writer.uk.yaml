@@ -178,6 +178,8 @@ faq:
 
 relatedReadingTitle: "Читай далі"
 relatedReading:
+  - title: "Застосунок цифрової візитівки"
+    url: "/business-card/"
   - title: "NFC-зчитувач онлайн, просто у браузері"
     url: "/online-nfc-reader/"
   - title: "NFC-мітки без загадок: посібник для початківців"

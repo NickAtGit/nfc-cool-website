@@ -51,9 +51,11 @@ ogDescription: "لا توجد شريحة NFC في جهاز iPad أو Mac لدي�
 هذه كل القارئات التي أعرف حتى الآن أنها تعمل مع NFC.cool:
 
 - **HID OMNIKEY 5022 CL** - القارئ الذي بنيتُ هذا حوله واختبرته من البداية إلى النهاية ([Amazon](https://amzn.to/3SNPi46))
-- **HID OMNIKEY 5422** - أبلغ مستخدم أنه يعمل ([Amazon](https://amzn.to/4xZVEwe))
-- **ACS ACR1552U-M1** - أبلغ مستخدم أنه يعمل ([Amazon](https://amzn.to/4xZVEwe))
-- **ACS ACR1255U-J1** - أبلغ مستخدم أنه يعمل ([Amazon](https://amzn.to/4xZVEwe))
+- **HID OMNIKEY 5422** - أبلغ مستخدم أنه يعمل
+- **ACS ACR1552U-M1** - أبلغ مستخدم أنه يعمل
+- **ACS ACR1255U-J1** - أبلغ مستخدم أنه يعمل
+
+ولمقارنة أسعار القارئات الأخرى، إليك [بحثًا في Amazon عن قارئات NFC الخارجية](https://amzn.to/4xZVEwe).
 
 شكرًا لكل من كتب إليّ. لا أستطيع شراء كل قارئ في السوق، لذا فإن كل طراز بعد الأول موجود في هذه القائمة لأن أحدهم اشتراه وجرّبه وتكبّد عناء إخباري. إذا كنت تستخدم قارئًا غير مذكور هنا، [أخبرني](/ar/contact/) إن نجح أم أين أخفق، وسأضيفه إلى هذه التدوينة.
 
@@ -94,6 +96,6 @@ ogDescription: "لا توجد شريحة NFC في جهاز iPad أو Mac لدي�
 
 تحتاج القارئ؟ إليك HID OMNIKEY 5022 CL على [Amazon](https://amzn.to/3SNPi46)، والرابط يحوّلك إلى متجر Amazon في بلدك. هذا رابط تابع: إذا اشتريتَ عبره فقد أحصل على عمولة صغيرة دون أي تكلفة إضافية عليك، وهذا يساعد في تمويل العمل على NFC.cool.
 
-[نزّل NFC.cool Tools لأجهزة iPhone وiPad وMac](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-reading-ipad-mac-en&mt=8)
+[نزّل NFC.cool Tools لأجهزة iPhone وiPad وMac](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-nfc-reading-ipad-mac-ar&mt=8)
 
 وإن كنتَ في ذلك PragmaConf الأخير في بولونيا: شكرًا على وقت جميل. أتمنى لو كان هناك واحد آخر قادم.

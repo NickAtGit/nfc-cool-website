@@ -1,6 +1,7 @@
 ---
 title: "Digitale Visitenkarte kostenlos: App mit NFC & QR"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "Erstelle kostenlos deine digitale Visitenkarte auf dem Handy. Teile sie per NFC, QR-Code, App Clip oder Apple Wallet, und man speichert dich mit einem Tap."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---
@@ -13,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # Digitale Visitenkarten-App
 
-NFC.cool Business Card bringt deine Karte aufs Handy, für dich und dein Team. Teile sie per NFC-Scan oder QR-Code, und man speichert dich mit einem Tap.
+NFC.cool Business Card ist deine kostenlose digitale Visitenkarte und NFC-Visitenkarte auf dem Handy, für dich und dein Team. Teile sie per NFC-Scan oder QR-Code, und man speichert dich mit einem Tap.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card auf iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} Bewertungen)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card auf iPhone, weltweit ({{RATINGS_BUSINESS_CARD_COUNT}} Bewertungen)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-de&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -26,7 +27,6 @@ NFC.cool Business Card bringt deine Karte aufs Handy, für dich und dein Team. T
 </a>
 {{TEAM_BUTTON}}
 </div>
-
 
 </div>
 
@@ -43,31 +43,6 @@ NFC.cool Business Card bringt deine Karte aufs Handy, für dich und dein Team. T
 ## Was ist eine digitale Visitenkarte?
 
 Eine digitale Visitenkarte, das sind deine Kontaktdaten als Link: Name, Position, Telefon, E-Mail, Website und Social-Media-Profile auf einer Seite. Statt Papier zu überreichen, teilst du sie per NFC-Scan oder QR-Code, und dein Gegenüber speichert dich mit einem Tap in den Kontakten. Eine App braucht es dafür nicht. Ändern sich deine Nummer oder dein Job, bearbeitest du die Karte einmal, und jeder Tag und jeder QR-Code, den du geteilt hast, zeigt die neuen Daten.
-
-</section>
-
-<section class="page-section">
-
-## So erstellst du deine digitale Visitenkarte
-
-<div class="page-cards-grid promo-steps">
-<article class="page-card"><span class="promo-step">1</span><h3>Hol dir die App</h3><p>NFC.cool Business Card gibt es kostenlos für <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-de&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> und <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-de" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
-<article class="page-card"><span class="promo-step">2</span><h3>Füll deine Karte aus</h3><p>Gib deine Daten ein oder importiere einen Kontakt, den du schon hast, und füge dein Logo und deine Farben hinzu.</p></article>
-<article class="page-card"><span class="promo-step">3</span><h3>Teile deine Karte</h3><p>Dein Gegenüber hält das Handy an deine NFC-Karte, scannt deinen QR-Code oder öffnet deinen Link. Außerdem kannst du die Karte in Apple Wallet (iPhone) oder Google Wallet (Android) ablegen.</p></article>
-</div>
-
-</section>
-
-<section class="page-section">
-
-## NFC oder QR?
-
-<div class="page-cards-grid">
-<article class="page-card"><h3>NFC-Scan</h3><p>Am schnellsten. Dein Gegenüber hält das Handy an deine Karte oder deinen Tag, und deine Visitenkarte öffnet sich.</p></article>
-<article class="page-card"><h3>QR-Code</h3><p>Funktioniert auf jedem Handy mit Kamera, auch auf denen ohne NFC.</p></article>
-</div>
-
-Am besten nutzt du beides. Den ausführlichen Vergleich findest du in [NFC-Visitenkarte oder QR-Code](/de/blog/nfc-business-card-vs-qr-code/).
 
 </section>
 
@@ -95,6 +70,31 @@ Am besten nutzt du beides. Den ausführlichen Vergleich findest du in [NFC-Visit
 </div>
 </section>
 </div>
+
+<section class="page-section">
+
+## So erstellst du deine digitale Visitenkarte
+
+<div class="page-cards-grid promo-steps">
+<article class="page-card"><span class="promo-step">1</span><h3>Hol dir die App</h3><p>NFC.cool Business Card gibt es kostenlos für <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-de&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> und <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-de" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
+<article class="page-card"><span class="promo-step">2</span><h3>Füll deine Karte aus</h3><p>Gib deine Daten ein oder importiere einen Kontakt, den du schon hast, und füge dein Logo und deine Farben hinzu.</p></article>
+<article class="page-card"><span class="promo-step">3</span><h3>Teile deine Karte</h3><p>Dein Gegenüber hält das Handy an deine NFC-Karte, scannt deinen QR-Code oder öffnet deinen Link. Außerdem kannst du die Karte in Apple Wallet (iPhone) oder Google Wallet (Android) ablegen.</p></article>
+</div>
+
+</section>
+
+<section class="page-section">
+
+## NFC oder QR?
+
+<div class="page-cards-grid">
+<article class="page-card"><h3>NFC-Scan</h3><p>Am schnellsten. Dein Gegenüber hält das Handy an deine Karte oder deinen Tag, und deine Visitenkarte öffnet sich.</p></article>
+<article class="page-card"><h3>QR-Code</h3><p>Funktioniert auf jedem Handy mit Kamera, auch auf denen ohne NFC.</p></article>
+</div>
+
+Am besten nutzt du beides. Den ausführlichen Vergleich findest du in [NFC-Visitenkarte oder QR-Code](/de/blog/nfc-business-card-vs-qr-code/).
+
+</section>
 
 <section class="page-section">
 
@@ -217,7 +217,7 @@ Eine persönliche Karte gehört einer Person. Im Team gehören die Karten der Fi
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>Ein Postfach für alle Leads</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>Jeder Lead des Teams landet in einem gemeinsamen Postfach. Sieh, wer zuständig ist und wie der Stand ist, weise Leads der richtigen Person zu und exportiere alles als Tabelle.</p></article>
-<article class="page-card"><h3>Sieh, was jede Karte bringt</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>Insights im Web zeigt das ganze Team auf einmal, Person für Person und Karte für Karte. So siehst du, welche Karten funktionieren.</p></article>
+<article class="page-card"><h3>Sieh, was jede Karte bringt</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>Team-Insights im Web zeigen das ganze Team auf einmal, Person für Person und Karte für Karte. So siehst du, welche Karten funktionieren.</p></article>
 <article class="page-card"><h3>Leads in HubSpot oder per Webhook</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>Verbinde HubSpot einmal, und jeder neue Lead wird zum Kontakt, mit seinen Notizen und seinem Status. Für jedes andere System schickt ein Webhook jeden Lead dorthin, wo du ihn haben willst.</p></article>
 <article class="page-card"><h3>Follow-up im Design deiner Marke</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>Schreib die Follow-up-E-Mail einmal, mit deinem Logo und deinen Farben. Alle im Team können sie direkt aus dem Lead verschicken, oder du startest ein automatisches Follow-up, das bis zu 7 Tage lang jedem Lead eines Events antwortet.</p></article>
 <article class="page-card"><h3>Eine Marke auf jeder Karte</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>Logo, Firmenname und Jobtitel, einmal festgelegt und gesperrt. Füge jeder Karte deine Firmenlinks hinzu und lass die Kartenlinks über deine eigene Domain laufen.</p></article>
@@ -291,9 +291,17 @@ Eine persönliche Karte gehört einer Person. Im Team gehören die Karten der Fi
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">Bereit, dein Team einzurichten?</h2>
+<h2 class="landing-cta-title">Erstelle deine kostenlose digitale Visitenkarte</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-de&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Download on the App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-de" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Get it on Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

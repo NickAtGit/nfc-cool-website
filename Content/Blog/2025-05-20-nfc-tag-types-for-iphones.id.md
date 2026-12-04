@@ -56,7 +56,7 @@ Model NTAG213, NTAG215, dan NTAG216 adalah yang paling populer dalam seri terseb
 
 Satu catatan praktis yang telah menghemat banyak frustrasi bagi saya: semakin besar tag dan antena-nya, semakin andal pembaca NFC mendeteksinya. Saya akan menghindari stiker yang sangat murah dan tipis jika keandalan penting untuk proyek Anda - beberapa sen yang Anda hemat tidak sebanding dengan tag yang hanya terbaca pada ketukan ketiga.
 
-Hal utama yang dilakukan iPhone dengan NFC adalah membaca pesan NFC Data Exchange Format (NDEF) - URL, teks biasa, atau vCard (kartu nama digital). Tag apa pun yang mendukung NDEF, dan sebagian besar tag seri NTAG mendukungnya, adalah pilihan yang solid untuk pengguna iPhone. Saat Anda siap untuk benar-benar memasukkan data ke salah satunya, saya menulis panduan langkah demi langkah tentang [cara menulis tag NFC di iPhone](/id/blog/write-nfc-tags-iphone/).
+Hal utama yang dilakukan iPhone dengan NFC adalah membaca pesan NFC Data Exchange Format (NDEF) - URL, teks biasa, atau vCard ([kartu nama digital](/id/business-card/)). Tag apa pun yang mendukung NDEF, dan sebagian besar tag seri NTAG mendukungnya, adalah pilihan yang solid untuk pengguna iPhone. Saat Anda siap untuk benar-benar memasukkan data ke salah satunya, saya menulis panduan langkah demi langkah tentang [cara menulis tag NFC di iPhone](/id/blog/write-nfc-tags-iphone/).
 
 ---
 

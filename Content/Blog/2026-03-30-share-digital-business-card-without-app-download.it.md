@@ -92,7 +92,7 @@ Quando qualcuno riceve il tuo biglietto NFC.cool:
 
 - **niente pubblicità:** la pagina del profilo non mostra annunci di terze parti. Un biglietto Free riporta in fondo una piccola riga "Made with NFC.cool", che i piani a pagamento tolgono
 - **niente reindirizzamenti di tracciamento:** i tuoi link restano i tuoi link, non vengono incapsulati in indirizzi di analisi
-- **niente marketing da NFC.cool:** NFC.cool non invia marketing a chi guarda il tuo biglietto. Con il piano Team, il tuo team può inviare email di follow-up a chi lascia i propri dati nel tuo modulo per i lead
+- **niente marketing da NFC.cool:** NFC.cool non invia marketing a chi guarda il tuo biglietto. Con il [piano Team](/it/business-card/teams/), il tuo team può inviare email di follow-up a chi lascia i propri dati nel tuo modulo per i lead
 - **niente vendita di dati:** NFC.cool non vende i tuoi dati né quelli di chi guarda il tuo biglietto
 
 Conta più di quanto si pensi. Il biglietto da visita è spesso la prima impressione che qualcuno si fa di te. Se avvicinare il telefono porta a una pagina invasa dai banner, o se il giorno dopo arriva dello spam, la figura la fai tu, non solo l'app.

@@ -10,7 +10,7 @@ ogTitle: "Mehr als nur ein Link: Was alles in einen QR-Code passt"
 ogDescription: "QR-Codes können WLAN, Kontakte, Termine und Standorte enthalten - nicht nur URLs."
 image: "/assets/images/Blog/tap-scan-thrive.webp"
 ---
-Ein QR-Code ist im Grunde nur ein Behälter für Bytes. Meistens steckt eine URL drin, aber dem Standard ist das völlig egal: Genauso gut lassen sich WLAN-Zugangsdaten, ein Termin, ein Punkt auf der Karte, eine Kontaktkarte, einfacher Text oder eine beliebige eigene Payload kodieren, mit der irgendeine App etwas anfangen kann.
+Ein QR-Code ist im Grunde nur ein Behälter für Bytes. Meistens steckt eine URL drin, aber dem Standard ist das völlig egal: Genauso gut lassen sich WLAN-Zugangsdaten, ein Termin, ein Punkt auf der Karte, eine Kontaktkarte, einfacher Text oder beliebige eigene Nutzdaten kodieren, mit der irgendeine App etwas anfangen kann.
 
 Der QR-Generator in NFC.cool beherrscht all diese Varianten. Was beim Scannen jeweils wirklich passiert, gehe ich hier der Reihe nach durch.
 
@@ -77,9 +77,9 @@ Manchmal soll beim Scannen einfach nur ein Text erscheinen - eine Nachricht, ein
 
 ---
 
-## Eigene Payloads
+## Eigene Nutzdaten
 
-Manche Apps registrieren ein eigenes URL-Schema (`myapp://...`) und erkennen QR-Codes, die damit kodiert sind. Der Scanner in NFC.cool respektiert das: Er liest die Payload und reicht sie an die zuständige App weiter, so wie es iOS oder Android bei Universal Links auch machen.
+Manche Apps registrieren ein eigenes URL-Schema (`myapp://...`) und erkennen QR-Codes, die damit kodiert sind. Der Scanner in NFC.cool respektiert das: Er liest die Nutzdaten und reicht sie an die zuständige App weiter, so wie es iOS oder Android bei Universal Links auch machen.
 
 ---
 

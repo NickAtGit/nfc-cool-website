@@ -3,7 +3,7 @@ backLinkText: "← Tüm özellikler"
 
 card:
   title: "NFC Okuma ve Yazma"
-  description: "Her NFC tag'i oku, 25'ten fazla mesaj türü yaz: bağlantı, Wi-Fi, kartvizit, kısayol ve dahası. Tag'leri kilitle, gizli verileri NFC Safe ile şifrele."
+  description: "Her NFC tag'i oku, 25'ten fazla mesaj türü yaz: bağlantı, Wi-Fi, kartvizit, kestirme ve dahası. Tag'leri kilitle, gizli verileri NFC Safe ile şifrele."
   imagePath: "/assets/images/Webflow/nfc-card.webp"
   platforms: "iOS · Android"
 
@@ -18,13 +18,13 @@ capabilities:
   - title: "Her NDEF tag'ini oku"
     description: "Herhangi bir NFC tag'ini okut ve NDEF kayıtlarını incele: adresler, kişiler, düz metin, MIME verisi, uygulama açma, özel yükler, üstüne ham baytlar ve teknoloji türü."
   - title: "25'ten fazla mesaj türü yaz"
-    description: "Web siteleri, telefon numaraları, vCard'lar, Wi-Fi bilgileri, PayPal, Cash App ve Venmo, Spotify, YouTube, Kısayollar, Instagram, X, LinkedIn, TikTok, WhatsApp ve dahası."
+    description: "Web siteleri, telefon numaraları, vCard'lar, Wi-Fi bilgileri, PayPal, Cash App ve Venmo, Spotify, YouTube, Kestirmeler, Instagram, X, LinkedIn, TikTok, WhatsApp ve dahası."
   - title: "Kilitle ve parolayla koru"
     description: "Tag'i kalıcı olarak salt okunur yap ya da parolayla koru, böylece yalnızca yetkili cihazlar okuyup yazabilsin. Endüstriyel düzeyde tag sertleştirme."
   - title: "Biçimlendir, toplu yaz, kopyala"
     description: "Boş tag'leri biçimlendir, etkinlikler ya da ürün lansmanları için aynı içeriği bir yığın tag'e toplu yaz, bir tag'in içeriğini bir başkasına kopyala."
   - title: "Okuyunca otomatik çalışsın"
-    description: "Tag okutulduğunda iOS kısayolu çalıştır, sonucu sesli okut, webhook tetikle ya da bağlantıyı kendiliğinden aç. Beş kanca, tek okutma."
+    description: "Tag okutulduğunda iOS kestirmesi çalıştır, sonucu sesli okut, webhook tetikle ya da bağlantıyı kendiliğinden aç. Beş kanca, tek okutma."
 
 subsectionsTitle: "Sıradan bir NFC uygulamasından daha derin"
 subsections:
@@ -35,7 +35,7 @@ subsections:
     platforms: "iOS · Android"
 
   - title: "NFC okutma sayacı: her tag'i kimliğiyle ve sayısıyla izle"
-    body: "<p>Bazı NFC çipleri kendi okunma sayısını donanımda tutar. NFC okutma sayacı bunu işe koşar: tag'i öyle ayarlar ki her okumada taşıdığı içeriğe (adres, e-posta, SMS ya da kısayol) anlık okutma sayısını, istersen benzersiz tag kimliğini de ekler. Sunucu yok, internet yok, bakılacak arka uç yok; sayma ve değiştirme işini çipin kendisi yapar.</p><p>Böylece tek tag hangi fiziksel etiketin okutulduğunu ve kaç kez okutulduğunu söyler, sen de buna göre davranırsın: ilk 100 okumayı demoyla sınırla, kartvizitindeki ilgiyi ölç ya da yalnızca artan bir sayaçla ürünün gerçek olduğunu kanıtla. Baştan sona anlatımını istersen <a href=\"/tr/blog/count-nfc-tag-scans/\">blogdaki NFC okutma sayacı rehberini oku</a> ya da <a href=\"/tr/tap-counter/\">canlı demoyu dene</a>: tag'i okut ve sayfadaki sayının arttığını gör.</p>"
+    body: "<p>Bazı NFC çipleri kendi okunma sayısını donanımda tutar. NFC okutma sayacı bunu işe koşar: tag'i öyle ayarlar ki her okumada taşıdığı içeriğe (adres, e-posta, SMS ya da kestirme) anlık okutma sayısını, istersen benzersiz tag kimliğini de ekler. Sunucu yok, internet yok, bakılacak arka uç yok; sayma ve değiştirme işini çipin kendisi yapar.</p><p>Böylece tek tag hangi fiziksel etiketin okutulduğunu ve kaç kez okutulduğunu söyler, sen de buna göre davranırsın: ilk 100 okumayı demoyla sınırla, kartvizitindeki ilgiyi ölç ya da yalnızca artan bir sayaçla ürünün gerçek olduğunu kanıtla. Baştan sona anlatımını istersen <a href=\"/tr/blog/count-nfc-tag-scans/\">blogdaki NFC okutma sayacı rehberini oku</a> ya da <a href=\"/tr/tap-counter/\">canlı demoyu dene</a>: tag'i okut ve sayfadaki sayının arttığını gör.</p>"
     imagePath: "/assets/images/Blog/count-nfc-tag-scans.webp"
     imageAlt: "Telefonla okutulan ve okuma sayısı artan bir NFC tag"
     platforms: "iOS · Android"
@@ -82,8 +82,8 @@ subsections:
     imageAlt: "E-tablodan NFC tag'lerine toplu yazma yapan iPhone"
     platforms: "iOS · Android"
 
-  - title: "Kısayollar ve App Intents"
-    body: "<p>NFC.cool, hazır eylemleriyle doğrudan iOS Kısayollar uygulamasına bağlanır: son okunan NFC tag'ini al, tag'e mesaj yaz, tarayıcıyı aç ya da son okunan QR kodu getir. Bunları zincirleyip tag okuyan, içeriğini çözen ve sonrasında ne istersen onu başlatan kısayollar kur: otomasyon, kayıt tutma, günlük, aklına ne gelirse. Aynı eylemler iOS 17 ve sonrasındaki kilit ekranı <strong>Tarama Düğmesi</strong> denetimini de besler.</p>"
+  - title: "Kestirmeler ve App Intents"
+    body: "<p>NFC.cool, hazır eylemleriyle doğrudan iOS Kestirmeler uygulamasına bağlanır: son okunan NFC tag'ini al, tag'e mesaj yaz, tarayıcıyı aç ya da son okunan QR kodu getir. Bunları zincirleyip tag okuyan, içeriğini çözen ve sonrasında ne istersen onu başlatan kestirmeler kur: otomasyon, kayıt tutma, günlük, aklına ne gelirse. Aynı eylemler iOS 17 ve sonrasındaki kilit ekranı <strong>Tarama Düğmesi</strong> denetimini de besler.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp"
     imageAlt: "NFC tag'ini otomasyon bloklarına bağlayan iPhone"
     platforms: "iOS"
@@ -178,6 +178,8 @@ faq:
 
 relatedReadingTitle: "Okumaya devam et"
 relatedReading:
+  - title: "Dijital Kartvizit Uygulaması"
+    url: "/business-card/"
   - title: "NFC tag'leri tarayıcında çevrimiçi oku"
     url: "/online-nfc-reader/"
   - title: "NFC tag nedir: sıfırdan başlayanlar için tam rehber"

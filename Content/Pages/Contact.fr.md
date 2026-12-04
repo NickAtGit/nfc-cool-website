@@ -46,7 +46,7 @@ Le moyen le plus rapide de nous joindre, c'est par e-mail. Nous lisons chaque me
 
 <details class="faq-item">
 <summary>Quelle est la différence entre les apps iOS et Android ?</summary>
-<p>L'app iPhone est une boîte à outils de scan complète - NFC, QR &amp; codes-barres, documents (avec OCR), scan 3D et scan de pièce. L'app Android se concentre sur la lecture et l'écriture NFC. Les autres outils sont prévus sur la feuille de route Android. La carte de visite numérique est une app à part entière sur les deux plateformes.</p>
+<p>L'app iPhone est une boîte à outils de scan complète - NFC, QR &amp; codes-barres, documents (avec OCR), scan 3D et scan de pièce. L'app Android lit et écrit le NFC, scanne les codes QR et les codes-barres, et inclut QR Code Studio. Le scan de documents, le scan 3D et le scan de pièce sont réservés à l'iPhone. La carte de visite numérique est une app à part entière sur les deux plateformes.</p>
 </details>
 
 <details class="faq-item">
@@ -73,7 +73,7 @@ Le moyen le plus rapide de nous joindre, c'est par e-mail. Nous lisons chaque me
 
 <details class="faq-item">
 <summary>Quelles langues sont prises en charge par l'OCR ?</summary>
-<p>Le scan de documents utilise le framework Vision d'Apple, qui reconnaît actuellement l'anglais, le français, l'italien, l'allemand, l'espagnol, le portugais et le chinois simplifié. La reconnaissance de l'écriture manuscrite est prise en charge à partir d'iOS 16.</p>
+<p>Le scan de documents utilise le framework Vision d'Apple. Sur les versions récentes d'iOS, il reconnaît plus de 30 langues, dont l'anglais, l'espagnol, le français, l'allemand, l'italien, le portugais, le néerlandais, le polonais, le turc, le russe, l'ukrainien, l'arabe, le chinois, le japonais, le coréen, le thaï, le vietnamien, l'indonésien et l'hindi ; les versions plus anciennes d'iOS en reconnaissent moins. L'écriture manuscrite est également reconnue.</p>
 </details>
 
 <details class="faq-item">

@@ -1,6 +1,7 @@
 ---
 title: "تطبيق مجاني لبطاقة العمل الرقمية عبر NFC وQR"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "أنشئ بطاقة عمل رقمية مجانية على هاتفك. شاركها بلمسة NFC أو برمز QR أو عبر App Clip أو Apple Wallet، ويحفظك الآخرون بلمسة واحدة."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---
@@ -13,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # تطبيق بطاقة العمل الرقمية
 
-يضع NFC.cool Business Card بطاقتك على هاتفك، للأفراد والفرق. شاركها بلمسة NFC أو برمز QR، ويحفظك الآخرون بلمسة واحدة.
+يقدّم لك NFC.cool Business Card بطاقة عمل رقمية وبطاقة عمل NFC مجانية على هاتفك، للأفراد والفرق. شاركها بلمسة NFC أو برمز QR، ويحفظك الآخرون بلمسة واحدة.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card على iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} تقييم)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card على iPhone حول العالم ({{RATINGS_BUSINESS_CARD_COUNT}} تقييم)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ar&mt=8" class="landing-store-button is-apple" aria-label="التنزيل من App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -26,7 +27,6 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 </a>
 {{TEAM_BUTTON}}
 </div>
-
 
 </div>
 
@@ -43,31 +43,6 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 ## ما هي بطاقة العمل الرقمية؟
 
 بطاقة العمل الرقمية هي بيانات اتصالك في رابط واحد: الاسم والوظيفة والهاتف والبريد الإلكتروني والموقع الإلكتروني وحساباتك على مواقع التواصل، كلها في صفحة واحدة. فبدلًا من تسليم بطاقة ورقية، تشاركها بلمسة NFC أو برمز QR، فيحفظك الشخص الآخر في جهات اتصاله بلمسة واحدة، ولا يحتاج إلى أي تطبيق. وعندما يتغيّر رقمك أو وظيفتك، تعدّل البطاقة مرة واحدة، فتعرض كل الوسوم ورموز QR التي شاركتها البيانات الجديدة.
-
-</section>
-
-<section class="page-section">
-
-## كيف تنشئ بطاقة العمل الرقمية الخاصة بك
-
-<div class="page-cards-grid promo-steps">
-<article class="page-card"><span class="promo-step">1</span><h3>نزّل التطبيق</h3><p>تطبيق NFC.cool Business Card مجاني على <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ar&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> و<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-ar" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
-<article class="page-card"><span class="promo-step">2</span><h3>املأ بطاقتك</h3><p>أدخل بياناتك أو استورد جهة اتصال موجودة لديك، ثم أضف شعارك وألوانك.</p></article>
-<article class="page-card"><span class="promo-step">3</span><h3>شارك بطاقتك</h3><p>يقرّب الشخص الآخر هاتفه من بطاقة NFC الخاصة بك، أو يمسح رمز QR، أو يفتح رابطك. ويمكنك أيضًا إضافتها إلى Apple Wallet على iPhone أو Google Wallet على Android.</p></article>
-</div>
-
-</section>
-
-<section class="page-section">
-
-## NFC أم QR؟
-
-<div class="page-cards-grid">
-<article class="page-card"><h3>لمسة NFC</h3><p>الطريقة الأسرع. يقرّب الشخص الآخر هاتفه من بطاقتك أو وسمك فتُفتح بطاقتك.</p></article>
-<article class="page-card"><h3>رمز QR</h3><p>يعمل على أي هاتف فيه كاميرا، حتى الهواتف التي لا تدعم NFC.</p></article>
-</div>
-
-استخدم الاثنين. أقارن بين الطريقتين في مقالي [بطاقة العمل NFC مقابل رمز QR](/ar/blog/nfc-business-card-vs-qr-code/).
 
 </section>
 
@@ -95,6 +70,31 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 </div>
 </section>
 </div>
+
+<section class="page-section">
+
+## كيف تنشئ بطاقة العمل الرقمية الخاصة بك
+
+<div class="page-cards-grid promo-steps">
+<article class="page-card"><span class="promo-step">1</span><h3>نزّل التطبيق</h3><p>تطبيق NFC.cool Business Card مجاني على <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ar&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> و<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-ar" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
+<article class="page-card"><span class="promo-step">2</span><h3>املأ بطاقتك</h3><p>أدخل بياناتك أو استورد جهة اتصال موجودة لديك، ثم أضف شعارك وألوانك.</p></article>
+<article class="page-card"><span class="promo-step">3</span><h3>شارك بطاقتك</h3><p>يقرّب الشخص الآخر هاتفه من بطاقة NFC الخاصة بك، أو يمسح رمز QR، أو يفتح رابطك. ويمكنك أيضًا إضافتها إلى Apple Wallet على iPhone أو Google Wallet على Android.</p></article>
+</div>
+
+</section>
+
+<section class="page-section">
+
+## NFC أم QR؟
+
+<div class="page-cards-grid">
+<article class="page-card"><h3>لمسة NFC</h3><p>الطريقة الأسرع. يقرّب الشخص الآخر هاتفه من بطاقتك أو وسمك فتُفتح بطاقتك.</p></article>
+<article class="page-card"><h3>رمز QR</h3><p>يعمل على أي هاتف فيه كاميرا، حتى الهواتف التي لا تدعم NFC.</p></article>
+</div>
+
+استخدم الاثنين. أقارن بين الطريقتين في مقالي [بطاقة العمل NFC مقابل رمز QR](/ar/blog/nfc-business-card-vs-qr-code/).
+
+</section>
 
 <section class="page-section">
 
@@ -291,9 +291,17 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">هل أنت مستعد لإعداد فريقك؟</h2>
+<h2 class="landing-cta-title">أنشئ بطاقة عملك الرقمية مجانًا</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ar&mt=8" class="landing-store-button is-apple" aria-label="التنزيل من App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="التنزيل من App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-ar" class="landing-store-button is-google" aria-label="احصل عليه من Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="احصل عليه من Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

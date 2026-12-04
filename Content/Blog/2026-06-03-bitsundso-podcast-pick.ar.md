@@ -23,6 +23,6 @@ ogDescription: "اختار Timo Hetzel تطبيق NFC.cool في Bits und so #100
 
 لذا: شكرًا لك يا Timo. وشكرًا لطاقم Bits und so بأكمله. وإن كنت قد وصلت إلى هنا من الحلقة وتريد لمحة سريعة - فإن NFC.cool هو تطبيق المسح الشامل لأجهزة iPhone وiPad وMac. وسوم NFC، ورموز QR، والباركود، والمستندات، والنماذج ثلاثية الأبعاد، وحتى مسح الغرف. كل ذلك متزامن عبر iCloud، وكل ذلك في مكان واحد.
 
-[نزّل NFC.cool Tools لأجهزة iPhone وiPad وMac](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-bitsundso-podcast-pick-en&mt=8)
+[نزّل NFC.cool Tools لأجهزة iPhone وiPad وMac](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-bitsundso-podcast-pick-ar&mt=8)
 
 أردتُ فقط أن أقول شكرًا.

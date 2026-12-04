@@ -61,7 +61,7 @@ J'ouvre l'onglet Réseautage dans NFC.cool Business Card et je vois : qui j'ai r
 
 L'onglet Réseautage part des contacts de votre téléphone. Peu importe donc comment quelqu'un est arrivé dans votre répertoire : sa carte approchée de votre téléphone, un QR code dans une conférence bruyante, ou une carte papier que vous avez saisie vous-même.
 
-Free et Personal incluent une carte, Pro jusqu'à 10 (différents rôles, différents événements, différentes versions de vous), et une équipe jusqu'à 10 par personne. Le contexte reste attaché au contact : vous le conservez quelle que soit la carte que vous avez partagée.
+Free et Personal incluent une carte, Pro jusqu'à 10 (différents rôles, différents événements, différentes versions de vous), et [une équipe](/fr/business-card/teams/) jusqu'à 10 par personne. Le contexte reste attaché au contact : vous le conservez quelle que soit la carte que vous avez partagée.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "NFC-Tap-Zähler - Live-Demo"
 slug: "tap-counter"
-description: "Eine Live-Demo des NFC-Tap-Zählers. Schreibe die URL dieser Seite mit NFC.cool Tools auf einen NFC-Tag, tippe den Tag an und sieh zu, wie sein Zählerstand und seine Tag-ID erscheinen - ganz ohne Server."
+description: "Eine Live-Demo des NFC-Tap-Zählers. Schreibe die URL dieser Seite mit NFC.cool Tools auf einen NFC-Tag, scanne ihn und sieh zu, wie sein Zählerstand und seine Tag-ID erscheinen - ganz ohne Server."
 image: "/assets/images/Blog/count-nfc-tag-scans.webp"
 ---
 
@@ -13,7 +13,7 @@ image: "/assets/images/Blog/count-nfc-tag-scans.webp"
 
 # NFC-Tap-Zähler
 
-Ein NFC-Tag kann seine eigenen Scans zählen - die Zahl steckt im Chip, nicht auf einem Server. Beschreibe einen Tag, der auf diese Seite zeigt, tippe ihn an, und der Live-Zählerstand und die Tag-ID erscheinen in der Karte.
+Ein NFC-Tag kann seine eigenen Scans zählen - die Zahl steckt im Chip, nicht auf einem Server. Beschreibe einen Tag, der auf diese Seite zeigt, scanne ihn, und der Live-Zählerstand und die Tag-ID erscheinen in der Karte.
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-tap-counter-de&mt=8" class="landing-store-button is-apple" aria-label="Im App Store laden" target="_blank" rel="noopener nofollow sponsored">
@@ -42,9 +42,9 @@ Ein NFC-Tag kann seine eigenen Scans zählen - die Zahl steckt im Chip, nicht au
 </div>
 <div class="tap-demo-card tap-demo-empty">
 <p class="tap-demo-label">Live-Demo</p>
-<p class="tap-demo-text">Tippe einen NFC-Tag an, der hierher zeigt, und sein Zählerstand erscheint in dieser Karte.</p>
+<p class="tap-demo-text">Scanne einen NFC-Tag, der hierher zeigt, und sein Zählerstand erscheint in dieser Karte.</p>
 <div class="tap-demo-field">
-<p class="tap-demo-label">Richte deinen Tag auf</p>
+<p class="tap-demo-label">Ziel-URL für deinen Tag</p>
 <p class="tap-demo-value">https://nfc.cool/de/tap-counter/</p>
 </div>
 </div>
@@ -89,7 +89,7 @@ Ein NFC-Tag kann seine eigenen Scans zählen - die Zahl steckt im Chip, nicht au
 
 <article class="page-card">
 <h3>Tags unterscheiden</h3>
-<p>Schreib dieselbe URL auf fünfzig Sticker, und die Tag-ID verrät dir trotzdem, welcher physische angetippt wurde. Ein Link zu verwalten, fünfzig Tags zu erkennen.</p>
+<p>Schreib dieselbe URL auf fünfzig Sticker, und die Tag-ID verrät dir trotzdem, welcher physische gescannt wurde. Ein Link zu verwalten, fünfzig Tags zu erkennen.</p>
 </article>
 
 <article class="page-card">

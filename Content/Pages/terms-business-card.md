@@ -14,7 +14,7 @@ description: "The terms for NFC.cool Business Card, its App Clip, its card pages
 
 The agreement between you and NFC.cool for the Business Card app, its App Clip, your card pages and NFC.cool Business Card for Teams. How we handle personal data is in the [Business Card privacy policy](/privacy/business-card/).
 
-<strong>Last modified: November 6, 2026</strong>
+<strong>Last modified: December 2, 2026</strong>
 
 </div>
 
@@ -203,7 +203,7 @@ If you have a plan we no longer sell, it keeps what it was sold with for as long
 
 <ul>
 <li><strong>Per seat.</strong> NFC.cool Business Card for Teams is bought at business.nfc.cool and paid through Stripe, per seat. Every active person in the team, owners included, uses one seat. A team starts at 2 seats and can have up to 500 when bought online. For more, or to pay by invoice, write to business (at) nfc (dot) cool.</li>
-<li><strong>Price.</strong> Seats are billed monthly or yearly, as chosen when you order, at the start of each period. The price per seat, the currency and the total are shown before you order. Prices include VAT where it applies. If you are a business in another EU country and give a valid VAT number at checkout, we do not charge VAT: you account for it yourself under the reverse-charge rule. Promotion codes apply as their terms state.</li>
+<li><strong>Price.</strong> Seats are billed monthly or yearly, as chosen when you order, at the start of each period. The price per seat, the currency and the total are shown before you order. Seat prices do not include VAT: where it applies, it is added on top and shown before you order. If you are a business in another EU country and give a valid VAT number at checkout, we do not charge VAT: you account for it yourself under the reverse-charge rule. Promotion codes apply as their terms state.</li>
 <li><strong>Free trial.</strong> A new team gets a 14-day free trial. The trial needs a payment card. When it ends, the card is charged for the seats the team has then, and the subscription renews each month or year until it is cancelled. To avoid being charged, cancel before the trial ends. We email the team's owners about 3 days before the trial ends, unless it has already been cancelled.</li>
 <li><strong>One trial per person.</strong> Someone who already had a trial, or who owns a team that was paid for, starts a further team without one. A team that subscribes again after its subscription ended gets no new trial.</li>
 <li><strong>Before the trial.</strong> After setting up a team, you can see your own card in the team's brand for 7 days without a payment card. Inviting others starts with the trial. If no trial starts within those 7 days, that card stops being shown.</li>

@@ -34,9 +34,9 @@ That changed with **iOS 11** (2017), which introduced the **Core NFC** framework
 
 NFC devices operate in one of two roles per interaction: **active** (powered, generates a field) or **passive** (no battery, harvests power from the field). This is the single idea I come back to whenever someone asks me how NFC works.
 
-When you make an Apple Pay payment, your iPhone is the active reader. It generates a radio field at 13.56 MHz. The payment terminal's NFC element wakes up inside that field, identifies itself, and exchanges a small amount of cryptographic payload with your phone. Your card data never leaves the **Secure Element** - a dedicated, hardware-isolated chip on the phone. What goes out is a one-time token.
+When you make an Apple Pay payment, the payment terminal is the active reader. It generates a radio field at 13.56 MHz. Your iPhone behaves like a contactless card inside that field (card emulation), identifies itself, and exchanges a small amount of cryptographic data with the terminal. Your card data never leaves the **Secure Element** - a dedicated, hardware-isolated chip on the phone. What goes out is a one-time token.
 
-When you tap an NFC sticker on a poster, the roles flip. The poster's tag is passive - it has no battery. Your iPhone's reader powers it, the tag responds with whatever NDEF records are stored on it, and iOS decides what to do (open a URL, launch an app, show a contact card, trigger a Shortcut). That second half - the tag side - is the part NFC.cool lives in, and if you want to see it in action without installing anything, you can [read NFC tags straight from your browser](/online-nfc-reader/) on Android.
+When you tap an NFC sticker on a poster, the roles flip. The poster's tag is passive - it has no battery. Now your iPhone is the reader: it powers the tag, the tag responds with whatever NDEF records are stored on it, and iOS decides what to do (open a URL, launch an app, show a contact card, trigger a Shortcut). That second half - the tag side - is the part NFC.cool lives in, and if you want to see it in action without installing anything, you can [read NFC tags straight from your browser](/online-nfc-reader/) on Android.
 
 ---
 
@@ -61,7 +61,7 @@ Two layers of defence are worth mentioning, and they're the two I find myself ex
 - **Range.** A few centimetres is hard to intercept without a noticeable antenna - this is the original threat model NFC was designed around.
 - **Tokenisation.** Apple Pay never transmits your real card number. Each transaction uses a Device Account Number plus a one-time cryptogram, generated inside the Secure Element. Even a compromised terminal can't replay it.
 
-For tag reading, the threat surface is different - the tag itself is the thing being trusted. If you control what's on the tag (your own home automations, your business card), you're fine. If you tap a random tag in a public space, you should still see a confirmation prompt in iOS before anything happens. When I do need a tag to actually hold a secret rather than just point at one, I reach for cryptographic tags, and I covered that in [storing safe, encrypted secrets on NFC tags](/blog/nfc-safe-encrypted-secrets/).
+For tag reading, the threat surface is different - the tag itself is the thing being trusted. If you control what's on the tag (your own home automations, [your business card](/business-card/)), you're fine. If you tap a random tag in a public space, you should still see a confirmation prompt in iOS before anything happens. When I do need a tag to actually hold a secret rather than just point at one, I reach for cryptographic tags, and I covered that in [storing safe, encrypted secrets on NFC tags](/blog/nfc-safe-encrypted-secrets/).
 
 ---
 

@@ -57,7 +57,7 @@ Your iPhone needs an app to write data to tags. Apple's built-in NFC support han
 
 This is the part I've spent years on, so I'll be upfront about my bias: **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8)** is purpose-built for exactly this, on both iPhone and [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-en). It supports writing all standard NDEF record types - URLs, text, Wi-Fi configurations, contacts, and more - with a clean interface that shows exactly how much tag memory you're using. It also lets you lock tags, read technical details, and automate writing through iOS Shortcuts. You can see the full feature list on the [NFC reader and writer page](/features/nfc-reader-writer/).
 
-Other options exist (like Apple's Shortcuts app for basic URL writing), but a dedicated NFC app gives you more control over what you write and how.
+Other NFC apps exist too, but you do need one: Apple's Shortcuts app cannot write tags on its own, and a dedicated NFC app gives you control over what you write and how.
 
 ---
 
@@ -99,7 +99,7 @@ The most common use, and the one I reach for most. Write any web address, and ta
 
 **Practical uses:**
 - Restaurant menu link on a table tag
-- Portfolio or LinkedIn profile on a business card
+- Portfolio or LinkedIn profile on a [business card](/business-card/)
 - Product page link on retail shelf tags
 - Feedback form link at reception
 
@@ -173,25 +173,25 @@ Some apps can write custom NDEF records that trigger specific app actions. For e
 </ol>
 </figure>
 
-This is where things get fun for me. Apple's **Shortcuts** app has built-in NFC writing support, and NFC.cool Tools extends it further with its own Shortcuts actions.
+This is where things get fun for me. Apple's **Shortcuts** app can react to an NFC tag, but it has no action that writes one. NFC.cool Tools adds the writing with its own Shortcuts actions.
 
-### Basic URL Writing with Shortcuts
+### Run a Shortcut When You Tap a Tag
 
-1. Open the **Shortcuts** app
-2. Create a new shortcut
-3. Search for the **"Set NFC Tag"** action (under Scripting → NFC)
-4. Configure what to write (URL, text, etc.)
-5. Run the shortcut and tap a tag
+1. Open the **Shortcuts** app and go to **Automation**
+2. Tap **+** and choose **NFC**
+3. Tap **Scan** and hold your iPhone to the tag, then give it a name
+4. Pick the shortcut or actions to run
+5. Turn on **Run Immediately** if you don't want to confirm each time
 
-This is useful for batch-writing multiple tags with the same data.
+iOS recognizes the tag by its serial number and never writes to it, so this works with any tag, even one that already holds data.
 
 ### NFC.cool Tools Shortcuts Integration
 
 NFC.cool Tools adds its own Shortcuts actions, giving you more options:
 
-- **Write Tag** - Write any supported record type programmatically
-- **Read Tag** - Scan and return tag data to your shortcut
-- **Scan History** - Access your recent scan results
+- **Write NFC tag** - writes text or a link to a tag; links, phone numbers, email addresses, contacts and Wi-Fi networks go in the format other phones understand
+- **Scan and return** - reads a tag and hands its contents and serial number to your shortcut
+- **Get last scanned NFC tag** - returns the content of the tag you scanned most recently
 
 This opens up automation possibilities. For example, you could create a shortcut that:
 1. Asks for a product name
@@ -330,7 +330,7 @@ Within **2-4 cm** (about 1-2 inches). The NFC antenna is at the top edge of the 
 
 ### Can I write to NFC tags without an app?
 
-iOS Shortcuts has a built-in "Set NFC Tag" action for basic writes (URLs, text). But for Wi-Fi credentials, contacts, and more complex records, you'll need an app like NFC.cool Tools.
+Not with iOS alone. The Shortcuts app can run an automation when you tap a tag, but it has no action that writes one. To write a link, text, Wi-Fi credentials or a contact, you need an app like NFC.cool Tools.
 
 ### Do NFC tags need batteries?
 

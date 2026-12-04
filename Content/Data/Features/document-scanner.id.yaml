@@ -59,7 +59,7 @@ specs:
   - title: "Pengenalan"
     items:
       - "OCR framework iOS Vision"
-      - "Skrip Latin, Sirilik, Yunani"
+      - "Aksara Latin, Sirilik, Arab, Mandarin, Jepang, Korea, Thai, dan Dewanagari"
       - "Pengenalan tulisan tangan"
       - "Deteksi multi-bahasa"
       - "Teks yang dikenali dapat diedit setelah pemindaian"
@@ -96,7 +96,7 @@ faq:
   - question: "Apakah OCR bekerja offline?"
     answer: "Ya. iOS Vision menangani OCR sepenuhnya di perangkat. Anda bisa memindai dan melakukan OCR dokumen di pesawat, di pedalaman, di mana saja."
   - question: "Bahasa apa yang didukung OCR?"
-    answer: "iOS Vision saat ini mengenali bahasa Inggris, Prancis, Italia, Jerman, Spanyol, Portugis, dan Mandarin Sederhana. Pengenalan tulisan tangan juga didukung."
+    answer: "Di iOS terbaru, framework Vision Apple mengenali lebih dari 30 bahasa, di antaranya bahasa Inggris, Spanyol, Prancis, Jerman, Italia, Portugis, Belanda, Polandia, Turki, Rusia, Ukraina, Arab, Mandarin, Jepang, Korea, Thai, Vietnam, Indonesia, dan Hindi. Versi iOS yang lebih lama mengenali lebih sedikit. Tulisan tangan juga dikenali."
   - question: "Seberapa akurat OCR-nya?"
     answer: "Sangat tinggi untuk teks cetak. Akurasi tulisan tangan tergantung pada kerapian dan kontras. Anda dapat mengedit teks yang dikenali setelah pemindaian."
   - question: "Di mana dokumen yang dipindai disimpan?"

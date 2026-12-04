@@ -246,7 +246,7 @@ Type A 芯片应答手机时，会发出两个小小的值：**ATQA** 和 **SAK*
 | 10 | telnet:// | 22 | urn:epc: |
 | 11 | imap: | 23 | urn:nfc: |
 
-所以 `https://nfc.cool/` 会被存成字节 04 加上 `nfc.cool/`：一个十七个字符的 URL，负载只占九个字节。NXP 自己的 NTAG 5 数据手册里附了一个例子：`D1 01 0C 55 01` 后接 `nxp.com/nfc`，解码出来就是 `http://www.nxp.com/nfc`。
+所以 `https://nfc.cool/` 会被存成字节 04 加上 `nfc.cool/`：一个十七个字符的 URL，负载只占十个字节。NXP 自己的 NTAG 5 数据手册里附了一个例子：`D1 01 0C 55 01` 后接 `nxp.com/nfc`，解码出来就是 `http://www.nxp.com/nfc`。
 
 ### 记录外面的那层信封
 

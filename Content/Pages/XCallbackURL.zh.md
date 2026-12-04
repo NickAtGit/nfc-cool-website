@@ -55,13 +55,13 @@ NFC.cool 会切换到前台，显示由谁接收标签的 ID，然后开始扫�
 
 <article class="page-card">
 <h3><code>x-post</code></h3>
-<p>NFC.cool 以 JSON 形式把结果 POST 到这里。</p>
+<p>NFC.cool 以 JSON 形式把结果 POST 到这里。每一种结果都会立即送达这里，包括失败和取消。</p>
 <p><strong>是否必填:</strong> <code>x-get</code>、<code>x-post</code> 或 <code>x-success</code> 之一</p>
 </article>
 
 <article class="page-card">
 <h3><code>x-success</code></h3>
-<p>读取成功后打开，并附加 <code>uid</code>、<code>ndef</code> 和 <code>state</code>。与 <code>x-get</code> 或 <code>x-post</code> 同时使用时，它只会收到 <code>state</code>：UID 只发送到向用户展示过的那台服务器，不会发往别处。</p>
+<p>读取成功后打开，并附加 <code>uid</code>、<code>ndef</code> 和 <code>state</code>。与 <code>x-get</code> 或 <code>x-post</code> 同时使用时，它会按原样打开，不附加任何内容：UID 和 <code>state</code> 只发送到向用户展示过的那台服务器。可用它把用户带回你的 App。</p>
 <p><strong>是否必填:</strong> <code>x-get</code>、<code>x-post</code> 或 <code>x-success</code> 之一</p>
 </article>
 
@@ -171,7 +171,16 @@ Content-Type: application/json
 {"uid":"04A1B2C3D4E5F6","state":"7f3c9a","readAt":"2026-11-19T09:30:00Z","ndef":"0QEFVAJkZUhp"}
 ```
 
-请在 20 秒内返回任意 2xx 状态码。其他任何情况都视为失败：用户可以重新发送，关闭 NFC.cool 时会向 `x-error` 报告 `delivery-failed`。如果发起读取的页面无法通过 URL 重新打开（例如其他 App 内的 Web 视图），请使用 `x-post`；用户可以通过 iOS 在左上角显示的链接返回。
+```
+POST https://your-server.example/api/uid
+Content-Type: application/json
+
+{"error":"business-plan-required","state":"7f3c9a"}
+```
+
+失败和取消也会 POST 过来，代码与 `x-get` 相同，另外还有 `delivery-failed`：UID 未能发送、用户随后关闭 NFC.cool 时发送。每次尝试只会收到一次 POST。出现 `cancelled` 或 `scan-failed` 后，用户可以重试，之后若读取成功，会 POST `uid`：同一个 `state` 请以最新一次 POST 为准。发送失败的错误 POST 不会重发。
+
+请在 20 秒内返回任意 2xx 状态码。其他任何情况都视为失败：用户可以重新发送，关闭 NFC.cool 时会向 `x-error` 报告 `delivery-failed`。如果发起读取的页面无法通过 URL 重新打开（例如其他 App 内的 Web 视图），请使用 `x-post`；如果设置了 `x-success`，用户会通过它返回，否则可以通过 iOS 在左上角显示的链接返回。
 
 NFC.cool 在 `x-get` 和 `x-post` 中都不会发送 Cookie。请通过你放在链接里的一次性 `state` 来识别请求。
 

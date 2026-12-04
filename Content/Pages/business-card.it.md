@@ -1,6 +1,7 @@
 ---
 title: "Biglietto da visita digitale gratis: app NFC e QR"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "Crea gratis un biglietto da visita digitale sul telefono. Condividilo via NFC, codice QR, App Clip o Apple Wallet e chi lo riceve ti salva con un tocco."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---
@@ -13,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # App per biglietti da visita digitali
 
-NFC.cool Business Card porta il tuo biglietto sul telefono, per privati e team. Condividilo via NFC o con un codice QR e chi lo riceve ti salva con un tocco.
+NFC.cool Business Card è un biglietto da visita digitale e NFC gratuito sul telefono, per privati e team. Condividilo via NFC o con un codice QR e chi lo riceve ti salva con un tocco.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card su iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} valutazioni)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card su iPhone, in tutto il mondo ({{RATINGS_BUSINESS_CARD_COUNT}} valutazioni)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-it&mt=8" class="landing-store-button is-apple" aria-label="Scarica dall'App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -26,7 +27,6 @@ NFC.cool Business Card porta il tuo biglietto sul telefono, per privati e team. 
 </a>
 {{TEAM_BUTTON}}
 </div>
-
 
 </div>
 
@@ -43,31 +43,6 @@ NFC.cool Business Card porta il tuo biglietto sul telefono, per privati e team. 
 ## Cos'è un biglietto da visita digitale?
 
 Un biglietto da visita digitale raccoglie i tuoi contatti in un link: nome, ruolo, telefono, email, sito web e profili social in un'unica pagina. Invece di consegnare un cartoncino, lo condividi via NFC o con un codice QR, e l'altra persona ti salva in rubrica con un tocco. Non le serve nessuna app. Quando cambi numero o ruolo, modifichi il biglietto una volta sola e ogni tag e codice QR già condiviso mostra i dati aggiornati.
-
-</section>
-
-<section class="page-section">
-
-## Come creare il biglietto da visita digitale
-
-<div class="page-cards-grid promo-steps">
-<article class="page-card"><span class="promo-step">1</span><h3>Scarica l'app</h3><p>NFC.cool Business Card è gratis su <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-it&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> e <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-it" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
-<article class="page-card"><span class="promo-step">2</span><h3>Compila il biglietto</h3><p>Inserisci i tuoi dati o importa un contatto che hai già, poi aggiungi logo e colori.</p></article>
-<article class="page-card"><span class="promo-step">3</span><h3>Condividilo</h3><p>Chi lo riceve avvicina il telefono al biglietto NFC, inquadra il codice QR o apre il link. Puoi anche aggiungerlo ad Apple Wallet su iPhone o a Google Wallet su Android.</p></article>
-</div>
-
-</section>
-
-<section class="page-section">
-
-## NFC o QR?
-
-<div class="page-cards-grid">
-<article class="page-card"><h3>Tocco NFC</h3><p>La via più veloce. Basta avvicinare il telefono al biglietto o al tag e i tuoi dati si aprono subito.</p></article>
-<article class="page-card"><h3>Codice QR</h3><p>Funziona su qualsiasi telefono con fotocamera, anche su quelli senza NFC.</p></article>
-</div>
-
-Usali entrambi. Li confronto in [biglietto da visita NFC o codice QR](/it/blog/nfc-business-card-vs-qr-code/).
 
 </section>
 
@@ -95,6 +70,31 @@ Usali entrambi. Li confronto in [biglietto da visita NFC o codice QR](/it/blog/n
 </div>
 </section>
 </div>
+
+<section class="page-section">
+
+## Come creare il biglietto da visita digitale
+
+<div class="page-cards-grid promo-steps">
+<article class="page-card"><span class="promo-step">1</span><h3>Scarica l'app</h3><p>NFC.cool Business Card è gratis su <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-it&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> e <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-it" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
+<article class="page-card"><span class="promo-step">2</span><h3>Compila il biglietto</h3><p>Inserisci i tuoi dati o importa un contatto che hai già, poi aggiungi logo e colori.</p></article>
+<article class="page-card"><span class="promo-step">3</span><h3>Condividilo</h3><p>Chi lo riceve avvicina il telefono al biglietto NFC, inquadra il codice QR o apre il link. Puoi anche aggiungerlo ad Apple Wallet su iPhone o a Google Wallet su Android.</p></article>
+</div>
+
+</section>
+
+<section class="page-section">
+
+## NFC o QR?
+
+<div class="page-cards-grid">
+<article class="page-card"><h3>Tocco NFC</h3><p>La via più veloce. Basta avvicinare il telefono al biglietto o al tag e i tuoi dati si aprono subito.</p></article>
+<article class="page-card"><h3>Codice QR</h3><p>Funziona su qualsiasi telefono con fotocamera, anche su quelli senza NFC.</p></article>
+</div>
+
+Usali entrambi. Li confronto in [biglietto da visita NFC o codice QR](/it/blog/nfc-business-card-vs-qr-code/).
+
+</section>
 
 <section class="page-section">
 
@@ -291,9 +291,17 @@ Un biglietto personale appartiene a una persona sola. In un team i biglietti app
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">Pronto a creare il tuo team?</h2>
+<h2 class="landing-cta-title">Crea gratis il tuo biglietto da visita digitale</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-it&mt=8" class="landing-store-button is-apple" aria-label="Scarica dall'App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Scarica dall'App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-it" class="landing-store-button is-google" aria-label="Disponibile su Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Disponibile su Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

@@ -1,6 +1,7 @@
 ---
 title: "Безкоштовна цифрова візитівка з NFC і QR-кодом"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "Створи безкоштовну цифрову візитівку в телефоні. Ділися дотиком NFC, QR-кодом, App Clip або Apple Wallet, а тебе збережуть одним натисканням."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---
@@ -13,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # Застосунок цифрової візитівки
 
-NFC.cool Business Card переносить твою візитівку в телефон, для однієї людини чи цілої команди. Ділися нею дотиком NFC або через QR-код, а співрозмовник збереже тебе в контакти одним натисканням.
+NFC.cool Business Card дає тобі безкоштовну цифрову та NFC-візитівку в телефоні, для однієї людини чи цілої команди. Ділися нею дотиком NFC або через QR-код, а співрозмовник збереже тебе в контакти одним натисканням.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card на iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} оцінок)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card на iPhone, у всьому світі ({{RATINGS_BUSINESS_CARD_COUNT}} оцінок)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-uk&mt=8" class="landing-store-button is-apple" aria-label="Завантажити в App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -26,7 +27,6 @@ NFC.cool Business Card переносить твою візитівку в те�
 </a>
 {{TEAM_BUTTON}}
 </div>
-
 
 </div>
 
@@ -43,31 +43,6 @@ NFC.cool Business Card переносить твою візитівку в те�
 ## Що таке цифрова візитівка?
 
 Цифрова візитівка збирає твої контакти в одне посилання: ім'я, посада, телефон, пошта, сайт і профілі в соцмережах на одній сторінці. Паперову картку більше не простягаєш: ділишся візитівкою дотиком NFC або через QR-код, а співрозмовник зберігає тебе в контакти одним натисканням. Застосунок йому не потрібен. Змінився номер чи посада? Редагуєш візитівку один раз, і кожна мітка й кожен QR-код, які ти вже роздаєш, показують нові дані.
-
-</section>
-
-<section class="page-section">
-
-## Як створити цифрову візитівку
-
-<div class="page-cards-grid promo-steps">
-<article class="page-card"><span class="promo-step">1</span><h3>Встанови застосунок</h3><p>NFC.cool Business Card безкоштовний на <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-uk&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> і <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-uk" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
-<article class="page-card"><span class="promo-step">2</span><h3>Заповни візитівку</h3><p>Впиши свої дані або імпортуй контакт, який уже маєш, а потім додай логотип і кольори.</p></article>
-<article class="page-card"><span class="promo-step">3</span><h3>Поділися візитівкою</h3><p>Співрозмовник підносить телефон до NFC-картки, сканує QR-код або відкриває посилання. А ще візитівку можна додати в Apple Wallet на iPhone або в Google Wallet на Android.</p></article>
-</div>
-
-</section>
-
-<section class="page-section">
-
-## NFC чи QR?
-
-<div class="page-cards-grid">
-<article class="page-card"><h3>Дотик NFC</h3><p>Найшвидший спосіб. Співрозмовник підносить телефон до твоєї картки чи мітки, і візитівка відкривається.</p></article>
-<article class="page-card"><h3>QR-код</h3><p>Працює на будь-якому телефоні з камерою, навіть без NFC.</p></article>
-</div>
-
-Використовуй обидва. Детально я порівнюю їх у статті [NFC-візитівка чи QR-код](/uk/blog/nfc-business-card-vs-qr-code/).
 
 </section>
 
@@ -95,6 +70,31 @@ NFC.cool Business Card переносить твою візитівку в те�
 </div>
 </section>
 </div>
+
+<section class="page-section">
+
+## Як створити цифрову візитівку
+
+<div class="page-cards-grid promo-steps">
+<article class="page-card"><span class="promo-step">1</span><h3>Встанови застосунок</h3><p>NFC.cool Business Card безкоштовний на <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-uk&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> і <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-uk" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
+<article class="page-card"><span class="promo-step">2</span><h3>Заповни візитівку</h3><p>Впиши свої дані або імпортуй контакт, який уже маєш, а потім додай логотип і кольори.</p></article>
+<article class="page-card"><span class="promo-step">3</span><h3>Поділися візитівкою</h3><p>Співрозмовник підносить телефон до NFC-картки, сканує QR-код або відкриває посилання. А ще візитівку можна додати в Apple Wallet на iPhone або в Google Wallet на Android.</p></article>
+</div>
+
+</section>
+
+<section class="page-section">
+
+## NFC чи QR?
+
+<div class="page-cards-grid">
+<article class="page-card"><h3>Дотик NFC</h3><p>Найшвидший спосіб. Співрозмовник підносить телефон до твоєї картки чи мітки, і візитівка відкривається.</p></article>
+<article class="page-card"><h3>QR-код</h3><p>Працює на будь-якому телефоні з камерою, навіть без NFC.</p></article>
+</div>
+
+Використовуй обидва. Детально я порівнюю їх у статті [NFC-візитівка чи QR-код](/uk/blog/nfc-business-card-vs-qr-code/).
+
+</section>
 
 <section class="page-section">
 
@@ -291,9 +291,17 @@ NFC.cool Business Card переносить твою візитівку в те�
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">Час налаштувати команду?</h2>
+<h2 class="landing-cta-title">Створи безкоштовну цифрову візитівку</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-uk&mt=8" class="landing-store-button is-apple" aria-label="Завантажити в App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Завантажити в App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-uk" class="landing-store-button is-google" aria-label="Завантажити в Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Завантажити в Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

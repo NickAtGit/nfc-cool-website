@@ -336,11 +336,13 @@ struct FeaturePageRenderer: Renderer {
    }
 
    /// Kicker label for a related-reading card, derived from the link target:
-   /// blog posts read as "Article", feature pages as "Feature", anything else
-   /// (e.g. the interactive /online-nfc-reader/) as "Tool".
+   /// blog posts read as "Article", feature pages as "Feature", the Business
+   /// Card app's page as "App", anything else (e.g. the interactive
+   /// /online-nfc-reader/) as "Tool".
    private func relatedReadingKicker(for url: String) -> String {
       if url.hasPrefix("/blog/") { return "Article" }
       if url.hasPrefix("/features/") { return "Feature" }
+      if url.hasPrefix("/business-card/") { return "App" }
       return "Tool"
    }
 

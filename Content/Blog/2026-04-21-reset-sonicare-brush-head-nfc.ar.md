@@ -75,7 +75,7 @@ ogDescription: "كل رأس فرشاة Sonicare يحتوي على شريحة NFC
 4. يعرض التطبيق **مؤشّرًا بالنسبة المئوية** لمقدار ما استهلكه الرأس من عمره، مع الزمن المُستخدَم والمتبقّي أسفله
 5. انقر على **إعادة ضبط المؤقّت** لإعادة عدّاد الاستخدام إلى الصفر، أو امسح رأسًا آخر
 
-متوفّر الآن على [iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-reset-sonicare-brush-head-nfc-en&mt=8) و[Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-reset-sonicare-brush-head-nfc-en).
+متوفّر الآن على [iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-reset-sonicare-brush-head-nfc-ar&mt=8) و[Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-reset-sonicare-brush-head-nfc-ar).
 
 ---
 
@@ -103,4 +103,4 @@ ogDescription: "كل رأس فرشاة Sonicare يحتوي على شريحة NFC
 - [مولّد كلمة المرور من Aaron Christophel](https://gist.github.com/atc1441/41af75048e4c22af1f5f0d4c1d94bb56) - الخوارزمية المستخرجة من البرنامج الثابت لـ Sonicare
 - [خريطة ذاكرة NTAG213 من mbirth](https://blog.mbirth.uk/2026/03/29/sonicare-brush-head-nfc-data.html) - توثيق مفصّل لكل بايت على الشريحة
 
-*لديك رأس فرشاة Sonicare تريد فحصه؟ [نزّل NFC.cool Tools لـ iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-reset-sonicare-brush-head-nfc-en&mt=8) أو [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-reset-sonicare-brush-head-nfc-en) واطّلع على ما ظلّت فرشاتك تتتبّعه.*
+*لديك رأس فرشاة Sonicare تريد فحصه؟ [نزّل NFC.cool Tools لـ iPhone](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-reset-sonicare-brush-head-nfc-ar&mt=8) أو [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-reset-sonicare-brush-head-nfc-ar) واطّلع على ما ظلّت فرشاتك تتتبّعه.*

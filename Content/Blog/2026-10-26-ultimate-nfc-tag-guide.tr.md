@@ -246,7 +246,7 @@ URI kaydının tek zekice yanı önek baytı. `https://` yazmak yerine ilk yük 
 | 10 | telnet:// | 22 | urn:epc: |
 | 11 | imap: | 23 | urn:nfc: |
 
-Yani `https://nfc.cool/`, 04 baytı ve ardından `nfc.cool/` olarak saklanır: on yedi karakterlik URL için dokuz baytlık yük. NXP'nin kendi NTAG 5 veri sayfası örnek olarak `D1 01 0C 55 01` ve ardından `nxp.com/nfc` veriyor; çözüldüğünde `http://www.nxp.com/nfc` çıkıyor.
+Yani `https://nfc.cool/`, 04 baytı ve ardından `nfc.cool/` olarak saklanır: on yedi karakterlik URL için on baytlık yük. NXP'nin kendi NTAG 5 veri sayfası örnek olarak `D1 01 0C 55 01` ve ardından `nxp.com/nfc` veriyor; çözüldüğünde `http://www.nxp.com/nfc` çıkıyor.
 
 ### Kaydın etrafındaki zarf
 
@@ -326,7 +326,7 @@ Classic 1K'da her biri 16 baytlık 4 bloktan oluşan 16 sektör var. Her sektör
 
 | İş | Çip | Neden | NFC.cool desteği |
 | --- | --- | --- | --- |
-| bağlantı, Wi-Fi ağı, kısayol tetikleyicisi, bir eşyaya yapışan etiket | NTAG213 | 131 karakter URL, parola, sayaç, sekiz sent | iPhone, Android, iPad ve Mac'te tam |
+| bağlantı, Wi-Fi ağı, kestirme tetikleyicisi, bir eşyaya yapışan etiket | NTAG213 | 131 karakter URL, parola, sayaç, sekiz sent | iPhone, Android, iPad ve Mac'te tam |
 | kişi kartı, daha uzun bağlantı, büyüme payı gereken her şey | NTAG216 | 859 karakter, aynı özellikler, testlerimi üzerinde yaptığım çip | tam |
 | Amiibo | NTAG215 | konsol tam olarak bu çipi ve onun 504 baytını arar | iki platformda da yedekleme ve geri yükleme |
 | posterde, kartvizitte, demo cihazında okutmaları saymak | NTAG213, 215 ya da 216 | donanım okuma sayacı ve ASCII aynası; uygulamanın okutma sayacının desteklediği üç çip de bunlar | iki platformda da [okutma sayacı](/tr/blog/count-nfc-tag-scans/) |

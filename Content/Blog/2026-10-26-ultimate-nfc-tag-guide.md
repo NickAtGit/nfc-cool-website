@@ -246,7 +246,7 @@ The prefix byte is the one clever thing in the URI record. Instead of spelling o
 | 10 | telnet:// | 22 | urn:epc: |
 | 11 | imap: | 23 | urn:nfc: |
 
-So `https://nfc.cool/` is stored as the byte 04 followed by `nfc.cool/`: nine bytes of payload for a seventeen-character URL. NXP's own NTAG 5 datasheet ships the example `D1 01 0C 55 01` followed by `nxp.com/nfc`, which decodes to `http://www.nxp.com/nfc`.
+So `https://nfc.cool/` is stored as the byte 04 followed by `nfc.cool/`: ten bytes of payload for a seventeen-character URL. NXP's own NTAG 5 datasheet ships the example `D1 01 0C 55 01` followed by `nxp.com/nfc`, which decodes to `http://www.nxp.com/nfc`.
 
 ### The envelope around the record
 

@@ -1,6 +1,7 @@
 ---
 title: "NFC・QR対応の無料デジタル名刺アプリ"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "スマホで無料のデジタル名刺を作成。NFCタッチ、QRコード、App Clip、Apple Walletで渡せて、相手はワンタップであなたを保存できます。"
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---
@@ -13,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # デジタル名刺アプリ
 
-NFC.cool Business Cardなら、名刺をスマホの中に。個人にも、チームにも。NFCタッチやQRコードで渡せて、相手はワンタップであなたを保存できます。
+NFC.cool Business Cardは、スマホで使える無料のデジタル名刺・NFC名刺です。個人にも、チームにも。NFCタッチやQRコードで渡せて、相手はワンタップであなたを保存できます。
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card(iPhone・{{RATINGS_BUSINESS_CARD_COUNT}}件)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card(iPhone・全世界・{{RATINGS_BUSINESS_CARD_COUNT}}件)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ja&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -26,7 +27,6 @@ NFC.cool Business Cardなら、名刺をスマホの中に。個人にも、チ�
 </a>
 {{TEAM_BUTTON}}
 </div>
-
 
 </div>
 
@@ -43,31 +43,6 @@ NFC.cool Business Cardなら、名刺をスマホの中に。個人にも、チ�
 ## デジタル名刺とは？
 
 デジタル名刺は、あなたの連絡先をまとめたリンクです。名前、肩書き、電話番号、メールアドレス、Webサイト、SNSのプロフィールが1ページにまとまります。紙の名刺を渡す代わりにNFCタッチやQRコードで共有すれば、相手はワンタップであなたを連絡先に保存できます。相手側にアプリは必要ありません。電話番号や肩書きが変わっても、カードを一度編集するだけで、これまでに渡したすべてのタグとQRコードに新しい情報が表示されます。
-
-</section>
-
-<section class="page-section">
-
-## デジタル名刺の作り方
-
-<div class="page-cards-grid promo-steps">
-<article class="page-card"><span class="promo-step">1</span><h3>アプリを入手</h3><p>NFC.cool Business Cardは<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ja&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a>でも<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-ja" target="_blank" rel="noopener nofollow sponsored">Android</a>でも無料です。</p></article>
-<article class="page-card"><span class="promo-step">2</span><h3>名刺を作成</h3><p>情報を入力するか、すでにある連絡先を読み込んで、ロゴや色を加えます。</p></article>
-<article class="page-card"><span class="promo-step">3</span><h3>名刺を共有</h3><p>相手がスマホをNFCカードにかざす、QRコードを読み取る、リンクを開く、のどれでも名刺が届きます。iPhoneならApple Wallet、AndroidならGoogle Walletにも追加できます。</p></article>
-</div>
-
-</section>
-
-<section class="page-section">
-
-## NFCとQR、どちらがいい？
-
-<div class="page-cards-grid">
-<article class="page-card"><h3>NFCタッチ</h3><p>いちばん速い方法です。相手がスマホをカードやタグに近づけるだけで、あなたの名刺が開きます。</p></article>
-<article class="page-card"><h3>QRコード</h3><p>カメラ付きのスマホならどれでも読み取れるので、NFC非対応の機種にも渡せます。</p></article>
-</div>
-
-両方使うのがおすすめです。2つの違いは[NFC名刺とQRコードの比較記事](/ja/blog/nfc-business-card-vs-qr-code/)で詳しく書いています。
 
 </section>
 
@@ -95,6 +70,31 @@ NFC.cool Business Cardなら、名刺をスマホの中に。個人にも、チ�
 </div>
 </section>
 </div>
+
+<section class="page-section">
+
+## デジタル名刺の作り方
+
+<div class="page-cards-grid promo-steps">
+<article class="page-card"><span class="promo-step">1</span><h3>アプリを入手</h3><p>NFC.cool Business Cardは<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ja&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a>でも<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-ja" target="_blank" rel="noopener nofollow sponsored">Android</a>でも無料です。</p></article>
+<article class="page-card"><span class="promo-step">2</span><h3>名刺を作成</h3><p>情報を入力するか、すでにある連絡先を読み込んで、ロゴや色を加えます。</p></article>
+<article class="page-card"><span class="promo-step">3</span><h3>名刺を共有</h3><p>相手がスマホをNFCカードにかざす、QRコードを読み取る、リンクを開く、のどれでも名刺が届きます。iPhoneならApple Wallet、AndroidならGoogle Walletにも追加できます。</p></article>
+</div>
+
+</section>
+
+<section class="page-section">
+
+## NFCとQR、どちらがいい？
+
+<div class="page-cards-grid">
+<article class="page-card"><h3>NFCタッチ</h3><p>いちばん速い方法です。相手がスマホをカードやタグに近づけるだけで、あなたの名刺が開きます。</p></article>
+<article class="page-card"><h3>QRコード</h3><p>カメラ付きのスマホならどれでも読み取れるので、NFC非対応の機種にも渡せます。</p></article>
+</div>
+
+両方使うのがおすすめです。2つの違いは[NFC名刺とQRコードの比較記事](/ja/blog/nfc-business-card-vs-qr-code/)で詳しく書いています。
+
+</section>
 
 <section class="page-section">
 
@@ -291,9 +291,17 @@ NFC.cool Business Cardなら、名刺をスマホの中に。個人にも、チ�
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">チームで使い始めませんか？</h2>
+<h2 class="landing-cta-title">無料のデジタル名刺を作ろう</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-ja&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Download on the App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-ja" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Get it on Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

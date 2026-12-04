@@ -57,7 +57,7 @@ Votre iPhone a besoin d'une app pour écrire des données sur les tags. La prise
 
 C'est la partie sur laquelle j'ai passé des années, alors je vais être franc sur mon parti pris : **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-fr&mt=8)** est conçu exactement pour ça, à la fois sur iPhone et sur [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-fr). Il permet d'écrire tous les types d'enregistrements NDEF standard - URL, texte, configurations Wi-Fi, contacts et plus encore - avec une interface épurée qui indique précisément la quantité de mémoire du tag que vous utilisez. Il permet aussi de verrouiller les tags, de lire les détails techniques et d'automatiser l'écriture via les Raccourcis iOS. Vous pouvez voir la liste complète des fonctionnalités sur la [page lecteur et enregistreur NFC](/fr/features/nfc-reader-writer/).
 
-D'autres options existent (comme l'app Raccourcis d'Apple pour l'écriture basique d'URL), mais une app NFC dédiée vous donne plus de contrôle sur ce que vous écrivez et comment.
+D'autres apps NFC existent aussi, mais il vous en faut une : l'app Raccourcis d'Apple ne sait pas écrire de tags à elle seule, et une app NFC dédiée vous donne le contrôle sur ce que vous écrivez et comment.
 
 ---
 
@@ -99,7 +99,7 @@ L'usage le plus courant, et celui vers lequel je me tourne le plus. Écrivez n'i
 
 **Usages pratiques :**
 - Lien vers le menu d'un restaurant sur un tag posé sur la table
-- Portfolio ou profil LinkedIn sur une carte de visite
+- Portfolio ou profil LinkedIn sur une [carte de visite](/fr/business-card/)
 - Lien vers une fiche produit sur les tags des rayons en magasin
 - Lien vers un formulaire d'avis à l'accueil
 
@@ -173,25 +173,25 @@ Certaines apps peuvent écrire des enregistrements NDEF personnalisés qui décl
 </ol>
 </figure>
 
-C'est là que ça devient amusant pour moi. L'app **Raccourcis** d'Apple prend en charge l'écriture NFC de manière native, et NFC.cool Tools va plus loin avec ses propres actions Raccourcis.
+C'est là que ça devient amusant pour moi. L'app **Raccourcis** d'Apple sait réagir à un tag NFC, mais n'a aucune action pour en écrire un. NFC.cool Tools ajoute l'écriture avec ses propres actions Raccourcis.
 
-### Écriture basique d'URL avec Raccourcis
+### Lancer un raccourci quand vous approchez un tag
 
-1. Ouvrez l'app **Raccourcis**
-2. Créez un nouveau raccourci
-3. Recherchez l'action **« Écrire un tag NFC »** (sous Scripts → NFC)
-4. Configurez ce que vous voulez écrire (URL, texte, etc.)
-5. Exécutez le raccourci et approchez un tag
+1. Ouvrez l'app **Raccourcis** et allez dans **Automatisation**
+2. Touchez **+** et choisissez **NFC**
+3. Touchez **Scanner**, approchez votre iPhone du tag, puis donnez-lui un nom
+4. Choisissez le raccourci ou les actions à exécuter
+5. Activez **Exécuter immédiatement** si vous ne voulez pas confirmer à chaque fois
 
-C'est pratique pour écrire en série plusieurs tags avec les mêmes données.
+iOS reconnaît le tag à son numéro de série et n'écrit jamais dessus : cela fonctionne donc avec n'importe quel tag, même s'il contient déjà des données.
 
 ### Intégration Raccourcis de NFC.cool Tools
 
 NFC.cool Tools ajoute ses propres actions Raccourcis, ce qui vous donne plus d'options :
 
-- **Écrire un tag** - Écrire par programmation n'importe quel type d'enregistrement pris en charge
-- **Lire un tag** - Scanner et renvoyer les données du tag à votre raccourci
-- **Historique des scans** - Accéder à vos résultats de scan récents
+- **Écriture d'une étiquette NFC** - écrit du texte ou un lien sur un tag ; les liens, numéros de téléphone, adresses e-mail, contacts et réseaux Wi-Fi sont enregistrés dans le format que comprennent les autres téléphones
+- **Scanner et renvoyer** - lit un tag et transmet son contenu et son numéro de série à votre raccourci
+- **Récupérer la dernière étiquette NFC scannée** - renvoie le contenu du dernier tag que vous avez scanné
 
 Cela ouvre des possibilités d'automatisation. Par exemple, vous pourriez créer un raccourci qui :
 1. Demande le nom d'un produit
@@ -330,7 +330,7 @@ Oui, tant que le tag n'a pas été verrouillé. Les tags NFC standard peuvent ê
 
 ### Puis-je écrire sur des tags NFC sans app ?
 
-Les Raccourcis iOS ont une action intégrée « Écrire un tag NFC » pour les écritures basiques (URL, texte). Mais pour les identifiants Wi-Fi, les contacts et les enregistrements plus complexes, il vous faudra une app comme NFC.cool Tools.
+Pas avec iOS seul. L'app Raccourcis peut lancer une automatisation quand vous approchez un tag, mais n'a aucune action pour en écrire un. Pour écrire un lien, du texte, des identifiants Wi-Fi ou un contact, il vous faut une app comme NFC.cool Tools.
 
 ### Les tags NFC ont-ils besoin de piles ?
 

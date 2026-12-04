@@ -1,6 +1,7 @@
 ---
-title: "チーム向けデジタル名刺：ブランドを統一し、リードを一元管理"
+title: "チーム向けデジタル名刺：ブランドもリードもひとつに"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "チーム向けのデジタル名刺。2シートから始められ、14日間のトライアルも付いています。すべてのカードでブランドをロックし、リードは共有受信箱に集約。HubSpotとWebhookにも対応しています。トライアル終了前に解約すれば料金はかかりません。"
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---
@@ -15,7 +16,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジタル名刺を用意し、全員が集めたリードを1か所にまとめます。展示会や商談での出会いはすべて、チームがすぐにフォローできる連絡先になります。メンバーが退職しても、リードは会社に残ります。
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
+
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card(iPhone・全世界・{{RATINGS_BUSINESS_CARD_COUNT}}件)<span class="sep">·</span><a href="https://www.g2.com/products/nfc-cool-digital-business-card/reviews" target="_blank" rel="noopener">G2のNFC.cool</a></p>
 
 </div>
 
@@ -53,7 +56,7 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 <article class="page-card"><h3>有料カードのすべての機能</h3><p>NFCタッチ、QRコード、リンクでの共有、Apple Wallet、カンファレンスモード、リード取得、アナリティクスが使え、カードに「Made with NFC.cool」は表示されません。詳しくは<a href="/ja/business-card/">Business Cardアプリでできること</a>をご覧ください。</p></article>
 </div>
 
-シングルサインオン（SSO）とディレクトリ同期（SCIM）は、ご要望に応じて設定します。お使いのシステムを添えて[お問い合わせください](/ja/contact/)。
+シングルサインオン（SSO）とディレクトリ同期（SCIM）は、今後の対応を予定しています。お使いのシステムを添えて[お問い合わせください](/ja/contact/)。
 
 チームのデータと集めたリードをどう扱うかは、[プライバシーポリシー](/privacy/business-card/)で説明しています。
 
@@ -63,7 +66,7 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 
 ## 料金
 
-チームの料金は1人あたりで、年払いか月払いを選べます。価格はVAT込みです。
+チームの料金は1人あたりで、年払いか月払いを選べます。
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>1人あたり年{{PRICE:seat:year}}</h3><p>または月{{PRICE:seat:month}}です。年払いなら1人あたり{{PRICE:seat:saving}}お得です。</p></article>
@@ -83,7 +86,7 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 
 <div class="pricing-table-mount">{{PRICING_TABLE:business-card-teams}}</div>
 
-価格は2026年11月5日時点で各社の料金ページに掲載されていたものです。当社の価格はVAT込みです。
+価格は2026年11月5日時点で各社の料金ページに掲載されていたものです。
 
 比較したそのほかの企業は、料金の決め方が異なります。
 
@@ -91,6 +94,32 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 - **V1CE**は、カード1枚ごとの買い切りで€74からです。サブスクリプションはありません。
 - **Uniqode**は、Teamプランを1ユーザーあたり月$6と掲載しています。
 - **Popl**は、デモを通じて見積もりを提示しています。
+
+競合との詳しい比較：[NFC.cool vs Blinq](/business-card/vs/blinq/)、[vs HiHello](/business-card/vs/hihello/)、[vs Popl](/business-card/vs/popl/)
+
+</section>
+
+<section class="page-section">
+
+## ユーザーの声
+
+<div class="landing-reviews-grid">
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">名刺の作成は直感的で、サポートとのやり取りも迅速で気持ちのよいものでした。</blockquote>
+<div class="landing-review-author"><div><strong>ktyllet</strong><span>App Store · エストニア · 翻訳済み</span></div></div>
+</div>
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">ビジネス用途にぴったりの素晴らしいアプリです。とても実用的で、簡単に使えます。</blockquote>
+<div class="landing-review-author"><div><strong>Sergio CABA</strong><span>App Store · アルゼンチン · 翻訳済み</span></div></div>
+</div>
+
+</div>
+
+[すべてのレビュー](/ja/reviews/)
 
 </section>
 
@@ -115,7 +144,7 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 
 <details class="faq-item">
 <summary>料金はいくらですか？</summary>
-<p>1人あたり年{{PRICE:seat:year}}、または月{{PRICE:seat:month}}です。価格はVAT込みです。最小構成は2シートなので、年{{PRICE:seat:year:2}}または月{{PRICE:seat:month:2}}からです。</p>
+<p>1人あたり年{{PRICE:seat:year}}、または月{{PRICE:seat:month}}です。最小構成は2シートなので、年{{PRICE:seat:year:2}}または月{{PRICE:seat:month:2}}からです。</p>
 </details>
 
 <details class="faq-item">
@@ -140,7 +169,7 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 
 <details class="faq-item">
 <summary>シングルサインオンやディレクトリ同期は使えますか？</summary>
-<p>シングルサインオン（SSO）とディレクトリ同期（SCIM）は、ご要望に応じて設定します。お使いのシステムを添えて<a href="/ja/contact/">お問い合わせください</a>。</p>
+<p>現在は未対応です。シングルサインオン（SSO）とディレクトリ同期（SCIM）は、今後の対応を予定しています。お使いのシステムを添えて<a href="/ja/contact/">お問い合わせください</a>。</p>
 </details>
 
 <details class="faq-item">
@@ -182,7 +211,7 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 
 <h2 class="landing-cta-title">チームで使い始めませんか？</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
 
 </div>
 </section>

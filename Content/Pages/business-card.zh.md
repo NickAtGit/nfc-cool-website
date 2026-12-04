@@ -1,6 +1,7 @@
 ---
 title: "免费电子名片 App，支持 NFC 和二维码"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "在手机上免费制作电子名片。通过 NFC 轻触、二维码、App Clip 或 Apple Wallet 分享，对方一点就能保存你的联系方式。"
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---
@@ -13,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # 电子名片 App
 
-NFC.cool Business Card 把你的名片装进手机，个人和团队都能用。NFC 轻轻一触或出示二维码就能分享，对方一点就能保存你的联系方式。
+NFC.cool Business Card 是装在手机里的免费电子名片和 NFC 名片，个人和团队都能用。NFC 轻轻一触或出示二维码就能分享，对方一点就能保存你的联系方式。
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> iPhone 上的 NFC.cool Business Card（{{RATINGS_BUSINESS_CARD_COUNT}} 条评分）</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> iPhone 上的 NFC.cool Business Card（全球 {{RATINGS_BUSINESS_CARD_COUNT}} 条评分）</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-zh&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -26,7 +27,6 @@ NFC.cool Business Card 把你的名片装进手机，个人和团队都能用。
 </a>
 {{TEAM_BUTTON}}
 </div>
-
 
 </div>
 
@@ -43,31 +43,6 @@ NFC.cool Business Card 把你的名片装进手机，个人和团队都能用。
 ## 什么是电子名片？
 
 电子名片就是一个装着你联系方式的链接：姓名、职位、电话、邮箱、网站和社交账号，都放在同一个页面上。不用再递纸质名片，只要 NFC 轻轻一触或出示二维码，对方点一下就能把你存进通讯录，而且不需要安装任何 App。换了号码或职位，只需改一次名片，你分享出去的每个标签和二维码都会显示最新信息。
-
-</section>
-
-<section class="page-section">
-
-## 如何制作电子名片
-
-<div class="page-cards-grid promo-steps">
-<article class="page-card"><span class="promo-step">1</span><h3>下载 App</h3><p>NFC.cool Business Card 在 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-zh&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> 和 <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-zh" target="_blank" rel="noopener nofollow sponsored">Android</a> 上都免费。</p></article>
-<article class="page-card"><span class="promo-step">2</span><h3>填写名片</h3><p>输入你的信息，或导入已有的联系人，再加上徽标和配色。</p></article>
-<article class="page-card"><span class="promo-step">3</span><h3>分享名片</h3><p>对方用手机轻触你的 NFC 名片、扫描二维码或打开链接，就能收到你的名片。你也可以把它添加到 Apple Wallet（iPhone）或 Google Wallet（Android）。</p></article>
-</div>
-
-</section>
-
-<section class="page-section">
-
-## NFC 还是二维码？
-
-<div class="page-cards-grid">
-<article class="page-card"><h3>NFC 轻触</h3><p>最快的方式。对方把手机靠近你的名片或标签，你的名片就会打开。</p></article>
-<article class="page-card"><h3>二维码</h3><p>适用于任何带摄像头的手机，包括不支持 NFC 的机型。</p></article>
-</div>
-
-两个都用。两者的详细对比，我写在了[NFC 电子名片与二维码对比](/zh/blog/nfc-business-card-vs-qr-code/)这篇文章里。
 
 </section>
 
@@ -95,6 +70,31 @@ NFC.cool Business Card 把你的名片装进手机，个人和团队都能用。
 </div>
 </section>
 </div>
+
+<section class="page-section">
+
+## 如何制作电子名片
+
+<div class="page-cards-grid promo-steps">
+<article class="page-card"><span class="promo-step">1</span><h3>下载 App</h3><p>NFC.cool Business Card 在 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-zh&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> 和 <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-zh" target="_blank" rel="noopener nofollow sponsored">Android</a> 上都免费。</p></article>
+<article class="page-card"><span class="promo-step">2</span><h3>填写名片</h3><p>输入你的信息，或导入已有的联系人，再加上徽标和配色。</p></article>
+<article class="page-card"><span class="promo-step">3</span><h3>分享名片</h3><p>对方用手机轻触你的 NFC 名片、扫描二维码或打开链接，就能收到你的名片。你也可以把它添加到 Apple Wallet（iPhone）或 Google Wallet（Android）。</p></article>
+</div>
+
+</section>
+
+<section class="page-section">
+
+## NFC 还是二维码？
+
+<div class="page-cards-grid">
+<article class="page-card"><h3>NFC 轻触</h3><p>最快的方式。对方把手机靠近你的名片或标签，你的名片就会打开。</p></article>
+<article class="page-card"><h3>二维码</h3><p>适用于任何带摄像头的手机，包括不支持 NFC 的机型。</p></article>
+</div>
+
+两个都用。两者的详细对比，我写在了[NFC 电子名片与二维码对比](/zh/blog/nfc-business-card-vs-qr-code/)这篇文章里。
+
+</section>
 
 <section class="page-section">
 
@@ -291,9 +291,17 @@ NFC.cool Business Card 把你的名片装进手机，个人和团队都能用。
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">准备好为团队开通名片了吗？</h2>
+<h2 class="landing-cta-title">免费制作你的电子名片</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-zh&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Download on the App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-zh" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Get it on Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

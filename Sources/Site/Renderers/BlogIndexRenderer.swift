@@ -8,6 +8,11 @@ import SiteKit
 /// Both blog and changelog use this renderer since they share SiteKit's
 /// section infrastructure.
 struct BlogIndexRenderer: Renderer {
+   /// The blog's hero picture, shared by the blog index and the tag pages (`TagListingRenderer`).
+   static func heroVisual(alt: String) -> PageHeroVisual {
+      PageHeroVisual(src: "/assets/images/Blog/blog-hero-transparent-v2.webp", alt: alt, width: 1120, height: 1120)
+   }
+
    func render(context: BuildContext) throws -> [OutputFile] {
       var files: [OutputFile] = []
       let newsletterHTML = NewsletterForm.section(for: context)
@@ -68,7 +73,14 @@ struct BlogIndexRenderer: Renderer {
 
       let dateFormatter = Self.dateFormatter(for: locale)
 
+      // Topic row above the grid, the same one every tag page shows.
+      let topicsHTML = section.config.slug == "blog" ? TagListingRenderer.topicsNav(current: nil, context: context) : ""
+
+      // The blog's newest post leads as a wide card (refine.css); its picture
+      // gets the larger `blog-card-featured` image role.
+      let featuredSource = section.config.slug == "blog" ? sortedPages.first?.sourcePath : nil
       let cards: [String] = sortedPages.map { page in
+         let featured = page.sourcePath == featuredSource
          let href = self.href(for: page, in: section, context: context, defaultLang: defaultLang)
          let dateText = page.date.map { dateFormatter.string(from: $0) } ?? ""
          let summary = (page.summary ?? "").htmlEscaped
@@ -89,7 +101,7 @@ struct BlogIndexRenderer: Renderer {
             """
          }()
          return """
-         <a class="blog-card" href="\(href)">
+         <a class="blog-card\(featured ? " is-featured" : "")" href="\(href)">
             \(imageHTML)
             <div class="blog-card-body">
                <p class="blog-card-meta">\(dateText.htmlEscaped)</p>
@@ -118,12 +130,7 @@ struct BlogIndexRenderer: Renderer {
       let heroHTML = renderPageHero(
          modifier: "blog-index-hero",
          text: heroText,
-         visual: PageHeroVisual(
-            src: "/assets/images/Blog/blog-hero-transparent-v2.webp",
-            alt: heroVisualAlt,
-            width: 1120,
-            height: 1120
-         )
+         visual: Self.heroVisual(alt: heroVisualAlt)
       )
       let landing = try? loadLandingData(context: context)
       let ctaHTML = landing?.cta.map { cta in
@@ -140,7 +147,8 @@ struct BlogIndexRenderer: Renderer {
          \(heroHTML)
          <section class="blog-index-grid-section">
             <div class="landing-container">
-               <div class="blog-card-grid">\(cards.joined())</div>
+               \(topicsHTML)
+               <div class="blog-card-grid\(section.config.slug == "blog" ? " has-featured" : "")">\(cards.joined())</div>
             </div>
          </section>
          \(newsletterHTML)

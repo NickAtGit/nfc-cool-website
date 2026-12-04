@@ -1,0 +1,22 @@
+# NFC.cool vs Popl, for /business-card/vs/popl/. Rendered by PricingTableRenderer via
+# {{PRICING_TABLE:business-card-vs-popl}} in Content/Pages/business-card-vs-popl.md.
+# Popl's facts were read off https://popl.co/pages/pricing, https://popl.co/ and
+# https://popl.co/pages/digital-business-card on 2026-12-02. Popl publishes no prices.
+# Re-read the pages, and change the date in the page's text, before changing anything here.
+columns: ["NFC.cool", "Popl"]
+columnPills: ["is-team"]
+rows:
+  - label: "Free plan for one person"
+    values: ["✓", "✓"]
+  - label: "Team price published"
+    values: ["$50 per person a year", "Quote after a demo"]
+  - label: "Smallest team"
+    values: ["2 seats", "No per-seat charge"]
+  - label: "Native CRM sync"
+    values: ["HubSpot", "Salesforce, HubSpot, Marketo and more"]
+  - label: "MCP for AI assistants"
+    values: ["Team", "Ask Popl"]
+  - label: "Records conversations"
+    values: ["Never", "AI Voice Recording"]
+  - label: "Languages on the App Store listing"
+    values: ["35", "5"]

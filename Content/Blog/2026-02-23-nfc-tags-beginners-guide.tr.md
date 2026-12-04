@@ -47,13 +47,13 @@ NFC aslında RFID'nin (Radyo Frekansıyla Tanımlama) bir alt kümesi. Farkı ş
 
 | | NFC | RFID |
 |---|---|---|
-| **Frekans** | Yalnızca 13,56 MHz | 125 KHz - 960 MHz |
+| **Frekans** | Yalnızca 13,56 MHz | 125 kHz - 960 MHz |
 | **Menzil** | Yaklaşık 4 cm'ye kadar | Birkaç metreye kadar |
 | **İletişim** | Çift yönlü | Genelde tek yönlü |
 | **Standart** | ISO 14443 / ISO 18092 | Birden çok standart |
 | **Tüketici kullanımı** | Yüksek (telefonlar, ödemeler) | Çoğunlukla endüstriyel |
 
-Her NFC bir RFID'dir ama her RFID bir NFC değildir. Ofise girmek için okuttuğun kart çoğu zaman 125 KHz'de çalışıyor ve telefonun onu okuyamıyor. NFC tag'ler ise telefonların desteklediği 13,56 MHz frekansını kullanıyor. "Telefonum iş kartımı neden okumuyor?" en sık aldığım sorulardan biri ve yanıtı neredeyse her zaman bu. (O tavşan deliğine düştüysen [iPhone'un RFID kapısını neden açmadığı](/tr/blog/iphone-rfid-condo-doors/) üzerine koca bir yazı yazdım.)
+Her NFC bir RFID'dir ama her RFID bir NFC değildir. Ofise girmek için okuttuğun kart çoğu zaman 125 kHz'de çalışıyor ve telefonun onu okuyamıyor. NFC tag'ler ise telefonların desteklediği 13,56 MHz frekansını kullanıyor. "Telefonum iş kartımı neden okumuyor?" en sık aldığım sorulardan biri ve yanıtı neredeyse her zaman bu. (O tavşan deliğine düştüysen [iPhone'un RFID kapısını neden açmadığı](/tr/blog/iphone-rfid-condo-doors/) üzerine koca bir yazı yazdım.)
 
 ---
 
@@ -101,7 +101,7 @@ Tüketici NTAG hattındaki en yüksek bellek ve tek bir tag alacaksan seçeceği
 | Kullanım | Önerilen tag | Neden |
 |---|---|---|
 | Web adresi | NTAG213 | Az veri, en ucuzu |
-| Dijital kartvizit | NTAG213 ya da NTAG215 | Adres bağlantısı yaklaşık 100 karakter istiyor |
+| [Dijital kartvizit](/tr/business-card/) | NTAG213 ya da NTAG215 | Adres bağlantısı yaklaşık 100 karakter istiyor |
 | Wi-Fi paylaşımı | NTAG215 | Bilgiler uzayabiliyor |
 | Tag'de saklanan tam vCard | NTAG216 | Daha çok bellek gerekiyor |
 | Akıllı ev tetikleyicisi | NTAG213 | Yalnızca benzersiz kimlik yeterli |
@@ -218,7 +218,7 @@ Kapının yanına ya da misafir odasına bir tag yapıştır ve Wi-Fi bilgilerin
 Evin içine tag'ler koyup otomasyon tetikle. Komodindekini okut, "iyi geceler" çalışsın (ışıklar kapalı, alarm kurulu, Rahatsız Etme açık). Kapıdakini okut, "evden çıkıyorum" çalışsın (ışıklar kapalı, termostat kısık, süpürge başlasın).
 
 **3. Çalar saat**
-Mutfağa ya da banyoya bir tag koy ve sabah alarmını yalnızca fiziksel olarak okuttuğunda kapatan bir kısayol kur. İşe yarıyor; seni yataktan çıkarıyor.
+Mutfağa ya da banyoya bir tag koy ve sabah alarmını yalnızca fiziksel olarak okuttuğunda kapatan bir kestirme kur. İşe yarıyor; seni yataktan çıkarıyor.
 
 **4. Cihaz kılavuzları**
 Çamaşır ya da bulaşık makinesine tag yapıştır ve kılavuz PDF'ine yönlendir. Bir daha kılavuz aramayacaksın.
@@ -267,7 +267,7 @@ Bir mekana tag'ler sakla, her biri bir ipucu ya da bulmaca versin. Ekip etkinlik
 
 ---
 
-## NFC tag'ler ve iPhone Kısayolları
+## NFC tag'ler ve iPhone'da Kestirmeler
 
 <figure class="phone-figure" data-layout="float">
 <ol>
@@ -275,16 +275,16 @@ Bir mekana tag'ler sakla, her biri bir ipucu ya da bulmaca versin. Ekip etkinlik
 </ol>
 </figure>
 
-İnsanlara göstermeyi en sevdiğim şey bu. Apple'ın iOS'a gömülü **Kısayollar** uygulamasında NFC tetikleyicisi desteği var ve tag'lerin iPhone'da kullanışlıdan gerçekten güçlüye dönüştüğü yer burası.
+İnsanlara göstermeyi en sevdiğim şey bu. Apple'ın iOS'a gömülü **Kestirmeler** uygulamasında NFC tetikleyicisi desteği var ve tag'lerin iPhone'da kullanışlıdan gerçekten güçlüye dönüştüğü yer burası.
 
 Nasıl kurulacağı:
-1. Kısayollar uygulamasını aç
+1. Kestirmeler uygulamasını aç
 2. **Otomasyon** sekmesine git
 3. **Yeni Otomasyon**'a, sonra **NFC**'ye dokun
 4. Tetikleyici olarak kullanacağın tag'i okut
 5. İstediğin otomasyonu kur
 
-İşin zekice yanı: tag'e veri yazılmış olması bile gerekmiyor. Kısayollar tag'i benzersiz donanım kimliğinden tanıyor, yani tamamen boş bir tag karmaşık bir şeyi tetikleyebiliyor:
+İşin zekice yanı: tag'e veri yazılmış olması bile gerekmiyor. Kestirmeler tag'i benzersiz donanım kimliğinden tanıyor, yani tamamen boş bir tag karmaşık bir şeyi tetikleyebiliyor:
 
 - Masandaki tag'i okutunca odak modu ve zamanlayıcı başlat
 - Ofis tag'ini okutunca varış saatini bir tabloya kaydet
@@ -301,7 +301,7 @@ Android'de **Tasker** ve **MacroDroid** gibi uygulamalar aynı türden NFC tetik
 Hayır. NFC tag'ler tamamen edilgen; gücü okuyan cihazın alanından alıyorlar. Hiç tükenmiyorlar ve on yıl ya da daha uzun dayanabiliyorlar.
 
 ### NFC tag'ler ele geçirilebilir mi?
-Standart tag'lerde varsayılan olarak şifreleme yok, yani NFC'li telefonu olan herkes kilitlenmemiş, korumasız bir tag'i okuyabiliyor. Adres paylaşmak ya da kısayol tetiklemek gibi kullanımların çoğunda bunu sorun görmüyorum. Hassas uygulamalarda kriptografik özellikleri olan bir tag kullan (NTAG424 DNA gibi) ya da tag'in yalnızca ek doğrulama isteyen bir eylemi tetiklediğinden emin ol.
+Standart tag'lerde varsayılan olarak şifreleme yok, yani NFC'li telefonu olan herkes kilitlenmemiş, korumasız bir tag'i okuyabiliyor. Adres paylaşmak ya da kestirme tetiklemek gibi kullanımların çoğunda bunu sorun görmüyorum. Hassas uygulamalarda kriptografik özellikleri olan bir tag kullan (NTAG424 DNA gibi) ya da tag'in yalnızca ek doğrulama isteyen bir eylemi tetiklediğinden emin ol.
 
 ### Telefonumu ne kadar yakın tutmam gerekiyor?
 Yaklaşık 1-4 cm içinde. iPhone'larda NFC anteni telefonun üstünde, çoğu Android telefonda ise arkanın üst ortasında. Birkaç denemede doğru noktayı bulacaksın.
@@ -332,7 +332,7 @@ Denemek ister misin? Herkesi başlatacağım beş dakikalık bir proje:
 4. **Tag'i yerleştir:** görünür bir yere; kapının yanına, buzdolabına, misafir odasına
 5. **Sına:** başka bir telefonla okut, ağa katılma istemi çıkmalı
 
-Toplam maliyet: yaklaşık 0,30 dolar ve iki dakika. Gelen her misafir bunun için sana teşekkür edecek.
+Toplam maliyet: yaklaşık 0,40 dolar ve beş dakika. Gelen her misafir bunun için sana teşekkür edecek.
 
 ---
 

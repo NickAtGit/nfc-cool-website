@@ -47,13 +47,13 @@ In realtà l'NFC è un sottoinsieme dell'RFID (Radio-Frequency Identification). 
 
 | | NFC | RFID |
 |---|---|---|
-| **Frequenza** | Solo 13,56 MHz | Da 125 KHz a 960 MHz |
+| **Frequenza** | Solo 13,56 MHz | Da 125 kHz a 960 MHz |
 | **Portata** | Fino a ~4 cm | Fino a diversi metri |
 | **Comunicazione** | Bidirezionale | Di solito unidirezionale |
 | **Standardizzazione** | ISO 14443 / ISO 18092 | Standard multipli |
 | **Uso di consumo** | Alto (telefoni, pagamenti) | Soprattutto industriale |
 
-Tutto l'NFC è RFID, ma non tutto l'RFID è NFC. Il badge che passi per entrare in ufficio spesso lavora a 125 KHz, e quella frequenza il telefono proprio non la legge. I tag NFC usano invece i 13,56 MHz che i telefoni supportano. "Perché il telefono non legge il badge del lavoro?" è una delle domande che ricevo più spesso, e la risposta è quasi sempre questa. (Se è il dubbio in cui ti sei impantanato, ci ho dedicato un articolo intero: [perché l'iPhone non apre una porta RFID](/it/blog/iphone-rfid-condo-doors/).)
+Tutto l'NFC è RFID, ma non tutto l'RFID è NFC. Il badge che passi per entrare in ufficio spesso lavora a 125 kHz, e quella frequenza il telefono proprio non la legge. I tag NFC usano invece i 13,56 MHz che i telefoni supportano. "Perché il telefono non legge il badge del lavoro?" è una delle domande che ricevo più spesso, e la risposta è quasi sempre questa. (Se è il dubbio in cui ti sei impantanato, ci ho dedicato un articolo intero: [perché l'iPhone non apre una porta RFID](/it/blog/iphone-rfid-condo-doors/).)
 
 ---
 
@@ -101,7 +101,7 @@ Una solida via di mezzo: spazio a sufficienza per URL lunghi e vCard con più ca
 | Caso d'uso | Tag consigliato | Perché |
 |---|---|---|
 | URL di un sito | NTAG213 | Pochi dati, il più economico |
-| Biglietto da visita digitale | NTAG213 o NTAG215 | Il link occupa ~100 caratteri |
+| [Biglietto da visita digitale](/it/business-card/) | NTAG213 o NTAG215 | Il link occupa ~100 caratteri |
 | Condivisione del Wi-Fi | NTAG215 | Le credenziali possono essere lunghe |
 | vCard completa salvata sul tag | NTAG216 | Serve più memoria |
 | Comando per la casa intelligente | NTAG213 | Basta un ID univoco |
@@ -332,7 +332,7 @@ Vuoi provare? Ecco un progetto da cinque minuti con cui farei partire chiunque:
 4. **Posiziona il tag:** in un punto visibile, vicino alla porta d'ingresso, sul frigorifero o nella stanza degli ospiti
 5. **Provalo:** avvicina un altro telefono e dovrebbe comparire la proposta di collegarsi alla rete
 
-Costo totale: circa 0,30 $ e due minuti. Ogni ospite che passa da te ti ringrazierà.
+Costo totale: circa 0,40 $ e cinque minuti. Ogni ospite che passa da te ti ringrazierà.
 
 ---
 

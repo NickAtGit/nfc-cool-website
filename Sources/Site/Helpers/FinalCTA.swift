@@ -92,6 +92,10 @@ struct TrustLine: Sendable {
    let rating: String
    let count: String
    let ratingsWord: String
+   /// What goes between the count and `ratingsWord`. Empty for Korean and
+   /// Japanese, whose label starts with the counter that is written onto the
+   /// number (`70,660개 평가`, `70,660件の評価`); a space there is a spelling error.
+   let countSeparator: String
    let version: String?
    let price: String?
 }
@@ -103,16 +107,21 @@ struct TrustLine: Sendable {
 /// Only `version` / `price` come from the YAML - those are per-locale prose.
 /// The rating and the count are read from `apps.toolsIOS` so refreshing the
 /// store figures stays a one-line edit in `SiteConfig.yaml`.
-func loadTrustLine(context: BuildContext, trust: TrustSection?) -> TrustLine? {
+func loadTrustLine(context: BuildContext, trust: TrustSection?, app: StoreLink.App = .tools) -> TrustLine? {
    guard let trust else { return nil }
    let ratings = AppRatings.load(projectDirectory: context.projectDirectory)
-   guard let toolsIOS = ratings.toolsIOS else { return nil }
+   // `trust.version` is the Tools app's version, so it is dropped for the
+   // Business Card app; the price ("Free") holds for both.
+   let rating = app == .tools ? ratings.toolsIOS : ratings.businessCardIOS
+   guard let rating else { return nil }
    let locale = context.uiStrings.locale
    return TrustLine(
-      rating: LocaleNumber.decimal(toolsIOS.ratingValue, places: 1, locale: locale),
-      count: LocaleNumber.integer(toolsIOS.ratingCount, locale: locale),
-      ratingsWord: context.s(.trustRatings),
-      version: trust.version,
+      rating: LocaleNumber.decimal(rating.ratingValue, places: 1, locale: locale),
+      count: LocaleNumber.integer(rating.ratingCount, locale: locale),
+      // The Business Card count is the worldwide total, so it says so.
+      ratingsWord: context.s(app == .tools ? .trustRatings : .trustRatingsWorldwide),
+      countSeparator: ["ko", "ja"].contains(locale) ? "" : " ",
+      version: app == .tools ? trust.version : nil,
       price: trust.price
    )
 }
@@ -123,7 +132,7 @@ func renderTrust(_ trust: TrustLine?, classAttr: String = "landing-hero-trust") 
    guard let trust else { return "" }
    var parts: [String] = [
       "<span class=\"stars\">★</span>\(trust.rating.htmlEscaped)",
-      "\(trust.count.htmlEscaped) \(trust.ratingsWord.htmlEscaped)",
+      "\(trust.count.htmlEscaped)\(trust.countSeparator)\(trust.ratingsWord.htmlEscaped)",
    ]
    if let version = trust.version {
       parts.append("v\(version.htmlEscaped)")

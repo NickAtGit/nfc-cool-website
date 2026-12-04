@@ -3,6 +3,7 @@ id: "google-review-nfc-stand-2026-10"
 title: "如何用 NFC 自制 Google 评论立牌"
 date: "2026-10-15"
 tags: ["guides", "nfc-tags", "business-cards"]
+ctaApps: "tools, businessCard"
 summary: "咖啡馆柜台上那些 Google 评论小立牌，说穿了就是一枚 NFC 标签加一个二维码，都指向同一个链接。我来教你自己做一个，也说说为什么 Piano Negro 桌上的立牌放的是整张 NFC.cool Business Card，而不只是一个评论链接。"
 image: "/assets/images/Blog/google-review-nfc-stand.webp"
 imageAlt: "咖啡馆桌上的一个透明亚克力立牌，卡片上印着五颗金色星星、NFC 标志和二维码，旁边的 iPhone 显示着五星评论页面"

@@ -653,6 +653,18 @@ a[data-eml] {
    justify-content: center;
 }
 
+/* A closing block that offers two apps: one labelled badge row per app
+   (BlogPostRenderer, frontmatter `ctaApps`). */
+.landing-cta-app + .landing-cta-app {
+   margin-top: 1.75rem;
+}
+
+.landing-cta-app-name {
+   margin: 0 0 0.75rem;
+   font-weight: 600;
+   color: rgba(255, 255, 255, 0.9);
+}
+
 /* ============================================================
    Section title baseline (used outside specific sections too)
    ============================================================ */

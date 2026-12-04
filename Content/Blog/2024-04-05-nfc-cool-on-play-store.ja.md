@@ -10,7 +10,7 @@ ogTitle: "NFC.coolがPlayストアに登場"
 ogDescription: "NFC.cool ToolsがGoogle Playで公開 - AndroidでのNFCスキャンとタグの書き込み。"
 image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
 ---
-> **2026年8月の追記**：NFC.cool Business CardはAndroidでも専用アプリになりました - [Google Playで入手](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-ja)。NFC.cool Tools内の既存のカードはそのまま使えますが、新しいカードは専用アプリで作成します。
+> **2026年8月の追記**：[NFC.cool Business Card](/ja/business-card/)はAndroidでも専用アプリになりました - [Google Playで入手](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-ja)。NFC.cool Tools内の既存のカードはそのまま使えますが、新しいカードは専用アプリで作成します。その後QRコードとバーコードのスキャナーもAndroidに来たので、下で挙げる機能のうちiOS専用のまま残っているのは3Dスキャナー、Room Scanner、書類スキャナーだけです。
 
 **NFC.cool Tools**が[Google Playストア](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-ja)で利用可能になりました。iOSで数年を経て、Android版がライブです - そしてNFC.cool Business Cardが内蔵されています。
 
@@ -28,7 +28,7 @@ Android版は両プラットフォームで共有されるコアNFC機能に集�
 
 ## iOS専用のもの（今のところ）
 
-NFC.cool Toolsのいくつかの機能はAndroidに対応物のないAppleハードウェアに依存しています - 3DスキャンとRoom ScanのためのLiDARセンサー、ドキュメントスキャンのためのVisionフレームワーク、カメラアプリの背後にあるシステムQRスキャナー。これらはiOS専用のままです。
+NFC.cool Toolsのいくつかの機能はAndroidに対応物のないAppleハードウェアに依存しています - 3DスキャンとRoom ScanのためのLiDARセンサー、ドキュメントスキャンのためのVisionフレームワーク、カメラアプリの背後にあるシステムQRスキャナー。これらはローンチ時点ではiOS専用でした。
 
 ただしNFCの読み取り・書き込み面は同一です。iPhoneでタグでできることはAndroidでも全部できます。
 

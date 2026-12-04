@@ -1,6 +1,7 @@
 ---
 title: "Ücretsiz Dijital Kartvizit Uygulaması: NFC ve QR"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "Telefonunda ücretsiz dijital kartvizit oluştur. NFC okutarak, QR kodla, App Clip ya da Apple Wallet ile paylaş, karşındaki seni tek dokunuşla kaydetsin."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---
@@ -13,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # Dijital Kartvizit Uygulaması
 
-NFC.cool Business Card kartvizitini telefonuna taşır, ister tek başına kullan ister ekibinle. NFC okutarak ya da QR kodla paylaş, karşındaki seni tek dokunuşla kaydetsin.
+NFC.cool Business Card, telefonunda taşıdığın ücretsiz dijital ve NFC kartvizittir. İster tek başına kullan ister ekibinle. NFC okutarak ya da QR kodla paylaş, karşındaki seni tek dokunuşla kaydetsin.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> iPhone'da NFC.cool Business Card ({{RATINGS_BUSINESS_CARD_COUNT}} değerlendirme)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> iPhone'da NFC.cool Business Card, dünya genelinde ({{RATINGS_BUSINESS_CARD_COUNT}} değerlendirme)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-tr&mt=8" class="landing-store-button is-apple" aria-label="App Store'dan indir" target="_blank" rel="noopener nofollow sponsored">
@@ -26,7 +27,6 @@ NFC.cool Business Card kartvizitini telefonuna taşır, ister tek başına kulla
 </a>
 {{TEAM_BUTTON}}
 </div>
-
 
 </div>
 
@@ -43,31 +43,6 @@ NFC.cool Business Card kartvizitini telefonuna taşır, ister tek başına kulla
 ## Dijital kartvizit nedir?
 
 Dijital kartvizit, iletişim bilgilerini tek bağlantıda toplar: adın, unvanın, telefonun, e-postan, web siten ve sosyal medya profillerin tek sayfada. Kâğıt kartvizit vermek yerine NFC okutarak ya da QR kodla paylaşırsın, karşındaki de seni tek dokunuşla rehberine kaydeder. Bunun için uygulamaya ihtiyacı yok. Numaran ya da işin değişince kartı bir kez düzenlersin, paylaştığın her tag ve QR kod yeni bilgileri gösterir.
-
-</section>
-
-<section class="page-section">
-
-## Dijital kartvizitini nasıl oluşturursun?
-
-<div class="page-cards-grid promo-steps">
-<article class="page-card"><span class="promo-step">1</span><h3>Uygulamayı indir</h3><p>NFC.cool Business Card, <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-tr&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a>'da ve <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-tr" target="_blank" rel="noopener nofollow sponsored">Android</a>'de ücretsiz.</p></article>
-<article class="page-card"><span class="promo-step">2</span><h3>Kartını doldur</h3><p>Bilgilerini gir ya da rehberindeki bir kişiyi içe aktar, sonra logonu ve renklerini ekle.</p></article>
-<article class="page-card"><span class="promo-step">3</span><h3>Kartını paylaş</h3><p>Karşındaki telefonunu NFC kartına yaklaştırır, QR kodunu okutur ya da bağlantını açar. Kartı iPhone'da Apple Wallet'a, Android'de Google Wallet'a da ekleyebilirsin.</p></article>
-</div>
-
-</section>
-
-<section class="page-section">
-
-## NFC mi, QR mı?
-
-<div class="page-cards-grid">
-<article class="page-card"><h3>NFC ile okutma</h3><p>En hızlı yol. Karşındaki telefonunu kartına ya da tag'ine yaklaştırır ve kartvizitin açılır.</p></article>
-<article class="page-card"><h3>QR kod</h3><p>Kamerası olan her telefonda çalışır, NFC'si olmayanlarda da.</p></article>
-</div>
-
-İkisini de kullan. İkisini [NFC kartvizit ile QR kod karşılaştırmamda](/tr/blog/nfc-business-card-vs-qr-code/) ayrıntılı anlattım.
 
 </section>
 
@@ -95,6 +70,31 @@ Dijital kartvizit, iletişim bilgilerini tek bağlantıda toplar: adın, unvanı
 </div>
 </section>
 </div>
+
+<section class="page-section">
+
+## Dijital kartvizitini nasıl oluşturursun?
+
+<div class="page-cards-grid promo-steps">
+<article class="page-card"><span class="promo-step">1</span><h3>Uygulamayı indir</h3><p>NFC.cool Business Card, <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-tr&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a>'da ve <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-tr" target="_blank" rel="noopener nofollow sponsored">Android</a>'de ücretsiz.</p></article>
+<article class="page-card"><span class="promo-step">2</span><h3>Kartını doldur</h3><p>Bilgilerini gir ya da rehberindeki bir kişiyi içe aktar, sonra logonu ve renklerini ekle.</p></article>
+<article class="page-card"><span class="promo-step">3</span><h3>Kartını paylaş</h3><p>Karşındaki telefonunu NFC kartına yaklaştırır, QR kodunu okutur ya da bağlantını açar. Kartı iPhone'da Apple Wallet'a, Android'de Google Wallet'a da ekleyebilirsin.</p></article>
+</div>
+
+</section>
+
+<section class="page-section">
+
+## NFC mi, QR mı?
+
+<div class="page-cards-grid">
+<article class="page-card"><h3>NFC ile okutma</h3><p>En hızlı yol. Karşındaki telefonunu kartına ya da tag'ine yaklaştırır ve kartvizitin açılır.</p></article>
+<article class="page-card"><h3>QR kod</h3><p>Kamerası olan her telefonda çalışır, NFC'si olmayanlarda da.</p></article>
+</div>
+
+İkisini de kullan. İkisini [NFC kartvizit ile QR kod karşılaştırmamda](/tr/blog/nfc-business-card-vs-qr-code/) ayrıntılı anlattım.
+
+</section>
 
 <section class="page-section">
 
@@ -291,9 +291,17 @@ Kişisel kart tek kişinindir. Ekipte ise kartlar şirketindir ve bu, kartların
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">Ekibini kurmaya hazır mısın?</h2>
+<h2 class="landing-cta-title">Ücretsiz dijital kartvizitini oluştur</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-tr&mt=8" class="landing-store-button is-apple" aria-label="App Store'dan indir" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="App Store'dan indir" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-tr" class="landing-store-button is-google" aria-label="Google Play'den edin" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Google Play'den edin" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

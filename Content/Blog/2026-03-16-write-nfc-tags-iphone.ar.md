@@ -55,9 +55,9 @@ ogDescription: "دليل خطوة بخطوة لكتابة وسوم NFC باست�
 
 يحتاج iPhone إلى تطبيق لكتابة البيانات على الوسوم. يتولّى دعم NFC المدمج من Apple عملية القراءة، أما للكتابة فتحتاج إلى تطبيق مخصّص.
 
-هذا هو الجزء الذي أمضيتُ فيه سنوات، لذا سأكون صريحًا بشأن انحيازي: تطبيق **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8)** مصمَّم خصيصًا لهذا الغرض بالضبط، على كلٍّ من iPhone و[Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-en). فهو يدعم كتابة جميع أنواع سجلات NDEF القياسية - عناوين URL والنصوص وإعدادات Wi-Fi وجهات الاتصال والمزيد - بواجهة أنيقة تُظهر بالضبط حجم ذاكرة الوسم الذي تستخدمه. كما يتيح لك قفل الوسوم، وقراءة التفاصيل التقنية، وأتمتة الكتابة عبر اختصارات iOS. ويمكنك الاطلاع على قائمة الميزات الكاملة في [صفحة قارئ وكاتب NFC](/ar/features/nfc-reader-writer/).
+هذا هو الجزء الذي أمضيتُ فيه سنوات، لذا سأكون صريحًا بشأن انحيازي: تطبيق **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-ar&mt=8)** مصمَّم خصيصًا لهذا الغرض بالضبط، على كلٍّ من iPhone و[Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-ar). فهو يدعم كتابة جميع أنواع سجلات NDEF القياسية - عناوين URL والنصوص وإعدادات Wi-Fi وجهات الاتصال والمزيد - بواجهة أنيقة تُظهر بالضبط حجم ذاكرة الوسم الذي تستخدمه. كما يتيح لك قفل الوسوم، وقراءة التفاصيل التقنية، وأتمتة الكتابة عبر اختصارات iOS. ويمكنك الاطلاع على قائمة الميزات الكاملة في [صفحة قارئ وكاتب NFC](/ar/features/nfc-reader-writer/).
 
-توجد خيارات أخرى (مثل تطبيق الاختصارات من Apple لكتابة عناوين URL الأساسية)، لكن تطبيق NFC المخصّص يمنحك تحكّمًا أكبر فيما تكتبه وكيفية كتابته.
+توجد تطبيقات NFC أخرى أيضًا، لكنك تحتاج إلى واحد منها بالفعل: فتطبيق الاختصارات من Apple لا يستطيع الكتابة على الوسوم بمفرده، وتطبيق NFC المخصّص يمنحك التحكّم فيما تكتبه وكيفية كتابته.
 
 ---
 
@@ -99,7 +99,7 @@ ogDescription: "دليل خطوة بخطوة لكتابة وسوم NFC باست�
 
 **استخدامات عملية:**
 - رابط قائمة طعام مطعم على وسم طاولة
-- معرض أعمال أو ملف LinkedIn على بطاقة عمل
+- معرض أعمال أو ملف LinkedIn على [بطاقة عمل](/ar/business-card/)
 - رابط صفحة منتج على وسوم أرفف المتاجر
 - رابط نموذج تعليقات عند الاستقبال
 
@@ -137,7 +137,7 @@ ogDescription: "دليل خطوة بخطوة لكتابة وسوم NFC باست�
 
 تحذير صادق واحد من رسائل الدعم التي أقرؤها: قد تتصرّف بطاقات vCard الخام على الوسم بشكل غير متّسق على iPhone. إن كانت بطاقتك لا تُفتح بشكل سليم، فقد بحثتُ في الأسباب في [لماذا لا يعمل وسم NFC بصيغة vCard على iPhone](/ar/blog/vcard-nfc-iphone-not-working/).
 
-**ملاحظة:** للحصول على تجربة أثرى مع الصور والروابط الاجتماعية والتحليلات، ألقِ نظرة على **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8)** - فهو ينشئ ملف بطاقة عمل رقمية مُستضاف ويمكنه كتابة الرابط على أي وسم NFC. عندما يلمس أحدهم، يرى مستخدمو iOS تطبيق App Clip أصليًا، بينما يفتح مستخدمو Android موقعًا إلكترونيًا على نطاق nfc.cool - دون الحاجة إلى تطبيق. في تواصلي المهني الخاص، وجدتُ هذا أكثر موثوقية بكثير من بطاقات vCard الخام.
+**ملاحظة:** للحصول على تجربة أثرى مع الصور والروابط الاجتماعية والتحليلات، ألقِ نظرة على **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-ar&mt=8)** - فهو ينشئ ملف بطاقة عمل رقمية مُستضاف ويمكنه كتابة الرابط على أي وسم NFC. عندما يلمس أحدهم، يرى مستخدمو iOS تطبيق App Clip أصليًا، بينما يفتح مستخدمو Android موقعًا إلكترونيًا على نطاق nfc.cool - دون الحاجة إلى تطبيق. في تواصلي المهني الخاص، وجدتُ هذا أكثر موثوقية بكثير من بطاقات vCard الخام.
 
 ### نص عادي
 
@@ -173,25 +173,25 @@ ogDescription: "دليل خطوة بخطوة لكتابة وسوم NFC باست�
 </ol>
 </figure>
 
-هنا تصبح الأمور ممتعة بالنسبة لي. يتضمّن تطبيق **الاختصارات** من Apple دعمًا مدمجًا لكتابة NFC، ويوسّعه NFC.cool Tools أكثر بإجراءات الاختصارات الخاصة به.
+هنا تصبح الأمور ممتعة بالنسبة لي. يستطيع تطبيق **الاختصارات** من Apple الاستجابة لوسم NFC، لكنه لا يملك أي إجراء يكتب عليه. ويضيف NFC.cool Tools الكتابة بإجراءات الاختصارات الخاصة به.
 
-### كتابة عنوان URL أساسية باستخدام الاختصارات
+### شغّل اختصارًا عند تقريب الهاتف من وسم
 
-1. افتح تطبيق **الاختصارات**
-2. أنشئ اختصارًا جديدًا
-3. ابحث عن إجراء **«Set NFC Tag»** (ضمن Scripting → NFC)
-4. اضبط ما تريد كتابته (URL، نص، إلخ)
-5. شغّل الاختصار والمس وسمًا
+1. افتح تطبيق **الاختصارات** وانتقل إلى **التحكم التلقائي**
+2. اضغط على **+** واختر **NFC**
+3. اضغط على **مسح** وقرّب iPhone من الوسم، ثم امنحه اسمًا
+4. اختر الاختصار أو الإجراءات التي ستُشغَّل
+5. فعّل **تشغيل مباشرة** إذا لم تكن تريد التأكيد في كل مرة
 
-هذا مفيد لكتابة وسوم متعددة دفعة واحدة بالبيانات نفسها.
+يتعرّف iOS على الوسم من رقمه التسلسلي ولا يكتب عليه أبدًا، لذا يعمل هذا مع أي وسم، حتى لو كان يحمل بيانات بالفعل.
 
 ### تكامل NFC.cool Tools مع الاختصارات
 
 يضيف NFC.cool Tools إجراءات الاختصارات الخاصة به، ما يمنحك خيارات أكثر:
 
-- **Write Tag** - اكتب أي نوع سجل مدعوم برمجيًا
-- **Read Tag** - امسح وأعِد بيانات الوسم إلى اختصارك
-- **Scan History** - الوصول إلى نتائج المسح الأخيرة
+- **اكتب علامة NFC** - يكتب نصًا أو رابطًا على الوسم؛ وتُكتب الروابط وأرقام الهواتف وعناوين البريد الإلكتروني وجهات الاتصال وشبكات Wi-Fi بالصيغة التي تفهمها الهواتف الأخرى
+- **مسح وإرجاع** - يقرأ الوسم ويسلّم محتواه ورقمه التسلسلي إلى اختصارك
+- **الحصول على آخر علامة NFC تم مسحها** - يُرجع محتوى آخر وسم مسحته
 
 يفتح هذا إمكانات الأتمتة. على سبيل المثال، يمكنك إنشاء اختصار:
 1. يطلب اسم منتج
@@ -330,7 +330,7 @@ ogDescription: "دليل خطوة بخطوة لكتابة وسوم NFC باست�
 
 ### هل يمكنني الكتابة على وسوم NFC دون تطبيق؟
 
-تتضمّن اختصارات iOS إجراء «Set NFC Tag» مدمجًا لعمليات الكتابة الأساسية (عناوين URL، النصوص). لكن لبيانات اعتماد Wi-Fi وجهات الاتصال والسجلات الأكثر تعقيدًا، ستحتاج إلى تطبيق مثل NFC.cool Tools.
+ليس باستخدام iOS وحده. يستطيع تطبيق الاختصارات تشغيل أتمتة عند تقريب الهاتف من وسم، لكنه لا يملك أي إجراء يكتب عليه. ولكتابة رابط أو نص أو بيانات اعتماد Wi-Fi أو جهة اتصال، تحتاج إلى تطبيق مثل NFC.cool Tools.
 
 ### هل تحتاج وسوم NFC إلى بطاريات؟
 
@@ -354,10 +354,10 @@ ogDescription: "دليل خطوة بخطوة لكتابة وسوم NFC باست�
 
 الآن وقد عرفت كيفية كتابة وسوم NFC، أصبحت الاحتمالات مفتوحة على مصراعيها. نصيحتي هي نفسها كما دائمًا: ابدأ بمشروع بسيط واحد - وسم Wi-Fi للضيوف أو وسم بطاقة عمل - حقّق الفوز الصغير، وابنِ انطلاقًا من ذلك.
 
-إن كنت تبحث عن تطبيق قوي وسهل الاستخدام لكتابة NFC، فإن **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8)** هو التطبيق الذي بنيته للتعامل مع هذا بالضبط - من كتابة عناوين URL الأساسية إلى إدارة الوسوم المتقدّمة، مع تكامل اختصارات iOS للأتمتة.
+إن كنت تبحث عن تطبيق قوي وسهل الاستخدام لكتابة NFC، فإن **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-ar&mt=8)** هو التطبيق الذي بنيته للتعامل مع هذا بالضبط - من كتابة عناوين URL الأساسية إلى إدارة الوسوم المتقدّمة، مع تكامل اختصارات iOS للأتمتة.
 
-وإن أردت تحويل وسوم NFC إلى بطاقات عمل رقمية احترافية، فإن **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8)** يتيح لك إنشاء ملف بطاقة أنيق وكتابة عنوان URL الخاص به على أي وسم NFC. تدعم واجهة التطبيق وApp Clip ٣٥ لغة على iOS، بينما يرى مستلمو Android موقعًا إلكترونيًا على نطاق nfc.cool (بالإنجليزية فقط حاليًا).
+وإن أردت تحويل وسوم NFC إلى بطاقات عمل رقمية احترافية، فإن **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-ar&mt=8)** يتيح لك إنشاء ملف بطاقة أنيق وكتابة عنوان URL الخاص به على أي وسم NFC. تدعم واجهة التطبيق وApp Clip ٣٥ لغة على iOS، بينما يرى مستلمو Android موقعًا إلكترونيًا على نطاق nfc.cool (بالإنجليزية فقط حاليًا).
 
-**حمّل NFC.cool Tools:** [App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-en)
+**حمّل NFC.cool Tools:** [App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-ar&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-ar)
 
-**حمّل NFC.cool Business Card:** [App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-en)
+**حمّل NFC.cool Business Card:** [App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-ar&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-ar)

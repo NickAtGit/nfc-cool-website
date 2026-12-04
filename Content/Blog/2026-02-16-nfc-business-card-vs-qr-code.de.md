@@ -66,7 +66,7 @@ In der Praxis wirkt der Unterschied größer, als die Zahlen vermuten lassen. Be
 
 ### Funktioniert ohne App
 
-**Unentschieden.** Weder NFC noch QR-Code *verlangt* vom Empfänger eine spezielle App. QR-Codes öffnen sich mit der vorinstallierten Kamera-App. Bei NFC zeigt das Handy über seinen eingebauten NFC-Reader eine Benachrichtigung an. In beiden Fällen tippt der Empfänger nur auf einen Link und sieht dein Profil.
+**Unentschieden.** Weder NFC noch QR-Code *verlangt* vom Empfänger eine spezielle App. QR-Codes öffnen sich mit der vorinstallierten Kamera-App. Bei NFC zeigt das Handy über seinen eingebauten NFC-Chip eine Benachrichtigung an. In beiden Fällen tippt der Empfänger nur auf einen Link und sieht dein Profil.
 
 Auf *deiner* Seite, also beim Erstellen, brauchst du in der Regel eine App oder Plattform, um deine digitale Karte anzulegen - das gilt aber für beide Techniken gleichermaßen.
 

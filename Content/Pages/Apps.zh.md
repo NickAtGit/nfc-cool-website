@@ -41,42 +41,42 @@ NFC.cool Tools和Business Card应用是主角，但它们并不是我开发的�
 <span class="app-card-platforms"><span class="platform-pill is-android"><span class="platform-pill-label">Android</span></span><span class="platform-pill is-ios"><span class="platform-pill-label">iOS</span></span></span>
 </a>
 
-<a class="page-card app-card" href="/zh/apps/flight-tracker/">
+<a class="page-card app-card" href="/apps/flight-tracker/">
 <img class="app-card-icon" src="/assets/images/Apps/flight-tracker/icon.webp" alt="1st Class Flight Tracker应用图标" width="64" height="64" loading="lazy"/>
 <h3>1st Class - Flight Tracker</h3>
 <p>记录航班，在全息护照上盖章，重温每一次旅程。可离线使用的旅行日志。</p>
 <span class="app-card-platforms"><span class="platform-pill is-ios"><span class="platform-pill-label">iOS</span></span></span>
 </a>
 
-<a class="page-card app-card" href="/zh/apps/qr-code-scanner/">
+<a class="page-card app-card" href="/apps/qr-code-scanner/">
 <img class="app-card-icon" src="/assets/images/Apps/qr-code-scanner/icon.webp" alt="QR Code Scanner by NFC.cool应用图标" width="64" height="64" loading="lazy"/>
 <h3>QR Code Scanner by NFC.cool</h3>
 <p>扫描、创建和管理二维码，不带工具箱的其他部分。专注于二维码的单一用途应用。</p>
 <span class="app-card-platforms"><span class="platform-pill is-ios"><span class="platform-pill-label">iOS</span></span></span>
 </a>
 
-<a class="page-card app-card" href="/zh/apps/3d-scanner/">
+<a class="page-card app-card" href="/apps/3d-scanner/">
 <img class="app-card-icon" src="/assets/images/Apps/3d-scanner/icon.webp" alt="3D Object & Room Scanner应用图标" width="64" height="64" loading="lazy"/>
 <h3>3D Object &amp; Room Scanner</h3>
 <p>利用Pro系列iPhone和iPad的LiDAR传感器，把真实物体和整个房间变成3D模型。</p>
 <span class="app-card-platforms"><span class="platform-pill is-ios"><span class="platform-pill-label">iOS</span></span></span>
 </a>
 
-<a class="page-card app-card" href="/zh/apps/ebike-monitor/">
+<a class="page-card app-card" href="/apps/ebike-monitor/">
 <img class="app-card-icon" src="/assets/images/Apps/ebike-monitor/icon.webp" alt="eBike Monitor for Shimano应用图标" width="64" height="64" loading="lazy"/>
 <h3>eBike Monitor for Shimano</h3>
 <p>Shimano电助力系统的电量、速度和踏频实时显示，直接出现在锁定屏幕上。</p>
 <span class="app-card-platforms"><span class="platform-pill is-ios"><span class="platform-pill-label">iOS</span></span></span>
 </a>
 
-<a class="page-card app-card" href="/zh/apps/pokemon-quiz/">
+<a class="page-card app-card" href="/apps/pokemon-quiz/">
 <img class="app-card-icon" src="/assets/images/Apps/pokemon-quiz/icon.webp" alt="PvP Trainer Pokémon Quiz Game应用图标" width="64" height="64" loading="lazy"/>
 <h3>PvP Trainer Pokémon Quiz Game</h3>
 <p>边玩边学所有属性克制关系。强项、弱点与抗性的问答游戏兼速查手册。</p>
 <span class="app-card-platforms"><span class="platform-pill is-ios"><span class="platform-pill-label">iOS</span></span></span>
 </a>
 
-<a class="page-card app-card" href="/zh/apps/mondego-move/">
+<a class="page-card app-card" href="/apps/mondego-move/">
 <img class="app-card-icon" src="/assets/images/Apps/mondego-move/icon-v2.webp" alt="Mondego Move应用图标" width="64" height="64" loading="lazy"/>
 <h3>Mondego Move</h3>
 <p>科英布拉地区Metro Mondego系统的独立伴侣应用：行程规划、线路图和票价信息。</p>

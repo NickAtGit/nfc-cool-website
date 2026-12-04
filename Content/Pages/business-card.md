@@ -1,6 +1,7 @@
 ---
 title: "Free Digital Business Card App with NFC & QR"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "Make a free digital business card on your phone. Share it with an NFC tap, a QR code, App Clip or Apple Wallet, and they save you in one tap."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---
@@ -13,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # Digital Business Card App
 
-NFC.cool Business Card puts your card on your phone, for individuals and teams. Share it with an NFC tap or a QR code, and they save you in one tap.
+NFC.cool Business Card is a free digital and NFC business card on your phone, for individuals and teams. Share it with an NFC tap or a QR code, and they save you in one tap.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card on iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} ratings)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card on iPhone, worldwide ({{RATINGS_BUSINESS_CARD_COUNT}} ratings)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-en&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -26,7 +27,6 @@ NFC.cool Business Card puts your card on your phone, for individuals and teams. 
 </a>
 {{TEAM_BUTTON}}
 </div>
-
 
 </div>
 
@@ -43,31 +43,6 @@ NFC.cool Business Card puts your card on your phone, for individuals and teams. 
 ## What Is a Digital Business Card?
 
 A digital business card is your contact details as a link: name, job, phone, email, website and social profiles on one page. Instead of handing over paper, you share it with an NFC tap or a QR code, and the other person saves you to their contacts in one tap. They don't need an app. When your number or job changes, you edit the card once, and every tag and QR code you've shared shows the new details.
-
-</section>
-
-<section class="page-section">
-
-## How to Make Your Digital Business Card
-
-<div class="page-cards-grid promo-steps">
-<article class="page-card"><span class="promo-step">1</span><h3>Get the app</h3><p>NFC.cool Business Card is free on <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-en&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> and <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-en" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
-<article class="page-card"><span class="promo-step">2</span><h3>Fill in your card</h3><p>Type in your details or import a contact you already have, then add your logo and colours.</p></article>
-<article class="page-card"><span class="promo-step">3</span><h3>Share your card</h3><p>Let people tap your NFC card, scan your QR code or open your link. You can also add it to Apple Wallet on iPhone or Google Wallet on Android.</p></article>
-</div>
-
-</section>
-
-<section class="page-section">
-
-## NFC or QR?
-
-<div class="page-cards-grid">
-<article class="page-card"><h3>NFC tap</h3><p>The fastest. They hold their phone near your card or tag, and your card opens.</p></article>
-<article class="page-card"><h3>QR code</h3><p>Works on any phone with a camera, also the ones without NFC.</p></article>
-</div>
-
-Use both. I compare the two in [NFC business card vs QR code](/blog/nfc-business-card-vs-qr-code/).
 
 </section>
 
@@ -95,6 +70,31 @@ Use both. I compare the two in [NFC business card vs QR code](/blog/nfc-business
 </div>
 </section>
 </div>
+
+<section class="page-section">
+
+## How to Make Your Digital Business Card
+
+<div class="page-cards-grid promo-steps">
+<article class="page-card"><span class="promo-step">1</span><h3>Get the app</h3><p>NFC.cool Business Card is free on <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-en&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> and <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-en" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
+<article class="page-card"><span class="promo-step">2</span><h3>Fill in your card</h3><p>Type in your details or import a contact you already have, then add your logo and colours.</p></article>
+<article class="page-card"><span class="promo-step">3</span><h3>Share your card</h3><p>Let people tap your NFC card, scan your QR code or open your link. You can also add it to Apple Wallet on iPhone or Google Wallet on Android.</p></article>
+</div>
+
+</section>
+
+<section class="page-section">
+
+## NFC or QR?
+
+<div class="page-cards-grid">
+<article class="page-card"><h3>NFC tap</h3><p>The fastest. They hold their phone near your card or tag, and your card opens.</p></article>
+<article class="page-card"><h3>QR code</h3><p>Works on any phone with a camera, also the ones without NFC.</p></article>
+</div>
+
+Use both. I compare the two in [NFC business card vs QR code](/blog/nfc-business-card-vs-qr-code/).
+
+</section>
 
 <section class="page-section">
 
@@ -291,9 +291,17 @@ A personal card belongs to one person. On a team, the cards belong to the compan
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">Ready to set up your team?</h2>
+<h2 class="landing-cta-title">Make Your Free Digital Business Card</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-en&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Download on the App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-en" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Get it on Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

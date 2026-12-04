@@ -41,7 +41,7 @@ Give everyone on your team a digital business card in your brand, and catch ever
 <article class="page-card promo-plan"><span class="promo-plan-name">Personal</span><h3>1 year free</h3><p>On iPhone. On Android it is 90 days. $19.99 a year after that. Leads, analytics and no "Made with NFC.cool" on your card. <a href="#personal">How to redeem it</a></p></article>
 </div>
 
-The code works until 30 November 2026. Team prices include VAT, and in euros the team price is the same number. Cancel before the free period ends and you pay nothing.
+The code works until 30 November 2026. In euros the team price is the same number. Cancel before the free period ends and you pay nothing.
 
 </section>
 

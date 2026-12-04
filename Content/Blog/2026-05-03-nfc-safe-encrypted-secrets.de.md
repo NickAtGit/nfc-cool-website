@@ -16,7 +16,7 @@ Ich baue seit Jahren an NFC.cool, einer App zum Lesen und Schreiben von NFC-Tags
 
 Aus dieser Frage ist **NFC Safe** entstanden. Die Funktion nimmt beliebigen Text, also Seed Phrases, Passwörter, Recovery-Codes oder was sonst geheim bleiben soll, verschlüsselt ihn mit 256-Bit-AES und schreibt ihn auf einen NFC-Tag. Der Tag steht dabei ganz für sich. Keine Cloud, kein Server, kein Konto. Wer das Geheimnis lesen will, braucht den Tag in der Hand *und* die Passphrase. Fehlt eines von beiden, ist der Tag nur ein Stückchen Plastik mit Zeichensalat drauf.
 
-Eins war mir beim Entwerfen besonders wichtig: Deine Geheimnisse sollen nicht davon abhängen, dass es meine App noch gibt. Deshalb ist das Verschlüsselungsformat [komplett offengelegt und dokumentiert](https://github.com/NickAtGit/nfc.cool-nfc-safe-format), samt Referenz-Decoder in Python. Sollte NFC.cool irgendwann verschwinden, kommst du mit einem beliebigen NFC-Reader und der Spezifikation trotzdem an deine Daten. Dieses Versprechen kann ich halten, weil ich die Spezifikation von Anfang an so geschrieben habe, dass sie die Software überlebt.
+Eins war mir beim Entwerfen besonders wichtig: Deine Geheimnisse sollen nicht davon abhängen, dass es meine App noch gibt. Deshalb ist das Verschlüsselungsformat [komplett offengelegt und dokumentiert](https://github.com/NickAtGit/nfc.cool-nfc-safe-format), samt Referenz-Decoder in Python. Sollte NFC.cool irgendwann verschwinden, kommst du mit einem beliebigen NFC-Lesegerät und der Spezifikation trotzdem an deine Daten. Dieses Versprechen kann ich halten, weil ich die Spezifikation von Anfang an so geschrieben habe, dass sie die Software überlebt.
 
 ---
 
@@ -51,7 +51,7 @@ NFC Safe findest du in NFC.cool Tools unter NFC Apps. Ich habe alles auf einen e
 2. Gib deine Passphrase ein
 3. Halte einen zuvor verschlüsselten Tag ans Handy, und dein Geheimnis erscheint
 
-Technisch passiert dahinter Folgendes: AES-256-GCM mit PBKDF2 (HMAC-SHA-256, 100.000 Iterationen, 16 Byte zufälliges Salt). Das Ergebnis landet als eigener NDEF-Record (`urn:nfc:ext:crypto`) auf dem Tag. Wer das lieber selbst nachprüft, statt mir zu glauben: Die komplette [Format-Spezifikation liegt auf GitHub](https://github.com/NickAtGit/nfc.cool-nfc-safe-format). Und wenn du vorher sehen willst, wie ein ganz normaler, unverschlüsselter Schreibvorgang aussieht, den zeige ich Schritt für Schritt in [NFC-Tags mit dem iPhone beschreiben](/de/blog/write-nfc-tags-iphone/).
+Technisch passiert dahinter Folgendes: AES-256-GCM mit PBKDF2 (HMAC-SHA-256, 100.000 Iterationen, 16 Byte zufälliges Salt). Das Ergebnis landet als eigener NDEF-Datensatz (`urn:nfc:ext:crypto`) auf dem Tag. Wer das lieber selbst nachprüft, statt mir zu glauben: Die komplette [Format-Spezifikation liegt auf GitHub](https://github.com/NickAtGit/nfc.cool-nfc-safe-format). Und wenn du vorher sehen willst, wie ein ganz normaler, unverschlüsselter Schreibvorgang aussieht, den zeige ich Schritt für Schritt in [NFC-Tags mit dem iPhone beschreiben](/de/blog/write-nfc-tags-iphone/).
 
 ---
 

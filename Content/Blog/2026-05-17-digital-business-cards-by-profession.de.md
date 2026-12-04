@@ -25,7 +25,7 @@ Statt also den x-ten „Papier-Visitenkarten sind tot“-Artikel zu schreiben, h
 
 Drei Dinge vorweg, die für alle gelten.
 
-Erstens: Verschwendung. Laut einer Untersuchung von Adobe, der meistzitierten Zahl der ganzen Branche, landen rund 88 % aller Papier-Visitenkarten innerhalb einer Woche im Müll. Du zahlst für den Druck, du nimmst beim Überreichen einen Moment Aufmerksamkeit deines Gegenübers in Anspruch, und in neun von zehn Fällen kommt dabei nichts heraus.
+Erstens: Verschwendung. Laut einer Untersuchung von Adobe landen rund 88 % aller Papier-Visitenkarten innerhalb einer Woche im Müll. Das ist die meistzitierte Zahl der ganzen Branche. Du zahlst für den Druck, du nimmst beim Überreichen einen Moment Aufmerksamkeit deines Gegenübers in Anspruch, und in neun von zehn Fällen kommt dabei nichts heraus.
 
 Zweitens: Sie veraltet. Eine Papierkarte ist in dem Moment festgeschrieben, in dem sie aus der Druckerei kommt. Neuer Titel, neue Nummer, neue Adresse: Die Karte in der Schublade deines Kontakts zeigt weiter die alten Angaben.
 
@@ -63,7 +63,7 @@ Miami, Vancouver, London, Dubai: Große Märkte ziehen internationale Käufer an
 
 Eine Papierkarte hat genau einen Kontaktmoment: die Übergabe. Lässt du die nächsten Tage verstreichen, ist der Interessent weg, weil die Karte irgendwo unten im Stapel liegt oder schon im Papierkorb. Eine digitale Karte bleibt im Handy des Interessenten, wo er sie jederzeit wiederfindet, und manche Apps zeigen dir sogar, wann sie angesehen wurde. Einen besseren Anlass, sich zu melden, gibt es kaum.
 
-Noch etwas, das für deine Glaubwürdigkeit zählt: In der Technology-Umfrage 2025 der National Association of Realtors gaben 47 % der Käufer an, dass ihnen die Technikkompetenz eines Maklers bei der Wahl „sehr wichtig“ ist. Eine Karte, die sich auf dem Handy sauber öffnet und deine Objekte und virtuellen Rundgänge nur einen Fingertipp entfernt hat, ist beim Akquisegespräch ein kleines, aber echtes Signal. Was sich in der Praxis bewährt: Leg dir eine eigene Besichtigungskarte an, mit Objektadresse und Link zum Rundgang, und schalte danach wieder auf deine allgemeine Karte um.
+Noch etwas, das für deine Glaubwürdigkeit zählt: In der Technology-Umfrage 2025 der National Association of Realtors gaben 47 % der Käufer an, dass ihnen die Technikkompetenz eines Maklers bei der Wahl „sehr wichtig“ ist. Eine Karte, die sich auf dem Handy sauber öffnet und bei der deine Objekte und virtuellen Rundgänge nur einen Fingertipp entfernt sind, ist beim Akquisegespräch ein kleines, aber echtes Signal. Was sich in der Praxis bewährt: Leg dir eine eigene Besichtigungskarte an, mit Objektadresse und Link zum Rundgang, und schalte danach wieder auf deine allgemeine Karte um.
 
 ---
 
@@ -152,7 +152,7 @@ NFC.cool Business Card ist eine eigenständige [digitale Visitenkarten-App](/de/
 - **Datenschutz**: NFC.cool verkauft deine Daten nicht, die App zeigt keine Werbung und zeichnet keine Gespräche auf, und du kannst alles als ZIP exportieren. NFC.cool schickt den Leuten, die deine Karte ansehen, kein Marketing. Im Team-Plan kann dein Team Follow-up-E-Mails an Leute schicken, die über dein Lead-Formular ihre Daten hinterlassen.
 - **Jeder NFC-Tag funktioniert.** Ich verkaufe keine Hardware. Schreib deine Karte auf einen Sticker, den du sowieso schon hast.
 - **Preise**: ein Free-Plan mit einer Karte, darüber Personal für 19,99 $ im Jahr (1 Karte), Pro für 49,99 $ im Jahr (10 Karten) und [Team](/de/business-card/teams/) für 50 $ pro Person im Jahr oder 5 $ im Monat (bis zu 10 Karten pro Person). In Euro gilt beim Team-Preis dieselbe Zahl.
-- **Für Teams**: Der Team-Plan lässt sich mit HubSpot verbinden, schickt Leads per Webhook überallhin und hat ein Web-Dashboard mit Rollen und Einladungen. Single Sign-on und Verzeichnis-Sync gibt es [auf Anfrage](/de/contact/).
+- **Für Teams**: Der Team-Plan lässt sich mit HubSpot verbinden, schickt Leads per Webhook überallhin und hat ein Web-Dashboard mit Rollen und Einladungen. Single Sign-on und Verzeichnis-Sync stehen [auf meiner Roadmap](/de/contact/).
 - **Native Apps und Support vom Gründer**: Die App ist nativ für iPhone und Android gebaut und nicht VC-finanziert, und wenn du eine Frage hast, antworte ich dir selbst.
 
 Für einen Makler, eine Ärztin oder eine Selbstständige zählt im Alltag, dass das Teilen schnell geht, dass die Karte nach *dir* aussieht und dass dich später nichts in Verlegenheit bringt. Dafür habe ich die App gebaut.

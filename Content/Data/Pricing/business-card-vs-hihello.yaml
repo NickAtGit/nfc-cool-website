@@ -1,0 +1,32 @@
+# NFC.cool vs HiHello, for /business-card/vs/hihello/. Rendered by PricingTableRenderer via
+# {{PRICING_TABLE:business-card-vs-hihello}} in Content/Pages/business-card-vs-hihello.md.
+# HiHello's numbers were read off https://www.hihello.com/pricing on 2026-12-02, billed yearly
+# unless a row says otherwise. Re-read the page, and change the date in the page's text, before
+# changing anything here.
+columns: ["NFC.cool", "HiHello"]
+columnPills: ["is-team"]
+rows:
+  - label: "Free cards"
+    values: ["1", "2"]
+  - label: "One person, paid yearly"
+    values: ["$19.99 (1 card) or $49.99 (10 cards)", "$72 (8 cards)"]
+  - label: "Team, per person a year"
+    values: ["$50", "$60"]
+  - label: "Smallest team"
+    values: ["2 seats", "5 users"]
+  - label: "Lowest cost for a team, a year"
+    values: ["**$100**", "**$300**"]
+  - label: "Cards per team member"
+    values: ["Up to 10", "4, pooled"]
+  - label: "Team free trial"
+    values: ["14 days", "14 days"]
+  - label: "Native CRM sync"
+    values: ["HubSpot", "Salesforce, HubSpot, Dynamics"]
+  - label: "Webhooks"
+    values: ["Team", "Enterprise"]
+  - label: "MCP for AI assistants"
+    values: ["Team", "Not listed"]
+  - label: "SSO and directory sync"
+    values: ["soon", "Business"]
+  - label: "Languages on the App Store listing"
+    values: ["35", "3"]

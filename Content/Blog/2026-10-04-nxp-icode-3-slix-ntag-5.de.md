@@ -3,7 +3,7 @@ id: "nxp-icode-3-2026-10"
 title: "ICODE 3, SLIX, ICODE DNA und NTAG 5 funktionieren jetzt in NFC.cool auf dem iPhone"
 date: "2026-10-04"
 tags: ["announcements", "nfc-tags", "iphone"]
-summary: "NFC.cool Tools 7.1.0 spricht NXP ICODE: Die App liest, prüft und verwaltet ICODE 3, die SLIX-Familie, ICODE DNA und NTAG 5 auf dem iPhone, mit einem externen Reader auch auf iPad und Mac. Hier erkläre ich, was diese Chips aus Bibliothek und Ladengeschäft können und welche Eigenheit von iOS mich fast glauben ließ, mein eigener Code sei kaputt."
+summary: "NFC.cool Tools 7.1.0 spricht NXP ICODE: Die App liest, prüft und verwaltet ICODE 3, die SLIX-Familie, ICODE DNA und NTAG 5 auf dem iPhone, mit einem externen Lesegerät auch auf iPad und Mac. Hier erkläre ich, was diese Chips aus Bibliothek und Ladengeschäft können und welche Eigenheit von iOS mich fast glauben ließ, mein eigener Code sei kaputt."
 image: "/assets/images/Blog/nxp-icode-3-slix-ntag-5.webp"
 imageAlt: "Ein Bibliotheksbuch mit einem RFID-Etikett innen im Einband neben einem iPhone, das die Details eines NFC-Tags anzeigt"
 author: "Nicolo Stanciu"
@@ -95,7 +95,7 @@ Als ich das einmal verstanden hatte, war die Lösung so klein, dass es mir fast 
 
 ## Wo es funktioniert
 
-Auf dem iPhone funktioniert das alles mit dem eingebauten NFC-Reader. Auf iPad und Mac, die keinen NFC-Chip haben, läuft es über einen [externen USB-NFC-Reader](/de/blog/nfc-reading-ipad-mac/). Der Reader muss ICODE-Befehle unverändert an den Tag durchreichen. Kann deiner das, liest und verwaltet die App ICODE-Tags genau wie auf dem iPhone, und den Bug aus dem letzten Abschnitt gibt es dort überhaupt nicht. Mit einem Reader, der die Befehle nicht durchreicht, kannst du immerhin noch den Speicher des Tags auslesen.
+Auf dem iPhone funktioniert das alles mit dem eingebauten NFC. Auf iPad und Mac, die keinen NFC-Chip haben, läuft es über ein [externes USB-NFC-Lesegerät](/de/blog/nfc-reading-ipad-mac/). Das Lesegerät muss ICODE-Befehle unverändert an den Tag durchreichen. Kann deins das, liest und verwaltet die App ICODE-Tags genau wie auf dem iPhone, und den Bug aus dem letzten Abschnitt gibt es dort überhaupt nicht. Mit einem Lesegerät, das die Befehle nicht durchreicht, kannst du immerhin noch den Speicher des Tags auslesen.
 
 Die Android-App kann noch nicht mit ICODE umgehen.
 

@@ -5,12 +5,12 @@ date: 2024-04-05
 tags: ["announcements", "android", "nfc-tags"]
 summary: "NFC.cool Tools ist jetzt bei Google Play. NFC-Tags scannen und beschreiben - ab sofort auch auf Android, mit demselben Funktionsumfang wie die iOS-App überall dort, wo Android die passende Hardware mitbringt."
 metaTitle: "NFC.cool Tools - jetzt bei Google Play"
-metaDescription: "NFC.cool Tools gibt es bei Google Play. NFC-Tags lesen und beschreiben auf Android: URLs, vCards, WLAN, Klartext und eigene MIME-Records, genau wie auf dem iPhone."
+metaDescription: "NFC.cool Tools gibt es bei Google Play. NFC-Tags lesen und beschreiben auf Android: URLs, vCards, WLAN, Klartext und eigene MIME-Datensätze, genau wie auf dem iPhone."
 ogTitle: "NFC.cool ist jetzt im Play Store"
 ogDescription: "NFC.cool Tools ist jetzt bei Google Play - NFC-Tags scannen und beschreiben auf Android."
 image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
 ---
-> **Update, August 2026:** NFC.cool Business Card gibt es inzwischen auch auf Android als eigenständige App - [hier bei Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-de). Bestehende Karten in NFC.cool Tools funktionieren weiter, neue legst du in der eigenständigen App an.
+> **Update, August 2026:** [NFC.cool Business Card](/de/business-card/) gibt es inzwischen auch auf Android als eigenständige App - [hier bei Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-de). Bestehende Karten in NFC.cool Tools funktionieren weiter, neue legst du in der eigenständigen App an. Der QR-Code- und Barcode-Scanner ist inzwischen auch auf Android angekommen, von den Funktionen unten gibt es also nur noch den 3D-, Raum- und Dokumentenscanner ausschließlich auf iOS.
 
 **NFC.cool Tools** gibt es ab sofort im [Google Play Store](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-de). Nach Jahren auf iOS ist die Android-Version da - und die NFC.cool Business Card ist direkt mit eingebaut.
 
@@ -20,15 +20,15 @@ image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
 
 Die Android-Version konzentriert sich auf die NFC-Grundfunktionen, die auf beiden Plattformen gleich sind:
 
-- **NFC-Tags lesen.** Jeder NDEF-formatierte Tag, jeder Record-Typ: URL, vCard, WLAN, Klartext, eigene MIME-Typen.
-- **NFC-Tags beschreiben.** Stell dir jeden beliebigen Record-Typ zusammen und schreib ihn auf leere Tags. Wenn der Tag danach irgendwo öffentlich hängt, kannst du ihn zum Schluss sperren.
+- **NFC-Tags lesen.** Jeder NDEF-formatierte Tag, jeder Datensatztyp: URL, vCard, WLAN, Klartext, eigene MIME-Typen.
+- **NFC-Tags beschreiben.** Stell dir jeden beliebigen Datensatztyp zusammen und schreib ihn auf leere Tags. Wenn der Tag danach irgendwo öffentlich hängt, kannst du ihn zum Schluss sperren.
 - **NFC.cool Business Card (eingebaut).** In der Android-Version steckt die digitale Visitenkarte als Funktion direkt in der App: Karte anlegen, auf einen Tag schreiben, mit einem einzigen Scan weitergeben. Wer sie mit einem iPhone empfängt, sieht einen App Clip; auf Android öffnet sich eine Webseite auf der nfc.cool-Domain.
 
 ---
 
 ## Was vorerst nur auf iOS geht
 
-Ein paar Funktionen von NFC.cool Tools hängen an Apple-Hardware, für die es auf Android kein Gegenstück gibt: der LiDAR-Sensor für 3D- und Raumscans, das Vision-Framework für den Dokumentenscanner und der System-QR-Scanner, der in der Kamera-App steckt. Die gibt es weiterhin nur auf iOS.
+Ein paar Funktionen von NFC.cool Tools hängen an Apple-Hardware, für die es auf Android kein Gegenstück gibt: der LiDAR-Sensor für 3D- und Raumscans, das Vision-Framework für den Dokumentenscanner und der System-QR-Scanner, der in der Kamera-App steckt. Die gab es zum Start nur auf iOS.
 
 Beim Lesen und Schreiben von NFC-Tags gibt es dagegen keinen Unterschied: Alles, was du auf dem iPhone mit einem Tag machen kannst, geht auch auf Android.
 

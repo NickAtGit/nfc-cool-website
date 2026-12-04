@@ -57,7 +57,7 @@ ogDescription: "用 iPhone 写入 NFC 标签的分步指南：URL、Wi-Fi、联�
 
 这正是我花了多年时间打磨的部分，所以我会坦白我的偏向：**[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-zh&mt=8)** 正是为此量身打造，iPhone 和 [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-zh) 上都有。它支持写入所有标准的 NDEF 记录类型：URL、文本、Wi-Fi 配置、联系人等等，界面简洁，能清楚显示你正用掉多少标签内存。它还能锁定标签、读取技术细节，并通过 iOS 快捷指令实现写入的自动化。你可以在 [NFC 读取与写入功能页](/zh/features/nfc-reader-writer/) 上看到完整的功能列表。
 
-也有其他选择（比如用 Apple 的快捷指令 App 做基础的 URL 写入），但一款专门的 NFC App 能让你对写入什么、如何写入有更多的掌控。
+也有其他 NFC App，但无论如何你都需要一款：Apple 的快捷指令 App 自己没法写入标签，而一款专门的 NFC App 能让你掌控写入什么、如何写入。
 
 ---
 
@@ -99,7 +99,7 @@ NFC 标签使用一种叫 **NDEF**（NFC 数据交换格式，NFC Data Exchange 
 
 **实用用途：**
 - 餐桌标签上的餐厅菜单链接
-- 名片上的作品集或 LinkedIn 资料
+- [名片](/zh/business-card/)上的作品集或 LinkedIn 资料
 - 零售货架标签上的产品页链接
 - 前台的反馈表单链接
 
@@ -173,25 +173,25 @@ NFC 标签使用一种叫 **NDEF**（NFC 数据交换格式，NFC Data Exchange 
 </ol>
 </figure>
 
-这是我觉得最好玩的地方。Apple 的**快捷指令**App 内置了 NFC 写入支持，而 NFC.cool Tools 通过它自己的快捷指令动作进一步扩展了它。
+这是我觉得最好玩的地方。Apple 的**快捷指令**App 可以对 NFC 标签做出反应，但没有任何写入标签的动作。写入这一步由 NFC.cool Tools 通过它自己的快捷指令动作补上。
 
-### 用快捷指令做基础的 URL 写入
+### 碰一下标签就运行快捷指令
 
-1. 打开**快捷指令**App
-2. 创建一个新的快捷指令
-3. 搜索 **“设置 NFC 标签（Set NFC Tag）”** 动作（在脚本 → NFC 下）
-4. 配置要写入的内容（URL、文本等）
-5. 运行快捷指令并轻触一张标签
+1. 打开**快捷指令**App，进入**自动化**
+2. 轻点 **+**，选择 **NFC**
+3. 轻点**扫描**，把 iPhone 靠近标签，然后给它起个名字
+4. 选择要运行的快捷指令或动作
+5. 如果不想每次都确认，就打开**立即运行**
 
-这对于用相同数据批量写入多张标签很有用。
+iOS 通过序列号识别标签，从不向它写入，所以任何标签都可以用，哪怕里面已经存有数据。
 
 ### NFC.cool Tools 的快捷指令集成
 
 NFC.cool Tools 添加了它自己的快捷指令动作，给你更多选择：
 
-- **写入标签（Write Tag）**：以编程方式写入任何受支持的记录类型
-- **读取标签（Read Tag）**：扫描并把标签数据返回给你的快捷指令
-- **扫描历史（Scan History）**：访问你最近的扫描结果
+- **写入 NFC 标签**：把文本或链接写入标签；链接、电话号码、电子邮件地址、联系人和 Wi-Fi 网络会以其他手机也能识别的格式写入
+- **扫描并返回**：读取一张标签，把它的内容和序列号交给你的快捷指令
+- **获取最近扫描的 NFC 标签**：返回你最近一次扫描的标签内容
 
 这开启了自动化的种种可能。例如，你可以创建一个快捷指令，它会：
 1. 询问一个产品名称
@@ -330,7 +330,7 @@ NFC.cool Tools 添加了它自己的快捷指令动作，给你更多选择：
 
 ### 我能不用 App 就写入 NFC 标签吗？
 
-iOS 快捷指令内置了一个“设置 NFC 标签”动作，可做基础的写入（URL、文本）。但对于 Wi-Fi 凭据、联系人，以及更复杂的记录，你会需要一款像 NFC.cool Tools 这样的 App。
+单靠 iOS 不行。快捷指令 App 可以在你碰一下标签时运行一个自动化，但没有任何写入标签的动作。要写入链接、文本、Wi-Fi 凭据或联系人，你需要一款像 NFC.cool Tools 这样的 App。
 
 ### NFC 标签需要电池吗？
 

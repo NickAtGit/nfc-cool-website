@@ -46,7 +46,7 @@ Il modo più rapido per contattarci è l'email. Leggiamo ogni messaggio personal
 
 <details class="faq-item">
 <summary>Che differenza c'è tra l'app iOS e quella Android?</summary>
-<p>L'app per iPhone è un set completo di strumenti di scansione: NFC, codici QR e codici a barre, documenti (con OCR), oggetti 3D e ambienti. L'app Android si concentra sulla lettura e sulla scrittura dei tag NFC; gli altri strumenti sono nella roadmap Android. Il biglietto da visita digitale è un'app a sé su entrambe le piattaforme.</p>
+<p>L'app per iPhone è un set completo di strumenti di scansione: NFC, codici QR e codici a barre, documenti (con OCR), oggetti 3D e ambienti. L'app Android legge e scrive i tag NFC, scansiona codici QR e codici a barre e include QR Code Studio. La scansione di documenti, oggetti 3D e ambienti è solo per iPhone. Il biglietto da visita digitale è un'app a sé su entrambe le piattaforme.</p>
 </details>
 
 <details class="faq-item">
@@ -73,7 +73,7 @@ Il modo più rapido per contattarci è l'email. Leggiamo ogni messaggio personal
 
 <details class="faq-item">
 <summary>Quali lingue riconosce l'OCR?</summary>
-<p>La scansione dei documenti si appoggia al framework Vision di Apple, che al momento riconosce inglese, francese, italiano, tedesco, spagnolo, portoghese e cinese semplificato. Il riconoscimento della scrittura a mano è disponibile da iOS 16 in poi.</p>
+<p>La scansione dei documenti si appoggia al framework Vision di Apple. Sulle versioni recenti di iOS riconosce più di 30 lingue, tra cui inglese, spagnolo, francese, tedesco, italiano, portoghese, olandese, polacco, turco, russo, ucraino, arabo, cinese, giapponese, coreano, thailandese, vietnamita, indonesiano e hindi; le versioni meno recenti ne riconoscono meno. Riconosce anche la scrittura a mano.</p>
 </details>
 
 <details class="faq-item">

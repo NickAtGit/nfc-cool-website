@@ -9,39 +9,39 @@ card:
 
 hero:
   title: "NFC lesen & schreiben"
-  subtitle: "Lies jeden NFC-Tag mit einem Tippen und beschreibe ihn selbst - mit Links, Kontakten, WLAN und mehr. Speichere Passwörter und Geheimnisse sicher direkt auf dem Tag und sperre Tags, damit niemand sie verändern kann."
+  subtitle: "Lies jeden NFC-Tag mit einem Scan und beschreibe ihn selbst - mit Links, Kontakten, WLAN und mehr. Speichere Passwörter und Geheimnisse sicher direkt auf dem Tag und sperre Tags, damit niemand sie verändern kann."
   platforms: "iOS · Android"
   heroImagePath: "/assets/images/Webflow/nfc-scan-tag.webp"
 
 capabilitiesTitle: "Was du tun kannst"
 capabilities:
   - title: "Jeden NDEF-Tag lesen"
-    description: "Tippe einen NFC-Tag an und inspiziere seine NDEF-Records - URLs, Kontakte, Klartext, MIME-Daten, App-Starts, benutzerdefinierte Payloads - plus Rohbytes und Tech-Typ."
+    description: "Scanne einen NFC-Tag und inspiziere seine NDEF-Datensätze - URLs, Kontakte, Klartext, MIME-Daten, App-Starts, benutzerdefinierte Nutzdaten - plus Rohbytes und Tech-Typ."
   - title: "25+ Nachrichtenarten schreiben"
-    description: "Websites, Telefonnummern, vCards, WLAN-Daten, PayPal, Cash App & Venmo, Spotify, YouTube, Shortcuts, Instagram, X, LinkedIn, TikTok, WhatsApp und mehr."
+    description: "Websites, Telefonnummern, vCards, WLAN-Daten, PayPal, Cash App & Venmo, Spotify, YouTube, Kurzbefehle, Instagram, X, LinkedIn, TikTok, WhatsApp und mehr."
   - title: "Sperren & Passwortschutz"
     description: "Mache einen Tag dauerhaft schreibgeschützt oder schütze ihn mit Passwort, sodass nur autorisierte Geräte lesen oder schreiben können. Industrietaugliche Tag-Härtung."
   - title: "Formatieren, Stapel schreiben, klonen"
-    description: "Formatiere leere Tags, schreibe dieselbe Payload auf einen ganzen Stapel Tags für Events oder Produkt-Launches, und klone den Inhalt eines Tags auf einen anderen."
+    description: "Formatiere leere Tags, schreibe dieselben Nutzdaten auf einen ganzen Stapel Tags für Events oder Produkt-Launches, und klone den Inhalt eines Tags auf einen anderen."
   - title: "Aktionen automatisch beim Lesen"
-    description: "Starte iOS-Shortcuts, sprich das Ergebnis vor, feuere einen Webhook ab oder öffne Links automatisch beim Tippen. Fünf Hooks, ein Tap."
+    description: "Starte iOS-Kurzbefehle, sprich das Ergebnis vor, feuere einen Webhook ab oder öffne Links automatisch beim Scannen. Fünf Hooks, ein Tap."
 
 subsectionsTitle: "Tiefer als jede gewöhnliche NFC-App"
 subsections:
   - title: "NFC Safe - Geheimnisse direkt auf dem Tag verschlüsseln"
-    body: "<p>Die meisten NFC-Apps behandeln den Tag wie eine Postkarte - jeder mit einem Handy kann ihn lesen. NFC Safe behandelt ihn wie einen versiegelten Umschlag. Dein Geheimnis (ein Passwort, eine Recovery-Phrase, ein Lizenzschlüssel oder beliebiger Text) wird auf deinem Gerät mit AES-256 verschlüsselt, bevor es überhaupt den Tag erreicht. Tag verloren, gestohlen oder einem Fremden in die Hand gedrückt - ohne deine Passphrase ist die Payload nur Rauschen.</p><p>Dieselbe Verschlüsselung funktioniert auf beiden Plattformen: ein Geheimnis auf dem iPhone sperren, auf Android entsperren. Du willst genau wissen, wie verschlüsselt wird? <a href=\"/de/blog/nfc-safe-encrypted-secrets/\">Lies den NFC-Safe-Deep-Dive im Blog</a>.</p>"
+    body: "<p>Die meisten NFC-Apps behandeln den Tag wie eine Postkarte - jeder mit einem Handy kann ihn lesen. NFC Safe behandelt ihn wie einen versiegelten Umschlag. Dein Geheimnis (ein Passwort, eine Recovery-Phrase, ein Lizenzschlüssel oder beliebiger Text) wird auf deinem Gerät mit AES-256 verschlüsselt, bevor es überhaupt den Tag erreicht. Tag verloren, gestohlen oder einem Fremden in die Hand gedrückt - ohne deine Passphrase sind die Nutzdaten nur Rauschen.</p><p>Dieselbe Verschlüsselung funktioniert auf beiden Plattformen: ein Geheimnis auf dem iPhone sperren, auf Android entsperren. Du willst genau wissen, wie verschlüsselt wird? <a href=\"/de/blog/nfc-safe-encrypted-secrets/\">Lies den NFC-Safe-Deep-Dive im Blog</a>.</p>"
     imagePath: "/assets/images/Blog/nfc-safe-encrypted-secrets.webp"
     imageAlt: "NFC Safe verschlüsseltes Geheimnis auf einem Tag"
     platforms: "iOS · Android"
 
   - title: "NFC-Tap-Zähler - Jeden Tag per ID und Zählerstand verfolgen"
-    body: "<p>Manche NFC-Chips zählen ihre eigenen Scans in der Hardware. Der NFC-Tap-Zähler macht sich das zunutze: Er richtet einen Tag so ein, dass dieser bei jedem einzelnen Lesevorgang seinen aktuellen Zählerstand - und/oder seine eindeutige Tag-ID - an das anhängt, was er trägt (eine URL, E-Mail, SMS oder einen Kurzbefehl). Kein Server, kein Internet, kein Backend zu pflegen - der Chip zählt und ersetzt selbst.</p><p>So verrät dir ein einziger Tag, welcher physische Aufkleber angetippt wurde und wie oft, und du kannst darauf reagieren: die ersten 100 Scans auf eine Demo begrenzen, Engagement auf einer Visitenkarte verfolgen oder Echtheit mit einem Zähler nachweisen, der nur nach oben geht. Du willst die ausführliche Anleitung? <a href=\"/de/blog/count-nfc-tag-scans/\">Lies den NFC-Tap-Zähler-Guide im Blog</a>, oder <a href=\"/de/tap-counter/\">probier die Live-Demo aus</a> - tippe einen Tag an und sieh die Seite mitzählen.</p>"
+    body: "<p>Manche NFC-Chips zählen ihre eigenen Scans in der Hardware. Der NFC-Tap-Zähler macht sich das zunutze: Er richtet einen Tag so ein, dass dieser bei jedem einzelnen Lesevorgang seinen aktuellen Zählerstand - und/oder seine eindeutige Tag-ID - an das anhängt, was er trägt (eine URL, E-Mail, SMS oder einen Kurzbefehl). Kein Server, kein Internet, kein Backend zu pflegen - der Chip zählt und ersetzt selbst.</p><p>So verrät dir ein einziger Tag, welcher physische Aufkleber gescannt wurde und wie oft, und du kannst darauf reagieren: die ersten 100 Scans auf eine Demo begrenzen, Engagement auf einer Visitenkarte verfolgen oder Echtheit mit einem Zähler nachweisen, der nur nach oben geht. Du willst die ausführliche Anleitung? <a href=\"/de/blog/count-nfc-tag-scans/\">Lies den NFC-Tap-Zähler-Guide im Blog</a>, oder <a href=\"/de/tap-counter/\">probier die Live-Demo aus</a> - halte dein Telefon an einen Tag und sieh die Seite mitzählen.</p>"
     imagePath: "/assets/images/Blog/count-nfc-tag-scans.webp"
-    imageAlt: "Ein NFC-Tag wird von einem Smartphone angetippt, der Zählerstand steigt"
+    imageAlt: "Ein Smartphone scannt einen NFC-Tag, der Zählerstand steigt"
     platforms: "iOS · Android"
 
   - title: "OpenPrintTag - dein 3D-Drucker-Filament, direkt auf der Spule"
-    body: "<p>OpenPrintTag ist ein offener Standard, um Filament-Spulen-Metadaten (Material, Farbe, Hersteller, UUID, Restlänge) in einem kleinen CBOR-codierten NDEF-Record einzubetten. NFC.cool liest und schreibt das Format nativ auf beiden Plattformen - kompatible Drucker erkennen deine Spule, sobald sie eingelegt ist. Neu beim Format? <a href=\"/de/blog/openprinttag-read-write-nfc-spools-phone/\">Unser Blog-Guide erklärt das Lesen und Schreiben von OpenPrintTag-Spulen</a>.</p><p>Dasselbe Format speist die strukturierten Webhook-Payloads auf der Seite <a href=\"/de/features/webhooks/\">Webhooks & Automatisierung</a> - ein POST an deine Druck-Farm in dem Moment, in dem eine frische Spule erkannt wird.</p>"
+    body: "<p>OpenPrintTag ist ein offener Standard, um Filament-Spulen-Metadaten (Material, Farbe, Hersteller, UUID, Restlänge) in einem kleinen CBOR-codierten NDEF-Datensatz einzubetten. NFC.cool liest und schreibt das Format nativ auf beiden Plattformen - kompatible Drucker erkennen deine Spule, sobald sie eingelegt ist. Neu beim Format? <a href=\"/de/blog/openprinttag-read-write-nfc-spools-phone/\">Unser Blog-Guide erklärt das Lesen und Schreiben von OpenPrintTag-Spulen</a>.</p><p>Dasselbe Format speist die strukturierten Webhook-Payloads auf der Seite <a href=\"/de/features/webhooks/\">Webhooks & Automatisierung</a> - ein POST an deine Druck-Farm in dem Moment, in dem eine frische Spule erkannt wird.</p>"
     imagePath: "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp"
     imageAlt: "OpenPrintTag-NFC-Spulen mit dem Handy lesen und schreiben"
     platforms: "iOS · Android"
@@ -53,25 +53,25 @@ subsections:
     platforms: "iOS · Android"
 
   - title: "Power-User-Modus"
-    body: "<p>Für die, die wirklich wissen wollen, was auf dem Chip steht: NFC.cool dumpt den vollen Tag-Speicher als Hex, erkennt das zugrundeliegende Chip-Modell (NTAG213/215/216, NTAG424 DNA, MIFARE Classic/Ultralight, ISO-15693-Varianten, FeliCa usw.) und meldet Gesamtbytes, User-Bytes, Lock-Pages und Capability-Container. Gebaut für Entwickler, Maker und alle, die einen Tag debuggen.</p><p>Auf iOS geht der <strong>Expert-APDU-Modus</strong> noch tiefer - sende rohe ISO-7816-Kommandos an den Tag und inspiziere die Antworten, wenn du mit einem ungewöhnlichen Reader, einem eigenen Protokoll arbeitest oder einfach wissen willst, was der Chip preisgibt.</p>"
+    body: "<p>Für die, die wirklich wissen wollen, was auf dem Chip steht: NFC.cool dumpt den vollen Tag-Speicher als Hex, erkennt das zugrundeliegende Chip-Modell (NTAG213/215/216, NTAG424 DNA, MIFARE Classic/Ultralight, ISO-15693-Varianten, FeliCa usw.) und meldet Gesamtbytes, User-Bytes, Lock-Pages und Capability-Container. Gebaut für Entwickler, Maker und alle, die einen Tag debuggen.</p><p>Auf iOS geht der <strong>Expert-APDU-Modus</strong> noch tiefer - sende rohe ISO-7816-Kommandos an den Tag und inspiziere die Antworten, wenn du mit einem ungewöhnlichen Lesegerät, einem eigenen Protokoll arbeitest oder einfach wissen willst, was der Chip preisgibt.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-power-user-mode.webp"
     imageAlt: "iPhone analysiert NFC-Tag-Speicher mit Diagnosepanels"
     platforms: "iOS · Android"
 
   - title: "Kryptowährung per Tap"
-    body: "<p>Codiere Bitcoin, Ethereum, Solana, Lightning oder jede Wallet-Adresse als Payment-URI-NDEF-Record. Tippe, um eine statische Wallet auf Konferenzen zu teilen, klebe einen Sticker auf dein Produkt oder gib jemandem eine Metallkarte mit dauerhafter Adresse. Lesen geht reziprok - scanne einen Krypto-Tag und lande direkt im Deeplink deiner Wallet-App.</p>"
+    body: "<p>Codiere Bitcoin, Ethereum, Solana, Lightning oder jede Wallet-Adresse als Payment-URI-NDEF-Datensatz. Teile eine statische Wallet auf Konferenzen per Tap, klebe einen Sticker auf dein Produkt oder gib jemandem eine Metallkarte mit dauerhafter Adresse. Lesen geht reziprok - scanne einen Krypto-Tag und lande direkt im Deeplink deiner Wallet-App.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-cryptocurrency-tap.webp"
     imageAlt: "Krypto-Wallet wird per iPhone und NFC-Tag geteilt"
     platforms: "iOS · Android"
 
   - title: "WLAN teilen, ohne das Passwort zu tippen"
-    body: "<p>Schreibe SSID, Sicherheitstyp und Passwort einmal auf einen Tag. Ab dann verbindet sich jeder, der ihn antippt, mit dem Netz - kein Passwort buchstabieren, kein gekritzelter Zettel im Airbnb. Umgekehrt geht's auch: lies einen fremden WLAN-Tag, und das Betriebssystem fragt dich, ob du beitreten möchtest.</p>"
+    body: "<p>Schreibe SSID, Sicherheitstyp und Passwort einmal auf einen Tag. Ab dann verbindet sich jeder, der sein Telefon an ihn hält, mit dem Netz - kein Passwort buchstabieren, kein gekritzelter Zettel im Airbnb. Umgekehrt geht's auch: lies einen fremden WLAN-Tag, und das Betriebssystem fragt dich, ob du beitreten möchtest.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-wifi-onboarding.webp"
     imageAlt: "iPhone verbindet sich per NFC-Tag mit WLAN"
     platforms: "iOS · Android"
 
   - title: "Vorlesen lassen"
-    body: "<p>Für Barrierefreiheit, für Hands-free-Workflows oder einfach, weil's nett ist - aktiviere den Sprachsynthese-Hook, und jede Payload wird beim Tap laut vorgelesen. Sprechgeschwindigkeit ist einstellbar; funktioniert parallel zu VoiceOver und anderen Hilfstechnologien.</p>"
+    body: "<p>Für Barrierefreiheit, für Hands-free-Workflows oder einfach, weil's nett ist - aktiviere den Sprachsynthese-Hook, und die Nutzdaten jedes Tags werden beim Tap laut vorgelesen. Sprechgeschwindigkeit ist einstellbar; funktioniert parallel zu VoiceOver und anderen Hilfstechnologien.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-speak-aloud.webp"
     imageAlt: "iPhone liest einen NFC-Tag mit Audiowellen vor"
     platforms: "iOS"
@@ -82,14 +82,14 @@ subsections:
     imageAlt: "iPhone beschreibt viele NFC-Tags aus einer Tabelle"
     platforms: "iOS · Android"
 
-  - title: "Shortcuts & App Intents"
-    body: "<p>NFC.cool klinkt sich mit eingebauten Aktionen direkt in die iOS-Kurzbefehle-App ein: den zuletzt gescannten NFC-Tag abrufen, eine Nachricht auf einen Tag schreiben, den Scanner öffnen oder den zuletzt gescannten QR-Code holen. Verkette sie zu Shortcuts, die einen Tag scannen, die Payload parsen und dann tun, was immer du willst - Automatisierung, Logging, Journaling, alles. Dieselben Aktionen treiben den <strong>Scan-Button</strong> auf dem Lockscreen unter iOS 17+ an.</p>"
+  - title: "Kurzbefehle & App Intents"
+    body: "<p>NFC.cool klinkt sich mit eingebauten Aktionen direkt in die iOS-Kurzbefehle-App ein: den zuletzt gescannten NFC-Tag abrufen, eine Nachricht auf einen Tag schreiben, den Scanner öffnen oder den zuletzt gescannten QR-Code holen. Verkette sie zu Kurzbefehlen, die einen Tag scannen, die Nutzdaten auswerten und dann tun, was immer du willst - Automatisierung, Logging, Journaling, alles. Dieselben Aktionen treiben den <strong>Scan-Button</strong> auf dem Sperrbildschirm unter iOS 17+ an.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp"
     imageAlt: "iPhone verbindet NFC-Tag mit Automationsblöcken"
     platforms: "iOS"
 
   - title: "iCloud-Sync über iPhone, iPad und Mac"
-    body: "<p>Scan-Verlauf, NFC-Safe-Einträge und Schreibvorlagen synchronisieren nahtlos über alle Geräte, die mit deiner iCloud angemeldet sind. Tippe einen Tag auf dem iPhone in deiner Tasche, und der Scan ist Sekunden später in der iPad-Bibliothek. NFC.cool <a href=\"/de/blog/nfc-cool-comes-to-mac/\">läuft jetzt auch auf Apple-Silicon-Macs</a>, also taucht dieselbe Bibliothek dort auf.</p>"
+    body: "<p>Scan-Verlauf, NFC-Safe-Einträge und Schreibvorlagen synchronisieren nahtlos über alle Geräte, die mit deiner iCloud angemeldet sind. Scanne einen Tag mit dem iPhone aus deiner Tasche, und der Scan ist Sekunden später in der iPad-Bibliothek. NFC.cool <a href=\"/de/blog/nfc-cool-comes-to-mac/\">läuft jetzt auch auf Apple-Silicon-Macs</a>, also taucht dieselbe Bibliothek dort auf.</p>"
     imagePath: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
     imageAlt: "NFC.cool synchronisiert über iPhone, iPad und Mac"
     platforms: "iOS"
@@ -102,7 +102,7 @@ specs:
       - "NTAG 213, 215, 216, 424 DNA, NTAG-I²C-Varianten"
       - "MIFARE Classic 1K/4K, MIFARE Ultralight, MIFARE DESFire"
       - "ISO 14443 A/B, ISO 15693, FeliCa (iOS)"
-  - title: "Record-Typen"
+  - title: "Datensatztypen"
     items:
       - "URI (web, mailto, tel, sms, geo, eigene Schemes)"
       - "Text (mit Sprach-Tag)"
@@ -116,7 +116,7 @@ specs:
       - "MIME, External, Rohbytes"
   - title: "Plattform-Hinweise"
     items:
-      - "iOS 16+ (Hintergrund-Tag-Lesen vom Lockscreen ab iPhone XS)"
+      - "iOS 16+ (Hintergrund-Tag-Lesen vom Sperrbildschirm ab iPhone XS)"
       - "Android 8.0+ (API 26), Foreground-NFC-Lesen"
       - "Tag-Schreiben unter iOS braucht Core-NFC-Entitlements - in der App eingebaut"
       - "Hintergrund-NFC-Lesen unter Android verlangt, dass die App im Vordergrund ist"
@@ -135,7 +135,7 @@ pricing:
       values: ["limited", "✓"]
     - label: "NFC-Tags formatieren"
       values: ["✗", "✓"]
-    - label: "NFC-Tag Passwortschutz"
+    - label: "NFC-Tag-Passwortschutz"
       values: ["✗", "✓"]
     - label: "NFC-Tags sperren"
       values: ["✗", "✓"]
@@ -154,24 +154,29 @@ pricing:
 
 featuredReviewsTitle: "Was Leute über NFC sagen"
 featuredReviews:
-  - quote: "Beautiful UX and nearly flawless execution unlike the other NFC apps."
+  - quote: "Wunderschöne UX und nahezu makellose Umsetzung - anders als die anderen NFC-Apps."
     author: "garretthoyos"
-    location: "App Store · Mär 2023"
-  - quote: "I LOVE THIS APP. It's awesome for people like me who know little to nothing about NFC tags!"
+    location: "App Store · März 2023"
+  - quote: "ICH LIEBE DIESE APP. Sie ist großartig für Leute wie mich, die so gut wie nichts über NFC-Tags wissen!"
     author: "Dallasg479"
     location: "App Store · Okt 2020"
 
 faqTitle: "Häufig gefragt"
 faq:
   - question: "Muss mein iPhone entsperrt sein, um einen Tag zu lesen?"
-    answer: "Für die meisten Tag-Scans nein - iPhone XS und neuer lesen NDEF-Tags vom Lockscreen im Hintergrund, kein App-Start nötig. Unter Android muss die App im Vordergrund sein, um einen Tag zu lesen."
+    answer: "Für die meisten Tag-Scans nein - iPhone XS und neuer lesen NDEF-Tags vom Sperrbildschirm im Hintergrund, kein App-Start nötig. Unter Android muss die App im Vordergrund sein, um einen Tag zu lesen."
   - question: "Kann ich einen Tag ohne Internet lesen?"
     answer: "Ja. NFC-Lese- und Schreibvorgänge passieren komplett auf dem Gerät, und NFC.cool erhält deine Tag-Inhalte nicht. Auf iPhone und iPad synchronisieren sich gespeicherte Tags über deine eigene iCloud, und eingeschaltete Webhooks schicken Scans nur an den Server deiner Wahl."
   - question: "Ist NFC-Schreiben sicher?"
     answer: "Schreiben ist standardmäßig sicher und reversibel - du kannst einen Tag beliebig oft neu beschreiben. Verwende die Sperr-Funktion nur, wenn du sicher bist: einmal dauerhaft gesperrt, lässt sich der Tag nicht mehr beschreiben."
   - question: "Wie sicher ist NFC Safe?"
-    answer: "NFC Safe verschlüsselt Payloads mit AES-256-GCM und leitet den Schlüssel aus deiner Passphrase via PBKDF2-HMAC-SHA256 über 100.000 Iterationen mit 16-Byte-Random-Salt und 12-Byte-Nonce pro Record ab. Ohne Passphrase ist die Payload auf dem Tag von Zufallsbytes nicht zu unterscheiden."
+    answer: "NFC Safe verschlüsselt Nutzdaten mit AES-256-GCM und leitet den Schlüssel aus deiner Passphrase via PBKDF2-HMAC-SHA256 über 100.000 Iterationen mit 16-Byte-Random-Salt und 12-Byte-Nonce pro Datensatz ab. Ohne Passphrase sind die Nutzdaten auf dem Tag von Zufallsbytes nicht zu unterscheiden."
   - question: "Funktioniert derselbe NFC-Safe-Tag auf iOS und Android?"
-    answer: "Ja. Das Format ist interoperabel. Auf einer Plattform verschlüsseln, auf der anderen entschlüsseln - gleiche Passphrase, gleiche Payload."
+    answer: "Ja. Das Format ist interoperabel. Auf einer Plattform verschlüsseln, auf der anderen entschlüsseln - gleiche Passphrase, gleiche Nutzdaten."
   - question: "Verliert ein Sonicare-Bürstenkopf durch den Reset etwas?"
-    answer: "Es setzt den Nutzungs-Zähler im Tag zurück, sodass der Griff aufhört zu mahnen. Der Bürstenkopf selbst weiß nichts vom Reset; er putzt einfach weiter. Wann die Borsten wirklich ausgetauscht werden müssen, entscheidest du."
+    answer: "Der Reset setzt den Nutzungszähler im Tag zurück, sodass der Griff aufhört zu mahnen. Der Bürstenkopf selbst weiß nichts vom Reset; er putzt einfach weiter. Wann die Borsten wirklich ausgetauscht werden müssen, entscheidest du."
+
+relatedReadingTitle: "Weiterlesen"
+relatedReading:
+  - title: "Digitale Visitenkarten-App"
+    url: "/business-card/"

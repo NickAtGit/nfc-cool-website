@@ -55,9 +55,9 @@ Se estiver indeciso, comece com um pacote misto de autocolantes NTAG216 e deixe 
 
 O seu iPhone precisa de uma app para gravar dados em tags. O suporte NFC integrado da Apple trata da leitura, mas para gravar precisa de uma app dedicada.
 
-Esta é a parte em que passei anos, por isso vou ser franco quanto à minha parcialidade: o **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8)** foi feito de propósito para exatamente isto, tanto no iPhone como no [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-en). Suporta a gravação de todos os tipos de registo NDEF padrão - URLs, texto, configurações de Wi-Fi, contactos e mais - com uma interface limpa que mostra exatamente quanta memória da tag está a usar. Também lhe permite bloquear tags, ler detalhes técnicos e automatizar a gravação através dos Atalhos do iOS. Pode ver a lista completa de funcionalidades na [página de leitor e gravador NFC](/pt/features/nfc-reader-writer/).
+Esta é a parte em que passei anos, por isso vou ser franco quanto à minha parcialidade: o **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-pt&mt=8)** foi feito de propósito para exatamente isto, tanto no iPhone como no [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-pt). Suporta a gravação de todos os tipos de registo NDEF padrão - URLs, texto, configurações de Wi-Fi, contactos e mais - com uma interface limpa que mostra exatamente quanta memória da tag está a usar. Também lhe permite bloquear tags, ler detalhes técnicos e automatizar a gravação através dos Atalhos do iOS. Pode ver a lista completa de funcionalidades na [página de leitor e gravador NFC](/pt/features/nfc-reader-writer/).
 
-Existem outras opções (como a app Atalhos da Apple para gravação básica de URLs), mas uma app NFC dedicada dá-lhe mais controlo sobre o que grava e como.
+Existem outras apps NFC, mas precisa mesmo de uma: a app Atalhos da Apple não consegue gravar tags sozinha, e uma app NFC dedicada dá-lhe controlo sobre o que grava e como.
 
 ---
 
@@ -99,7 +99,7 @@ O uso mais comum, e aquele a que mais recorro. Grave qualquer endereço web, e t
 
 **Usos práticos:**
 - Ligação para o menu do restaurante numa tag na mesa
-- Portefólio ou perfil de LinkedIn num cartão de visita
+- Portefólio ou perfil de LinkedIn num [cartão de visita](/pt/business-card/)
 - Ligação para a página do produto em tags nas prateleiras das lojas
 - Ligação para o formulário de feedback na receção
 
@@ -137,7 +137,7 @@ Isto é essencialmente o que um cartão de visita digital faz, mas integrado dir
 
 Um aviso honesto, vindo dos e-mails de suporte que leio: os vCards em bruto numa tag podem comportar-se de forma inconsistente no iPhone. Se o seu não estiver a abrir corretamente, analisei as causas em [porque é que a sua tag NFC com vCard não está a funcionar no iPhone](/pt/blog/vcard-nfc-iphone-not-working/).
 
-**Nota:** Para uma experiência mais rica com fotografias, ligações sociais e estatísticas, dê uma vista de olhos ao **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8)** - cria um perfil de cartão de visita digital alojado e consegue gravar a ligação em qualquer tag NFC. Quando alguém encosta o telemóvel, os utilizadores de iOS veem um App Clip nativo e os utilizadores de Android abrem um site no domínio nfc.cool - sem necessidade de app. No meu próprio networking, achei isto muito mais fiável do que os vCards em bruto.
+**Nota:** Para uma experiência mais rica com fotografias, ligações sociais e estatísticas, dê uma vista de olhos ao **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-pt&mt=8)** - cria um perfil de cartão de visita digital alojado e consegue gravar a ligação em qualquer tag NFC. Quando alguém encosta o telemóvel, os utilizadores de iOS veem um App Clip nativo e os utilizadores de Android abrem um site no domínio nfc.cool - sem necessidade de app. No meu próprio networking, achei isto muito mais fiável do que os vCards em bruto.
 
 ### Texto Simples
 
@@ -173,25 +173,25 @@ Algumas apps conseguem gravar registos NDEF personalizados que acionam ações e
 </ol>
 </figure>
 
-É aqui que as coisas ficam divertidas para mim. A app **Atalhos** da Apple tem suporte de gravação NFC integrado, e o NFC.cool Tools estende-o ainda mais com as suas próprias ações de Atalhos.
+É aqui que as coisas ficam divertidas para mim. A app **Atalhos** da Apple consegue reagir a uma tag NFC, mas não tem nenhuma ação que grave uma. O NFC.cool Tools acrescenta a gravação com as suas próprias ações de Atalhos.
 
-### Gravação Básica de URL com Atalhos
+### Executar um Atalho ao Aproximar uma Tag
 
-1. Abra a app **Atalhos**
-2. Crie um novo atalho
-3. Procure a ação **"Definir Tag NFC"** (em Scripting → NFC)
-4. Configure o que gravar (URL, texto, etc.)
-5. Execute o atalho e toque numa tag
+1. Abra a app **Atalhos** e vá a **Automatização**
+2. Toque em **+** e escolha **NFC**
+3. Toque em **Ler**, aproxime o iPhone da tag e dê-lhe um nome
+4. Escolha o atalho ou as ações a executar
+5. Ative **Executar imediatamente** se não quiser confirmar de cada vez
 
-Isto é útil para gravar em lote várias tags com os mesmos dados.
+O iOS reconhece a tag pelo número de série e nunca grava nada nela, por isso isto funciona com qualquer tag, mesmo uma que já tenha dados.
 
 ### Integração de Atalhos do NFC.cool Tools
 
 O NFC.cool Tools acrescenta as suas próprias ações de Atalhos, dando-lhe mais opções:
 
-- **Gravar Tag** - Grave programaticamente qualquer tipo de registo suportado
-- **Ler Tag** - Leia e devolva os dados da tag ao seu atalho
-- **Histórico de Leituras** - Aceda aos seus resultados de leitura recentes
+- **Escreve uma etiqueta NFC** - grava texto ou um link numa tag; links, números de telefone, endereços de email, contactos e redes Wi-Fi ficam no formato que os outros telemóveis entendem
+- **Digitalizar e devolver** - lê uma tag e entrega o conteúdo e o número de série ao seu atalho
+- **Obter a última etiqueta NFC lida** - devolve o conteúdo da última tag que leu
 
 Isto abre possibilidades de automação. Por exemplo, poderia criar um atalho que:
 1. Pede o nome de um produto
@@ -330,7 +330,7 @@ A **2-4 cm** (cerca de 1-2 polegadas). A antena NFC fica na aresta superior do i
 
 ### Posso gravar tags NFC sem uma app?
 
-Os Atalhos do iOS têm uma ação "Definir Tag NFC" integrada para gravações básicas (URLs, texto). Mas para credenciais de Wi-Fi, contactos e registos mais complexos, vai precisar de uma app como o NFC.cool Tools.
+Não apenas com o iOS. A app Atalhos consegue executar uma automatização quando aproxima uma tag, mas não tem nenhuma ação que grave uma. Para gravar um link, texto, credenciais de Wi-Fi ou um contacto, precisa de uma app como o NFC.cool Tools.
 
 ### As tags NFC precisam de pilhas?
 
@@ -354,10 +354,10 @@ Ilimitadas. Não há restrição quanto ao número de tags que grava. O fator li
 
 Agora que já sabe gravar tags NFC, as possibilidades estão escancaradas. O meu conselho é o de sempre: comece com um projeto simples - uma tag de Wi-Fi para as visitas ou uma tag de cartão de visita - obtenha a pequena vitória, e construa a partir daí.
 
-Se procura uma app de gravação NFC poderosa e fácil de usar, o **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8)** é a app que construí para tratar exatamente disto - desde a gravação básica de URLs até à gestão avançada de tags, com integração com os Atalhos do iOS para automação.
+Se procura uma app de gravação NFC poderosa e fácil de usar, o **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-pt&mt=8)** é a app que construí para tratar exatamente disto - desde a gravação básica de URLs até à gestão avançada de tags, com integração com os Atalhos do iOS para automação.
 
-E se quiser transformar tags NFC em cartões de visita digitais profissionais, o **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8)** permite-lhe criar um lindo perfil de cartão e gravar o seu URL em qualquer tag NFC. A interface da app e o App Clip suportam 35 línguas no iOS, e os destinatários de Android veem um site no domínio nfc.cool (atualmente apenas em inglês).
+E se quiser transformar tags NFC em cartões de visita digitais profissionais, o **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-pt&mt=8)** permite-lhe criar um lindo perfil de cartão e gravar o seu URL em qualquer tag NFC. A interface da app e o App Clip suportam 35 línguas no iOS, e os destinatários de Android veem um site no domínio nfc.cool (atualmente apenas em inglês).
 
-**Transferir o NFC.cool Tools:** [App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-en)
+**Transferir o NFC.cool Tools:** [App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-pt&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-pt)
 
-**Transferir o NFC.cool Business Card:** [App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-en)
+**Transferir o NFC.cool Business Card:** [App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-pt&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-pt)

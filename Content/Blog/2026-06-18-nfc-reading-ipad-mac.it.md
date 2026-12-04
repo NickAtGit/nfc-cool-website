@@ -51,9 +51,11 @@ Il lettore su cui ho costruito tutto, e l'unico che ho provato davvero, è l'HID
 Ecco tutti i lettori che a oggi mi risulta funzionino con NFC.cool:
 
 - **HID OMNIKEY 5022 CL** - quello su cui ho costruito tutto e che ho provato dall'inizio alla fine ([Amazon](https://amzn.to/3SNPi46))
-- **HID OMNIKEY 5422** - segnalato come funzionante da un utente ([Amazon](https://amzn.to/4xZVEwe))
-- **ACS ACR1552U-M1** - segnalato come funzionante da un utente ([Amazon](https://amzn.to/4xZVEwe))
-- **ACS ACR1255U-J1** - segnalato come funzionante da un utente ([Amazon](https://amzn.to/4xZVEwe))
+- **HID OMNIKEY 5422** - segnalato come funzionante da un utente
+- **ACS ACR1552U-M1** - segnalato come funzionante da un utente
+- **ACS ACR1255U-J1** - segnalato come funzionante da un utente
+
+Per confrontare i prezzi degli altri lettori, ecco una [ricerca su Amazon di lettori NFC esterni](https://amzn.to/4xZVEwe).
 
 Grazie a tutti quelli che mi hanno scritto. Non posso comprare ogni lettore in commercio, quindi ogni modello dopo il primo è finito in questa lista perché qualcuno lo ha comprato, lo ha provato e si è preso il tempo di raccontarmelo. Se usi un lettore che qui non c'è, [scrivimi](/it/contact/) e dimmi se ha funzionato oppure dove si è bloccato: lo aggiungo al post.
 

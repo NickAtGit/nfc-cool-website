@@ -246,7 +246,7 @@ Byte prefiks adalah satu-satunya hal cerdik di rekaman URI. Alih-alih menulis `h
 | 10 | telnet:// | 22 | urn:epc: |
 | 11 | imap: | 23 | urn:nfc: |
 
-Jadi `https://nfc.cool/` disimpan sebagai byte 04 diikuti `nfc.cool/`: sembilan byte payload untuk URL tujuh belas karakter. Datasheet NTAG 5 milik NXP sendiri menyertakan contoh `D1 01 0C 55 01` diikuti `nxp.com/nfc`, yang jika didekodekan menjadi `http://www.nxp.com/nfc`.
+Jadi `https://nfc.cool/` disimpan sebagai byte 04 diikuti `nfc.cool/`: sepuluh byte payload untuk URL tujuh belas karakter. Datasheet NTAG 5 milik NXP sendiri menyertakan contoh `D1 01 0C 55 01` diikuti `nxp.com/nfc`, yang jika didekodekan menjadi `http://www.nxp.com/nfc`.
 
 ### Amplop di sekeliling rekaman
 

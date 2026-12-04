@@ -152,7 +152,7 @@ NFC.cool Business Card adalah [aplikasi kartu nama digital](/id/business-card/) 
 - **Privasi**: NFC.cool tidak menjual data Anda, aplikasinya tidak berisi iklan, tidak merekam percakapan, dan Anda bisa mengekspor semuanya sebagai ZIP. NFC.cool tidak mengirim pemasaran kepada orang yang melihat kartu Anda. Di paket Team, tim Anda bisa mengirim email tindak lanjut kepada orang yang meninggalkan datanya lewat formulir prospek Anda.
 - **Tag NFC apapun bisa digunakan.** Saya tidak menjual perangkat keras - tulis kartu Anda ke stiker yang sudah Anda miliki.
 - **Harga**: paket Free dengan satu kartu, lalu Personal $19,99 per tahun (1 kartu), Pro $49,99 per tahun (10 kartu), dan [Team](/id/business-card/teams/) $50 per orang per tahun atau $5 per bulan (hingga 10 kartu per orang). Dalam euro, harga tim memakai angka yang sama.
-- **Untuk tim**: paket Team terhubung ke HubSpot, mengirim prospek ke mana saja lewat webhook, dan memiliki dasbor web dengan peran dan undangan. Single sign-on dan sinkronisasi direktori disiapkan [atas permintaan](/id/contact/).
+- **Untuk tim**: paket Team terhubung ke HubSpot, mengirim prospek ke mana saja lewat webhook, dan memiliki dasbor web dengan peran dan undangan. Single sign-on dan sinkronisasi direktori ada [di peta jalan saya](/id/contact/).
 - **Aplikasi native dan dukungan dari pendiri**: dibangun secara native untuk iPhone dan Android, tidak didukung VC, dan saat Anda punya pertanyaan, saya sendiri yang menjawab.
 
 Untuk agen, dokter, atau solopreneur, yang penting sehari-hari adalah berbagi yang cepat, kartu yang terlihat seperti *Anda*, dan tidak ada yang mempermalukan Anda kemudian. Itulah tujuan saya membangunnya.

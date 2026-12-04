@@ -1,6 +1,7 @@
 ---
-title: "Digital Business Cards for Teams: One Brand, One Leads Inbox"
+title: "Digital Business Cards for Teams: One Brand, One Inbox"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Digital business cards for teams, from two seats, with a 14-day trial. One locked brand, a shared leads inbox, HubSpot and webhooks."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---
@@ -15,7 +16,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 NFC.cool Business Card for Teams gives everyone in your company a digital business card in your brand, and keeps every lead they collect in one place. Every handshake at a trade fair or client meeting becomes a contact your team can follow up right away, and when someone moves on, their leads stay with you.
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
+
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card on iPhone, worldwide ({{RATINGS_BUSINESS_CARD_COUNT}} ratings)<span class="sep">·</span><a href="https://www.g2.com/products/nfc-cool-digital-business-card/reviews" target="_blank" rel="noopener">NFC.cool on G2</a></p>
 
 </div>
 
@@ -53,7 +56,7 @@ NFC.cool Business Card for Teams gives everyone in your company a digital busine
 <article class="page-card"><h3>Everything a paid card has</h3><p>Sharing by NFC tap, QR code or link, Apple Wallet, Conference Mode, lead capture and analytics, with no "Made with NFC.cool" on the card. See <a href="/business-card/">what the Business Card app does</a>.</p></article>
 </div>
 
-Single sign-on (SSO) and directory sync (SCIM) are set up on request. [Contact us](/contact/) with what your company uses.
+Single sign-on (SSO) and directory sync (SCIM) are on our roadmap. [Contact us](/contact/) with what your company uses.
 
 How we handle your team's data and the leads you collect is in the [privacy policy](/privacy/business-card/).
 
@@ -63,7 +66,7 @@ How we handle your team's data and the leads you collect is in the [privacy poli
 
 ## What It Costs
 
-Teams pay per person, yearly or monthly. Prices include VAT.
+Teams pay per person, yearly or monthly.
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} per person a year</h3><p>Or {{PRICE:seat:month}} a month. Paying yearly saves {{PRICE:seat:saving}} per person.</p></article>
@@ -83,7 +86,7 @@ On prices published on 5 November 2026, NFC.cool is the cheapest subscription te
 
 <div class="pricing-table-mount">{{PRICING_TABLE:business-card-teams}}</div>
 
-Prices as each company listed them on its pricing page on 5 November 2026. Ours include VAT.
+Prices as each company listed them on its pricing page on 5 November 2026.
 
 The other companies we compared price their plans differently:
 
@@ -92,13 +95,39 @@ The other companies we compared price their plans differently:
 - **Uniqode** lists its Team plan at $6 per user a month.
 - **Popl** quotes through a demo.
 
+Compare one rival in detail: [NFC.cool vs Blinq](/business-card/vs/blinq/), [vs HiHello](/business-card/vs/hihello/), [vs Popl](/business-card/vs/popl/).
+
+</section>
+
+<section class="page-section">
+
+## What People Say About the App
+
+<div class="landing-reviews-grid">
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">Business card creation is intuitive and contact with support was swift and pleasant.</blockquote>
+<div class="landing-review-author"><div><strong>ktyllet</strong><span>App Store · Estonia</span></div></div>
+</div>
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">A great app for professional use - very practical and easy to use.</blockquote>
+<div class="landing-review-author"><div><strong>Sergio CABA</strong><span>App Store · Argentina · translated</span></div></div>
+</div>
+
+</div>
+
+[All reviews](/reviews/)
+
 </section>
 
 <section class="page-section">
 
 ## Bring Teams, Earn a Share
 
-Recommend NFC.cool for Teams to the businesses you work with and earn 20% of every web payment they make, for as long as they pay. The first teams partners bring earn 40%. [See the partner programme](/business-card/partners/).
+Recommend NFC.cool Business Card for Teams to the businesses you work with and earn 20% of every web payment they make, for as long as they pay. The first teams partners bring earn 40%. [See the partner programme](/business-card/partners/).
 
 </section>
 
@@ -115,7 +144,7 @@ Recommend NFC.cool for Teams to the businesses you work with and earn 20% of eve
 
 <details class="faq-item">
 <summary>How much does it cost?</summary>
-<p>{{PRICE:seat:year}} per person a year, or {{PRICE:seat:month}} a month. Prices include VAT. The smallest team is two seats, so {{PRICE:seat:year:2}} a year or {{PRICE:seat:month:2}} a month.</p>
+<p>{{PRICE:seat:year}} per person a year, or {{PRICE:seat:month}} a month. The smallest team is two seats, so {{PRICE:seat:year:2}} a year or {{PRICE:seat:month:2}} a month.</p>
 </details>
 
 <details class="faq-item">
@@ -140,7 +169,7 @@ Recommend NFC.cool for Teams to the businesses you work with and earn 20% of eve
 
 <details class="faq-item">
 <summary>Can we use single sign-on and directory sync?</summary>
-<p>Single sign-on (SSO) and directory sync (SCIM) are set up on request. <a href="/contact/">Contact us</a> with what your company uses.</p>
+<p>Not yet. Single sign-on (SSO) and directory sync (SCIM) are on our roadmap. <a href="/contact/">Contact us</a> with what your company uses.</p>
 </details>
 
 <details class="faq-item">
@@ -182,7 +211,7 @@ Recommend NFC.cool for Teams to the businesses you work with and earn 20% of eve
 
 <h2 class="landing-cta-title">Ready to set up your team?</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
 
 </div>
 </section>

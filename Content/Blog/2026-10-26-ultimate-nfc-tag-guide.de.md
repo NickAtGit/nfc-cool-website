@@ -185,7 +185,7 @@ Diese drei Zahlen nennen Angebote fast nie, Datenblätter dagegen immer.
 
 - **Schreibzyklen** geben an, wie oft sich ein Byte neu beschreiben lässt. 100.000 Zyklen sind bei allem Aktuellen das Minimum; die Chips aus der Classic-Ära und der ursprüngliche Ultralight sind auf 10.000 ausgelegt. DESFire EV3 und die ST25DV-Familie kommen typischerweise auf 1.000.000.
 - **Datenerhalt** heißt, wie lange die Bytes ohne Strom überdauern. 10 Jahre sind der alte Standard, 50 Jahre gibt NXP für den NTAG 424 DNA und die ICODE-SLIX-Familie an, und ST nennt für die Type-4-Chips ST25TA 200 Jahre. Der Datenerhalt ist für Raumtemperatur angegeben; Hitze verkürzt ihn.
-- **Betriebstemperatur** liegt bei den meisten NXP-Chips für Endkunden bei -25 bis +70 °C, bei den Teilen von ST und EM bei -40 bis +85 °C und beim ICODE 3 bei bis zu 105 °C. Der Chip ist selten die Grenze, sondern der Kleber und der Träger.
+- **Betriebstemperatur** liegt bei den meisten NXP-Chips für Endkunden bei -25 bis +70 °C, bei den Teilen von ST und EM bei -40 bis +85 °C und beim ICODE 3 bei bis zu 105 °C. Die Grenze setzt selten der Chip, sondern meist der Kleber und der Träger.
 
 ### Die Sicherheitsleiter
 
@@ -246,7 +246,7 @@ Das Präfix-Byte ist der eine clevere Kniff im URI-Datensatz. Statt `https://` a
 | 10 | telnet:// | 22 | urn:epc: |
 | 11 | imap: | 23 | urn:nfc: |
 
-`https://nfc.cool/` wird also als Byte 04 gespeichert, gefolgt von `nfc.cool/`: neun Byte Nutzdaten für eine URL mit siebzehn Zeichen. NXPs eigenes Datenblatt zum NTAG 5 bringt als Beispiel `D1 01 0C 55 01`, gefolgt von `nxp.com/nfc`, was dekodiert `http://www.nxp.com/nfc` ergibt.
+`https://nfc.cool/` wird also als Byte 04 gespeichert, gefolgt von `nfc.cool/`: zehn Byte Nutzdaten für eine URL mit siebzehn Zeichen. NXPs eigenes Datenblatt zum NTAG 5 bringt als Beispiel `D1 01 0C 55 01`, gefolgt von `nxp.com/nfc`, was dekodiert `http://www.nxp.com/nfc` ergibt.
 
 ### Der Umschlag um den Datensatz
 
@@ -281,7 +281,7 @@ Hier ist die Rechnung für einen einzelnen `https://`-Link, von Hand durchgerech
 
 </div>
 
-Zwei Fußnoten, über die viele stolpern. NXPs eigener Capability Container deklariert beim NTAG215 und NTAG216 496 und 872 Byte, also weniger als den nutzbaren Speicher. Androids `getMaxSize()` meldet deshalb die kleinere Zahl, und die stimmt auch. Und eine vCard mit Name, Telefon, E-Mail und URL hat vor dem Umschlag 132 Byte und mit ihm 148. Deshalb passt sie nicht ganz auf einen NTAG213, und deshalb setzen Anbieter von Visitenkarten standardmäßig auf den NTAG215 oder NTAG216. Die gerundeten Werte aus dem Einsteiger-Guide (etwa 130, 480 und 850 Zeichen) sind genau diese Zahlen, nur grob abgerundet.
+Zwei Fußnoten, über die viele stolpern. NXPs eigener Capability Container deklariert beim NTAG215 und NTAG216 496 und 872 Byte, also weniger als der nutzbare Speicher. Androids `getMaxSize()` meldet deshalb die kleinere Zahl, und die stimmt auch. Und eine vCard mit Name, Telefon, E-Mail und URL hat vor dem Umschlag 132 Byte und mit ihm 148. Deshalb passt sie nicht ganz auf einen NTAG213, und deshalb setzen Anbieter von Visitenkarten standardmäßig auf den NTAG215 oder NTAG216. Die gerundeten Werte aus dem Einsteiger-Guide (etwa 130, 480 und 850 Zeichen) sind genau diese Zahlen, nur grob abgerundet.
 
 ---
 
@@ -625,7 +625,7 @@ Ein paar Zeilen verdienen einen eigenen Satz.
 - **Welche iPhones überhaupt Tags lesen:** iPhone 7 und neuer innerhalb einer App, laut Apples Session auf der WWDC 2019. Schreiben und Rohbefehle kamen mit iOS 13.
 - **Androids Klasse `MifareClassic` ist optional.** Google schreibt selbst: „Wenn sie nicht implementiert ist, wird MifareClassic nie aufgeführt.“ Es hängt am Controller, nicht an der Android-Version.
 - **Web NFC** kann nur NDEF, ab Chrome 89, nur auf Android, und Apple steht dem ablehnend gegenüber, eine Safari-Version wird es also nicht geben. Deshalb funktioniert der [Online-NFC-Reader](/de/online-nfc-reader/) auf dieser Website auf Android und schickt iPhone-Nutzer zur App.
-- **iPad und Mac haben kein NFC-Funkmodul.** Seit NFC.cool 6.15.0 spricht die App stattdessen über Apples Smartcard-Schnittstelle mit einem USB-CCID-Lesegerät. Getestet habe ich das HID OMNIKEY 5022 CL, das ACS ACR1552U-M1 und das ACR1255U-J1 funktionieren laut Rückmeldungen von Nutzern, und [der Beitrag dazu](/de/blog/nfc-reading-ipad-mac/) nennt die Grenzen. Ein NTAG-Passwort setzen klappt über ein Lesegerät; zum Entfernen braucht es einen Befehl, den das OMNIKEY verweigert, das bleibt also Aufgabe des Handys.
+- **iPad und Mac haben kein NFC-Funkmodul.** Seit NFC.cool 6.15.0 spricht die App stattdessen über Apples Smartcard-Schnittstelle mit einem USB-CCID-Lesegerät. Getestet habe ich das HID OMNIKEY 5022 CL; das ACS ACR1552U-M1 und das ACR1255U-J1 funktionieren laut Rückmeldungen von Nutzern, und [der Beitrag dazu](/de/blog/nfc-reading-ipad-mac/) nennt die Grenzen. Ein NTAG-Passwort setzen klappt über ein Lesegerät; zum Entfernen braucht es einen Befehl, den das OMNIKEY verweigert, das bleibt also Aufgabe des Handys.
 - **Das ACS ACR122U kann kein ISO 15693**, genauso wenig wie das ACR1252U oder das ACR1255U-J1. In der ACS-Reihe kann das nur das ACR1552U. Das OMNIKEY 5022 kann beides. Gut zu wissen, bevor du ein Lesegerät für Bibliotheks-Tags kaufst.
 - **Proxmark3 und Flipper Zero** sind die Werkzeuge, die MIFARE-Classic-Schlüssel wiederherstellen und Karten emulieren können. Genau dafür sind sie da, und dieser Guide erwähnt sie, weil die Frage „Was liest das?“ ohne sie nicht ehrlich zu beantworten wäre.
 
@@ -864,7 +864,7 @@ Ja, seit Version 6.15.0, über ein USB-Smartcard-Lesegerät; keins der beiden Ge
 | EAS | Electronic Article Surveillance, das Bit auf ISO-15693-Tags, das die Diebstahlschranke im Laden Alarm schlagen lässt |
 | GET_VERSION | der NXP-Befehl, der acht Byte mit Hersteller, Typ, Generation und Größe des Chips zurückgibt |
 | ISO-DEP | das Transportprotokoll nach ISO/IEC 14443-4; ein Chip, der es spricht, antwortet mit SAK 20 und nimmt APDUs an |
-| Lastmodulation | so sendet ein passiver Tag Daten: Er schaltet eine Last an seiner Antenne, und das Lesegerät spürt das in seinem eigenen Feld |
+| Lastmodulation | so sendet ein passiver Tag Daten: Er schaltet eine Last an seiner Antenne ein und aus, und das Lesegerät spürt das in seinem eigenen Feld |
 | LRP | Leakage Resilient Primitive, ein AES-Modus beim NTAG 424 DNA und bei DESFire Light, der Seitenkanalangriffen widersteht |
 | MAD | MIFARE Application Directory, Sektor 0 einer Classic-Karte, in dem steht, was die anderen Sektoren enthalten |
 | Mirror | die NTAG-Funktion, die UID und Zähler bei jedem Lesen als ASCII in die NDEF-Nachricht einfügt |

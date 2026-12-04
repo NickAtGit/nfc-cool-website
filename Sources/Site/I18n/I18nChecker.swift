@@ -158,7 +158,7 @@ enum I18nChecker {
       }
 
       for (key, loc) in localizationsByKey.sorted(by: { $0.key < $1.key }) {
-         let isKnown = SiteStringKey(rawValue: key) != nil || key.hasPrefix("tagName_") || key.hasPrefix("tagDesc_")
+         let isKnown = SiteStringKey(rawValue: key) != nil || key.hasPrefix("tagName_") || key.hasPrefix("tagDesc_") || key.hasPrefix("tagProduct_")
          if !isKnown { findings.append(.warn(rel, "orphan catalog key (not referenced by code): \(key)")) }
 
          let enValue = loc[defaultLang] ?? ""

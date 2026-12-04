@@ -55,9 +55,9 @@ Jika Anda tidak yakin, mulailah dengan paket campuran stiker NTAG216 dan jangan 
 
 iPhone Anda membutuhkan aplikasi untuk menulis data ke tag. Dukungan NFC bawaan Apple menangani pembacaan, tetapi untuk penulisan, Anda membutuhkan aplikasi khusus.
 
-Ini adalah bagian yang telah saya kerjakan bertahun-tahun, jadi saya akan terus terang tentang bias saya: **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8)** dirancang khusus untuk ini, baik di iPhone maupun [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-en). Aplikasi ini mendukung penulisan semua jenis rekaman NDEF standar - URL, teks, konfigurasi Wi-Fi, kontak, dan lainnya - dengan antarmuka bersih yang menunjukkan persis berapa banyak memori tag yang Anda gunakan. Aplikasi ini juga memungkinkan Anda mengunci tag, membaca detail teknis, dan mengotomatiskan penulisan melalui iOS Shortcuts. Anda bisa melihat daftar fitur lengkap di [halaman pembaca dan penulis NFC](/id/features/nfc-reader-writer/).
+Ini adalah bagian yang telah saya kerjakan bertahun-tahun, jadi saya akan terus terang tentang bias saya: **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-id&mt=8)** dirancang khusus untuk ini, baik di iPhone maupun [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-id). Aplikasi ini mendukung penulisan semua jenis rekaman NDEF standar - URL, teks, konfigurasi Wi-Fi, kontak, dan lainnya - dengan antarmuka bersih yang menunjukkan persis berapa banyak memori tag yang Anda gunakan. Aplikasi ini juga memungkinkan Anda mengunci tag, membaca detail teknis, dan mengotomatiskan penulisan melalui iOS Shortcuts. Anda bisa melihat daftar fitur lengkap di [halaman pembaca dan penulis NFC](/id/features/nfc-reader-writer/).
 
-Opsi lain ada (seperti aplikasi Shortcuts Apple untuk penulisan URL dasar), tetapi aplikasi NFC khusus memberi Anda lebih banyak kontrol atas apa yang Anda tulis dan bagaimana caranya.
+Aplikasi NFC lain juga ada, tetapi Anda memang membutuhkannya: aplikasi Shortcuts Apple tidak bisa menulis tag sendiri, dan aplikasi NFC khusus memberi Anda kontrol atas apa yang Anda tulis dan bagaimana caranya.
 
 ---
 
@@ -99,7 +99,7 @@ Penggunaan paling umum, dan yang paling sering saya gunakan. Tulis alamat web ap
 
 **Penggunaan praktis:**
 - Tautan menu restoran di tag meja
-- Portofolio atau profil LinkedIn di kartu nama
+- Portofolio atau profil LinkedIn di [kartu nama](/id/business-card/)
 - Tautan halaman produk di tag rak ritel
 - Tautan formulir umpan balik di resepsionis
 
@@ -137,7 +137,7 @@ Ini pada dasarnya adalah apa yang dilakukan kartu nama digital, tetapi langsung 
 
 Satu peringatan jujur dari email dukungan yang saya baca: vCard mentah di tag bisa berperilaku tidak konsisten di iPhone. Jika vCard Anda tidak terbuka dengan bersih, saya menggali penyebabnya di [mengapa tag NFC vCard Anda tidak berfungsi di iPhone](/id/blog/vcard-nfc-iphone-not-working/).
 
-**Catatan:** Untuk pengalaman yang lebih kaya dengan foto, tautan sosial, dan analitik, lihat **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8)** - ini membuat profil kartu nama digital yang dihosting dan dapat menulis tautannya ke tag NFC mana pun. Ketika seseorang mengetuk, pengguna iOS melihat App Clip native dan pengguna Android membuka situs web di domain nfc.cool - tidak perlu aplikasi. Dalam networking saya sendiri, saya menemukan ini jauh lebih andal daripada vCard mentah.
+**Catatan:** Untuk pengalaman yang lebih kaya dengan foto, tautan sosial, dan analitik, lihat **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-id&mt=8)** - ini membuat profil kartu nama digital yang dihosting dan dapat menulis tautannya ke tag NFC mana pun. Ketika seseorang mengetuk, pengguna iOS melihat App Clip native dan pengguna Android membuka situs web di domain nfc.cool - tidak perlu aplikasi. Dalam networking saya sendiri, saya menemukan ini jauh lebih andal daripada vCard mentah.
 
 ### Teks biasa
 
@@ -173,25 +173,25 @@ Beberapa aplikasi dapat menulis rekaman NDEF kustom yang memicu tindakan aplikas
 </ol>
 </figure>
 
-Di sinilah hal-hal menjadi menyenangkan bagi saya. Aplikasi **Shortcuts** Apple memiliki dukungan penulisan NFC bawaan, dan NFC.cool Tools memperluasnya lebih jauh dengan tindakan Shortcuts-nya sendiri.
+Di sinilah hal-hal menjadi menyenangkan bagi saya. Aplikasi **Shortcuts** Apple bisa bereaksi terhadap tag NFC, tetapi tidak punya tindakan untuk menulisnya. NFC.cool Tools menambahkan kemampuan menulis lewat tindakan Shortcuts-nya sendiri.
 
-### Penulisan URL dasar dengan Shortcuts
+### Menjalankan shortcut saat Anda menempelkan tag
 
-1. Buka aplikasi **Shortcuts**
-2. Buat shortcut baru
-3. Cari tindakan **"Set NFC Tag"** (di bawah Scripting → NFC)
-4. Konfigurasikan apa yang akan ditulis (URL, teks, dll.)
-5. Jalankan shortcut dan ketuk tag
+1. Buka aplikasi **Pintasan** (Shortcuts) dan masuk ke **Automasi**
+2. Ketuk **+** lalu pilih **NFC**
+3. Ketuk **Pindai** dan dekatkan iPhone ke tag, lalu beri nama
+4. Pilih shortcut atau tindakan yang akan dijalankan
+5. Aktifkan **Segera Jalankan** jika Anda tidak ingin mengonfirmasi setiap kali
 
-Ini berguna untuk menulis banyak tag sekaligus dengan data yang sama.
+iOS mengenali tag dari nomor serinya dan tidak pernah menulis apa pun ke tag, jadi cara ini bekerja dengan tag apa saja, bahkan yang sudah berisi data.
 
 ### Integrasi Shortcuts NFC.cool Tools
 
 NFC.cool Tools menambahkan tindakan Shortcuts-nya sendiri, memberi Anda lebih banyak opsi:
 
-- **Write Tag** - Tulis jenis rekaman yang didukung secara programatis
-- **Read Tag** - Pindai dan kembalikan data tag ke shortcut Anda
-- **Scan History** - Akses hasil pemindaian terbaru Anda
+- **Menulis tag NFC** - menulis teks atau tautan ke tag; tautan, nomor telepon, alamat email, kontak, dan jaringan Wi-Fi ditulis dalam format yang dipahami ponsel lain
+- **Pindai dan kembalikan** - membaca tag dan menyerahkan isi serta nomor serinya ke shortcut Anda
+- **Dapatkan tag NFC yang terakhir dipindai** - mengembalikan isi tag yang terakhir Anda pindai
 
 Ini membuka kemungkinan otomatisasi. Misalnya, Anda bisa membuat shortcut yang:
 1. Meminta nama produk
@@ -330,7 +330,7 @@ Dalam jarak **2-4 cm** (sekitar 1-2 inci). Antena NFC berada di tepi atas iPhone
 
 ### Bisakah saya menulis ke tag NFC tanpa aplikasi?
 
-iOS Shortcuts memiliki tindakan "Set NFC Tag" bawaan untuk penulisan dasar (URL, teks). Tetapi untuk kredensial Wi-Fi, kontak, dan rekaman yang lebih kompleks, Anda membutuhkan aplikasi seperti NFC.cool Tools.
+Tidak dengan iOS saja. Aplikasi Shortcuts bisa menjalankan otomatisasi saat Anda menempelkan tag, tetapi tidak punya tindakan untuk menulisnya. Untuk menulis tautan, teks, kredensial Wi-Fi, atau kontak, Anda membutuhkan aplikasi seperti NFC.cool Tools.
 
 ### Apakah tag NFC membutuhkan baterai?
 
@@ -354,10 +354,10 @@ Tidak terbatas. Tidak ada batasan berapa banyak tag yang Anda tulis. Faktor pemb
 
 Sekarang setelah Anda tahu cara menulis tag NFC, kemungkinannya terbuka lebar. Saran saya selalu sama: mulailah dengan satu proyek sederhana - tag Wi-Fi untuk tamu atau tag kartu nama - raih kemenangan kecil itu, dan bangun dari sana.
 
-Jika Anda mencari aplikasi penulisan NFC yang powerful dan mudah digunakan, **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8)** adalah aplikasi yang saya bangun untuk menangani tepat ini - dari penulisan URL dasar hingga manajemen tag lanjutan, dengan integrasi iOS Shortcuts untuk otomatisasi.
+Jika Anda mencari aplikasi penulisan NFC yang powerful dan mudah digunakan, **[NFC.cool Tools](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-id&mt=8)** adalah aplikasi yang saya bangun untuk menangani tepat ini - dari penulisan URL dasar hingga manajemen tag lanjutan, dengan integrasi iOS Shortcuts untuk otomatisasi.
 
-Dan jika Anda ingin mengubah tag NFC menjadi kartu nama digital profesional, **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8)** memungkinkan Anda membuat profil kartu yang indah dan menulis URL-nya ke tag NFC mana pun. UI aplikasi dan App Clip mendukung 35 bahasa di iOS, dan penerima Android melihat situs web di domain nfc.cool (saat ini hanya bahasa Inggris).
+Dan jika Anda ingin mengubah tag NFC menjadi kartu nama digital profesional, **[NFC.cool Business Card](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-id&mt=8)** memungkinkan Anda membuat profil kartu yang indah dan menulis URL-nya ke tag NFC mana pun. UI aplikasi dan App Clip mendukung 35 bahasa di iOS, dan penerima Android melihat situs web di domain nfc.cool (saat ini hanya bahasa Inggris).
 
-**Unduh NFC.cool Tools:** [App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-en)
+**Unduh NFC.cool Tools:** [App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=blog-write-nfc-tags-iphone-id&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-id)
 
-**Unduh NFC.cool Business Card:** [App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-en&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-en)
+**Unduh NFC.cool Business Card:** [App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-write-nfc-tags-iphone-id&mt=8) | [Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-write-nfc-tags-iphone-id)

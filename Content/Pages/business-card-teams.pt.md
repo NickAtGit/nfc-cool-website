@@ -1,6 +1,7 @@
 ---
-title: "Cartões de visita digitais para equipas: uma marca, todos os leads num só lugar"
+title: "Cartões de visita digitais para equipas, com uma só marca"
 slug: "business-card/teams"
+relatedPosts: [replace-paper-business-cards-conference, why-privacy-matters-digital-business-card, smart-context-remember-everyone]
 description: "Cartões de visita digitais para equipas: a partir de dois lugares, com 14 dias de teste. Uma marca bloqueada, uma caixa de entrada de leads partilhada, HubSpot e webhooks."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---
@@ -15,7 +16,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 O NFC.cool Business Card for Teams dá a todas as pessoas da sua empresa um cartão de visita digital com a sua marca e reúne num só lugar todos os leads que recolhem. Cada conversa numa feira ou com um cliente torna-se um contacto que a sua equipa pode acompanhar de imediato, e quando alguém sai, os leads ficam na empresa.
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
+
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card no iPhone, em todo o mundo ({{RATINGS_BUSINESS_CARD_COUNT}} avaliações)<span class="sep">·</span><a href="https://www.g2.com/products/nfc-cool-digital-business-card/reviews" target="_blank" rel="noopener">NFC.cool no G2</a></p>
 
 </div>
 
@@ -53,7 +56,7 @@ O NFC.cool Business Card for Teams dá a todas as pessoas da sua empresa um cart
 <article class="page-card"><h3>Tudo o que um cartão pago tem</h3><p>Partilha por toque NFC, código QR ou ligação, Apple Wallet, Modo Conferência, captação de leads e análises, sem "Made with NFC.cool" no cartão. Veja <a href="/pt/business-card/">o que a app Business Card faz</a>.</p></article>
 </div>
 
-O início de sessão único (SSO) e a sincronização de diretório (SCIM) são configurados a pedido. [Contacte-nos](/pt/contact/) e diga-nos o que a sua empresa usa.
+O início de sessão único (SSO) e a sincronização de diretório (SCIM) estão no nosso roteiro. [Contacte-nos](/pt/contact/) e diga-nos o que a sua empresa usa.
 
 A [política de privacidade](/privacy/business-card/) explica como tratamos os dados da sua equipa e os leads que ela recolhe.
 
@@ -63,7 +66,7 @@ A [política de privacidade](/privacy/business-card/) explica como tratamos os d
 
 ## Quanto custa
 
-As equipas pagam por pessoa, por ano ou por mês. Os preços incluem IVA.
+As equipas pagam por pessoa, por ano ou por mês.
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} por pessoa e por ano</h3><p>Ou {{PRICE:seat:month}} por mês. Com o pagamento anual, poupa {{PRICE:seat:saving}} por pessoa.</p></article>
@@ -83,7 +86,7 @@ Pelos preços publicados a 5 de novembro de 2026, o NFC.cool é o plano de equip
 
 <div class="pricing-table-mount">{{PRICING_TABLE:business-card-teams}}</div>
 
-Preços tal como cada empresa os indicava na sua página de preços a 5 de novembro de 2026. Os nossos incluem IVA.
+Preços tal como cada empresa os indicava na sua página de preços a 5 de novembro de 2026.
 
 As outras empresas que comparámos definem os preços de outra forma:
 
@@ -91,6 +94,32 @@ As outras empresas que comparámos definem os preços de outra forma:
 - A **V1CE** cobra uma vez por cartão, a partir de 74 €, sem subscrição.
 - A **Uniqode** indica o plano Team a $6 por utilizador e por mês.
 - A **Popl** só dá preços através de uma demonstração.
+
+Compare em detalhe com um concorrente: [NFC.cool vs Blinq](/business-card/vs/blinq/), [vs HiHello](/business-card/vs/hihello/), [vs Popl](/business-card/vs/popl/).
+
+</section>
+
+<section class="page-section">
+
+## O que dizem da app
+
+<div class="landing-reviews-grid">
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">A criação do cartão de visita é intuitiva e o contacto com o apoio foi rápido e agradável.</blockquote>
+<div class="landing-review-author"><div><strong>ktyllet</strong><span>App Store · Estónia</span></div></div>
+</div>
+
+<div class="landing-review-card">
+<div class="landing-review-stars">★★★★★</div>
+<blockquote class="landing-review-quote">Uma ótima app para uso profissional - muito prática e fácil de usar.</blockquote>
+<div class="landing-review-author"><div><strong>Sergio CABA</strong><span>App Store · Argentina · traduzida</span></div></div>
+</div>
+
+</div>
+
+[Todas as avaliações](/pt/reviews/)
 
 </section>
 
@@ -115,7 +144,7 @@ Recomende o NFC.cool Business Card for Teams às empresas com quem trabalha e ga
 
 <details class="faq-item">
 <summary>Quanto custa?</summary>
-<p>{{PRICE:seat:year}} por pessoa e por ano, ou {{PRICE:seat:month}} por mês. Os preços incluem IVA. A equipa mais pequena tem dois lugares, ou seja, {{PRICE:seat:year:2}} por ano ou {{PRICE:seat:month:2}} por mês.</p>
+<p>{{PRICE:seat:year}} por pessoa e por ano, ou {{PRICE:seat:month}} por mês. A equipa mais pequena tem dois lugares, ou seja, {{PRICE:seat:year:2}} por ano ou {{PRICE:seat:month:2}} por mês.</p>
 </details>
 
 <details class="faq-item">
@@ -140,7 +169,7 @@ Recomende o NFC.cool Business Card for Teams às empresas com quem trabalha e ga
 
 <details class="faq-item">
 <summary>Podemos usar início de sessão único e sincronização de diretório?</summary>
-<p>O início de sessão único (SSO) e a sincronização de diretório (SCIM) são configurados a pedido. <a href="/pt/contact/">Contacte-nos</a> e diga-nos o que a sua empresa usa.</p>
+<p>Ainda não. O início de sessão único (SSO) e a sincronização de diretório (SCIM) estão no nosso roteiro. <a href="/pt/contact/">Contacte-nos</a> e diga-nos o que a sua empresa usa.</p>
 </details>
 
 <details class="faq-item">
@@ -182,7 +211,7 @@ Recomende o NFC.cool Business Card for Teams às empresas com quem trabalha e ga
 
 <h2 class="landing-cta-title">Tudo pronto para criar a sua equipa?</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">{{TEAM_BUTTON}}{{DEMO_BUTTON}}</div>
 
 </div>
 </section>

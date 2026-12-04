@@ -92,7 +92,7 @@ Cuando alguien recibe tu tarjeta de visita NFC.cool:
 
 - **Sin anuncios:** la página de perfil no muestra anuncios de terceros. Una tarjeta Free lleva una pequeña línea "Made with NFC.cool" al final, y los planes de pago la quitan
 - **Sin redirecciones de seguimiento:** tus enlaces son tus enlaces reales, no envueltos en URLs de analítica
-- **Sin marketing de NFC.cool:** NFC.cool no envía marketing a quienes ven tu tarjeta. En el plan Team, tu equipo puede enviar correos de seguimiento a quienes dejen sus datos en tu formulario de leads
+- **Sin marketing de NFC.cool:** NFC.cool no envía marketing a quienes ven tu tarjeta. En el [plan Team](/es/business-card/teams/), tu equipo puede enviar correos de seguimiento a quienes dejen sus datos en tu formulario de leads
 - **Sin venta de datos:** NFC.cool no vende tus datos ni los de las personas que ven tu tarjeta
 
 Esto importa más de lo que la mayoría de la gente cree. Tu tarjeta de visita suele ser la primera impresión que alguien tiene de ti. Si tocar tu tarjeta lleva a una página llena de banners publicitarios o le envía spam al día siguiente, eso te refleja a ti, no solo a la app.

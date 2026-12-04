@@ -34,9 +34,9 @@ Bu, **iOS 11** ile (2017) değişti. **Core NFC** çerçevesi geldi ve nihayet b
 
 NFC cihazları her etkileşimde iki rolden birinde çalışıyor: **etkin** (güç alır, alan üretir) ya da **edilgen** (pili yok, alandan güç toplar). Biri bana NFC'nin nasıl çalıştığını sorduğunda hep döndüğüm tek fikir bu.
 
-Apple Pay ile ödeme yaptığında etkin okuyucu senin iPhone'un. 13,56 MHz'de bir radyo alanı üretiyor. Ödeme terminalinin NFC öğesi bu alanın içinde uyanıyor, kendini tanıtıyor ve telefonunla küçük bir kriptografik yük alışverişi yapıyor. Kart verin **Güvenli Öğe**'den, yani telefondaki ayrı, donanımsal olarak yalıtılmış çipten hiç çıkmıyor. Dışarı çıkan şey tek kullanımlık bir simge.
+Apple Pay ile ödeme yaptığında etkin okuyucu ödeme terminali. 13,56 MHz'de bir radyo alanı üretiyor. Senin iPhone'un bu alanın içinde temassız bir kart gibi davranıyor (kart emülasyonu), kendini tanıtıyor ve terminalle az miktarda kriptografik veri alışverişi yapıyor. Kart verin **Güvenli Öğe**'den, yani telefondaki ayrı, donanımsal olarak yalıtılmış çipten hiç çıkmıyor. Dışarı çıkan şey tek kullanımlık bir simge.
 
-Afişteki bir NFC etiketini okuttuğunda roller yer değiştiriyor. Afişin tag'i edilgen, pili yok. Senin iPhone'unun okuyucusu ona güç veriyor, tag üzerinde saklı NDEF kayıtlarıyla yanıt veriyor ve iOS ne yapacağına karar veriyor (adresi aç, uygulama başlat, kişi kartı göster, kısayol tetikle). O ikinci yarı, yani tag tarafı, NFC.cool'un yaşadığı yer. Hiçbir şey kurmadan iş başında görmek istersen Android'de [NFC tag'leri doğrudan tarayıcından okuyabilirsin](/tr/online-nfc-reader/).
+Afişteki bir NFC etiketini okuttuğunda roller yer değiştiriyor. Afişin tag'i edilgen, pili yok. Bu kez okuyucu senin iPhone'un: tag'e güç veriyor, tag üzerinde saklı NDEF kayıtlarıyla yanıt veriyor ve iOS ne yapacağına karar veriyor (adresi aç, uygulama başlat, kişi kartı göster, kestirme tetikle). O ikinci yarı, yani tag tarafı, NFC.cool'un yaşadığı yer. Hiçbir şey kurmadan iş başında görmek istersen Android'de [NFC tag'leri doğrudan tarayıcından okuyabilirsin](/tr/online-nfc-reader/).
 
 ---
 
@@ -61,7 +61,7 @@ Anmaya değer iki savunma katmanı var ve bunlar en sık anlatmak zorunda kaldı
 - **Menzil.** Birkaç santimetreyi gözle görülür bir anten olmadan araya girip dinlemek zor; NFC'nin tasarlandığı özgün tehdit modeli bu.
 - **Simgeleştirme.** Apple Pay gerçek kart numaranı hiç göndermiyor. Her işlem, Güvenli Öğe'nin içinde üretilen bir Cihaz Hesap Numarası ile tek kullanımlık bir kriptogram kullanıyor. Ele geçirilmiş bir terminal bile bunu yeniden oynatamıyor.
 
-Tag okumada tehdit yüzeyi başka: güvenilen şey tag'in kendisi. Tag'in üstündekini sen denetliyorsan (kendi ev otomasyonların, kendi kartvizitin) sorun yok. Halka açık bir yerde rastgele bir tag okutuyorsan bir şey olmadan önce iOS'ta yine de onay istemi görmelisin. Bir tag'in bir sırra yalnızca işaret etmesini değil, sırrı gerçekten taşımasını istediğimde kriptografik tag'lere uzanıyorum ve bunu [NFC tag'lerde güvenli, şifreli sırlar saklamak](/tr/blog/nfc-safe-encrypted-secrets/) yazısında anlattım.
+Tag okumada tehdit yüzeyi başka: güvenilen şey tag'in kendisi. Tag'in üstündekini sen denetliyorsan (kendi ev otomasyonların, [kendi kartvizitin](/tr/business-card/)) sorun yok. Halka açık bir yerde rastgele bir tag okutuyorsan bir şey olmadan önce iOS'ta yine de onay istemi görmelisin. Bir tag'in bir sırra yalnızca işaret etmesini değil, sırrı gerçekten taşımasını istediğimde kriptografik tag'lere uzanıyorum ve bunu [NFC tag'lerde güvenli, şifreli sırlar saklamak](/tr/blog/nfc-safe-encrypted-secrets/) yazısında anlattım.
 
 ---
 

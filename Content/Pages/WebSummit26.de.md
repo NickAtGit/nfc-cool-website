@@ -41,7 +41,7 @@ Gib allen in deinem Team eine digitale Visitenkarte im Design deiner Marke, und 
 <article class="page-card promo-plan"><span class="promo-plan-name">Personal</span><h3>1 Jahr gratis</h3><p>Auf dem iPhone. Auf Android sind es 90 Tage. Danach 19,99 $ im Jahr. Mit Leads, Analysen und ohne „Made with NFC.cool“ auf deiner Karte. <a href="#personal">So löst du den Code ein</a></p></article>
 </div>
 
-Der Code gilt bis zum 30. November 2026. Die Team-Preise enthalten die Mehrwertsteuer, und in Euro gilt beim Team-Preis dieselbe Zahl. Kündigst du vor Ende der Gratiszeit, zahlst du nichts.
+Der Code gilt bis zum 30. November 2026. In Euro gilt beim Team-Preis dieselbe Zahl. Kündigst du vor Ende der Gratiszeit, zahlst du nichts.
 
 </section>
 
@@ -124,7 +124,7 @@ Der Code gilt bis zum 30. November 2026. Die Team-Preise enthalten die Mehrwerts
 
 <details class="faq-item">
 <summary>Können wir später noch Leute hinzufügen?</summary>
-<p>Ja. Die Anzahl der Plätze änderst du jederzeit im Web-Dashboard, selbst bis zu 500.</p>
+<p>Ja. Die Anzahl der Plätze änderst du jederzeit selbst im Web-Dashboard, bis zu 500.</p>
 </details>
 
 <details class="faq-item">

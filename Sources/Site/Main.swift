@@ -73,6 +73,8 @@ import SiteKit
          .processor(PartnerVisitScriptProcessor())
          .processor(LanguageRedirectQueryProcessor())
          .processor(PhoneFigureProcessor())
+         .processor(DesignRefinementProcessor())
+         .processor(PromoPillProcessor())
          .processor(LocalizedLinksProcessor())
          .processor(AssetMinifier())
          .run()

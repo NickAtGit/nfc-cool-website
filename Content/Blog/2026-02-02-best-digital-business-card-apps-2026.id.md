@@ -17,7 +17,7 @@ Para pembuat aplikasi lain rutin mengirim email kepada saya, meminta agar aplika
 
 Di sini tidak ada peringkat, karena kartu yang tepat bergantung pada siapa yang membeli. Yang akan Anda temukan adalah daftar situasi, dan untuk masing-masing, produk yang akan saya lihat lebih dulu. Untuk sebagian besar individu dan tim kecil, pilihan saya adalah NFC.cool, dan alasannya saya jelaskan di bagian akhir.
 
-> **Diperbarui 5 November 2026.** Semua harga dan paket di sini dibaca ulang pada tanggal itu. Linq tidak lagi ada dalam daftar, karena perusahaan ini sudah beralih ke hal lain (selengkapnya di bawah).
+> **Diperbarui 2 Desember 2026.** Pada tanggal itu saya membaca ulang halaman Blinq, HiHello, dan Popl serta semua halaman App Store. Harga lainnya per 5 November 2026. Linq tidak lagi ada dalam daftar, karena perusahaan ini sudah beralih ke hal lain (selengkapnya di bawah).
 
 ---
 
@@ -46,9 +46,11 @@ Untuk masing-masing, saya melihat hal yang sama:
 | Ingin NFC pada tag yang sudah Anda miliki | NFC.cool atau HiHello | Keduanya menyatakan kartu Anda bisa ditulis ke tag apa pun |
 | Mengelola tim 2 sampai 4 orang dan ingin sinkronisasi CRM | NFC.cool Team | $100 per tahun untuk 2 kursi |
 | Ingin jawaban cepat dari pendirinya | NFC.cool | Anda menulis langsung kepada orang yang membangunnya |
-| Butuh SSO atau sinkronisasi direktori | NFC.cool Team, atau HiHello, Blinq, dan Wave | Disiapkan atas permintaan di NFC.cool, bagian dari paket di yang lain |
+| Butuh SSO atau sinkronisasi direktori | HiHello, Blinq, atau Wave | Bagian dari paket di sana, ada di peta jalan saya di NFC.cool |
 | Membeli untuk pameran dagang | Popl | Dibangun khusus untuk perolehan prospek di acara |
 | Ingin kartu fisik yang diingat orang | V1CE atau Mobilo | Kartu logam, bambu, dan kustom |
+
+Sedang membandingkan NFC.cool dengan satu pesaing? Saya menulis halaman perbandingan berdampingan untuk [Blinq](/business-card/vs/blinq/), [HiHello](/business-card/vs/hihello/), dan [Popl](/business-card/vs/popl/).
 
 ---
 
@@ -74,7 +76,7 @@ Dengan penagihan tahunan, yang lain menjadi $72 untuk HiHello Professional (8 ka
 
 ## Jika Anda bekerja lintas bahasa
 
-[Halaman App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-id&mt=8) NFC.cool menampilkan 35 bahasa. Pada hari yang sama, halaman HiHello mencantumkan 3, sedangkan Blinq, Popl, Wave, dan Mobilo masing-masing hanya mencantumkan bahasa Inggris. App Clip juga diterjemahkan, jadi orang yang membuka kartu Anda di iPhone melihat tombol dan labelnya dalam bahasanya sendiri.
+[Halaman App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-id&mt=8) NFC.cool menampilkan 35 bahasa. Pada 2 Desember 2026, halaman HiHello mencantumkan 3 dan Popl 5, sedangkan Blinq, Wave, dan Mobilo masing-masing hanya mencantumkan bahasa Inggris. App Clip juga diterjemahkan, jadi orang yang membuka kartu Anda di iPhone melihat tombol dan labelnya dalam bahasanya sendiri.
 
 ---
 
@@ -84,7 +86,7 @@ NFC.cool bisa dipakai dengan tag NFC apa pun yang bisa ditulis, di semua paket t
 
 [HiHello menyatakan hal yang sama](https://www.hihello.com/features/nfc-business-cards): mereka tidak menjual perangkat keras, dan kartu Anda bisa ditulis ke tag NFC apa pun yang sudah Anda miliki. Namun halaman harganya mencantumkan pemrograman kartu NFC di bawah paket berbayar Professional, jadi cek mana yang berlaku untuk Anda.
 
-Blinq, Wave, Mobilo, dan V1CE semuanya menjual kartu sendiri. Saya tidak menemukan satu pun dari mereka yang mendokumentasikan tag pihak ketiga di halaman yang saya baca, tetapi itu bukan bukti bahwa tag seperti itu tidak bisa dipakai.
+Blinq, Wave, Mobilo, dan V1CE semuanya menjual kartu sendiri. [Menurut Blinq](https://blinq.me/), tautan Blinq Anda juga bisa dipasang di kartu NFC dari perusahaan lain. Saya tidak menemukan Wave, Mobilo, atau V1CE mendokumentasikan tag pihak ketiga di halaman yang saya baca, tetapi itu bukan bukti bahwa tag seperti itu tidak bisa dipakai.
 
 ---
 
@@ -109,13 +111,13 @@ Berdasarkan harga yang dipublikasikan, **NFC.cool Team adalah paket tim berlangg
 
 Dua lainnya punya skema harga berbeda, jadi tidak masuk tabel itu. [Kolom Pro Mobilo](https://www.mobilocard.com/pricing-3) mencantumkan lisensi pengguna gratis "up to 5 users", kartu mulai $4,99 sekali bayar, dan add-on CRM $20 per tahun. [V1CE](https://v1ce.co/pricing) menagih sekali per kartu, mulai €74, dengan diskon hingga 30% untuk 5 kartu atau lebih. Halaman mereka tidak merinci alat admin tim apa saja yang disertakan, jadi tanyakan langsung kepada mereka.
 
-Inilah yang Anda dapatkan dari [NFC.cool Business Card for Teams](/id/business-card/teams/): kartu untuk setiap orang (hingga 10 per orang), merek perusahaan yang terkunci di setiap kartu, dasbor web dengan peran dan undangan, kotak masuk prospek bersama, Insights kartu per kartu, HubSpot dan webhook, email tindak lanjut dengan merek Anda dan yang otomatis, serta cara menghubungkan asisten AI Anda. Saat seseorang keluar, prospeknya tetap bersama tim. [Uji coba 14 hari](https://business.nfc.cool/org/start/) memerlukan kartu pembayaran.
+Inilah yang Anda dapatkan dari [NFC.cool Business Card for Teams](/id/business-card/teams/): kartu untuk setiap orang (hingga 10 per orang), merek perusahaan yang terkunci di setiap kartu, dasbor web dengan peran dan undangan, kotak masuk prospek bersama, Insights kartu per kartu, HubSpot dan webhook, email tindak lanjut dengan merek Anda dan yang otomatis, serta cara menghubungkan asisten AI Anda. Saat seseorang keluar, prospeknya tetap bersama tim. [Uji coba 14 hari](https://business.nfc.cool/org/start/?src=blog-best-digital-business-card-apps-2026-id) memerlukan kartu pembayaran.
 
 ---
 
 ## Jika perusahaan Anda butuh SSO atau sinkronisasi direktori
 
-**NFC.cool Team bisa menambahkan keduanya atas permintaan.** [Beri tahu saya apa yang dipakai perusahaan Anda](/id/contact/), dan saya akan menyiapkan single sign-on dan sinkronisasi direktori untuk Anda.
+**NFC.cool Team belum memilikinya.** Keduanya ada di peta jalan saya. [Beri tahu saya apa yang dipakai perusahaan Anda](/id/contact/), agar saya tahu mana yang dibangun lebih dulu.
 
 Beginilah yang lain mencantumkannya:
 
@@ -132,7 +134,7 @@ Beginilah yang lain mencantumkannya:
 
 Kendalanya ada di harga. Dalam kata-kata mereka sendiri, "we quote pricing over a meeting instead of publishing it on our website". Yang mereka janjikan: tidak ada biaya per kursi dan tidak ada biaya penggunaan. Jika Anda butuh angka sebelum berbicara dengan siapa pun, Popl tidak bisa memberikannya. Popl juga punya [paket gratis dan paket Pro untuk individu](https://popl.co/pages/digital-business-card), tetapi perhatian mereka jelas tertuju pada tim.
 
-Wave, Blinq, dan HiHello juga memindai lencana, dengan skema harga berbeda. Wave menjual kredit, $2,50 per kredit pada paket yang ditampilkan secara default di halaman harganya, dan satu lencana memakai empat kredit. Blinq mencantumkan $9,99 per prospek yang ditangkap dan diperkaya. HiHello Business menyertakan 50 pemindaian per pengguna per bulan, yang dipakai bersama oleh seluruh tim.
+Wave, Blinq, dan HiHello juga memindai lencana, dengan skema harga berbeda. Wave menjual kredit, $2,50 per kredit pada paket yang ditampilkan secara default di halaman harganya, dan satu lencana memakai empat kredit. Blinq Business menyertakan penangkapan prospek dan pemindaian lencana tanpa batas, dan untuk pameran Blinq menjual [add-on Event Lead Capture](https://blinq.me/pricing) seharga $500 per acara atau $4.999 untuk acara tanpa batas. HiHello Business menyertakan 50 pemindaian per pengguna per bulan, yang dipakai bersama oleh seluruh tim.
 
 NFC.cool bekerja sebaliknya: Mode Konferensi menyematkan kode QR Anda di Layar Terkunci iPhone dan Android, sehingga orang memindai *Anda* tanpa Anda perlu membuka kunci ponsel. Di paket berbayar, jumlah dilihat, jumlah disimpan, dan prospek baru terus bertambah di sana, dan Anda bisa memberi tag pada setiap prospek dari sebuah acara.
 
@@ -220,6 +222,6 @@ Tidak ada yang membayar untuk berada di sini, dan saya tidak menukar penyebutan 
 
 Kartu yang tepat bergantung pada siapa yang membeli. Wave punya paket gratis yang murah hati, Popl dibangun untuk pameran dagang, dan V1CE membuat benda-benda yang indah.
 
-Untuk sebagian besar individu dan tim kecil, saya memilih NFC.cool Business Card. Inilah langganan termurah yang dipublikasikan di sini untuk satu orang, dan paket tim berlangganan termurah yang bisa saya temukan untuk 2 sampai 4 orang dengan sinkronisasi CRM. Anda mendapatkan aplikasi native di iPhone dan Android, tidak ada yang menjual data Anda, tidak ada investor ventura di belakangnya, dan saat Anda punya pertanyaan, pendirinya menjawab dengan cepat. Jika perusahaan Anda butuh single sign-on, [tanyakan kepada saya](/id/contact/) dan saya akan menyiapkannya.
+Untuk sebagian besar individu dan tim kecil, saya memilih NFC.cool Business Card. Inilah langganan termurah yang dipublikasikan di sini untuk satu orang, dan paket tim berlangganan termurah yang bisa saya temukan untuk 2 sampai 4 orang dengan sinkronisasi CRM. Anda mendapatkan aplikasi native di iPhone dan Android, tidak ada yang menjual data Anda, tidak ada investor ventura di belakangnya, dan saat Anda punya pertanyaan, pendirinya menjawab dengan cepat. Jika perusahaan Anda butuh single sign-on sekarang, pilih salah satu layanan di atas. Fitur ini ada di peta jalan saya.
 
-Anda bisa [membaca tentang kartu nama digital NFC.cool dan paketnya](/id/business-card/), [memulai tim dengan uji coba 14 hari](https://business.nfc.cool/org/start/), atau mengunduh aplikasinya di [App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-id&mt=8) atau [Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-best-digital-business-card-apps-2026-id).
+Anda bisa [membaca tentang kartu nama digital NFC.cool dan paketnya](/id/business-card/), [memulai tim dengan uji coba 14 hari](https://business.nfc.cool/org/start/?src=blog-best-digital-business-card-apps-2026-id), atau mengunduh aplikasinya di [App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=blog-best-digital-business-card-apps-2026-id&mt=8) atau [Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-best-digital-business-card-apps-2026-id).

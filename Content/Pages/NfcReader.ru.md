@@ -88,7 +88,7 @@ image: "/assets/images/og-landing-v2.webp"
 <span class="nfc-reader-badge"><svg class="nfc-reader-os-icon" aria-hidden="true"><use href="#nfc-icon-android"/></svg>Android · Chrome</span>
 <p class="nfc-reader-title">Считать NFC-метку</p>
 <p class="nfc-reader-lead">Нажми кнопку и поднеси метку к верхней части телефона. Я покажу, что на ней записано.</p>
-<button type="button" class="landing-cta-button landing-cta-button--block" data-nfc-scan><svg class="nfc-reader-wave-icon" aria-hidden="true"><use href="#nfc-icon-wave"/></svg><span>Read NFC</span></button>
+<button type="button" class="landing-cta-button landing-cta-button--block" data-nfc-scan><svg class="nfc-reader-wave-icon" aria-hidden="true"><use href="#nfc-icon-wave"/></svg><span>Считать NFC</span></button>
 <p class="nfc-reader-fineprint">Хочешь нативный NFC и больше функций? <a href="/ru/features/nfc-reader-writer/">Скачай приложение NFC.cool!</a></p>
 </div>
 <div class="nfc-reader-panel" data-panel="scanning">
@@ -102,7 +102,7 @@ image: "/assets/images/og-landing-v2.webp"
 <ul class="nfc-reader-records" data-nfc-records></ul>
 <div class="nfc-reader-field"><span class="nfc-reader-field-label">Серийный номер</span><span class="nfc-reader-value" data-nfc-serial></span></div>
 <details class="nfc-reader-details"><summary>Технические подробности</summary><div class="nfc-reader-tech" data-nfc-tech></div></details>
-<button type="button" class="landing-cta-button landing-cta-button--block" data-nfc-again><svg class="nfc-reader-wave-icon" aria-hidden="true"><use href="#nfc-icon-wave"/></svg><span>Read NFC</span></button>
+<button type="button" class="landing-cta-button landing-cta-button--block" data-nfc-again><svg class="nfc-reader-wave-icon" aria-hidden="true"><use href="#nfc-icon-wave"/></svg><span>Считать NFC</span></button>
 </div>
 <div class="nfc-reader-panel" data-panel="write-ready">
 <span class="nfc-reader-badge"><svg class="nfc-reader-os-icon" aria-hidden="true"><use href="#nfc-icon-android"/></svg>Android · Chrome</span>

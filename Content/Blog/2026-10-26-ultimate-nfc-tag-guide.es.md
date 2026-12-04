@@ -246,7 +246,7 @@ El byte de prefijo es lo único ingenioso del registro URI. En lugar de escribir
 | 10 | telnet:// | 22 | urn:epc: |
 | 11 | imap: | 23 | urn:nfc: |
 
-Así que `https://nfc.cool/` se guarda como el byte 04 seguido de `nfc.cool/`: nueve bytes de carga útil para una URL de diecisiete caracteres. La propia hoja de datos de la NTAG 5 de NXP trae el ejemplo `D1 01 0C 55 01` seguido de `nxp.com/nfc`, que se descodifica como `http://www.nxp.com/nfc`.
+Así que `https://nfc.cool/` se guarda como el byte 04 seguido de `nfc.cool/`: diez bytes de carga útil para una URL de diecisiete caracteres. La propia hoja de datos de la NTAG 5 de NXP trae el ejemplo `D1 01 0C 55 01` seguido de `nxp.com/nfc`, que se descodifica como `http://www.nxp.com/nfc`.
 
 ### El sobre alrededor del registro
 

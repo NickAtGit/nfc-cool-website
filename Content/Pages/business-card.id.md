@@ -1,6 +1,7 @@
 ---
 title: "Aplikasi kartu nama digital gratis, NFC & QR"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "Buat kartu nama digital gratis di ponsel. Bagikan lewat NFC, kode QR, App Clip, atau Apple Wallet, dan penerima menyimpan kontak Anda sekali ketuk."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---
@@ -13,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # Aplikasi kartu nama digital
 
-NFC.cool Business Card menghadirkan kartu Anda di ponsel, untuk perorangan dan tim. Bagikan dengan ketukan NFC atau kode QR, dan penerima bisa menyimpan kontak Anda dengan sekali ketuk.
+NFC.cool Business Card adalah kartu nama digital dan kartu nama NFC gratis di ponsel Anda, untuk perorangan dan tim. Bagikan dengan ketukan NFC atau kode QR, dan penerima bisa menyimpan kontak Anda dengan sekali ketuk.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card di iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} penilaian)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card di iPhone, seluruh dunia ({{RATINGS_BUSINESS_CARD_COUNT}} penilaian)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-id&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -26,7 +27,6 @@ NFC.cool Business Card menghadirkan kartu Anda di ponsel, untuk perorangan dan t
 </a>
 {{TEAM_BUTTON}}
 </div>
-
 
 </div>
 
@@ -43,31 +43,6 @@ NFC.cool Business Card menghadirkan kartu Anda di ponsel, untuk perorangan dan t
 ## Apa itu kartu nama digital?
 
 Kartu nama digital adalah data kontak Anda dalam satu tautan: nama, jabatan, nomor telepon, email, situs web, dan profil media sosial di satu halaman. Alih-alih memberikan kartu kertas, Anda membagikannya dengan ketukan NFC atau kode QR, lalu orang lain menyimpan kontak Anda dengan sekali ketuk. Mereka tidak perlu memasang aplikasi apa pun. Saat nomor atau jabatan Anda berubah, cukup edit kartunya sekali, dan setiap tag serta kode QR yang sudah Anda bagikan akan menampilkan data terbaru.
-
-</section>
-
-<section class="page-section">
-
-## Cara membuat kartu nama digital Anda
-
-<div class="page-cards-grid promo-steps">
-<article class="page-card"><span class="promo-step">1</span><h3>Unduh aplikasinya</h3><p>NFC.cool Business Card gratis di <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-id&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> dan <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-id" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
-<article class="page-card"><span class="promo-step">2</span><h3>Isi kartu Anda</h3><p>Masukkan data Anda atau impor kontak yang sudah ada, lalu tambahkan logo dan warna Anda.</p></article>
-<article class="page-card"><span class="promo-step">3</span><h3>Bagikan kartu Anda</h3><p>Orang lain cukup mendekatkan ponsel ke kartu NFC Anda, memindai kode QR, atau membuka tautan Anda. Anda juga bisa menambahkannya ke Apple Wallet di iPhone atau Google Wallet di Android.</p></article>
-</div>
-
-</section>
-
-<section class="page-section">
-
-## NFC atau QR?
-
-<div class="page-cards-grid">
-<article class="page-card"><h3>Ketukan NFC</h3><p>Cara tercepat. Mereka cukup mendekatkan ponsel ke kartu atau tag Anda, dan kartu Anda langsung terbuka.</p></article>
-<article class="page-card"><h3>Kode QR</h3><p>Bisa dipindai oleh ponsel apa pun yang punya kamera, termasuk yang tidak mendukung NFC.</p></article>
-</div>
-
-Gunakan keduanya. Saya membandingkan keduanya di [kartu nama NFC vs kode QR](/id/blog/nfc-business-card-vs-qr-code/).
 
 </section>
 
@@ -95,6 +70,31 @@ Gunakan keduanya. Saya membandingkan keduanya di [kartu nama NFC vs kode QR](/id
 </div>
 </section>
 </div>
+
+<section class="page-section">
+
+## Cara membuat kartu nama digital Anda
+
+<div class="page-cards-grid promo-steps">
+<article class="page-card"><span class="promo-step">1</span><h3>Unduh aplikasinya</h3><p>NFC.cool Business Card gratis di <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-id&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> dan <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-id" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
+<article class="page-card"><span class="promo-step">2</span><h3>Isi kartu Anda</h3><p>Masukkan data Anda atau impor kontak yang sudah ada, lalu tambahkan logo dan warna Anda.</p></article>
+<article class="page-card"><span class="promo-step">3</span><h3>Bagikan kartu Anda</h3><p>Orang lain cukup mendekatkan ponsel ke kartu NFC Anda, memindai kode QR, atau membuka tautan Anda. Anda juga bisa menambahkannya ke Apple Wallet di iPhone atau Google Wallet di Android.</p></article>
+</div>
+
+</section>
+
+<section class="page-section">
+
+## NFC atau QR?
+
+<div class="page-cards-grid">
+<article class="page-card"><h3>Ketukan NFC</h3><p>Cara tercepat. Mereka cukup mendekatkan ponsel ke kartu atau tag Anda, dan kartu Anda langsung terbuka.</p></article>
+<article class="page-card"><h3>Kode QR</h3><p>Bisa dipindai oleh ponsel apa pun yang punya kamera, termasuk yang tidak mendukung NFC.</p></article>
+</div>
+
+Gunakan keduanya. Saya membandingkan keduanya di [kartu nama NFC vs kode QR](/id/blog/nfc-business-card-vs-qr-code/).
+
+</section>
 
 <section class="page-section">
 
@@ -291,9 +291,17 @@ Kartu pribadi milik satu orang. Dalam tim, kartu menjadi milik perusahaan, dan i
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">Siap membuat tim Anda?</h2>
+<h2 class="landing-cta-title">Buat kartu nama digital gratis Anda</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-id&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Download on the App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-id" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Get it on Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

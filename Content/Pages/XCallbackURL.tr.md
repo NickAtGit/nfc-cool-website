@@ -55,13 +55,13 @@ NFC.cool öne gelir, tag kimliğini kimin alacağını gösterir ve okumayı ba�
 
 <article class="page-card">
 <h3><code>x-post</code></h3>
-<p>NFC.cool sonucu JSON olarak buraya POST eder.</p>
+<p>NFC.cool sonucu JSON olarak buraya POST eder. Hatalar ve iptaller dahil her sonuç anında buraya gelir.</p>
 <p><strong>Zorunlu:</strong> <code>x-get</code>, <code>x-post</code> veya <code>x-success</code></p>
 </article>
 
 <article class="page-card">
 <h3><code>x-success</code></h3>
-<p>Başarılı okumadan sonra <code>uid</code>, <code>ndef</code> ve <code>state</code> eklenerek açılır. <code>x-get</code> ya da <code>x-post</code> ile birlikte kullanılırsa yalnızca <code>state</code> alır: UID, kişiye gösterilen sunucudan başka hiçbir yere gitmez.</p>
+<p>Başarılı okumadan sonra <code>uid</code>, <code>ndef</code> ve <code>state</code> eklenerek açılır. <code>x-get</code> ya da <code>x-post</code> ile birlikte kullanılırsa hiçbir şey eklenmeden, verildiği gibi açılır: UID ve <code>state</code> yalnızca kişiye gösterilen sunucuya gider. Kişiyi uygulamana geri getirmek için kullan.</p>
 <p><strong>Zorunlu:</strong> <code>x-get</code>, <code>x-post</code> veya <code>x-success</code></p>
 </article>
 
@@ -171,7 +171,16 @@ Content-Type: application/json
 {"uid":"04A1B2C3D4E5F6","state":"7f3c9a","readAt":"2026-11-19T09:30:00Z","ndef":"0QEFVAJkZUhp"}
 ```
 
-20 saniye içinde herhangi bir 2xx durum koduyla yanıt ver. Bunun dışındaki her şey hata sayılır: kişi isteği yeniden gönderebilir, NFC.cool'u kapatınca da `x-error` adresine `delivery-failed` bildirilir. Okumayı başlatan sayfa URL ile yeniden açılamıyorsa `x-post` kullan, örneğin başka bir uygulamanın içindeki web görünümünde; kişi, iOS'un sol üst köşede gösterdiği bağlantıyla geri döner.
+```
+POST https://your-server.example/api/uid
+Content-Type: application/json
+
+{"error":"business-plan-required","state":"7f3c9a"}
+```
+
+Hatalar ve iptaller de `x-get` ile aynı kodlarla POST edilir; bunlara ek olarak `delivery-failed` vardır ve bir UID gönderilemedikten sonra kişi NFC.cool'u kapattığında gönderilir. Her deneme tam olarak bir POST alır. `cancelled` ya da `scan-failed` sonrasında kişi yeniden deneyebilir; başarılı okuma da bu kez `uid` değerini POST eder. Bir `state` için gelen son POST'u geçerli yanıt say. Başarısız olan bir hata POST'u yeniden gönderilmez.
+
+20 saniye içinde herhangi bir 2xx durum koduyla yanıt ver. Bunun dışındaki her şey hata sayılır: kişi isteği yeniden gönderebilir, NFC.cool'u kapatınca da `x-error` adresine `delivery-failed` bildirilir. Okumayı başlatan sayfa URL ile yeniden açılamıyorsa `x-post` kullan, örneğin başka bir uygulamanın içindeki web görünümünde; kişi, ayarladıysan `x-success` ile, ayarlamadıysan iOS'un sol üst köşede gösterdiği bağlantıyla geri döner.
 
 NFC.cool, `x-get` ve `x-post` isteklerinde çerez göndermez. İsteği, bağlantıya koyduğun tek kullanımlık `state` değerinden tanı.
 

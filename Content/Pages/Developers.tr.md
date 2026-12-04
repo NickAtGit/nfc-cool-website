@@ -216,9 +216,9 @@ async def webhook(request: Request, _: None = Depends(check)):
 
 <section class="page-section" id="shortcuts">
 
-## App Intents ve Kısayollar
+## App Intents ve Kestirmeler
 
-**iOS'taki** NFC.cool Tools, Kısayollar uygulamasına, otomasyonlara, odak modlarına ya da Apple Intelligence'a bağlayabileceğin birkaç App Intent ile geliyor.
+**iOS'taki** NFC.cool Tools, Kestirmeler uygulamasına, otomasyonlara, odak modlarına ya da Apple Intelligence'a bağlayabileceğin birkaç App Intent ile geliyor.
 
 <div class="page-cards-grid">
 
@@ -234,7 +234,7 @@ async def webhook(request: Request, _: None = Depends(check)):
 
 <article class="page-card">
 <h3><code>Get Last NFC Tag</code></h3>
-<p>Son okunan NFC tag'inin içeriğini metin olarak döndürür; kısayola girdi olarak vermek için birebir. Uygulamayı açmaz.</p>
+<p>Son okunan NFC tag'inin içeriğini metin olarak döndürür; kestirmeye girdi olarak vermek için birebir. Uygulamayı açmaz.</p>
 </article>
 
 <article class="page-card">
@@ -244,7 +244,7 @@ async def webhook(request: Request, _: None = Depends(check)):
 
 <article class="page-card">
 <h3><code>Write NFC</code></h3>
-<p>Kısayolun verdiği adres ya da metinle önceden doldurulmuş NFC yazma akışını açar.</p>
+<p>Kestirmenin verdiği adres ya da metinle önceden doldurulmuş NFC yazma akışını açar.</p>
 </article>
 
 </div>

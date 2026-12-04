@@ -1,6 +1,7 @@
 ---
 title: "Tarjeta de visita digital gratis: app NFC y QR"
 slug: "business-card"
+relatedPosts: [share-digital-business-card-without-app-download, nfc-business-card-vs-qr-code, namedrop-vs-nfc-business-cards, best-digital-business-card-apps-2026, digital-business-cards-by-profession, vcard-nfc-iphone-not-working]
 description: "Crea gratis tu tarjeta de visita digital en el móvil. Compártela con un toque NFC, un código QR, App Clip o Apple Wallet, y te guardan con un toque."
 image: "/assets/images/BusinessCard/og-business-card.webp"
 ---
@@ -13,9 +14,9 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 # App de tarjetas de visita digitales
 
-NFC.cool Business Card pone tu tarjeta en el móvil, para ti y para tu equipo. Compártela con un toque NFC o un código QR, y te guardan con un toque.
+NFC.cool Business Card es una tarjeta de visita digital y NFC gratis en tu móvil, para ti y para tu equipo. Compártela con un toque NFC o un código QR, y te guardan con un toque.
 
-<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card en iPhone ({{RATINGS_BUSINESS_CARD_COUNT}} valoraciones)</p>
+<p class="landing-hero-trust"><strong>{{RATINGS_BUSINESS_CARD_VALUE}}★</strong> NFC.cool Business Card en iPhone, en todo el mundo ({{RATINGS_BUSINESS_CARD_COUNT}} valoraciones)</p>
 
 <div class="landing-store-buttons">
 <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-es&mt=8" class="landing-store-button is-apple" aria-label="Descargar en la App Store" target="_blank" rel="noopener nofollow sponsored">
@@ -26,7 +27,6 @@ NFC.cool Business Card pone tu tarjeta en el móvil, para ti y para tu equipo. C
 </a>
 {{TEAM_BUTTON}}
 </div>
-
 
 </div>
 
@@ -43,31 +43,6 @@ NFC.cool Business Card pone tu tarjeta en el móvil, para ti y para tu equipo. C
 ## ¿Qué es una tarjeta de visita digital?
 
 Una tarjeta de visita digital son tus datos de contacto en un enlace: nombre, cargo, teléfono, correo, web y redes sociales en una sola página. En lugar de entregar un papel, la compartes con un toque NFC o un código QR, y la otra persona te guarda en sus contactos al momento. No necesita ninguna app. Cuando cambias de número o de puesto, editas la tarjeta una vez, y cada etiqueta y cada código QR que hayas compartido muestra los datos nuevos.
-
-</section>
-
-<section class="page-section">
-
-## Cómo crear tu tarjeta de visita digital
-
-<div class="page-cards-grid promo-steps">
-<article class="page-card"><span class="promo-step">1</span><h3>Descarga la app</h3><p>NFC.cool Business Card es gratis en <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-es&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> y <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-es" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
-<article class="page-card"><span class="promo-step">2</span><h3>Rellena tu tarjeta</h3><p>Escribe tus datos o importa un contacto que ya tengas, y añade tu logo y tus colores.</p></article>
-<article class="page-card"><span class="promo-step">3</span><h3>Comparte tu tarjeta</h3><p>La otra persona acerca su móvil a tu tarjeta NFC, escanea tu código QR o abre tu enlace. También puedes añadirla a Apple Wallet en iPhone o a Google Wallet en Android.</p></article>
-</div>
-
-</section>
-
-<section class="page-section">
-
-## ¿NFC o QR?
-
-<div class="page-cards-grid">
-<article class="page-card"><h3>Toque NFC</h3><p>Lo más rápido. La otra persona acerca el móvil a tu tarjeta o etiqueta y se abre tu tarjeta.</p></article>
-<article class="page-card"><h3>Código QR</h3><p>Funciona en cualquier móvil con cámara, también en los que no tienen NFC.</p></article>
-</div>
-
-Usa los dos. Los comparo en [tarjeta de visita NFC vs código QR](/es/blog/nfc-business-card-vs-qr-code/).
 
 </section>
 
@@ -95,6 +70,31 @@ Usa los dos. Los comparo en [tarjeta de visita NFC vs código QR](/es/blog/nfc-b
 </div>
 </section>
 </div>
+
+<section class="page-section">
+
+## Cómo crear tu tarjeta de visita digital
+
+<div class="page-cards-grid promo-steps">
+<article class="page-card"><span class="promo-step">1</span><h3>Descarga la app</h3><p>NFC.cool Business Card es gratis en <a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-es&mt=8" target="_blank" rel="noopener nofollow sponsored">iPhone</a> y <a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-es" target="_blank" rel="noopener nofollow sponsored">Android</a>.</p></article>
+<article class="page-card"><span class="promo-step">2</span><h3>Rellena tu tarjeta</h3><p>Escribe tus datos o importa un contacto que ya tengas, y añade tu logo y tus colores.</p></article>
+<article class="page-card"><span class="promo-step">3</span><h3>Comparte tu tarjeta</h3><p>La otra persona acerca su móvil a tu tarjeta NFC, escanea tu código QR o abre tu enlace. También puedes añadirla a Apple Wallet en iPhone o a Google Wallet en Android.</p></article>
+</div>
+
+</section>
+
+<section class="page-section">
+
+## ¿NFC o QR?
+
+<div class="page-cards-grid">
+<article class="page-card"><h3>Toque NFC</h3><p>Lo más rápido. La otra persona acerca el móvil a tu tarjeta o etiqueta y se abre tu tarjeta.</p></article>
+<article class="page-card"><h3>Código QR</h3><p>Funciona en cualquier móvil con cámara, también en los que no tienen NFC.</p></article>
+</div>
+
+Usa los dos. Los comparo en [tarjeta de visita NFC vs código QR](/es/blog/nfc-business-card-vs-qr-code/).
+
+</section>
 
 <section class="page-section">
 
@@ -291,9 +291,17 @@ Una tarjeta personal pertenece a una persona. En un equipo, las tarjetas pertene
 <section class="landing-final-cta">
 <div class="landing-container">
 
-<h2 class="landing-cta-title">¿Todo listo para crear tu equipo?</h2>
+<h2 class="landing-cta-title">Crea gratis tu tarjeta de visita digital</h2>
 
-<div class="landing-store-buttons">{{TEAM_BUTTON}}</div>
+<div class="landing-store-buttons">
+<a href="https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-business-card-es&mt=8" class="landing-store-button is-apple" aria-label="Descargar en la App Store" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/AppStore.svg" alt="Descargar en la App Store" width="156" height="52"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-business-card-es" class="landing-store-button is-google" aria-label="Consíguelo en Google Play" target="_blank" rel="noopener nofollow sponsored">
+<img src="/assets/theme/images/GooglePlay.svg" alt="Consíguelo en Google Play" width="173" height="52"/>
+</a>
+{{TEAM_BUTTON}}
+</div>
 
 </div>
 </section>

@@ -59,7 +59,7 @@ specs:
   - title: "Reconnaissance"
     items:
       - "OCR via le framework Vision d'iOS"
-      - "Écritures latine, cyrillique et grecque"
+      - "Écritures latine, cyrillique, arabe, chinoise, japonaise, coréenne, thaïe et devanagari"
       - "Reconnaissance de l'écriture manuscrite"
       - "Détection multilingue"
       - "Le texte reconnu est modifiable après la numérisation"
@@ -96,7 +96,7 @@ faq:
   - question: "L'OCR fonctionne-t-il hors ligne ?"
     answer: "Oui. Vision d'iOS gère l'OCR entièrement sur l'appareil. Vous pouvez numériser et appliquer l'OCR à vos documents dans un avion, en pleine nature, n'importe où."
   - question: "Quelles langues l'OCR prend-il en charge ?"
-    answer: "Vision d'iOS reconnaît actuellement l'anglais, le français, l'italien, l'allemand, l'espagnol, le portugais et le chinois simplifié. La reconnaissance de l'écriture manuscrite est également prise en charge."
+    answer: "Sur les versions récentes d'iOS, le framework Vision d'Apple reconnaît plus de 30 langues, dont l'anglais, l'espagnol, le français, l'allemand, l'italien, le portugais, le néerlandais, le polonais, le turc, le russe, l'ukrainien, l'arabe, le chinois, le japonais, le coréen, le thaï, le vietnamien, l'indonésien et l'hindi. Les versions plus anciennes d'iOS en reconnaissent moins. L'écriture manuscrite est également reconnue."
   - question: "Quelle est la précision de l'OCR ?"
     answer: "Très élevée pour le texte imprimé. Pour l'écriture manuscrite, la précision dépend de la netteté et du contraste. Vous pouvez modifier n'importe quel texte reconnu après la numérisation."
   - question: "Où sont stockés les documents numérisés ?"
