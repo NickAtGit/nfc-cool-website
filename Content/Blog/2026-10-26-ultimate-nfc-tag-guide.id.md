@@ -281,7 +281,7 @@ Inilah hitungannya untuk satu tautan `https://`, dikerjakan manual untuk chip ya
 
 </div>
 
-Ada dua catatan kaki yang sering menjebak. Capability container bawaan NXP di NTAG215 dan NTAG216 mendeklarasikan 496 dan 872 byte, lebih kecil dari memori penggunanya, sehingga `getMaxSize()` di Android melaporkan angka yang lebih kecil, dan angka itu benar. Lalu vCard berisi nama, telepon, email, dan URL berukuran 132 byte sebelum amplop dan 148 byte setelahnya. Itulah sebabnya vCard itu tidak cukup muat di NTAG213 dan kenapa penjual kartu nama memakai NTAG215 atau NTAG216 sebagai standar. Angka bulat yang saya pakai di panduan pemula (sekitar 130, 480, dan 850 karakter) adalah angka-angka ini yang dibulatkan.
+Ada dua catatan kaki yang sering menjebak. Capability container bawaan NXP di NTAG215 dan NTAG216 mendeklarasikan 496 dan 872 byte, lebih kecil dari memori penggunanya, sehingga `getMaxSize()` di Android melaporkan angka yang lebih kecil, dan angka itu benar. Lalu vCard berisi nama, telepon, email, dan URL berukuran 132 byte sebelum amplop dan 148 byte setelahnya. Itulah sebabnya vCard itu tidak cukup muat di NTAG213 dan kenapa penjual kartu nama memakai NTAG215 atau NTAG216 sebagai standar. Angka bulat yang saya pakai di panduan pemula (sekitar 130, 480, dan 850 karakter) adalah angka-angka ini yang dibulatkan. Untuk memeriksa tautan, kontak, atau jaringan Wi-Fi Anda sendiri terhadap setiap chip di tabel ini, gunakan [kalkulator ukuran tag NFC](/id/tools/nfc-tag-size-calculator/) gratis saya.
 
 ---
 

@@ -50,7 +50,7 @@ I tag di Tipo 5 rispettano lo standard ISO 15693 e sono arrivati da relativament
 
 ## Quale tag NFC conviene scegliere per l'iPhone?
 
-Ecco la parte che conta di più. Dall'iPhone 7 in poi ogni iPhone legge i messaggi NDEF di tutti e cinque i tipi NFC Forum e, da iOS 13, le app come la mia dialogano in modo nativo anche con i tag di Tipo 3, 4 e 5, oltre al semplice NDEF. Ma la strada più fluida e prevedibile resta il Tipo 2, ed è quello che consiglio per quasi ogni progetto. I tag NFC di Tipo 2 sono la [serie NTAG](https://www.nxp.com/products/wireless-connectivity/nfc-hf/ntag-for-tags-and-labels:NTAG-TAGS-AND-LABELS) di NXP Semiconductors.
+Ecco la parte che conta di più. Dall'iPhone 7 in poi ([hai dubbi sul tuo?](/it/tools/does-my-phone-have-nfc/)) ogni iPhone legge i messaggi NDEF di tutti e cinque i tipi NFC Forum e, da iOS 13, le app come la mia dialogano in modo nativo anche con i tag di Tipo 3, 4 e 5, oltre al semplice NDEF. Ma la strada più fluida e prevedibile resta il Tipo 2, ed è quello che consiglio per quasi ogni progetto. I tag NFC di Tipo 2 sono la [serie NTAG](https://www.nxp.com/products/wireless-connectivity/nfc-hf/ntag-for-tags-and-labels:NTAG-TAGS-AND-LABELS) di NXP Semiconductors.
 
 I modelli NTAG213, NTAG215 e NTAG216 sono i più diffusi della serie e con l'iPhone vanno una meraviglia: sono quelli su cui faccio le prove tutti i giorni. La memoria, da 144 a 888 byte, basta per la maggior parte dei progetti concreti, qualunque iPhone dotato di NFC li legge e li scrive senza problemi e sono riscrivibili, quindi il contenuto si cambia tutte le volte che serve.
 

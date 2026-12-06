@@ -141,7 +141,7 @@ Só com uma app de leitura NFC instalada. O [NFC.cool Tools](https://apps.apple.
 
 **Que tags NFC funcionam melhor para cartões de visita digitais?**
 
-Qualquer tag NTAG213 ou NTAG215 funciona muito bem. Os dados armazenados são apenas um URL, por isso não precisa de muita memória.
+Qualquer tag NTAG213 ou NTAG215 funciona muito bem. Os dados armazenados são apenas um URL, por isso não precisa de muita memória: a minha [calculadora de tamanho de tags](/pt/tools/nfc-tag-size-calculator/) mostra os bytes exatos para a sua.
 
 **Consigo gravar tags NFC com o meu iPhone?**
 

@@ -126,7 +126,7 @@ Les professionnels qui réseautent souvent en personne et veulent une expérienc
 
 Les QR codes sont plus polyvalents pour un **partage large et souple** :
 
-- **Signatures d'e-mail** - Scannables directement depuis la boîte de réception de quelqu'un
+- **Signatures d'e-mail** - Scannables directement depuis la boîte de réception de quelqu'un (mon [générateur de signature d'e-mail](/fr/tools/email-signature-generator/) gratuit y ajoute le lien de votre carte)
 - **Présentations et webinaires** - Partagez avec une salle de 100 personnes d'un coup
 - **Supports imprimés** - Brochures, affiches, emballages produits
 - **Stands de salon** - Les visiteurs peuvent scanner à distance

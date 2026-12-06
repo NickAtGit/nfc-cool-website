@@ -39,7 +39,7 @@ Eso es lo que hace que sean tan fáciles de usar en el día a día:
 - **Diminutas** - más pequeñas que una moneda, más finas que una tarjeta de crédito
 - **Duraderas** - una buena etiqueta dura más de 10 años
 
-Cada etiqueta almacena una pequeña cantidad de datos. Puedes guardar una URL, datos de contacto, credenciales de Wi-Fi, texto plano o instrucciones que le indican al móvil qué hacer cuando la lee.
+Cada etiqueta almacena una pequeña cantidad de datos ([la calculadora de tamaño de etiquetas](/es/tools/nfc-tag-size-calculator/) te muestra cuánto necesita tu contenido). Puedes guardar una URL, datos de contacto, credenciales de Wi-Fi, texto plano o instrucciones que le indican al móvil qué hacer cuando la lee.
 
 ### ¿En qué se diferencia el NFC del RFID?
 

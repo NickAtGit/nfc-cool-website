@@ -281,7 +281,7 @@ Estas son las cuentas para un solo enlace `https://`, hechas a mano para el chip
 
 </div>
 
-Dos notas al pie que confunden a la gente. El propio capability container de NXP en la NTAG215 y la NTAG216 declara 496 y 872 bytes, menos que la memoria de usuario, así que `getMaxSize()` de Android devuelve la cifra más pequeña, y es correcta. Y una vCard con nombre, teléfono, email y URL ocupa 132 bytes antes del sobre y 148 después, que es por lo que no llega a caber en una NTAG213 y por lo que los vendedores de tarjetas de visita eligen por defecto la NTAG215 o la NTAG216. Las cifras redondeadas que usé en la guía para principiantes (unos 130, 480 y 850 caracteres) son estos números con los bordes limados.
+Dos notas al pie que confunden a la gente. El propio capability container de NXP en la NTAG215 y la NTAG216 declara 496 y 872 bytes, menos que la memoria de usuario, así que `getMaxSize()` de Android devuelve la cifra más pequeña, y es correcta. Y una vCard con nombre, teléfono, email y URL ocupa 132 bytes antes del sobre y 148 después, que es por lo que no llega a caber en una NTAG213 y por lo que los vendedores de tarjetas de visita eligen por defecto la NTAG215 o la NTAG216. Las cifras redondeadas que usé en la guía para principiantes (unos 130, 480 y 850 caracteres) son estos números con los bordes limados. Para comprobar tu propio enlace, contacto o red Wi-Fi con cada chip de esta tabla, usa mi [calculadora de tamaño de etiquetas NFC](/es/tools/nfc-tag-size-calculator/) gratis.
 
 ---
 

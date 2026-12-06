@@ -50,7 +50,7 @@ Type-5-Tags folgen dem Standard ISO 15693 und sind im NFC-Ökosystem noch relati
 
 ## Welche NFC-Tags solltest du fürs iPhone nehmen?
 
-Und damit zum eigentlich wichtigen Punkt. Alle iPhones ab dem iPhone 7 lesen NDEF von allen fünf Tag-Typen des NFC Forums, und seit iOS 13 können Apps wie meine auch nativ mit Type-3-, Type-4- und Type-5-Tags kommunizieren, über reines NDEF hinaus. Am rundesten und berechenbarsten läuft es aber nach wie vor mit Type 2, und genau den empfehle ich für fast jedes Projekt. Und Type 2, das ist in der Praxis die [NTAG-Serie](https://www.nxp.com/products/wireless-connectivity/nfc-hf/ntag-for-tags-and-labels:NTAG-TAGS-AND-LABELS) von NXP Semiconductors.
+Und damit zum eigentlich wichtigen Punkt. Alle iPhones ab dem iPhone 7 ([nicht sicher, ob deins dazugehört?](/de/tools/does-my-phone-have-nfc/)) lesen NDEF von allen fünf Tag-Typen des NFC Forums, und seit iOS 13 können Apps wie meine auch nativ mit Type-3-, Type-4- und Type-5-Tags kommunizieren, über reines NDEF hinaus. Am rundesten und berechenbarsten läuft es aber nach wie vor mit Type 2, und genau den empfehle ich für fast jedes Projekt. Und Type 2, das ist in der Praxis die [NTAG-Serie](https://www.nxp.com/products/wireless-connectivity/nfc-hf/ntag-for-tags-and-labels:NTAG-TAGS-AND-LABELS) von NXP Semiconductors.
 
 Die Modelle NTAG213, NTAG215 und NTAG216 sind die beliebtesten dieser Serie und laufen mit iPhones hervorragend. Genau mit denen teste ich tagein, tagaus. Ihr Speicher (144 bis 888 Bytes) reicht für die meisten Projekte aus der Praxis, jedes NFC-fähige iPhone kann sie komplett lesen und beschreiben, und weil sie wiederbeschreibbar sind, kannst du den Inhalt so oft ändern, wie du willst.
 

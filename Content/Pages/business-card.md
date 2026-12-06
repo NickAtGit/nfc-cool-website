@@ -42,7 +42,7 @@ NFC.cool Business Card is a free digital and NFC business card on your phone, fo
 
 ## What Is a Digital Business Card?
 
-A digital business card is your contact details as a link: name, job, phone, email, website and social profiles on one page. Instead of handing over paper, you share it with an NFC tap or a QR code, and the other person saves you to their contacts in one tap. They don't need an app. When your number or job changes, you edit the card once, and every tag and QR code you've shared shows the new details.
+A digital business card is your contact details as a link: name, job, phone, email, website and social profiles on one page. Instead of handing over paper, you share it with an NFC tap or a QR code, and the other person saves you to their contacts in one tap. They don't need an app. When your number or job changes, you edit the card once, and every tag and QR code you've shared shows the new details. Put the link in your email too: my free [email signature generator](/tools/email-signature-generator/) makes the signature for you.
 
 </section>
 
@@ -213,7 +213,7 @@ One person or a whole team. Every card can be saved as a contact, Free included.
 
 ## Digital Business Cards for Teams
 
-A personal card belongs to one person. On a team, the cards belong to the company, and that changes what they can do. Read more about [digital business cards for teams](/business-card/teams/).
+A personal card belongs to one person. On a team, the cards belong to the company, and that changes what they can do. Read more about [digital business cards for teams](/business-card/teams/). To see what your team spends on paper cards today, try the [business card cost calculator](/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>One inbox for every lead</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>Every lead the team collects lands in one shared inbox. See who owns it and where it stands, assign it to the right person, and export it all as a spreadsheet.</p></article>

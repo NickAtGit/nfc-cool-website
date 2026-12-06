@@ -180,20 +180,20 @@ image: "/assets/images/og-landing-v2.webp"
 
 <div class="page-cards-grid">
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">01</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
 <h3>افتحها على هاتف Android</h3>
 <p>افتح هذه الصفحة في Chrome على هاتف Android. يملك Chrome ميزة تُسمّى Web NFC تتيح لموقع إلكتروني التخاطب مع شريحة NFC في الهاتف - وهي المحرّك الكامل خلف هذه الصفحة.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">02</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3-4 4 4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg></span>
 <h3>اختر القراءة أو الكتابة</h3>
 <p>تعرض لك القراءة كل ما هو مخزَّن على الوسم. وتضع الكتابة رابطًا أو مقطعًا نصيًا قصيرًا على الوسم. أطلب من Chrome إذن NFC في المرة الأولى، وهو يتذكّر إجابتك.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">03</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"/><path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"/><path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"/><path d="M16.37 2a20.16 20.16 0 0 1 0 20"/></svg></span>
 <h3>قرّب وسمًا من هاتفك</h3>
 <p>المس الوسم بأعلى هاتفك. أفكّ ترميزه أو أكتب عليه هناك مباشرةً على جهازك - لا أراه أبدًا، ولا يُرفع أيّ شيء، ولا يُخزَّن أيّ شيء.</p>
 </article>
@@ -286,6 +286,36 @@ image: "/assets/images/og-landing-v2.webp"
 <img src="/assets/theme/images/GooglePlay.svg" alt="احصل على NFC.cool من Google Play" width="173" height="52"/>
 </a>
 </div>
+
+</section>
+
+<section class="page-section">
+
+## المزيد من أدوات NFC المجانية
+
+<div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/ar/tools/nfc-tag-size-calculator/">
+<h3>حاسبة سعة وسوم NFC</h3>
+<p>تحقّق مما إذا كان رابطك أو جهة اتصالك أو شبكة Wi-Fi لديك يتّسع على NTAG213 أو NTAG215 أو NTAG216 قبل أن تشتري الوسوم.</p>
+<span class="tool-index-go">اعثر على الوسم المناسب</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/ar/tools/does-my-phone-have-nfc/">
+<h3>هل يدعم هاتفي NFC؟</h3>
+<p>لست متأكدًا من أن القارئ يعمل على هاتفك؟ يخبرك هذا الفحص ما إذا كان فيه NFC وما إذا كانت مفعّلة.</p>
+<span class="tool-index-go">افحص هاتفي</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/ar/tools/ndef-decoder/">
+<h3>أداة فكّ ترميز NDEF</h3>
+<p>الصق البايتات الخام من وسم أو من تفريغ للذاكرة، لترى كل سجلّ مشروحًا بالتفصيل.</p>
+<span class="tool-index-go">فكّ ترميز البايتات</span>
+</a>
+
+</div>
+
+[اطّلع على كل الأدوات المجانية](/ar/tools/)
 
 </section>
 

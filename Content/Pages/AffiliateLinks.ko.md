@@ -113,7 +113,7 @@ iPad와 Mac에는 NFC 칩이 없고, 싱가포르의 EZ-Link나 베이징의 이
 
 <article class="page-card">
 <h3>NTAG213</h3>
-<p>더 싸지만 쓸 수 있는 공간이 144바이트뿐이에요. 짧은 URL만 넘어가도 금방 가득 차요. 골치 아플 일 없게 20% 더 내고 NTAG216을 사세요.</p>
+<p>더 싸지만 쓸 수 있는 공간이 144바이트뿐이에요. 짧은 URL만 넘어가도 금방 가득 차요(<a href="/ko/tools/nfc-tag-size-calculator/">무엇이 들어가는지 확인하기</a>). 골치 아플 일 없게 20% 더 내고 NTAG216을 사세요.</p>
 </article>
 
 <article class="page-card">

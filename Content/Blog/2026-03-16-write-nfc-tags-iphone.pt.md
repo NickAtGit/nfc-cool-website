@@ -49,7 +49,7 @@ Se me pedisse para escolher um, para a maioria dos projetos o **NTAG216** é o p
 - **NTAG215** (504 bytes) - Suficiente para cartões de contacto, credenciais de Wi-Fi e vários registos.
 - **NTAG216** (888 bytes) - O melhor para tudo. A maior margem para cartões de contacto, credenciais de Wi-Fi e conteúdo mais longo, como vCards detalhados - o que recomendo para a maioria dos projetos.
 
-Se estiver indeciso, comece com um pacote misto de autocolantes NTAG216 e deixe de complicar - dão conta de 90% dos casos de uso. Para o resumo completo chip a chip, incluindo os tipos de que os iPhone realmente gostam, escrevi [um guia sobre os tipos de tags NFC para iPhone](/pt/blog/nfc-tag-types-for-iphones/).
+Se estiver indeciso, comece com um pacote misto de autocolantes NTAG216 e deixe de complicar - dão conta de 90% dos casos de uso. Para o resumo completo chip a chip, incluindo os tipos de que os iPhone realmente gostam, escrevi [um guia sobre os tipos de tags NFC para iPhone](/pt/blog/nfc-tag-types-for-iphones/). Para verificar se a sua própria ligação ou contacto cabe num chip mais pequeno, a minha [calculadora de tamanho de tags NFC](/pt/tools/nfc-tag-size-calculator/) conta os bytes exatos.
 
 ### 3. Uma App de Gravação NFC
 

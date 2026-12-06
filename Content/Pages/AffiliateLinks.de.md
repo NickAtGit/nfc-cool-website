@@ -113,7 +113,7 @@ iPads und Macs haben keinen NFC-Chip, und manche Fahrkarten wie EZ-Link aus Sing
 
 <article class="page-card">
 <h3>NTAG213</h3>
-<p>Günstiger, aber nur 144 Bytes beschreibbar. Voll nach einer kurzen URL. Spar dir den Ärger und zahl 20 % mehr für NTAG216.</p>
+<p>Günstiger, aber nur 144 Bytes beschreibbar. Voll nach einer kurzen URL (<a href="/de/tools/nfc-tag-size-calculator/">prüf, was draufpasst</a>). Spar dir den Ärger und zahl 20 % mehr für NTAG216.</p>
 </article>
 
 <article class="page-card">

@@ -39,7 +39,7 @@ That's what makes them so easy to live with:
 - **Tiny** - smaller than a coin, thinner than a credit card
 - **Long-lived** - a decent tag lasts 10+ years
 
-Each tag holds a small amount of memory. You can store a URL, contact details, Wi-Fi credentials, plain text, or instructions that tell the reading phone what to do.
+Each tag holds a small amount of memory ([the tag size calculator](/tools/nfc-tag-size-calculator/) shows how much your content needs). You can store a URL, contact details, Wi-Fi credentials, plain text, or instructions that tell the reading phone what to do.
 
 ### How Is NFC Different from RFID?
 

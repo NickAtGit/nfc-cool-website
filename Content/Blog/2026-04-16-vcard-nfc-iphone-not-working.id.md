@@ -141,7 +141,7 @@ Hanya dengan aplikasi pembaca NFC yang terinstal. [NFC.cool Tools](https://apps.
 
 **Tag NFC mana yang paling cocok untuk kartu nama digital?**
 
-Tag NTAG213 atau NTAG215 apa pun berfungsi dengan baik. Data yang disimpan hanyalah URL, sehingga Anda tidak membutuhkan banyak memori.
+Tag NTAG213 atau NTAG215 apa pun berfungsi dengan baik. Data yang disimpan hanyalah URL, sehingga Anda tidak membutuhkan banyak memori: [kalkulator ukuran tag](/id/tools/nfc-tag-size-calculator/) saya menunjukkan jumlah byte yang tepat untuk tag Anda.
 
 **Bisakah saya menulis tag NFC dengan iPhone saya?**
 

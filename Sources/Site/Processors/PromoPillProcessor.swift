@@ -5,7 +5,7 @@ import SiteKit
 /// at one page we want every visitor to see. Today that is the partner programme.
 ///
 /// The promotion is data: `Promo.current` names the page it links to and the three catalog
-/// strings it shows (a badge, a lead question and a line of text, ending in the partner
+/// strings it shows (a badge and one sentence, ending in the partner
 /// button's own "Become a partner"). To promote something else, change `current` and the
 /// strings; to stop, set it to `nil`. The look lives in one block, `.promo-pill` in
 /// `Theme/css/refine.css`.
@@ -14,7 +14,6 @@ import SiteKit
 ///   which runs next, moves it into the page's language.
 /// - The pill goes inside the first `<section class="page-hero">` of `<main>`, so a page with no
 ///   hero (the 404) gets none, and neither does the promoted page itself, in any language.
-/// - On a phone the lead question is hidden, so the pill stays two lines at most.
 ///
 /// Runs after `LocaleRegionProcessor` (reads the final `<html lang>`) and before
 /// `LocalizedLinksProcessor`.
@@ -23,7 +22,6 @@ struct PromoPillProcessor: OutputProcessor {
       /// The promoted page's English path.
       let path: String
       let badge: SiteStringKey
-      let lead: SiteStringKey
       let text: SiteStringKey
       let action: SiteStringKey
    }
@@ -31,7 +29,6 @@ struct PromoPillProcessor: OutputProcessor {
    static let current: Promo? = Promo(
       path: "/business-card/partners/",
       badge: .promoPartnerBadge,
-      lead: .promoPartnerLead,
       text: .promoPartnerText,
       action: .partnerButtonLabel
    )
@@ -58,8 +55,7 @@ struct PromoPillProcessor: OutputProcessor {
          func text(_ key: SiteStringKey) -> String { Self.escape(catalog.string(key, lang)) }
          let pill = "<p class=\"promo-pill\"><a href=\"\(promo.path)\">"
             + "<span class=\"promo-pill-badge\">\(text(promo.badge))</span>"
-            + "<span class=\"promo-pill-text\"><span class=\"promo-pill-lead\">\(text(promo.lead)) </span>"
-            + "\(text(promo.text)) <strong>\(text(promo.action))</strong></span></a></p>"
+            + "<span class=\"promo-pill-text\">\(text(promo.text)) <strong>\(text(promo.action))</strong></span></a></p>"
          var output = html
          output.insert(contentsOf: pill, at: heroOpenEnd.upperBound)
          try? output.write(to: url, atomically: true, encoding: .utf8)

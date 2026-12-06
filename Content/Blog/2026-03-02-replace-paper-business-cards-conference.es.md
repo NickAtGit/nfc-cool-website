@@ -214,7 +214,7 @@ Todos los iPhone desde el iPhone 7 (2016) y la gran mayoría de los teléfonos A
 
 ### ¿Cuánto cuesta en comparación con imprimir tarjetas de papel?
 
-Una tarjeta de visita digital básica es gratis en la mayoría de plataformas (incluida NFC.cool). Una tarjeta o pegatina NFC física suele costar entre 5 y 30 dólares como compra única y puede reprogramarse para cada evento. Compara eso con los 50 - 150 dólares por cada tirada de tarjetas de papel que no pueden actualizarse y van directas al contenedor de reciclaje.
+Una tarjeta de visita digital básica es gratis en la mayoría de plataformas (incluida NFC.cool). Una tarjeta o pegatina NFC física suele costar entre 5 y 30 dólares como compra única y puede reprogramarse para cada evento. Compara eso con los 50 - 150 dólares por cada tirada de tarjetas de papel que no pueden actualizarse y van directas al contenedor de reciclaje. Para hacer las cuentas con tu propio equipo, prueba mi [calculadora de costes de tarjetas de visita](/es/tools/business-card-cost-calculator/) gratis.
 
 ### ¿Y qué hay de la privacidad de los datos en las conferencias?
 

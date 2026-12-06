@@ -214,7 +214,7 @@ Todos os iPhone desde o iPhone 7 (2016) e a esmagadora maioria dos telemóveis A
 
 ### Quanto custa em comparação com imprimir cartões em papel?
 
-Um cartão de visita digital básico é gratuito na maioria das plataformas (incluindo o NFC.cool). Um cartão ou autocolante NFC físico custa normalmente entre 5 e 30 dólares como compra única e pode ser reprogramado para cada evento. Compare isso com 50 a 150 dólares por cada tiragem de cartões em papel que não podem ser atualizados e vão direitos para o caixote da reciclagem.
+Um cartão de visita digital básico é gratuito na maioria das plataformas (incluindo o NFC.cool). Um cartão ou autocolante NFC físico custa normalmente entre 5 e 30 dólares como compra única e pode ser reprogramado para cada evento. Compare isso com 50 a 150 dólares por cada tiragem de cartões em papel que não podem ser atualizados e vão direitos para o caixote da reciclagem. Para fazer as contas para a sua própria equipa, experimente a minha [calculadora de custos de cartões de visita](/pt/tools/business-card-cost-calculator/) grátis.
 
 ### E quanto à privacidade dos dados nas conferências?
 

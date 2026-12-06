@@ -66,7 +66,7 @@ NFC.cool Business Card for Teams 让公司里的每个人都拥有一张符合�
 
 ## 费用
 
-团队按人数付费，可选按年或按月。
+团队按人数付费，可选按年或按月。想拿它和你的团队在纸质名片上的花费比一比，可以试试[名片成本计算器](/zh/tools/business-card-cost-calculator/)。
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>每人每年 {{PRICE:seat:year}}</h3><p>或每月 {{PRICE:seat:month}}。按年付费，每人可省 {{PRICE:seat:saving}}。</p></article>

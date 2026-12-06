@@ -39,7 +39,7 @@ Itulah yang membuatnya sangat mudah digunakan sehari-hari:
 - **Kecil** - lebih kecil dari koin, lebih tipis dari kartu kredit
 - **Tahan lama** - tag yang bagus bertahan 10+ tahun
 
-Setiap tag menyimpan sejumlah kecil memori. Anda dapat menyimpan URL, detail kontak, kredensial Wi-Fi, teks biasa, atau instruksi yang memberi tahu ponsel pembaca apa yang harus dilakukan.
+Setiap tag menyimpan sejumlah kecil memori ([kalkulator ukuran tag](/id/tools/nfc-tag-size-calculator/) menunjukkan berapa banyak yang dibutuhkan konten Anda). Anda dapat menyimpan URL, detail kontak, kredensial Wi-Fi, teks biasa, atau instruksi yang memberi tahu ponsel pembaca apa yang harus dilakukan.
 
 ### Apa perbedaan NFC dengan RFID?
 

@@ -141,7 +141,7 @@ Yalnızca kurulu bir NFC okuyucu uygulamasıyla. iPhone'da [NFC.cool Tools](http
 
 **Dijital kartvizitler için hangi NFC tag'ler en iyisi?**
 
-NTAG213 ya da NTAG215 tag'lerin hepsi gayet iyi çalışıyor. Saklanan veri yalnızca bir adres olduğu için fazla belleğe ihtiyacın yok.
+NTAG213 ya da NTAG215 tag'lerin hepsi gayet iyi çalışıyor. Saklanan veri yalnızca bir adres olduğu için fazla belleğe ihtiyacın yok: [tag boyutu hesaplayıcım](/tr/tools/nfc-tag-size-calculator/) seninki için tam bayt sayısını gösterir.
 
 **iPhone'umla NFC tag yazabilir miyim?**
 

@@ -180,20 +180,20 @@ image: "/assets/images/og-landing-v2.webp"
 
 <div class="page-cards-grid">
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">01</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
 <h3>Android 휴대폰에서 열기</h3>
 <p>Android 휴대폰의 Chrome에서 이 페이지를 여세요. Chrome에는 웹사이트가 휴대폰의 NFC 칩과 통신하게 해 주는 Web NFC라는 기능이 있어요. 이 페이지는 전부 그 기능으로 돌아가요.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">02</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3-4 4 4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg></span>
 <h3>읽기 또는 쓰기 고르기</h3>
 <p>읽기는 태그에 저장된 내용을 모두 보여 주고, 쓰기는 링크나 짧은 텍스트를 태그에 넣어요. 처음 한 번은 Chrome이 NFC 권한을 묻고, 그다음부터는 답을 기억해요.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">03</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"/><path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"/><path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"/><path d="M16.37 2a20.16 20.16 0 0 1 0 20"/></svg></span>
 <h3>휴대폰에 태그 갖다 대기</h3>
 <p>태그를 휴대폰 윗부분에 대세요. 해석도 쓰기도 그 자리에서 기기 안에서 끝나요. 저는 내용을 볼 수 없고, 아무것도 업로드하거나 저장하지 않아요.</p>
 </article>
@@ -286,6 +286,36 @@ Apple이 모든 iOS 브라우저에서 NFC를 막아 두어서, iPhone이나 iPa
 <img src="/assets/theme/images/GooglePlay.svg" alt="Google Play에서 NFC.cool 다운로드" width="173" height="52"/>
 </a>
 </div>
+
+</section>
+
+<section class="page-section">
+
+## 더 많은 무료 NFC 도구
+
+<div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/ko/tools/nfc-tag-size-calculator/">
+<h3>NFC 태그 용량 계산기</h3>
+<p>태그를 사기 전에 링크, 연락처, Wi-Fi 네트워크가 NTAG213, NTAG215, NTAG216에 들어가는지 확인하세요.</p>
+<span class="tool-index-go">알맞은 태그 찾기</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/ko/tools/does-my-phone-have-nfc/">
+<h3>내 휴대폰에 NFC가 있을까요?</h3>
+<p>내 휴대폰에서 리더가 작동할지 모르겠다면 확인해 보세요. NFC가 있는지, 켜져 있는지 알려 줘요.</p>
+<span class="tool-index-go">내 휴대폰 확인하기</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/ko/tools/ndef-decoder/">
+<h3>NDEF 디코더</h3>
+<p>태그나 메모리 덤프에서 얻은 바이트를 붙여 넣으면 모든 레코드를 풀어서 보여 줘요.</p>
+<span class="tool-index-go">바이트 해석하기</span>
+</a>
+
+</div>
+
+[무료 도구 모두 보기](/ko/tools/)
 
 </section>
 

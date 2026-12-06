@@ -281,7 +281,7 @@ Here is the arithmetic for a single `https://` link, done by hand for the chip m
 
 </div>
 
-Two footnotes that trip people up. NXP's own capability container on the NTAG215 and NTAG216 declares 496 and 872 bytes, less than the user memory, so Android's `getMaxSize()` reports the smaller number and it is correct. And a vCard with a name, phone, email and URL is 132 bytes before the envelope and 148 after it, which is why it does not quite fit on an NTAG213 and why business-card vendors default to the NTAG215 or NTAG216. The rounded figures I used in the beginner's guide (about 130, 480 and 850 characters) are these numbers with the edges knocked off.
+Two footnotes that trip people up. NXP's own capability container on the NTAG215 and NTAG216 declares 496 and 872 bytes, less than the user memory, so Android's `getMaxSize()` reports the smaller number and it is correct. And a vCard with a name, phone, email and URL is 132 bytes before the envelope and 148 after it, which is why it does not quite fit on an NTAG213 and why business-card vendors default to the NTAG215 or NTAG216. The rounded figures I used in the beginner's guide (about 130, 480 and 850 characters) are these numbers with the edges knocked off. To check your own link, contact or Wi-Fi network against every chip in this table, use my free [NFC tag size calculator](/tools/nfc-tag-size-calculator/).
 
 ---
 

@@ -72,6 +72,16 @@ struct MarketingPageRenderer: Renderer {
             pagePath: pagePath,
             faq: isDefaultLocale ? Self.onlineNfcReaderFAQ : nil
          )
+      case let slug where slug == "tools" || slug.hasPrefix("tools/"):
+         // The free tools: a breadcrumb plus the FAQ read from the page's own
+         // `<details class="faq-item">`, so the markup always matches what is shown.
+         jsonLD = StructuredData.staticPageGraph(
+            baseURL: context.config.baseURL,
+            homePath: context.router.homePath(),
+            pageTitle: Self.heading(inHTML: page.htmlContent) ?? page.title,
+            pagePath: pagePath,
+            faq: Self.faqItems(inHTML: pricedContent)
+         )
       case "business-card":
          // Read from the page's own FAQ, so every language gets its visible text.
          jsonLD = StructuredData.businessCardPageGraph(

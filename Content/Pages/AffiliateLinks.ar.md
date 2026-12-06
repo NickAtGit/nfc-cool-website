@@ -113,7 +113,7 @@ image: "/assets/images/Affiliate/create-nfc-tag.webp"
 
 <article class="page-card">
 <h3>NTAG213</h3>
-<p>أرخص، لكنه يوفّر 144 بايت فقط من المساحة القابلة للكتابة. يمتلئ بسرعة لأي شيء يتجاوز رابط URL قصير. وفّر على نفسك العناء وادفع ٢٠٪ إضافية مقابل NTAG216.</p>
+<p>أرخص، لكنه يوفّر 144 بايت فقط من المساحة القابلة للكتابة. يمتلئ بسرعة لأي شيء يتجاوز رابط URL قصير (<a href="/ar/tools/nfc-tag-size-calculator/">تحقّق مما يتّسع عليه</a>). وفّر على نفسك العناء وادفع ٢٠٪ إضافية مقابل NTAG216.</p>
 </article>
 
 <article class="page-card">
@@ -143,10 +143,10 @@ image: "/assets/images/Affiliate/create-nfc-tag.webp"
 افتح NFC.cool Tools، والمس **Write**، واختر نوع المحتوى (URL، أو بطاقة جهة اتصال، أو Wi-Fi، أو أتمتة)، وقرّب وسمًا فارغًا من أعلى هاتفك، وانتهى الأمر. يتولّى التطبيق الترميز، وتصحيح الأخطاء، و(اختياريًا) القفل الدائم بحيث لا يمكن إعادة الكتابة على الوسم.
 
 <div class="landing-store-buttons">
-<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-affiliate-links-en&mt=8" class="landing-store-button is-apple" aria-label="التنزيل من App Store" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-affiliate-links-ar&mt=8" class="landing-store-button is-apple" aria-label="التنزيل من App Store" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/AppStore.svg" alt="التنزيل من App Store" width="156" height="52"/>
 </a>
-<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-affiliate-links-en" class="landing-store-button is-google" aria-label="احصل عليه من Google Play" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-affiliate-links-ar" class="landing-store-button is-google" aria-label="احصل عليه من Google Play" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/GooglePlay.svg" alt="احصل عليه من Google Play" width="173" height="52"/>
 </a>
 </div>

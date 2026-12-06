@@ -214,7 +214,7 @@ Tous les iPhone depuis l'iPhone 7 (2016) et la grande majorité des téléphones
 
 ### Combien cela coûte-t-il comparé à l'impression de cartes papier ?
 
-Une carte de visite numérique de base est gratuite sur la plupart des plateformes (y compris NFC.cool). Une carte ou un autocollant NFC physique coûte en général de 5 à 30 $ en achat unique et peut être reprogrammé pour chaque événement. Comparez ça à un tirage de cartes papier de 50 à 150 $ qui ne peuvent pas être mises à jour et filent droit au bac de recyclage.
+Une carte de visite numérique de base est gratuite sur la plupart des plateformes (y compris NFC.cool). Une carte ou un autocollant NFC physique coûte en général de 5 à 30 $ en achat unique et peut être reprogrammé pour chaque événement. Comparez ça à un tirage de cartes papier de 50 à 150 $ qui ne peuvent pas être mises à jour et filent droit au bac de recyclage. Pour faire le calcul pour votre propre équipe, essayez mon [calculateur du coût des cartes de visite](/fr/tools/business-card-cost-calculator/) gratuit.
 
 ### Qu'en est-il de la confidentialité des données en conférence ?
 

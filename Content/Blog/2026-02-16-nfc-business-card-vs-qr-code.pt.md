@@ -126,7 +126,7 @@ Profissionais que fazem networking presencial com frequência e querem uma exper
 
 Os códigos QR são mais versáteis para **partilha ampla e flexível**:
 
-- **Assinaturas de email** - Possíveis de ler diretamente na caixa de entrada de alguém
+- **Assinaturas de email** - Possíveis de ler diretamente na caixa de entrada de alguém (o meu [gerador de assinaturas de e-mail](/pt/tools/email-signature-generator/) grátis acrescenta a ligação do seu cartão)
 - **Apresentações e webinars** - Partilhe com uma sala de 100 pessoas de uma só vez
 - **Materiais impressos** - Brochuras, cartazes, embalagens de produtos
 - **Stands de feiras** - Os visitantes podem ler à distância

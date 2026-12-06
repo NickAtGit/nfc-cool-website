@@ -49,7 +49,7 @@ Wenn ich mich auf einen festlegen müsste: Für die meisten Projekte ist der **N
 - **NTAG215** (504 Bytes) - reicht für Kontaktkarten, WLAN-Zugangsdaten und mehrere Datensätze.
 - **NTAG216** (888 Bytes) - der beste Allrounder. Am meisten Luft für Kontaktkarten, WLAN-Zugangsdaten und längere Inhalte wie ausführliche vCards. Den empfehle ich für die meisten Projekte.
 
-Wenn du unsicher bist, nimm eine gemischte Packung NTAG216-Sticker und zerbrich dir nicht weiter den Kopf, damit deckst du 90 % aller Fälle ab. Die komplette Übersicht Chip für Chip, inklusive der Frage, welche Typen iPhones wirklich mögen, findest du in meinem [Guide zu NFC-Tag-Typen fürs iPhone](/de/blog/nfc-tag-types-for-iphones/).
+Wenn du unsicher bist, nimm eine gemischte Packung NTAG216-Sticker und zerbrich dir nicht weiter den Kopf, damit deckst du 90 % aller Fälle ab. Die komplette Übersicht Chip für Chip, inklusive der Frage, welche Typen iPhones wirklich mögen, findest du in meinem [Guide zu NFC-Tag-Typen fürs iPhone](/de/blog/nfc-tag-types-for-iphones/). Ob dein eigener Link oder Kontakt auf einen kleineren Chip passt, prüfst du mit meinem [NFC-Tag-Größenrechner](/de/tools/nfc-tag-size-calculator/): Er zählt die genauen Bytes.
 
 ### 3. Eine App zum Beschreiben
 

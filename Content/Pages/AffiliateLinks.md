@@ -113,7 +113,7 @@ iPads and Macs have no NFC chip, and some transit cards, like Singapore's EZ-Lin
 
 <article class="page-card">
 <h3>NTAG213</h3>
-<p>Cheaper, but only 144 bytes of writable space. Fills up fast for anything beyond a short URL. Save yourself the headache and pay 20% more for NTAG216.</p>
+<p>Cheaper, but only 144 bytes of writable space. Fills up fast for anything beyond a short URL (<a href="/tools/nfc-tag-size-calculator/">check what fits</a>). Save yourself the headache and pay 20% more for NTAG216.</p>
 </article>
 
 <article class="page-card">

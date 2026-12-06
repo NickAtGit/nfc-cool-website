@@ -110,6 +110,12 @@ jobs:
       - name: i18n completeness gate
         run: swift run Site i18n-check
 
+      # The free tools' logic, plus a guard that no browser script builds a link
+      # to a fixed English page path (translated pages would lead to English).
+      # Source files only, so it runs before the build.
+      - name: Tools tests
+        run: node --test Scripts/tools/tests/*.test.mjs
+
       # Single authoritative build. The previous `|| swift run -c release`
       # fallback silently masked debug-build failures behind a second build.
       - name: Build site

@@ -126,7 +126,7 @@ Yüz yüze sık tanışan ve akıcı, üst düzey bir deneyim isteyen profesyone
 
 QR kodlar **geniş ve esnek paylaşımda** daha çok yönlü:
 
-- **E-posta imzaları.** Karşındakinin gelen kutusundan doğrudan taranabiliyor.
+- **E-posta imzaları.** Karşındakinin gelen kutusundan doğrudan taranabiliyor (ücretsiz [e-posta imzası oluşturucum](/tr/tools/email-signature-generator/) kart bağlantını ekler).
 - **Sunumlar ve internet seminerleri.** 100 kişilik bir salonla aynı anda paylaş.
 - **Basılı malzemeler.** Broşürler, afişler, ürün ambalajı.
 - **Fuar standları.** Ziyaretçiler uzaktan tarayabiliyor.

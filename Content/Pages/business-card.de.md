@@ -42,7 +42,7 @@ NFC.cool Business Card ist deine kostenlose digitale Visitenkarte und NFC-Visite
 
 ## Was ist eine digitale Visitenkarte?
 
-Eine digitale Visitenkarte, das sind deine Kontaktdaten als Link: Name, Position, Telefon, E-Mail, Website und Social-Media-Profile auf einer Seite. Statt Papier zu überreichen, teilst du sie per NFC-Scan oder QR-Code, und dein Gegenüber speichert dich mit einem Tap in den Kontakten. Eine App braucht es dafür nicht. Ändern sich deine Nummer oder dein Job, bearbeitest du die Karte einmal, und jeder Tag und jeder QR-Code, den du geteilt hast, zeigt die neuen Daten.
+Eine digitale Visitenkarte, das sind deine Kontaktdaten als Link: Name, Position, Telefon, E-Mail, Website und Social-Media-Profile auf einer Seite. Statt Papier zu überreichen, teilst du sie per NFC-Scan oder QR-Code, und dein Gegenüber speichert dich mit einem Tap in den Kontakten. Eine App braucht es dafür nicht. Ändern sich deine Nummer oder dein Job, bearbeitest du die Karte einmal, und jeder Tag und jeder QR-Code, den du geteilt hast, zeigt die neuen Daten. Setz den Link auch in deine E-Mails: Mein kostenloser [E-Mail-Signatur-Generator](/de/tools/email-signature-generator/) erstellt die Signatur für dich.
 
 </section>
 
@@ -213,7 +213,7 @@ Eine Person oder ein ganzes Team. Jede Karte lässt sich als Kontakt speichern, 
 
 ## Digitale Visitenkarten für Teams
 
-Eine persönliche Karte gehört einer Person. Im Team gehören die Karten der Firma, und dadurch können sie mehr. Lies mehr über [digitale Visitenkarten für Teams](/de/business-card/teams/).
+Eine persönliche Karte gehört einer Person. Im Team gehören die Karten der Firma, und dadurch können sie mehr. Lies mehr über [digitale Visitenkarten für Teams](/de/business-card/teams/). Was dein Team heute für Papierkarten ausgibt, zeigt dir der [Visitenkarten-Kostenrechner](/de/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>Ein Postfach für alle Leads</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>Jeder Lead des Teams landet in einem gemeinsamen Postfach. Sieh, wer zuständig ist und wie der Stand ist, weise Leads der richtigen Person zu und exportiere alles als Tabelle.</p></article>

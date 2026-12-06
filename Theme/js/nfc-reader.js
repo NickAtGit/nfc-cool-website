@@ -243,7 +243,10 @@
          note.className = 'nfc-reader-tech-note';
          note.appendChild(document.createTextNode(t('tech.note1')));
          const link = document.createElement('a');
-         link.href = '/features/nfc-reader-writer/';
+         // Borrow the page's own (localized) link to the app's feature page: a path written here
+         // would send every translated page to the English one.
+         const appPage = document.querySelector('a[href$="/features/nfc-reader-writer/"]');
+         link.href = appPage ? appPage.getAttribute('href') : 'https://ios.nfc.cool';
          link.textContent = t('tech.appLink');
          note.appendChild(link);
          note.appendChild(document.createTextNode(t('tech.note2')));

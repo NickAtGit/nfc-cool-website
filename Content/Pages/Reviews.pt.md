@@ -17,10 +17,10 @@ description: "Leia o que as pessoas dizem sobre a NFC.cool - avaliações reais 
 Cada citação abaixo é uma avaliação real, mostrada com o nome de utilizador de quem a escreveu. Algumas foram escritas noutra língua e traduzidas (assinaladas como traduzidas) - procure o nome de utilizador na loja para encontrar o original.
 
 <div class="landing-store-buttons">
-<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-reviews-en&mt=8" class="landing-store-button is-apple" aria-label="Transferir na App Store" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-reviews-pt&mt=8" class="landing-store-button is-apple" aria-label="Transferir na App Store" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/AppStore.svg" alt="Transferir na App Store" width="156" height="52"/>
 </a>
-<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-reviews-en" class="landing-store-button is-google" aria-label="Obter no Google Play" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-reviews-pt" class="landing-store-button is-google" aria-label="Obter no Google Play" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/GooglePlay.svg" alt="Obter no Google Play" width="173" height="52"/>
 </a>
 </div>
@@ -203,9 +203,9 @@ Cada citação abaixo é uma avaliação real, mostrada com o nome de utilizador
 
 Se já usou a NFC.cool e tiver um momento, uma avaliação rápida na App Store ajuda imenso - e é o único sinal que não exige a recolha de dados de análise.
 
-- [Avaliar a NFC.cool Tools na App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-reviews-en&mt=8)
-- [Avaliar o NFC.cool Business Card na App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-reviews-en&mt=8)
-- [Avaliar a NFC.cool Tools no Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-reviews-en)
+- [Avaliar a NFC.cool Tools na App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-reviews-pt&mt=8)
+- [Avaliar o NFC.cool Business Card na App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-reviews-pt&mt=8)
+- [Avaliar a NFC.cool Tools no Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-reviews-pt)
 
 Obrigado por fazer parte disto.
 

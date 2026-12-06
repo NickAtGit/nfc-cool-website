@@ -126,7 +126,7 @@ Für alle, die viel persönlich netzwerken und dabei Wert auf einen reibungslose
 
 QR-Codes sind vielseitiger, wenn du **breit und flexibel teilen** willst:
 
-- **E-Mail-Signaturen** - direkt aus dem Posteingang heraus scannbar
+- **E-Mail-Signaturen** - direkt aus dem Posteingang heraus scannbar (mein kostenloser [E-Mail-Signatur-Generator](/de/tools/email-signature-generator/) fügt deinen Kartenlink ein)
 - **Präsentationen und Webinare** - mit 100 Leuten auf einmal teilen
 - **Gedrucktes** - Broschüren, Poster, Produktverpackungen
 - **Messestände** - Besucher scannen aus der Entfernung

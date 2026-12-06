@@ -42,7 +42,7 @@ O NFC.cool Business Card é um cartão de visita digital e NFC grátis no seu te
 
 ## O que é um cartão de visita digital?
 
-Um cartão de visita digital são os seus contactos num link: nome, cargo, telefone, e-mail, site e perfis sociais numa só página. Em vez de entregar papel, partilha-o com um toque NFC ou um código QR, e a outra pessoa guarda-o nos contactos com um só toque. Não precisa de nenhuma app. Quando muda de número ou de cargo, edita o cartão uma vez, e todas as tags e códigos QR que já partilhou passam a mostrar os dados novos.
+Um cartão de visita digital são os seus contactos num link: nome, cargo, telefone, e-mail, site e perfis sociais numa só página. Em vez de entregar papel, partilha-o com um toque NFC ou um código QR, e a outra pessoa guarda-o nos contactos com um só toque. Não precisa de nenhuma app. Quando muda de número ou de cargo, edita o cartão uma vez, e todas as tags e códigos QR que já partilhou passam a mostrar os dados novos. Coloque a ligação também no seu e-mail: o meu [gerador de assinaturas de e-mail](/pt/tools/email-signature-generator/) grátis cria a assinatura por si.
 
 </section>
 
@@ -213,7 +213,7 @@ Uma pessoa ou uma equipa inteira. Qualquer cartão pode ser guardado como contac
 
 ## Cartões de visita digitais para equipas
 
-Um cartão pessoal pertence a uma pessoa. Numa equipa, os cartões pertencem à empresa, e isso muda o que podem fazer. Saiba mais sobre os [cartões de visita digitais para equipas](/pt/business-card/teams/).
+Um cartão pessoal pertence a uma pessoa. Numa equipa, os cartões pertencem à empresa, e isso muda o que podem fazer. Saiba mais sobre os [cartões de visita digitais para equipas](/pt/business-card/teams/). Para ver quanto a sua equipa gasta hoje em cartões em papel, experimente a [calculadora de custos de cartões de visita](/pt/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>Uma caixa de entrada para todos os leads</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>Todos os leads que a equipa recolhe chegam a uma só caixa de entrada partilhada. Veja quem é o responsável e em que ponto está cada um, atribua-o à pessoa certa e exporte tudo como folha de cálculo.</p></article>

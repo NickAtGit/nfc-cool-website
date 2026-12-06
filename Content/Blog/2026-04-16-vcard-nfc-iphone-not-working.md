@@ -141,7 +141,7 @@ Only with an NFC reader app installed. [NFC.cool Tools](https://apps.apple.com/a
 
 **What NFC tags work best for digital business cards?**
 
-Any NTAG213 or NTAG215 tag works great. The data stored is just a URL, so you don't need much memory.
+Any NTAG213 or NTAG215 tag works great. The data stored is just a URL, so you don't need much memory: my [tag size calculator](/tools/nfc-tag-size-calculator/) shows the exact bytes for yours.
 
 **Can I write NFC tags with my iPhone?**
 

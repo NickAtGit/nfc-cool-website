@@ -113,7 +113,7 @@ iPad ve Mac'te NFC çipi yok, ayrıca Singapur'un EZ-Link'i ya da Pekin'in Yikat
 
 <article class="page-card">
 <h3>NTAG213</h3>
-<p>Daha ucuz ama yazılabilir alanı yalnızca 144 bayt. Kısa bir adresin ötesine geçen her şeyde hemen doluyor. Kendini yorma, yüzde 20 fazla verip NTAG216 al.</p>
+<p>Daha ucuz ama yazılabilir alanı yalnızca 144 bayt. Kısa bir adresin ötesine geçen her şeyde hemen doluyor (<a href="/tr/tools/nfc-tag-size-calculator/">neyin sığdığına bak</a>). Kendini yorma, yüzde 20 fazla verip NTAG216 al.</p>
 </article>
 
 <article class="page-card">

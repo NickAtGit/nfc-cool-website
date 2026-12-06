@@ -126,7 +126,7 @@ A chi incontra spesso persone dal vivo e vuole un gesto fluido e curato. Vale so
 
 Il codice QR è più versatile quando devi **condividere in modo ampio e flessibile**:
 
-- **Firme delle email** - Si inquadra direttamente dalla posta di chi legge
+- **Firme delle email** - Si inquadra direttamente dalla posta di chi legge (il mio [generatore di firme email](/it/tools/email-signature-generator/), gratuito, aggiunge il link al tuo biglietto)
 - **Presentazioni e webinar** - Condividi con cento persone in una volta sola
 - **Materiali stampati** - Brochure, poster, confezioni dei prodotti
 - **Stand alle fiere** - I visitatori lo inquadrano anche da lontano

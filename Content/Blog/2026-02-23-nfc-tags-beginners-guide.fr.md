@@ -39,7 +39,7 @@ C'est ce qui les rend si faciles à vivre :
 - **Minuscules** - plus petits qu'une pièce de monnaie, plus fins qu'une carte bancaire
 - **Longue durée de vie** - un tag correct dure plus de 10 ans
 
-Chaque tag contient une petite quantité de mémoire. Vous pouvez y stocker une URL, des coordonnées, des identifiants Wi-Fi, du texte brut, ou des instructions qui disent au téléphone lecteur quoi faire.
+Chaque tag contient une petite quantité de mémoire ([le calculateur de taille de tag](/fr/tools/nfc-tag-size-calculator/) montre ce dont votre contenu a besoin). Vous pouvez y stocker une URL, des coordonnées, des identifiants Wi-Fi, du texte brut, ou des instructions qui disent au téléphone lecteur quoi faire.
 
 ### En quoi le NFC diffère-t-il du RFID ?
 

@@ -126,7 +126,7 @@ Professionals who network frequently in person and want a seamless, premium expe
 
 QR codes are more versatile for **broad, flexible sharing**:
 
-- **Email signatures** - Scannable right from someone's inbox
+- **Email signatures** - Scannable right from someone's inbox (my free [email signature generator](/tools/email-signature-generator/) adds your card link)
 - **Presentations and webinars** - Share with a room of 100 people at once
 - **Printed materials** - Brochures, posters, product packaging
 - **Trade show booths** - Visitors can scan from a distance

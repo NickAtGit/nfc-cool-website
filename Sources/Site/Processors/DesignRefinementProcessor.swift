@@ -73,7 +73,7 @@ struct DesignRefinementProcessor: OutputProcessor {
       let path = href.replacingOccurrences(of: #"^/[a-z]{2}/"#, with: "/", options: .regularExpression)
       if href.hasPrefix("http") { return .legal } // the complaints book is the one external footer link
       switch path {
-      case "/features/", "/online-nfc-reader/", "/business-card/", "/business-card/teams/", "/affiliate-links/", "/apps/":
+      case "/features/", "/online-nfc-reader/", "/tools/", "/business-card/", "/business-card/teams/", "/affiliate-links/", "/apps/":
          return .products
       case "/blog/", "/developers/", "/changelog/", "/reviews/":
          return .resources

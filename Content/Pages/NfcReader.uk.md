@@ -180,20 +180,20 @@ image: "/assets/images/og-landing-v2.webp"
 
 <div class="page-cards-grid">
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">01</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
 <h3>Відкрий на телефоні з Android</h3>
 <p>Відкрий цю сторінку в Chrome на телефоні з Android. У Chrome є Web NFC: технологія, завдяки якій сайт звертається до NFC-модуля в телефоні. На ній тримається вся ця сторінка.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">02</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3-4 4 4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg></span>
 <h3>Вибери читання або запис</h3>
 <p>Читання показує все, що зберігається на мітці. Запис кладе на неї посилання або короткий текст. Першого разу Chrome запитає дозвіл на NFC і запам'ятає відповідь.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">03</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"/><path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"/><path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"/><path d="M16.37 2a20.16 20.16 0 0 1 0 20"/></svg></span>
 <h3>Піднеси мітку до телефона</h3>
 <p>Торкнися міткою верхнього краю телефона. Розбір і запис відбуваються просто на пристрої: я нічого не бачу, нічого не вивантажується і ніде не осідає.</p>
 </article>
@@ -286,6 +286,36 @@ Apple закриває NFC для всіх браузерів на iOS, тому
 <img src="/assets/theme/images/GooglePlay.svg" alt="Завантажити NFC.cool у Google Play" width="173" height="52"/>
 </a>
 </div>
+
+</section>
+
+<section class="page-section">
+
+## Інші безкоштовні NFC-інструменти
+
+<div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/uk/tools/nfc-tag-size-calculator/">
+<h3>Калькулятор пам'яті NFC-мітки</h3>
+<p>Перевір, чи поміститься посилання, контакт або мережа Wi-Fi на NTAG213, NTAG215 чи NTAG216, ще до покупки міток.</p>
+<span class="tool-index-go">Підібрати мітку</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/uk/tools/does-my-phone-have-nfc/">
+<h3>Чи є NFC у моєму телефоні?</h3>
+<p>Не певен, що зчитувач запрацює на твоєму телефоні? Ця перевірка покаже, чи є в ньому NFC і чи він увімкнений.</p>
+<span class="tool-index-go">Перевірити телефон</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/uk/tools/ndef-decoder/">
+<h3>Декодер NDEF</h3>
+<p>Встав сирі байти з мітки або дамп пам'яті й побач кожен запис у розібраному вигляді.</p>
+<span class="tool-index-go">Розібрати байти</span>
+</a>
+
+</div>
+
+[Усі безкоштовні інструменти](/uk/tools/)
 
 </section>
 

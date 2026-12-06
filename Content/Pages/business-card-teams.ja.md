@@ -66,7 +66,7 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 
 ## 料金
 
-チームの料金は1人あたりで、年払いか月払いを選べます。
+チームの料金は1人あたりで、年払いか月払いを選べます。チームが紙の名刺に使っている費用と比べるなら、[名刺コスト計算ツール](/ja/tools/business-card-cost-calculator/)をお試しください。
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>1人あたり年{{PRICE:seat:year}}</h3><p>または月{{PRICE:seat:month}}です。年払いなら1人あたり{{PRICE:seat:saving}}お得です。</p></article>

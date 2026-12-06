@@ -180,20 +180,20 @@ A app lê e escreve qualquer etiqueta NFC no iPhone e Android.
 
 <div class="page-cards-grid">
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">01</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
 <h3>Abra-a num telemóvel Android</h3>
 <p>Abra esta página no Chrome num telemóvel Android. O Chrome tem uma funcionalidade chamada Web NFC que permite a um site comunicar com o chip NFC do telemóvel - é esse o motor por trás desta página.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">02</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3-4 4 4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg></span>
 <h3>Escolha Ler ou Gravar</h3>
 <p>Ler mostra-lhe tudo o que está guardado numa tag. Gravar coloca nela uma ligação ou um pequeno texto. Peço a permissão de NFC ao Chrome na primeira vez e ele guarda a sua resposta.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">03</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"/><path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"/><path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"/><path d="M16.37 2a20.16 20.16 0 0 1 0 20"/></svg></span>
 <h3>Encoste uma tag ao telemóvel</h3>
 <p>Toque com a tag no topo do telemóvel. Descodifico-a ou gravo-a ali mesmo no seu dispositivo - nunca a vejo, nada é enviado e nada é guardado.</p>
 </article>
@@ -286,6 +286,36 @@ A Apple bloqueia o NFC em todos os navegadores do iOS, por isso nenhum site cons
 <img src="/assets/theme/images/GooglePlay.svg" alt="Obter a NFC.cool no Google Play" width="173" height="52"/>
 </a>
 </div>
+
+</section>
+
+<section class="page-section">
+
+## Mais ferramentas NFC grátis
+
+<div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/pt/tools/nfc-tag-size-calculator/">
+<h3>Calculadora de tamanho de tags NFC</h3>
+<p>Veja se a sua ligação, o seu contacto ou a sua rede Wi-Fi cabe num NTAG213, NTAG215 ou NTAG216 antes de comprar tags.</p>
+<span class="tool-index-go">Encontrar a tag certa</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/pt/tools/does-my-phone-have-nfc/">
+<h3>O meu telemóvel tem NFC?</h3>
+<p>Não sabe se o leitor funciona no seu telemóvel? Este teste diz-lhe se tem NFC e se está ligado.</p>
+<span class="tool-index-go">Testar o meu telemóvel</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/pt/tools/ndef-decoder/">
+<h3>Descodificador NDEF</h3>
+<p>Cole os bytes em bruto de uma tag ou de um dump de memória e veja cada registo explicado.</p>
+<span class="tool-index-go">Descodificar bytes</span>
+</a>
+
+</div>
+
+[Ver todas as ferramentas grátis](/pt/tools/)
 
 </section>
 

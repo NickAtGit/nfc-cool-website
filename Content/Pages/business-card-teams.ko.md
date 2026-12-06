@@ -66,7 +66,7 @@ NFC.cool Business Card for Teams는 회사 모든 구성원에게 회사 브랜�
 
 ## 요금
 
-팀 요금제는 1인당 연간 또는 월간으로 결제해요.
+팀 요금제는 1인당 연간 또는 월간으로 결제해요. 팀이 종이 명함에 쓰는 돈과 비교해 보려면 [명함 비용 계산기](/ko/tools/business-card-cost-calculator/)를 써 보세요.
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>1인당 연 {{PRICE:seat:year}}</h3><p>월간으로는 {{PRICE:seat:month}}예요. 연간 결제하면 1인당 {{PRICE:seat:saving}}씩 아껴요.</p></article>

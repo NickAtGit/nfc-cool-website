@@ -66,7 +66,7 @@ NFC.cool Business Card for Teams дає кожному в компанії ци�
 
 ## Скільки це коштує
 
-Команди платять за кожну людину, щороку або щомісяця.
+Команди платять за кожну людину, щороку або щомісяця. Щоб порівняти це з тим, скільки команда витрачає на паперові візитівки, спробуй [калькулятор вартості візитівок](/uk/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} за людину на рік</h3><p>Або {{PRICE:seat:month}} на місяць. Річна оплата заощаджує {{PRICE:seat:saving}} на людину.</p></article>

@@ -66,7 +66,7 @@ Ekibinin verilerini ve topladığı müşteri adaylarını nasıl işlediğimizi
 
 ## Ne kadar tutar
 
-Ekipler kişi başına yıllık ya da aylık öder.
+Ekipler kişi başına yıllık ya da aylık öder. Bunu ekibinin kâğıt kartlara harcadığıyla karşılaştırmak için [kartvizit maliyet hesaplayıcıyı](/tr/tools/business-card-cost-calculator/) dene.
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>Kişi başı yılda {{PRICE:seat:year}}</h3><p>Ya da ayda {{PRICE:seat:month}}. Yıllık ödersen kişi başı {{PRICE:seat:saving}} kazançlı çıkarsın.</p></article>

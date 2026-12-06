@@ -66,7 +66,7 @@ La [politique de confidentialité](/privacy/business-card/) explique comment nou
 
 ## Combien ça coûte
 
-Les équipes paient par personne, à l'année ou au mois.
+Les équipes paient par personne, à l'année ou au mois. Pour comparer avec ce que votre équipe dépense en cartes papier, essayez le [calculateur du coût des cartes de visite](/fr/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} par personne et par an</h3><p>Ou {{PRICE:seat:month}} par mois. Payer à l'année fait économiser {{PRICE:seat:saving}} par personne.</p></article>

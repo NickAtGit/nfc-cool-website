@@ -39,7 +39,7 @@ Uma tag NFC é um chip pequeno e passivo integrado num autocolante, cartão, por
 - **Minúsculas** - mais pequenas do que uma moeda, mais finas do que um cartão de crédito
 - **Duradouras** - uma tag decente dura mais de 10 anos
 
-Cada tag guarda uma pequena quantidade de memória. Pode armazenar um URL, contactos, credenciais de Wi-Fi, texto simples ou instruções que dizem ao telemóvel que lê o que deve fazer.
+Cada tag guarda uma pequena quantidade de memória ([a calculadora de tamanho de tags](/pt/tools/nfc-tag-size-calculator/) mostra de quanta memória precisa o seu conteúdo). Pode armazenar um URL, contactos, credenciais de Wi-Fi, texto simples ou instruções que dizem ao telemóvel que lê o que deve fazer.
 
 ### Em Que É Que o NFC Difere do RFID?
 

@@ -66,7 +66,7 @@ La [política de privacidad](/privacy/business-card/) explica cómo tratamos los
 
 ## Cuánto cuesta
 
-Los equipos pagan por persona, al año o al mes.
+Los equipos pagan por persona, al año o al mes. Para compararlo con lo que tu equipo gasta hoy en tarjetas de papel, prueba la [calculadora de costes de tarjetas de visita](/es/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} por persona al año</h3><p>O {{PRICE:seat:month}} al mes. Con el pago anual ahorras {{PRICE:seat:saving}} por persona.</p></article>

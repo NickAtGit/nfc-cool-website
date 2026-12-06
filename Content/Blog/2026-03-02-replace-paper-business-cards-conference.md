@@ -214,7 +214,7 @@ All iPhones since iPhone 7 (2016) and the vast majority of Android phones from 2
 
 ### How much does it cost compared to printing paper cards?
 
-A basic digital business card is free on most platforms (including NFC.cool). A physical NFC card or sticker typically costs $5-$30 as a one-time purchase and can be reprogrammed for every event. Compare that to $50-$150 per print run of paper cards that can't be updated and go straight to the recycling bin.
+A basic digital business card is free on most platforms (including NFC.cool). A physical NFC card or sticker typically costs $5-$30 as a one-time purchase and can be reprogrammed for every event. Compare that to $50-$150 per print run of paper cards that can't be updated and go straight to the recycling bin. To run the numbers for your own team, try my free [business card cost calculator](/tools/business-card-cost-calculator/).
 
 ### What about data privacy at conferences?
 

@@ -42,7 +42,7 @@ NFC.cool Business Card adalah kartu nama digital dan kartu nama NFC gratis di po
 
 ## Apa itu kartu nama digital?
 
-Kartu nama digital adalah data kontak Anda dalam satu tautan: nama, jabatan, nomor telepon, email, situs web, dan profil media sosial di satu halaman. Alih-alih memberikan kartu kertas, Anda membagikannya dengan ketukan NFC atau kode QR, lalu orang lain menyimpan kontak Anda dengan sekali ketuk. Mereka tidak perlu memasang aplikasi apa pun. Saat nomor atau jabatan Anda berubah, cukup edit kartunya sekali, dan setiap tag serta kode QR yang sudah Anda bagikan akan menampilkan data terbaru.
+Kartu nama digital adalah data kontak Anda dalam satu tautan: nama, jabatan, nomor telepon, email, situs web, dan profil media sosial di satu halaman. Alih-alih memberikan kartu kertas, Anda membagikannya dengan ketukan NFC atau kode QR, lalu orang lain menyimpan kontak Anda dengan sekali ketuk. Mereka tidak perlu memasang aplikasi apa pun. Saat nomor atau jabatan Anda berubah, cukup edit kartunya sekali, dan setiap tag serta kode QR yang sudah Anda bagikan akan menampilkan data terbaru. Cantumkan juga tautannya di email Anda: [generator tanda tangan email](/id/tools/email-signature-generator/) gratis saya membuatkan tanda tangannya untuk Anda.
 
 </section>
 
@@ -213,7 +213,7 @@ Satu orang atau seluruh tim. Setiap kartu bisa disimpan sebagai kontak, termasuk
 
 ## Kartu nama digital untuk tim
 
-Kartu pribadi milik satu orang. Dalam tim, kartu menjadi milik perusahaan, dan itu mengubah apa yang bisa dilakukan kartu tersebut. Baca selengkapnya tentang [kartu nama digital untuk tim](/id/business-card/teams/).
+Kartu pribadi milik satu orang. Dalam tim, kartu menjadi milik perusahaan, dan itu mengubah apa yang bisa dilakukan kartu tersebut. Baca selengkapnya tentang [kartu nama digital untuk tim](/id/business-card/teams/). Untuk melihat berapa yang dihabiskan tim Anda untuk kartu kertas saat ini, coba [kalkulator biaya kartu nama](/id/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>Satu kotak masuk untuk semua prospek</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>Semua prospek yang dikumpulkan tim tiba di satu kotak masuk bersama. Lihat siapa penanggung jawabnya dan bagaimana statusnya, tugaskan ke orang yang tepat, dan ekspor semuanya sebagai spreadsheet.</p></article>

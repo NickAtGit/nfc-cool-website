@@ -214,7 +214,7 @@ iPhone 7'den (2016) beri tüm iPhone'lar ve 2018 sonrası Android telefonların 
 
 ### Kağıt kart bastırmaya göre maliyeti ne?
 
-Temel bir dijital kartvizit platformların çoğunda (NFC.cool dahil) ücretsiz. Fiziksel bir NFC kart ya da etiket genelde tek seferlik 5-30 dolar tutuyor ve her etkinlik için yeniden programlanabiliyor. Bunu, güncellenemeyen ve doğrudan geri dönüşüm kutusuna giden kağıt kartların baskı başına 50-150 dolarıyla karşılaştır.
+Temel bir dijital kartvizit platformların çoğunda (NFC.cool dahil) ücretsiz. Fiziksel bir NFC kart ya da etiket genelde tek seferlik 5-30 dolar tutuyor ve her etkinlik için yeniden programlanabiliyor. Bunu, güncellenemeyen ve doğrudan geri dönüşüm kutusuna giden kağıt kartların baskı başına 50-150 dolarıyla karşılaştır. Kendi ekibinin rakamlarını hesaplamak için ücretsiz [kartvizit maliyet hesaplayıcımı](/tr/tools/business-card-cost-calculator/) dene.
 
 ### Konferanslarda veri gizliliği ne durumda?
 

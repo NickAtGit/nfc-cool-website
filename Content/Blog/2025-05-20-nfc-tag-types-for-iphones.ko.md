@@ -50,7 +50,7 @@ Type 5 태그는 ISO 15693 표준을 따르고, NFC 생태계에서는 비교적
 
 ## iPhone에는 어떤 NFC 태그를 골라야 할까요?
 
-가장 중요한 부분이에요. iPhone 7 이후의 iPhone은 NFC Forum의 다섯 가지 유형 모두에서 NDEF를 읽을 수 있어요. 그리고 iOS 13부터는 제 앱 같은 앱이 일반 NDEF를 넘어 Type 3, 4, 5 태그와 직접 통신할 수도 있어요. 그래도 가장 매끄럽고 예측 가능한 건 여전히 Type 2이고, 저는 거의 모든 프로젝트에 Type 2를 추천해요. Type 2 NFC 태그가 바로 NXP Semiconductors의 [NTAG 시리즈](https://www.nxp.com/products/wireless-connectivity/nfc-hf/ntag-for-tags-and-labels:NTAG-TAGS-AND-LABELS)예요.
+가장 중요한 부분이에요. iPhone 7 이후의 iPhone([내 휴대폰은 어떤지 확인하기](/ko/tools/does-my-phone-have-nfc/))은 NFC Forum의 다섯 가지 유형 모두에서 NDEF를 읽을 수 있어요. 그리고 iOS 13부터는 제 앱 같은 앱이 일반 NDEF를 넘어 Type 3, 4, 5 태그와 직접 통신할 수도 있어요. 그래도 가장 매끄럽고 예측 가능한 건 여전히 Type 2이고, 저는 거의 모든 프로젝트에 Type 2를 추천해요. Type 2 NFC 태그가 바로 NXP Semiconductors의 [NTAG 시리즈](https://www.nxp.com/products/wireless-connectivity/nfc-hf/ntag-for-tags-and-labels:NTAG-TAGS-AND-LABELS)예요.
 
 이 시리즈에서 가장 인기 있는 모델은 NTAG213, NTAG215, NTAG216이고, iPhone과 아주 잘 맞아요. 제가 매일 테스트에 쓰는 것도 이 태그예요. 메모리(144~888바이트)는 대부분의 실용적인 프로젝트에 충분하고, NFC를 지원하는 iPhone이라면 어느 기종이든 읽고 쓸 수 있어요. 다시 쓸 수도 있어서 내용을 몇 번이든 바꿔도 돼요.
 

@@ -49,7 +49,7 @@ Si vous me demandiez d'en choisir une seule, pour la plupart des projets le **NT
 - **NTAG215** (504 octets) - Suffit pour des fiches de contact, des identifiants Wi-Fi et plusieurs enregistrements.
 - **NTAG216** (888 octets) - Le meilleur polyvalent. La plus grande marge pour des fiches de contact, des identifiants Wi-Fi et des contenus plus longs comme des vCards détaillées - ce que je recommande pour la plupart des projets.
 
-En cas de doute, commencez par un lot d'autocollants NTAG216 assortis et arrêtez de vous compliquer la vie - ils couvrent 90 % des cas d'usage. Pour le tour d'horizon complet puce par puce, y compris les types que les iPhone apprécient réellement, j'ai écrit [un guide des types de tags NFC pour iPhone](/fr/blog/nfc-tag-types-for-iphones/).
+En cas de doute, commencez par un lot d'autocollants NTAG216 assortis et arrêtez de vous compliquer la vie - ils couvrent 90 % des cas d'usage. Pour le tour d'horizon complet puce par puce, y compris les types que les iPhone apprécient réellement, j'ai écrit [un guide des types de tags NFC pour iPhone](/fr/blog/nfc-tag-types-for-iphones/). Pour vérifier si votre propre lien ou contact tient sur une puce plus petite, mon [calculateur de taille de tag NFC](/fr/tools/nfc-tag-size-calculator/) compte les octets exacts.
 
 ### 3. Une app pour écrire des tags NFC
 

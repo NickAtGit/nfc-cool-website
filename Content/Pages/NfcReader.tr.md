@@ -233,20 +233,20 @@ Uygulamanın tamamı iPhone ve Android'de her NFC tag'ini okur ve yazar.
 
 <div class="page-cards-grid">
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">01</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
 <h3>Android telefonda aç</h3>
 <p>Bu sayfayı bir Android telefonda Chrome'la aç. Chrome'da Web NFC diye bir özellik var; bir web sitesinin telefonun NFC çipiyle konuşmasını sağlıyor. Bu sayfanın tüm motoru o.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">02</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3-4 4 4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg></span>
 <h3>Oku ya da Yaz'ı seç</h3>
 <p>Okuma, tag'de saklanan her şeyi gösterir. Yazma ise tag'e bağlantı ya da kısa bir metin koyar. Chrome'dan NFC iznini ilk seferde istiyorum, o da yanıtını hatırlıyor.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">03</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"/><path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"/><path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"/><path d="M16.37 2a20.16 20.16 0 0 1 0 20"/></svg></span>
 <h3>Tag'i telefonuna tut</h3>
 <p>Tag'i telefonunun üst kısmına değdir. Çözme ya da yazma işini orada, senin cihazında yapıyorum: ben hiç görmüyorum, hiçbir şey yüklenmiyor, hiçbir şey saklanmıyor.</p>
 </article>
@@ -339,6 +339,36 @@ Apple, iOS'taki her tarayıcıda NFC'yi kapatıyor; bu yüzden hiçbir web sites
 <img src="/assets/theme/images/GooglePlay.svg" alt="NFC.cool'u Google Play'den edin" width="173" height="52"/>
 </a>
 </div>
+
+</section>
+
+<section class="page-section">
+
+## Diğer ücretsiz NFC araçları
+
+<div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/tr/tools/nfc-tag-size-calculator/">
+<h3>NFC tag boyutu hesaplayıcı</h3>
+<p>Tag almadan önce bağlantının, kişinin ya da Wi-Fi ağının NTAG213, NTAG215 ya da NTAG216'ya sığıp sığmadığını gör.</p>
+<span class="tool-index-go">Doğru tag'i bul</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/tr/tools/does-my-phone-have-nfc/">
+<h3>Telefonumda NFC var mı?</h3>
+<p>Okuyucunun telefonunda çalışıp çalışmayacağından emin değil misin? Bu kontrol telefonunda NFC olup olmadığını ve açık olup olmadığını söyler.</p>
+<span class="tool-index-go">Telefonumu kontrol et</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/tr/tools/ndef-decoder/">
+<h3>NDEF çözücü</h3>
+<p>Tag'den ya da bellek dökümünden aldığın ham baytları yapıştır, her kaydı açık açık gör.</p>
+<span class="tool-index-go">Baytları çöz</span>
+</a>
+
+</div>
+
+[Tüm ücretsiz araçlar](/tr/tools/)
 
 </section>
 

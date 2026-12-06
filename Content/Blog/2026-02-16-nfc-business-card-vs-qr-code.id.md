@@ -126,7 +126,7 @@ Profesional yang sering melakukan networking secara langsung dan menginginkan pe
 
 Kode QR lebih serbaguna untuk **berbagi yang luas dan fleksibel**:
 
-- **Tanda tangan email** - Bisa dipindai langsung dari kotak masuk seseorang
+- **Tanda tangan email** - Bisa dipindai langsung dari kotak masuk seseorang ([generator tanda tangan email](/id/tools/email-signature-generator/) gratis saya menambahkan tautan kartu Anda)
 - **Presentasi dan webinar** - Bagikan ke 100 orang sekaligus
 - **Materi cetak** - Brosur, poster, kemasan produk
 - **Booth pameran dagang** - Pengunjung bisa memindai dari jarak jauh

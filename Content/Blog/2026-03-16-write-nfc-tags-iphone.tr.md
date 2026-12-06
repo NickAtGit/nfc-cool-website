@@ -49,7 +49,7 @@ Bir tane seçmemi istesen çoğu proje için **NTAG216** tam kıvamında: 888 ba
 - **NTAG215** (504 bayt) - Kişi kartları, Wi-Fi bilgileri ve birden çok kayıt için yeterli.
 - **NTAG216** (888 bayt) - En iyi çok yönlü seçim. Kişi kartları, Wi-Fi bilgileri ve ayrıntılı vCard gibi uzun içerikler için en geniş pay; çoğu projede önerdiğim de bu.
 
-Emin değilsen NTAG216 etiketlerden karışık bir paketle başla ve fazla düşünme; kullanımların yüzde 90'ını karşılıyorlar. Çip çip tam dökümü, iPhone'ların hangi türleri sevdiği dahil, [iPhone'lar için NFC tag türleri rehberimde](/tr/blog/nfc-tag-types-for-iphones/) yazdım.
+Emin değilsen NTAG216 etiketlerden karışık bir paketle başla ve fazla düşünme; kullanımların yüzde 90'ını karşılıyorlar. Çip çip tam dökümü, iPhone'ların hangi türleri sevdiği dahil, [iPhone'lar için NFC tag türleri rehberimde](/tr/blog/nfc-tag-types-for-iphones/) yazdım. Kendi bağlantının ya da kişi kartının daha küçük bir çipe sığıp sığmadığını görmek istersen [NFC tag boyutu hesaplayıcım](/tr/tools/nfc-tag-size-calculator/) baytları tek tek sayar.
 
 ### 3. NFC yazma uygulaması
 

@@ -42,7 +42,7 @@ NFC.cool Business Card est une carte de visite numérique et NFC gratuite sur vo
 
 ## Qu'est-ce qu'une carte de visite numérique ?
 
-Une carte de visite numérique, ce sont vos coordonnées réunies dans un lien : nom, poste, téléphone, e-mail, site web et réseaux sociaux sur une seule page. Au lieu de tendre un bout de papier, vous la partagez d'un simple contact NFC ou par QR code, et votre interlocuteur vous ajoute à ses contacts d'un seul geste. Il n'a besoin d'aucune app. Quand votre numéro ou votre poste change, vous modifiez la carte une seule fois, et chaque tag et chaque QR code que vous avez partagé affiche vos nouvelles coordonnées.
+Une carte de visite numérique, ce sont vos coordonnées réunies dans un lien : nom, poste, téléphone, e-mail, site web et réseaux sociaux sur une seule page. Au lieu de tendre un bout de papier, vous la partagez d'un simple contact NFC ou par QR code, et votre interlocuteur vous ajoute à ses contacts d'un seul geste. Il n'a besoin d'aucune app. Quand votre numéro ou votre poste change, vous modifiez la carte une seule fois, et chaque tag et chaque QR code que vous avez partagé affiche vos nouvelles coordonnées. Mettez aussi le lien dans vos e-mails : mon [générateur de signature d'e-mail](/fr/tools/email-signature-generator/) gratuit crée la signature pour vous.
 
 </section>
 
@@ -213,7 +213,7 @@ Une personne ou toute une équipe. Chaque carte peut être enregistrée comme co
 
 ## Des cartes de visite numériques pour les équipes
 
-Une carte personnelle appartient à une seule personne. Dans une équipe, les cartes appartiennent à l'entreprise, et cela change ce qu'elles permettent de faire. En savoir plus sur les [cartes de visite numériques pour les équipes](/fr/business-card/teams/).
+Une carte personnelle appartient à une seule personne. Dans une équipe, les cartes appartiennent à l'entreprise, et cela change ce qu'elles permettent de faire. En savoir plus sur les [cartes de visite numériques pour les équipes](/fr/business-card/teams/). Pour voir ce que votre équipe dépense aujourd'hui en cartes papier, essayez le [calculateur du coût des cartes de visite](/fr/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>Une seule boîte de réception pour tous les prospects</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>Tous les prospects collectés par l'équipe arrivent dans une seule boîte de réception partagée. Voyez qui s'en occupe et où ils en sont, attribuez-les à la bonne personne et exportez le tout dans une feuille de calcul.</p></article>

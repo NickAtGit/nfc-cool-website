@@ -50,7 +50,7 @@ Tip 5 tag'ler ISO 15693 standardına uyuyor ve NFC ekosisteminde nispeten yenile
 
 ## iPhone'un için hangi NFC tag'leri seçmelisin
 
-En önemli kısım burası. iPhone 7 ve sonrası iPhone'lar beş NFC Forum türünün hepsinden NDEF okuyabiliyor ve iOS 13'ten beri benimki gibi uygulamalar Tip 3, 4 ve 5 tag'lerle düz NDEF'in ötesinde, doğrudan da konuşabiliyor. Yine de en akıcı, en öngörülebilir yol hâlâ Tip 2 ve neredeyse her proje için önerdiğim de bu. Tip 2 NFC tag'ler, NXP Semiconductors'ın [NTAG serisi](https://www.nxp.com/products/wireless-connectivity/nfc-hf/ntag-for-tags-and-labels:NTAG-TAGS-AND-LABELS).
+En önemli kısım burası. iPhone 7 ve sonrası iPhone'lar ([seninkinden emin değil misin?](/tr/tools/does-my-phone-have-nfc/)) beş NFC Forum türünün hepsinden NDEF okuyabiliyor ve iOS 13'ten beri benimki gibi uygulamalar Tip 3, 4 ve 5 tag'lerle düz NDEF'in ötesinde, doğrudan da konuşabiliyor. Yine de en akıcı, en öngörülebilir yol hâlâ Tip 2 ve neredeyse her proje için önerdiğim de bu. Tip 2 NFC tag'ler, NXP Semiconductors'ın [NTAG serisi](https://www.nxp.com/products/wireless-connectivity/nfc-hf/ntag-for-tags-and-labels:NTAG-TAGS-AND-LABELS).
 
 O serideki NTAG213, NTAG215 ve NTAG216 modelleri en yaygın olanlar ve iPhone'larla harika çalışıyorlar; günü gününe sınadığım şey de bu. Çoğu pratik proje için yeterli bellek veriyorlar (144 ile 888 bayt arası), NFC destekli her iPhone tarafından tamamen yazılıp okunabiliyorlar ve yeniden yazılabiliyorlar, yani içeriklerini istediğin kadar değiştirebilirsin.
 

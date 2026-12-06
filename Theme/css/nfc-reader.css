@@ -409,13 +409,7 @@ a.nfc-reader-record-value:hover { text-decoration: underline; }
    justify-content: center;
 }
 
-/* "How It Works" reuses .landing-feature-num - the 01/02/03 script-font
-   numbers from the landing feature grid. The card only needs to be a
-   positioning context with headroom for the number. Icon cards below. */
-.nfc-step {
-   position: relative;
-   padding-top: 3.5rem;
-}
+/* Icon cards: "How It Works", what a tag holds, and the tool pages. */
 .nfc-feature-icon {
    display: inline-flex;
    align-items: center;

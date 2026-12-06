@@ -42,7 +42,7 @@ NFC.cool Business Card es una tarjeta de visita digital y NFC gratis en tu móvi
 
 ## ¿Qué es una tarjeta de visita digital?
 
-Una tarjeta de visita digital son tus datos de contacto en un enlace: nombre, cargo, teléfono, correo, web y redes sociales en una sola página. En lugar de entregar un papel, la compartes con un toque NFC o un código QR, y la otra persona te guarda en sus contactos al momento. No necesita ninguna app. Cuando cambias de número o de puesto, editas la tarjeta una vez, y cada etiqueta y cada código QR que hayas compartido muestra los datos nuevos.
+Una tarjeta de visita digital son tus datos de contacto en un enlace: nombre, cargo, teléfono, correo, web y redes sociales en una sola página. En lugar de entregar un papel, la compartes con un toque NFC o un código QR, y la otra persona te guarda en sus contactos al momento. No necesita ninguna app. Cuando cambias de número o de puesto, editas la tarjeta una vez, y cada etiqueta y cada código QR que hayas compartido muestra los datos nuevos. Pon el enlace también en tus emails: mi [generador de firmas de correo electrónico](/es/tools/email-signature-generator/) gratis te hace la firma.
 
 </section>
 
@@ -213,7 +213,7 @@ Una persona o un equipo entero. Cualquier tarjeta se puede guardar como contacto
 
 ## Tarjetas de visita digitales para equipos
 
-Una tarjeta personal pertenece a una persona. En un equipo, las tarjetas pertenecen a la empresa, y eso cambia lo que pueden hacer. Más información sobre las [tarjetas de visita digitales para equipos](/es/business-card/teams/).
+Una tarjeta personal pertenece a una persona. En un equipo, las tarjetas pertenecen a la empresa, y eso cambia lo que pueden hacer. Más información sobre las [tarjetas de visita digitales para equipos](/es/business-card/teams/). Para ver cuánto gasta hoy tu equipo en tarjetas de papel, prueba la [calculadora de costes de tarjetas de visita](/es/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>Una sola bandeja para todos los leads</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>Todos los leads que recoge el equipo llegan a una bandeja compartida. Mira de quién es cada uno y en qué punto está, asígnalo a la persona adecuada y expórtalo todo como hoja de cálculo.</p></article>

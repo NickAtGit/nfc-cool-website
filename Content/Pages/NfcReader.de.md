@@ -134,19 +134,19 @@ Diesen Reader habe ich gebaut, damit du NFC-Tags direkt im Browser auslesen kann
 <span class="nfc-reader-badge is-muted">iPhone</span>
 <p class="nfc-reader-title">NFC im Browser geht auf dem iPhone nicht</p>
 <p class="nfc-reader-lead">Apple lässt keinen Browser an den NFC-Chip. Fürs iPhone habe ich deshalb die kostenlose NFC.cool App entwickelt - damit liest und beschreibst du Tags trotzdem.</p>
-<div class="landing-store-buttons"><a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-ios-en&mt=8" class="landing-store-button is-apple" aria-label="Im App Store laden" target="_blank" rel="noopener nofollow sponsored"><img src="/assets/theme/images/AppStore.svg" alt="NFC.cool im App Store laden" width="156" height="52"/></a></div>
+<div class="landing-store-buttons"><a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-ios-de&mt=8" class="landing-store-button is-apple" aria-label="Im App Store laden" target="_blank" rel="noopener nofollow sponsored"><img src="/assets/theme/images/AppStore.svg" alt="NFC.cool im App Store laden" width="156" height="52"/></a></div>
 </div>
 <div class="nfc-reader-panel" data-panel="android-other">
 <span class="nfc-reader-badge is-muted">In Chrome öffnen</span>
 <p class="nfc-reader-title">Wechsle zu Chrome, um hier zu scannen</p>
 <p class="nfc-reader-lead">Du bist auf Android - Lesen und Schreiben im Browser funktionieren hier, sie brauchen nur Chrome. Öffne diese Seite in Chrome, dann ist der Reader bereit.</p>
-<div class="landing-store-buttons"><a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-android-en" class="landing-store-button is-google" aria-label="Bei Google Play laden" target="_blank" rel="noopener nofollow sponsored"><img src="/assets/theme/images/GooglePlay.svg" alt="NFC.cool bei Google Play laden" width="173" height="52"/></a></div>
+<div class="landing-store-buttons"><a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-android-de" class="landing-store-button is-google" aria-label="Bei Google Play laden" target="_blank" rel="noopener nofollow sponsored"><img src="/assets/theme/images/GooglePlay.svg" alt="NFC.cool bei Google Play laden" width="173" height="52"/></a></div>
 </div>
 <div class="nfc-reader-panel" data-panel="desktop">
 <span class="nfc-reader-badge is-muted">Nur Android + Chrome</span>
 <img class="nfc-reader-qr" src="/assets/images/nfc-reader-qr.svg" alt="QR-Code, der diese Seite auf deinem Telefon öffnet" width="188" height="188"/>
 <p class="nfc-reader-lead">Scanne den Code mit einem Android-Telefon, um den Reader dort zu öffnen. NFC im Browser braucht Chrome auf Android.</p>
-<p class="nfc-reader-fineprint">Du bist am iPhone? <a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-en&mt=8" target="_blank" rel="noopener nofollow sponsored">Hol dir die NFC.cool App</a>.</p>
+<p class="nfc-reader-fineprint">Du bist am iPhone? <a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-de&mt=8" target="_blank" rel="noopener nofollow sponsored">Hol dir die NFC.cool App</a>.</p>
 </div>
 </div>
 </div>
@@ -166,10 +166,10 @@ Diesen Reader habe ich gebaut, damit du NFC-Tags direkt im Browser auslesen kann
 Die App liest und beschreibt jeden NFC-Tag - auf iPhone und Android.
 
 <div class="landing-store-buttons">
-<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-hero-ios-en&mt=8" class="landing-store-button is-apple" aria-label="Im App Store laden" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-hero-ios-de&mt=8" class="landing-store-button is-apple" aria-label="Im App Store laden" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/AppStore.svg" alt="NFC.cool im App Store laden" width="156" height="52"/>
 </a>
-<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-hero-android-en" class="landing-store-button is-google" aria-label="Bei Google Play laden" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-hero-android-de" class="landing-store-button is-google" aria-label="Bei Google Play laden" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/GooglePlay.svg" alt="NFC.cool bei Google Play laden" width="173" height="52"/>
 </a>
 </div>
@@ -182,20 +182,20 @@ Die App liest und beschreibt jeden NFC-Tag - auf iPhone und Android.
 
 <div class="page-cards-grid">
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">01</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
 <h3>Öffne diese Seite auf einem Android-Telefon</h3>
 <p>Öffne diese Seite in Chrome auf einem Android-Telefon. Chrome hat eine Funktion namens Web NFC, über die eine Website mit dem NFC-Chip des Telefons sprechen kann - genau darauf baut dieser Reader auf.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">02</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3-4 4 4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg></span>
 <h3>Wähle Lesen oder Schreiben</h3>
 <p>Beim Lesen siehst du alles, was auf einem Tag gespeichert ist. Beim Schreiben legst du einen Link oder einen kurzen Text darauf ab. Die NFC-Berechtigung holt sich Chrome beim ersten Mal - deine Antwort merkt es sich.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">03</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"/><path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"/><path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"/><path d="M16.37 2a20.16 20.16 0 0 1 0 20"/></svg></span>
 <h3>Halte einen Tag an dein Telefon</h3>
 <p>Halte den Tag an die Oberseite deines Telefons. Ausgelesen oder beschrieben wird direkt auf deinem Gerät - ich sehe nichts davon, es wird nichts hochgeladen und nichts gespeichert.</p>
 </article>
@@ -281,13 +281,43 @@ Der Reader auf dieser Seite erledigt die alltäglichen Dinge - einen Tag lesen u
 Apple blockiert NFC in jedem iOS-Browser - keine Website kann auf einem iPhone oder iPad Tags lesen oder schreiben. Die NFC.cool App kann das nativ, auf dem iPhone genauso gut wie auf Android.
 
 <div class="landing-store-buttons">
-<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-ios-en&mt=8" class="landing-store-button is-apple" aria-label="Im App Store laden" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-ios-de&mt=8" class="landing-store-button is-apple" aria-label="Im App Store laden" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/AppStore.svg" alt="NFC.cool im App Store laden" width="156" height="52"/>
 </a>
-<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-android-en" class="landing-store-button is-google" aria-label="Bei Google Play laden" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-android-de" class="landing-store-button is-google" aria-label="Bei Google Play laden" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/GooglePlay.svg" alt="NFC.cool bei Google Play laden" width="173" height="52"/>
 </a>
 </div>
+
+</section>
+
+<section class="page-section">
+
+## Weitere kostenlose NFC-Tools
+
+<div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/de/tools/nfc-tag-size-calculator/">
+<h3>NFC-Tag-Größenrechner</h3>
+<p>Sieh nach, ob dein Link, dein Kontakt oder dein WLAN-Netzwerk auf einen NTAG213, NTAG215 oder NTAG216 passt, bevor du Tags kaufst.</p>
+<span class="tool-index-go">Den passenden Tag finden</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/de/tools/does-my-phone-have-nfc/">
+<h3>Hat mein Handy NFC?</h3>
+<p>Nicht sicher, ob der Reader auf deinem Handy funktioniert? Dieser Check sagt dir, ob es NFC hat und ob es eingeschaltet ist.</p>
+<span class="tool-index-go">Mein Handy prüfen</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/de/tools/ndef-decoder/">
+<h3>NDEF-Decoder</h3>
+<p>Füge rohe Bytes von einem Tag oder aus einem Speicherabbild ein und sieh jeden Datensatz im Klartext.</p>
+<span class="tool-index-go">Bytes decodieren</span>
+</a>
+
+</div>
+
+[Alle kostenlosen Tools ansehen](/de/tools/)
 
 </section>
 

@@ -42,7 +42,7 @@ NFC.cool Business Card è un biglietto da visita digitale e NFC gratuito sul tel
 
 ## Cos'è un biglietto da visita digitale?
 
-Un biglietto da visita digitale raccoglie i tuoi contatti in un link: nome, ruolo, telefono, email, sito web e profili social in un'unica pagina. Invece di consegnare un cartoncino, lo condividi via NFC o con un codice QR, e l'altra persona ti salva in rubrica con un tocco. Non le serve nessuna app. Quando cambi numero o ruolo, modifichi il biglietto una volta sola e ogni tag e codice QR già condiviso mostra i dati aggiornati.
+Un biglietto da visita digitale raccoglie i tuoi contatti in un link: nome, ruolo, telefono, email, sito web e profili social in un'unica pagina. Invece di consegnare un cartoncino, lo condividi via NFC o con un codice QR, e l'altra persona ti salva in rubrica con un tocco. Non le serve nessuna app. Quando cambi numero o ruolo, modifichi il biglietto una volta sola e ogni tag e codice QR già condiviso mostra i dati aggiornati. Metti il link anche nelle email: il mio [generatore di firme email](/it/tools/email-signature-generator/), gratuito, ti prepara la firma.
 
 </section>
 
@@ -213,7 +213,7 @@ Una persona o un team intero. Ogni biglietto si può salvare come contatto, anch
 
 ## Biglietti da visita digitali per i team
 
-Un biglietto personale appartiene a una persona sola. In un team i biglietti appartengono all'azienda, e questo cambia quello che possono fare. Scopri di più sui [biglietti da visita digitali per i team](/it/business-card/teams/).
+Un biglietto personale appartiene a una persona sola. In un team i biglietti appartengono all'azienda, e questo cambia quello che possono fare. Scopri di più sui [biglietti da visita digitali per i team](/it/business-card/teams/). Per vedere quanto spende oggi il tuo team in biglietti di carta, prova il [calcolatore del costo dei biglietti da visita](/it/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>Una casella per tutti i lead</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>Tutti i lead raccolti dal team arrivano in un'unica casella condivisa. Vedi chi li segue e a che punto sono, assegnali alla persona giusta ed esporta tutto in un foglio di calcolo.</p></article>

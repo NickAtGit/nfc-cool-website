@@ -49,7 +49,7 @@ Jika Anda meminta saya memilih satu, untuk sebagian besar proyek **NTAG216** ada
 - **NTAG215** (504 byte) - Cukup untuk kartu kontak, kredensial Wi-Fi, dan beberapa rekaman.
 - **NTAG216** (888 byte) - Pilihan terbaik secara keseluruhan. Ruang paling besar untuk kartu kontak, kredensial Wi-Fi, dan konten lebih panjang seperti vCard terperinci - yang saya rekomendasikan untuk sebagian besar proyek.
 
-Jika Anda tidak yakin, mulailah dengan paket campuran stiker NTAG216 dan jangan terlalu banyak berpikir - tag ini menangani 90% kasus penggunaan. Untuk panduan lengkap chip per chip, termasuk jenis mana yang benar-benar disukai iPhone, saya menulis [panduan tentang jenis tag NFC untuk iPhone](/id/blog/nfc-tag-types-for-iphones/).
+Jika Anda tidak yakin, mulailah dengan paket campuran stiker NTAG216 dan jangan terlalu banyak berpikir - tag ini menangani 90% kasus penggunaan. Untuk panduan lengkap chip per chip, termasuk jenis mana yang benar-benar disukai iPhone, saya menulis [panduan tentang jenis tag NFC untuk iPhone](/id/blog/nfc-tag-types-for-iphones/). Untuk memeriksa apakah tautan atau kontak Anda sendiri muat di chip yang lebih kecil, [kalkulator ukuran tag NFC](/id/tools/nfc-tag-size-calculator/) saya menghitung jumlah byte-nya dengan tepat.
 
 ### 3. Aplikasi penulisan NFC
 

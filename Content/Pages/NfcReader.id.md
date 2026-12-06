@@ -132,19 +132,19 @@ Saya membuat ini agar Anda bisa membaca tag NFC langsung dari browser - tanpa ap
 <span class="nfc-reader-badge is-muted">iPhone</span>
 <p class="nfc-reader-title">NFC browser tidak tersedia di iPhone</p>
 <p class="nfc-reader-lead">Apple tidak mengizinkan browser mana pun mengakses chip NFC. Saya membuat aplikasi NFC.cool gratis untuk membaca dan menulis tag di iPhone.</p>
-<div class="landing-store-buttons"><a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-ios-en&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored"><img src="/assets/theme/images/AppStore.svg" alt="Unduh NFC.cool di App Store" width="156" height="52"/></a></div>
+<div class="landing-store-buttons"><a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-ios-id&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored"><img src="/assets/theme/images/AppStore.svg" alt="Unduh NFC.cool di App Store" width="156" height="52"/></a></div>
 </div>
 <div class="nfc-reader-panel" data-panel="android-other">
 <span class="nfc-reader-badge is-muted">Buka di Chrome</span>
 <p class="nfc-reader-title">Beralih ke Chrome untuk memindai di sini</p>
 <p class="nfc-reader-lead">Anda menggunakan Android, jadi membaca dan menulis di browser bisa dilakukan - hanya perlu Chrome. Buka halaman ini di Chrome dan pembaca akan aktif.</p>
-<div class="landing-store-buttons"><a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-android-en" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored"><img src="/assets/theme/images/GooglePlay.svg" alt="Dapatkan NFC.cool di Google Play" width="173" height="52"/></a></div>
+<div class="landing-store-buttons"><a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-android-id" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored"><img src="/assets/theme/images/GooglePlay.svg" alt="Dapatkan NFC.cool di Google Play" width="173" height="52"/></a></div>
 </div>
 <div class="nfc-reader-panel" data-panel="desktop">
 <span class="nfc-reader-badge is-muted">Android + Chrome saja</span>
 <img class="nfc-reader-qr" src="/assets/images/nfc-reader-qr.svg" alt="Kode QR yang membuka halaman ini di ponsel Anda" width="188" height="188"/>
 <p class="nfc-reader-lead">Pindai ini dengan ponsel Android untuk membuka pembaca di sana. NFC dalam browser memerlukan Chrome di Android.</p>
-<p class="nfc-reader-fineprint">Menggunakan iPhone? <a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-en&mt=8" target="_blank" rel="noopener nofollow sponsored">Dapatkan aplikasi NFC.cool</a>.</p>
+<p class="nfc-reader-fineprint">Menggunakan iPhone? <a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-id&mt=8" target="_blank" rel="noopener nofollow sponsored">Dapatkan aplikasi NFC.cool</a>.</p>
 </div>
 </div>
 </div>
@@ -164,10 +164,10 @@ Saya membuat ini agar Anda bisa membaca tag NFC langsung dari browser - tanpa ap
 Aplikasi lengkapnya membaca dan menulis tag NFC apa pun di iPhone dan Android.
 
 <div class="landing-store-buttons">
-<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-hero-ios-en&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-hero-ios-id&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/AppStore.svg" alt="Unduh NFC.cool di App Store" width="156" height="52"/>
 </a>
-<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-hero-android-en" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-hero-android-id" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/GooglePlay.svg" alt="Dapatkan NFC.cool di Google Play" width="173" height="52"/>
 </a>
 </div>
@@ -180,20 +180,20 @@ Aplikasi lengkapnya membaca dan menulis tag NFC apa pun di iPhone dan Android.
 
 <div class="page-cards-grid">
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">01</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
 <h3>Buka di ponsel Android</h3>
 <p>Buka halaman ini di Chrome pada ponsel Android. Chrome memiliki fitur bernama Web NFC yang memungkinkan sebuah situs web berkomunikasi dengan chip NFC ponsel - itulah mesin di balik halaman ini.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">02</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3-4 4 4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg></span>
 <h3>Pilih Baca atau Tulis</h3>
 <p>Membaca menampilkan semua yang tersimpan di tag. Menulis menaruh tautan atau teks singkat ke dalamnya. Saya meminta izin NFC dari Chrome pertama kali, dan Chrome akan mengingat jawaban Anda.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">03</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"/><path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"/><path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"/><path d="M16.37 2a20.16 20.16 0 0 1 0 20"/></svg></span>
 <h3>Dekatkan tag ke ponsel Anda</h3>
 <p>Sentuhkan tag ke bagian atas ponsel Anda. Saya mendekode atau menulisnya langsung di perangkat Anda - saya tidak pernah melihat datanya, tidak ada yang diunggah, dan tidak ada yang disimpan.</p>
 </article>
@@ -279,13 +279,43 @@ Pembaca di halaman ini menangani pekerjaan sehari-hari - membaca tag dan menulis
 Apple memblokir NFC di setiap browser iOS, sehingga tidak ada situs web yang bisa membaca atau menulis tag di iPhone atau iPad. Aplikasi NFC.cool melakukannya secara native, sama baiknya seperti di Android.
 
 <div class="landing-store-buttons">
-<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-ios-en&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-ios-id&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/AppStore.svg" alt="Unduh NFC.cool di App Store" width="156" height="52"/>
 </a>
-<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-android-en" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-android-id" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/GooglePlay.svg" alt="Dapatkan NFC.cool di Google Play" width="173" height="52"/>
 </a>
 </div>
+
+</section>
+
+<section class="page-section">
+
+## Alat NFC gratis lainnya
+
+<div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/id/tools/nfc-tag-size-calculator/">
+<h3>Kalkulator ukuran tag NFC</h3>
+<p>Lihat apakah tautan, kontak, atau jaringan Wi-Fi Anda muat di NTAG213, NTAG215, atau NTAG216 sebelum Anda membeli tag.</p>
+<span class="tool-index-go">Temukan tag yang tepat</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/id/tools/does-my-phone-have-nfc/">
+<h3>Apakah ponsel saya punya NFC?</h3>
+<p>Tidak yakin pembaca ini bisa berfungsi di ponsel Anda? Pemeriksaan ini memberi tahu apakah ponsel Anda punya NFC dan apakah NFC-nya aktif.</p>
+<span class="tool-index-go">Periksa ponsel saya</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/id/tools/ndef-decoder/">
+<h3>Dekoder NDEF</h3>
+<p>Tempelkan byte mentah dari tag atau dump memori, lalu lihat setiap rekaman diuraikan satu per satu.</p>
+<span class="tool-index-go">Dekode byte</span>
+</a>
+
+</div>
+
+[Lihat semua alat gratis](/id/tools/)
 
 </section>
 

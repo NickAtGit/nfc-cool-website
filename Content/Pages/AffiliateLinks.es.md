@@ -113,7 +113,7 @@ Los iPad y los Mac no tienen chip NFC, y algunas tarjetas de transporte, como la
 
 <article class="page-card">
 <h3>NTAG213</h3>
-<p>Más barato, pero solo con 144 bytes de espacio grabable. Se llena rápido para cualquier cosa más allá de una URL corta. Ahórrate el quebradero de cabeza y paga un 20 % más por un NTAG216.</p>
+<p>Más barato, pero solo con 144 bytes de espacio grabable. Se llena rápido para cualquier cosa más allá de una URL corta (<a href="/es/tools/nfc-tag-size-calculator/">comprueba qué cabe</a>). Ahórrate el quebradero de cabeza y paga un 20 % más por un NTAG216.</p>
 </article>
 
 <article class="page-card">

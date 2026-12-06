@@ -281,7 +281,7 @@ Hier ist die Rechnung für einen einzelnen `https://`-Link, von Hand durchgerech
 
 </div>
 
-Zwei Fußnoten, über die viele stolpern. NXPs eigener Capability Container deklariert beim NTAG215 und NTAG216 496 und 872 Byte, also weniger als der nutzbare Speicher. Androids `getMaxSize()` meldet deshalb die kleinere Zahl, und die stimmt auch. Und eine vCard mit Name, Telefon, E-Mail und URL hat vor dem Umschlag 132 Byte und mit ihm 148. Deshalb passt sie nicht ganz auf einen NTAG213, und deshalb setzen Anbieter von Visitenkarten standardmäßig auf den NTAG215 oder NTAG216. Die gerundeten Werte aus dem Einsteiger-Guide (etwa 130, 480 und 850 Zeichen) sind genau diese Zahlen, nur grob abgerundet.
+Zwei Fußnoten, über die viele stolpern. NXPs eigener Capability Container deklariert beim NTAG215 und NTAG216 496 und 872 Byte, also weniger als der nutzbare Speicher. Androids `getMaxSize()` meldet deshalb die kleinere Zahl, und die stimmt auch. Und eine vCard mit Name, Telefon, E-Mail und URL hat vor dem Umschlag 132 Byte und mit ihm 148. Deshalb passt sie nicht ganz auf einen NTAG213, und deshalb setzen Anbieter von Visitenkarten standardmäßig auf den NTAG215 oder NTAG216. Die gerundeten Werte aus dem Einsteiger-Guide (etwa 130, 480 und 850 Zeichen) sind genau diese Zahlen, nur grob abgerundet. Ob dein eigener Link, Kontakt oder dein WLAN-Netzwerk auf einen der Chips in dieser Tabelle passt, prüfst du mit meinem kostenlosen [NFC-Tag-Größenrechner](/de/tools/nfc-tag-size-calculator/).
 
 ---
 

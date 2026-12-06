@@ -39,7 +39,7 @@ Onlarla yaşamayı kolaylaştıran şey de bu:
 - **Minik.** Bozuk paradan küçük, kredi kartından ince.
 - **Uzun ömürlü.** Düzgün bir tag 10 yıldan fazla dayanıyor.
 
-Her tag küçük bir bellek taşıyor. Bir adres, iletişim bilgileri, Wi-Fi bilgileri, düz metin ya da okuyan telefona ne yapacağını söyleyen yönergeler saklayabilirsin.
+Her tag küçük bir bellek taşıyor ([tag boyutu hesaplayıcı](/tr/tools/nfc-tag-size-calculator/) içeriğinin ne kadar yer tuttuğunu gösterir). Bir adres, iletişim bilgileri, Wi-Fi bilgileri, düz metin ya da okuyan telefona ne yapacağını söyleyen yönergeler saklayabilirsin.
 
 ### NFC ile RFID'nin farkı ne
 

@@ -281,7 +281,7 @@ Tip 2 ya da Tip 5 tag'de mesaj bir TLV'nin içinde durur: "NDEF mesajı" diyen b
 
 </div>
 
-İnsanların takıldığı iki dipnot var. NXP'nin NTAG215 ve NTAG216'daki kendi yetenek kapsayıcısı 496 ve 872 bayt beyan ediyor, yani kullanıcı belleğinden daha az; bu yüzden Android'in `getMaxSize()` çağrısı küçük rakamı bildiriyor ve doğru olan da o. Ayrıca ad, telefon, e-posta ve URL içeren bir vCard zarfsız 132, zarfla 148 bayt tutuyor. NTAG213'e tam sığmamasının ve kartvizit satıcılarının varsayılan olarak NTAG215 ya da NTAG216 seçmesinin nedeni bu. Yeni başlayanlar rehberinde kullandığım yuvarlak rakamlar (yaklaşık 130, 480 ve 850 karakter) bu rakamların köşeleri törpülenmiş hali.
+İnsanların takıldığı iki dipnot var. NXP'nin NTAG215 ve NTAG216'daki kendi yetenek kapsayıcısı 496 ve 872 bayt beyan ediyor, yani kullanıcı belleğinden daha az; bu yüzden Android'in `getMaxSize()` çağrısı küçük rakamı bildiriyor ve doğru olan da o. Ayrıca ad, telefon, e-posta ve URL içeren bir vCard zarfsız 132, zarfla 148 bayt tutuyor. NTAG213'e tam sığmamasının ve kartvizit satıcılarının varsayılan olarak NTAG215 ya da NTAG216 seçmesinin nedeni bu. Yeni başlayanlar rehberinde kullandığım yuvarlak rakamlar (yaklaşık 130, 480 ve 850 karakter) bu rakamların köşeleri törpülenmiş hali. Kendi bağlantını, kişi kartını ya da Wi-Fi ağını bu tablodaki her çiple karşılaştırmak için ücretsiz [NFC tag boyutu hesaplayıcımı](/tr/tools/nfc-tag-size-calculator/) kullan.
 
 ---
 

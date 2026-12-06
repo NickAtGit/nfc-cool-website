@@ -39,7 +39,7 @@ Genau deshalb sind sie im Alltag so unkompliziert:
 - **Winzig** - kleiner als eine Münze, dünner als eine Kreditkarte
 - **Langlebig** - ein anständiger Tag hält 10 Jahre und länger
 
-Jeder Tag hat ein bisschen Speicher. Da passt eine URL rein, Kontaktdaten, WLAN-Zugangsdaten, einfacher Text oder Anweisungen, die dem lesenden Handy sagen, was es tun soll.
+Jeder Tag hat ein bisschen Speicher ([der NFC-Tag-Größenrechner](/de/tools/nfc-tag-size-calculator/) zeigt, wie viel dein Inhalt braucht). Da passt eine URL rein, Kontaktdaten, WLAN-Zugangsdaten, einfacher Text oder Anweisungen, die dem lesenden Handy sagen, was es tun soll.
 
 ### Was unterscheidet NFC von RFID?
 

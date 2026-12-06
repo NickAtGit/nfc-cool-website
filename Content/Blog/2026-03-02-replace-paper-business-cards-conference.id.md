@@ -214,7 +214,7 @@ Semua iPhone sejak iPhone 7 (2016) dan sebagian besar ponsel Android dari 2018 k
 
 ### Berapa biayanya dibandingkan mencetak kartu kertas?
 
-Kartu nama digital dasar gratis di sebagian besar platform (termasuk NFC.cool). Kartu atau stiker NFC fisik biasanya berharga $5-$30 sebagai pembelian satu kali dan dapat diprogram ulang untuk setiap acara. Bandingkan dengan $50-$150 per cetakan kartu kertas yang tidak bisa diperbarui dan langsung masuk tempat daur ulang.
+Kartu nama digital dasar gratis di sebagian besar platform (termasuk NFC.cool). Kartu atau stiker NFC fisik biasanya berharga $5-$30 sebagai pembelian satu kali dan dapat diprogram ulang untuk setiap acara. Bandingkan dengan $50-$150 per cetakan kartu kertas yang tidak bisa diperbarui dan langsung masuk tempat daur ulang. Untuk menghitung angka tim Anda sendiri, coba [kalkulator biaya kartu nama](/id/tools/business-card-cost-calculator/) gratis saya.
 
 ### Bagaimana dengan privasi data di konferensi?
 

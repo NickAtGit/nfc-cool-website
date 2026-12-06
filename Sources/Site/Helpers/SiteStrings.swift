@@ -23,7 +23,7 @@ enum SiteStringKey: String, CaseIterable {
    case trustRatings, trustRatingsWorldwide
    case teamButtonKicker, teamButtonLabel
    case partnerButtonKicker, partnerButtonLabel, demoButtonKicker, demoButtonLabel
-   case promoPartnerBadge, promoPartnerLead, promoPartnerText
+   case promoPartnerBadge, promoPartnerText
    case errorPageTitle, errorPageMessage
 }
 

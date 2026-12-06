@@ -1,0 +1,340 @@
+/* ============================================================
+   Free tools - /tools/ and its pages (tag size calculator, phone
+   NFC check, NDEF decoder, business card QR code, email signature).
+   Inputs, selects, step cards, feature icons and the app CTA band
+   come from nfc-reader.css; this file adds the tool card and the
+   result views. Wired by Content/StaticFiles/tools/tools.mjs.
+   ============================================================ */
+
+/* A hero with only a title and a lead, centred as one block. */
+.page-hero.tool-hero h1 { margin-left: auto; margin-right: auto; text-align: center; }
+
+/* The tool itself: one white card at the section's text tier. */
+.tool-card {
+   max-width: calc(var(--max-width) - 2 * var(--container-padding));
+   background: var(--color-bg-card);
+   border: 1px solid var(--color-border);
+   border-radius: var(--radius-lg);
+   padding: clamp(1.25rem, 3vw, 2rem);
+   box-shadow: 0 1px 2px var(--color-shadow), 0 12px 32px -18px var(--color-shadow-lg);
+   color: var(--color-text);
+   text-align: left;
+}
+/* A tool sits in the first section, pulled up into the hero's bottom edge. */
+.page-section.tool-stage { padding-top: 0; }
+.page-section.tool-stage > .tool-card { margin-top: clamp(-3.5rem, -5vw, -2rem); position: relative; }
+
+.tool-split {
+   display: grid;
+   grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+   gap: clamp(1.5rem, 3vw, 2.5rem);
+   align-items: start;
+}
+@media (max-width: 820px) { .tool-split { grid-template-columns: 1fr; } }
+
+.tool-label {
+   display: block;
+   margin: 0 0 0.4rem;
+   font-family: var(--font-heading);
+   font-weight: 600;
+   font-size: 0.875rem;
+   color: var(--color-text-secondary);
+}
+.tool-card .nfc-reader-select { margin-top: 0; }
+.tool-card .nfc-reader-form { margin-top: 0.75rem; }
+.tool-fields-grid {
+   display: grid;
+   grid-template-columns: repeat(2, minmax(0, 1fr));
+   gap: 0.6rem;
+}
+.tool-fields-grid .is-wide { grid-column: 1 / -1; }
+@media (max-width: 520px) { .tool-fields-grid { grid-template-columns: 1fr; } }
+.tool-fieldset-title,
+.page-section .tool-fieldset-title {
+   margin: 1.5rem 0 0.6rem;
+   font-family: var(--font-heading);
+   font-weight: 600;
+   font-size: 0.8125rem;
+   letter-spacing: 0.04em;
+   text-transform: uppercase;
+   color: var(--color-text-muted);
+}
+.tool-card .page-section p, .tool-card p { max-width: none; }
+
+/* --- Result column --------------------------------------------------------- */
+.page-section .tool-result-size {
+   margin: 0;
+   font-family: var(--font-heading);
+   font-weight: 700;
+   font-size: clamp(2rem, 4vw, 2.75rem);
+   line-height: 1;
+   color: var(--color-text);
+   font-variant-numeric: tabular-nums;
+}
+.tool-result-size small { font-size: 1rem; font-weight: 600; color: var(--color-text-muted); margin-left: 0.25rem; }
+.page-section .tool-result-note { margin: 0.6rem 0 1.1rem; color: var(--color-text-secondary); }
+
+.tool-chips { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.45rem; }
+.page-section .tool-chips { padding-left: 0; }
+.tool-chip {
+   display: grid;
+   grid-template-columns: minmax(8.5rem, 12.5rem) minmax(3rem, 1fr) auto;
+   align-items: center;
+   gap: 0.85rem;
+   margin: 0;
+   padding: 0.5rem 0.75rem;
+   border: 1px solid var(--color-border);
+   border-radius: var(--radius);
+   background: var(--color-bg);
+}
+.page-section .tool-chip { margin: 0; }
+.tool-chip-name { font-weight: 600; font-size: 0.875rem; line-height: 1.3; color: var(--color-text); }
+.tool-chip-tag {
+   display: inline-block;
+   padding: 0 0.4rem;
+   border-radius: 999px;
+   background: var(--color-link-light);
+   color: var(--color-link);
+   font-size: 0.6875rem;
+   font-weight: 700;
+   letter-spacing: 0.03em;
+   vertical-align: 0.1em;
+}
+.tool-chip-size { display: block; font-weight: 400; font-size: 0.75rem; color: var(--color-text-muted); font-variant-numeric: tabular-nums; }
+.tool-chip-status { font-size: 0.8125rem; font-weight: 600; text-align: right; white-space: nowrap; }
+.tool-chip.is-fit .tool-chip-status { color: #1E8A4C; }
+.tool-chip.is-over .tool-chip-status { color: #C0303C; }
+[data-theme="dark"] .tool-chip.is-fit .tool-chip-status { color: #4CC38A; }
+[data-theme="dark"] .tool-chip.is-over .tool-chip-status { color: #FF7B84; }
+.tool-chip-bar { height: 6px; border-radius: 999px; background: var(--color-border); overflow: hidden; }
+.tool-chip-fill { display: block; height: 100%; border-radius: inherit; background: #1E8A4C; transition: width 0.25s ease; }
+.tool-chip.is-over .tool-chip-fill { background: #C0303C; }
+[data-theme="dark"] .tool-chip-fill { background: #4CC38A; }
+[data-theme="dark"] .tool-chip.is-over .tool-chip-fill { background: #FF7B84; }
+@media (max-width: 520px) {
+   .tool-chip { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name status" "bar bar"; gap: 0.35rem 0.75rem; }
+   .tool-chip-name { grid-area: name; }
+   .tool-chip-status { grid-area: status; }
+   .tool-chip-bar { grid-area: bar; }
+}
+.tool-chip.is-over { opacity: 0.8; }
+
+/* Hex output and the raw-bytes disclosure */
+.tool-hex-details, .tool-raw {
+   margin-top: 1rem;
+   border: 1px solid var(--color-border);
+   border-radius: var(--radius);
+   background: var(--color-bg);
+}
+.tool-raw { margin-top: 0.75rem; }
+.tool-hex-details summary, .tool-raw summary {
+   padding: 0.6rem 0.8rem;
+   cursor: pointer;
+   font-weight: 600;
+   font-size: 0.875rem;
+   color: var(--color-text-secondary);
+}
+.tool-hex,
+.marketing-page .tool-hex {
+   display: block;
+   padding: 0 0.8rem 0.8rem;
+   font-family: var(--font-mono);
+   font-size: 0.8125rem;
+   line-height: 1.6;
+   color: var(--color-text);
+   /* Wrap between bytes ("6F"), never inside one. */
+   word-break: normal;
+   overflow-wrap: anywhere;
+   background: none;
+   border-radius: 0;
+}
+.tool-hex-details .tool-hex-link { display: inline-block; margin: 0 0.8rem 0.8rem; font-size: 0.875rem; }
+.tool-hex-input {
+   min-height: 8rem;
+   font-family: var(--font-mono);
+   font-size: 0.875rem;
+   line-height: 1.6;
+   resize: vertical;
+}
+
+.tool-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-top: 1rem; }
+.tool-actions[hidden] { display: none; }
+.tool-link-button {
+   border: 0;
+   padding: 0.4rem 0;
+   background: none;
+   color: var(--color-link);
+   font: inherit;
+   font-weight: 600;
+   cursor: pointer;
+}
+.tool-link-button:hover { text-decoration: underline; }
+.tool-status { margin: 0.75rem 0 0; font-size: 0.875rem; color: var(--color-text-secondary); min-height: 1.3em; }
+
+/* --- Phone check ------------------------------------------------------------ */
+.tool-card [data-panel] { display: none; }
+.tool-card[data-state="generic"] [data-panel="generic"],
+.tool-card[data-state="android-chrome"] [data-panel="android-chrome"],
+.tool-card[data-state="testing"] [data-panel="testing"],
+.tool-card[data-state="yes"] [data-panel="yes"],
+.tool-card[data-state="off"] [data-panel="off"],
+.tool-card[data-state="none"] [data-panel="none"],
+.tool-card[data-state="blocked"] [data-panel="blocked"],
+.tool-card[data-state="android-other"] [data-panel="android-other"],
+.tool-card[data-state="iphone"] [data-panel="iphone"],
+.tool-card[data-state="ipad"] [data-panel="ipad"],
+.tool-card[data-state="desktop"] [data-panel="desktop"] { display: block; }
+.tool-verdict { text-align: center; max-width: 34rem; margin: 0 auto; }
+.tool-verdict-icon {
+   display: inline-grid;
+   place-items: center;
+   width: 3.5rem;
+   height: 3.5rem;
+   margin-bottom: 0.75rem;
+   border-radius: 50%;
+   background: var(--color-link-light);
+   color: var(--color-link);
+}
+.tool-verdict-icon svg { width: 1.75rem; height: 1.75rem; }
+.tool-verdict-icon.is-yes { background: rgba(30, 138, 76, 0.12); color: #1E8A4C; }
+.tool-verdict-icon.is-no { background: rgba(192, 48, 60, 0.12); color: #C0303C; }
+[data-theme="dark"] .tool-verdict-icon.is-yes { color: #4CC38A; }
+[data-theme="dark"] .tool-verdict-icon.is-no { color: #FF7B84; }
+.page-section .tool-verdict-title {
+   margin: 0 0 0.5rem;
+   font-family: var(--font-heading);
+   font-weight: 700;
+   font-size: clamp(1.375rem, 2.6vw, 1.75rem);
+   line-height: 1.2;
+   color: var(--color-text);
+}
+.page-section .tool-verdict p { margin: 0 auto 0.75rem; }
+.tool-verdict .landing-store-buttons { justify-content: center; margin-top: 1rem; }
+.tool-verdict .nfc-reader-radar { margin: 0.5rem auto 1rem; }
+.tool-verdict-qr { display: block; width: 168px; height: 168px; margin: 0.5rem auto 1rem; border-radius: 8px; }
+.tool-verdict ol { text-align: left; display: inline-block; margin: 0 auto 0.75rem; }
+
+/* --- NDEF decoder results --------------------------------------------------- */
+.tool-decode { margin-top: 1.25rem; }
+.tool-decode[hidden] { display: none; }
+.page-section .tool-decode-source { margin: 0 0 0.25rem; font-size: 0.875rem; color: var(--color-text-muted); }
+.page-section .tool-decode-summary { margin: 0 0 1rem; font-weight: 600; color: var(--color-text); }
+.page-section .tool-decode-fit { margin: 1rem 0 0; font-size: 0.9rem; }
+.tool-record {
+   padding: 1rem;
+   border: 1px solid var(--color-border);
+   border-radius: var(--radius);
+   background: var(--color-bg);
+}
+.tool-record + .tool-record { margin-top: 0.75rem; }
+.page-section .tool-record-head { display: flex; gap: 0.6rem; align-items: baseline; margin: 0 0 0.35rem; }
+.tool-record-num { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--color-text-muted); }
+.tool-record-kind { font-family: var(--font-heading); font-weight: 700; color: var(--color-text); }
+.page-section .tool-record-value { display: block; margin: 0 0 0.75rem; font-size: 1.0625rem; color: var(--color-text); word-break: break-word; }
+.page-section .tool-record-value.is-muted { color: var(--color-text-muted); font-size: 0.9rem; }
+.tool-record-nested { margin: 0 0 0.75rem; padding-left: 0.75rem; border-left: 2px solid var(--color-border); }
+.tool-record-nested .tool-record { background: var(--color-bg-card); }
+.tool-fields { display: grid; gap: 0.2rem; }
+.tool-field { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 0.75rem; font-size: 0.85rem; }
+@media (max-width: 520px) { .tool-field { grid-template-columns: 1fr; gap: 0; margin-bottom: 0.35rem; } }
+.tool-field-label { color: var(--color-text-muted); }
+.tool-field-value { color: var(--color-text); word-break: break-word; }
+.tool-field-value.is-mono { font-family: var(--font-mono); font-size: 0.8125rem; }
+.tool-record-pre {
+   margin: 0.75rem 0 0;
+   padding: 0.75rem;
+   border-radius: var(--radius);
+   background: var(--color-bg-card);
+   border: 1px solid var(--color-border);
+   font-family: var(--font-mono);
+   font-size: 0.8rem;
+   white-space: pre-wrap;
+   word-break: break-word;
+   color: var(--color-text);
+}
+
+/* --- Business card QR code ---------------------------------------------------- */
+.tool-qr-panel { text-align: center; }
+.tool-qr-out {
+   width: min(100%, 300px);
+   aspect-ratio: 1;
+   margin: 0 auto;
+   padding: 0.75rem;
+   border-radius: var(--radius-lg);
+   background: #FFFFFF; /* a QR code is always dark on light, in either theme */
+   border: 1px solid var(--color-border);
+}
+.tool-qr-out:empty { background: var(--color-bg); }
+.tool-qr-out svg { display: block; width: 100%; height: 100%; }
+.page-section .tool-qr-info { margin: 0.9rem auto 0; font-size: 0.875rem; color: var(--color-text-muted); max-width: 22rem; }
+.tool-qr-panel .tool-actions { justify-content: center; }
+
+/* --- Email signature ---------------------------------------------------------- */
+.tool-sig-preview {
+   padding: 1.25rem;
+   border-radius: var(--radius);
+   border: 1px solid var(--color-border);
+   background: #FFFFFF; /* mail is read on white: preview it there in either theme */
+   overflow-x: auto;
+}
+.tool-sig-preview a { border-bottom: 0; }
+.tool-color { display: flex; align-items: center; gap: 0.6rem; }
+.tool-color input[type="color"] {
+   width: 2.75rem;
+   height: 2.25rem;
+   padding: 0.15rem;
+   border: 1px solid var(--color-border);
+   border-radius: var(--radius);
+   background: var(--color-bg);
+   cursor: pointer;
+}
+
+/* --- /tools/ index ------------------------------------------------------------- */
+.tool-index-card .nfc-feature-icon { margin-bottom: 0.9rem; }
+.tool-index-card .tool-index-go {
+   margin-top: auto;
+   padding-top: 0.9rem;
+   font-weight: 600;
+   font-size: 0.9rem;
+   color: var(--color-link);
+}
+
+/* Reference tables on tool pages (blog.css only styles them inside a post). */
+.page-section .table-scroll { overflow-x: auto; margin-bottom: 1.25rem; }
+.page-section .table-scroll table {
+   width: 100%;
+   border-collapse: collapse;
+   font-size: 0.9375rem;
+   background: var(--color-bg-card);
+   border: 1px solid var(--color-border);
+   border-radius: var(--radius-lg);
+   overflow: hidden;
+}
+.page-section .table-scroll th,
+.page-section .table-scroll td {
+   padding: 0.65rem 0.9rem;
+   text-align: left;
+   border-bottom: 1px solid var(--color-border);
+   color: var(--color-text-secondary);
+   font-variant-numeric: tabular-nums;
+}
+.page-section .table-scroll th { font-weight: 700; color: var(--color-text); background: var(--color-bg); white-space: nowrap; }
+.page-section .table-scroll tr:last-child td { border-bottom: 0; }
+.page-section .table-scroll td:first-child { font-weight: 600; color: var(--color-text); }
+
+/* Labels after the first field of a stacked form */
+.tool-label-spaced { margin-top: 0.85rem; }
+.tool-check { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.9rem; font-size: 0.9rem; color: var(--color-text-secondary); cursor: pointer; }
+.tool-check input { width: 1.05rem; height: 1.05rem; accent-color: var(--color-link); }
+.tool-card .nfc-reader-input:disabled { opacity: 0.5; }
+
+/* --- Paper vs digital cost ----------------------------------------------------
+   Built from the partner earnings calculator (.partner-calc in marketing.css) and the
+   design kit's choice chips; only the differences live here. */
+.page-section.tool-stage > .partner-calc { margin-top: clamp(-3.5rem, -5vw, -2rem); position: relative; }
+.tool-cost .partner-result.is-highlight { border-color: var(--color-link); }
+.tool-cost .partner-result p.partner-fine { margin-top: 0.35rem; }
+.tool-cost .partner-slider .partner-fine { margin: 0.25rem 0 0; }
+.tool-cost .partner-slider .choice-chips { margin-bottom: 0.35rem; }
+.tool-cost .partner-breakdown .is-total.is-saving dd { color: #1E8A4C; }
+[data-theme="dark"] .tool-cost .partner-breakdown .is-total.is-saving dd { color: #4CC38A; }

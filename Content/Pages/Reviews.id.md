@@ -17,10 +17,10 @@ description: "Baca apa yang dikatakan orang tentang NFC.cool - ulasan bintang 5 
 Setiap kutipan di bawah ini adalah ulasan nyata, ditampilkan dengan nama pengguna pengulas. Beberapa ditulis dalam bahasa lain dan diterjemahkan ke dalam bahasa Inggris (ditandai sebagai terjemahan) - cari nama penggunanya di toko untuk menemukan versi aslinya.
 
 <div class="landing-store-buttons">
-<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-reviews-en&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-reviews-id&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/AppStore.svg" alt="Download on the App Store" width="156" height="52"/>
 </a>
-<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-reviews-en" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-reviews-id" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/GooglePlay.svg" alt="Get it on Google Play" width="173" height="52"/>
 </a>
 </div>
@@ -203,9 +203,9 @@ Setiap kutipan di bawah ini adalah ulasan nyata, ditampilkan dengan nama penggun
 
 Jika Anda telah menggunakan NFC.cool dan punya waktu sebentar, penilaian App Store yang singkat sangat membantu - dan itu adalah satu-satunya sinyal yang tidak memerlukan analitik.
 
-- [Beri penilaian NFC.cool Tools di App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-reviews-en&mt=8)
-- [Beri penilaian NFC.cool Business Card di App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-reviews-en&mt=8)
-- [Beri penilaian NFC.cool Tools di Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-reviews-en)
+- [Beri penilaian NFC.cool Tools di App Store](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-reviews-id&mt=8)
+- [Beri penilaian NFC.cool Business Card di App Store](https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=web-reviews-id&mt=8)
+- [Beri penilaian NFC.cool Tools di Google Play](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-reviews-id)
 
 Terima kasih telah menjadi bagian dari ini.
 

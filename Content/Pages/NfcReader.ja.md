@@ -134,19 +134,19 @@ image: "/assets/images/og-landing-v2.webp"
 <span class="nfc-reader-badge is-muted">iPhone</span>
 <p class="nfc-reader-title">iPhoneではブラウザのNFCを利用できません</p>
 <p class="nfc-reader-lead">AppleはどのブラウザにもNFCチップへのアクセスを許可していません。そこで、iPhoneでタグを読み書きできるよう、私が無料のNFC.coolアプリを作りました。</p>
-<div class="landing-store-buttons"><a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-ios-en&mt=8" class="landing-store-button is-apple" aria-label="App Storeでダウンロード" target="_blank" rel="noopener nofollow sponsored"><img src="/assets/theme/images/AppStore.svg" alt="App StoreでNFC.coolをダウンロード" width="156" height="52"/></a></div>
+<div class="landing-store-buttons"><a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-ios-ja&mt=8" class="landing-store-button is-apple" aria-label="App Storeでダウンロード" target="_blank" rel="noopener nofollow sponsored"><img src="/assets/theme/images/AppStore.svg" alt="App StoreでNFC.coolをダウンロード" width="156" height="52"/></a></div>
 </div>
 <div class="nfc-reader-panel" data-panel="android-other">
 <span class="nfc-reader-badge is-muted">Chromeで開く</span>
 <p class="nfc-reader-title">ここでスキャンするにはChromeに切り替えてください</p>
 <p class="nfc-reader-lead">お使いの端末はAndroidなので、ブラウザでの読み書きは利用できます。ただしChromeが必要です。このページをChromeで開くと、リーダーが有効になります。</p>
-<div class="landing-store-buttons"><a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-android-en" class="landing-store-button is-google" aria-label="Google Playで入手" target="_blank" rel="noopener nofollow sponsored"><img src="/assets/theme/images/GooglePlay.svg" alt="Google PlayでNFC.coolを入手" width="173" height="52"/></a></div>
+<div class="landing-store-buttons"><a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-android-ja" class="landing-store-button is-google" aria-label="Google Playで入手" target="_blank" rel="noopener nofollow sponsored"><img src="/assets/theme/images/GooglePlay.svg" alt="Google PlayでNFC.coolを入手" width="173" height="52"/></a></div>
 </div>
 <div class="nfc-reader-panel" data-panel="desktop">
 <span class="nfc-reader-badge is-muted">AndroidとChromeのみ</span>
 <img class="nfc-reader-qr" src="/assets/images/nfc-reader-qr.svg" alt="このページをスマートフォンで開くQRコード" width="188" height="188"/>
 <p class="nfc-reader-lead">Androidスマートフォンでこれをスキャンすると、その端末でリーダーが開きます。ブラウザでのNFCにはAndroidのChromeが必要です。</p>
-<p class="nfc-reader-fineprint">iPhoneをお使いですか？ <a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-en&mt=8" target="_blank" rel="noopener nofollow sponsored">NFC.coolアプリを入手</a>。</p>
+<p class="nfc-reader-fineprint">iPhoneをお使いですか？ <a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-ja&mt=8" target="_blank" rel="noopener nofollow sponsored">NFC.coolアプリを入手</a>。</p>
 </div>
 </div>
 </div>
@@ -166,10 +166,10 @@ image: "/assets/images/og-landing-v2.webp"
 アプリならiPhoneでもAndroidでも、あらゆるNFCタグの読み取りと書き込みができます。
 
 <div class="landing-store-buttons">
-<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-hero-ios-en&mt=8" class="landing-store-button is-apple" aria-label="App Storeでダウンロード" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-hero-ios-ja&mt=8" class="landing-store-button is-apple" aria-label="App Storeでダウンロード" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/AppStore.svg" alt="App StoreでNFC.coolをダウンロード" width="156" height="52"/>
 </a>
-<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-hero-android-en" class="landing-store-button is-google" aria-label="Google Playで入手" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-hero-android-ja" class="landing-store-button is-google" aria-label="Google Playで入手" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/GooglePlay.svg" alt="Google PlayでNFC.coolを入手" width="173" height="52"/>
 </a>
 </div>
@@ -182,20 +182,20 @@ image: "/assets/images/og-landing-v2.webp"
 
 <div class="page-cards-grid">
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">01</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
 <h3>Androidスマートフォンで開く</h3>
 <p>このページをAndroidスマートフォンのChromeで開いてください。ChromeにはWeb NFCという機能があり、ウェブサイトがスマートフォンのNFCチップとやり取りできます。それがこのページの仕組みのすべてです。</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">02</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3-4 4 4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg></span>
 <h3>読み取りか書き込みを選ぶ</h3>
 <p>読み取りでは、タグに保存されているすべての内容を確認できます。書き込みでは、リンクや短いテキストをタグに記録できます。初回にChromeへNFCの許可を求めますが、その回答は記憶されます。</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">03</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"/><path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"/><path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"/><path d="M16.37 2a20.16 20.16 0 0 1 0 20"/></svg></span>
 <h3>タグをスマートフォンに当てる</h3>
 <p>タグをスマートフォンの上部に当ててください。デコードや書き込みはその場でお使いの端末上で行われます。私が中身を見ることはなく、何もアップロードされず、何も保存されません。</p>
 </article>
@@ -281,13 +281,43 @@ image: "/assets/images/og-landing-v2.webp"
 AppleはすべてのiOSブラウザでNFCをブロックしているため、どのウェブサイトもiPhoneやiPadでタグを読み書きできません。NFC.coolアプリはAndroidと同じように、それをネイティブにこなします。
 
 <div class="landing-store-buttons">
-<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-ios-en&mt=8" class="landing-store-button is-apple" aria-label="App Storeでダウンロード" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-nfc-reader-ios-ja&mt=8" class="landing-store-button is-apple" aria-label="App Storeでダウンロード" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/AppStore.svg" alt="App StoreでNFC.coolをダウンロード" width="156" height="52"/>
 </a>
-<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-android-en" class="landing-store-button is-google" aria-label="Google Playで入手" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-nfc-reader-android-ja" class="landing-store-button is-google" aria-label="Google Playで入手" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/GooglePlay.svg" alt="Google PlayでNFC.coolを入手" width="173" height="52"/>
 </a>
 </div>
+
+</section>
+
+<section class="page-section">
+
+## そのほかの無料NFCツール
+
+<div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/ja/tools/nfc-tag-size-calculator/">
+<h3>NFCタグ容量計算ツール</h3>
+<p>タグを買う前に、リンク、連絡先、Wi-FiネットワークがNTAG213、NTAG215、NTAG216に入るかどうかを確認できます。</p>
+<span class="tool-index-go">最適なタグを探す</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/ja/tools/does-my-phone-have-nfc/">
+<h3>スマホのNFC対応チェック</h3>
+<p>お使いのスマホでこのリーダーが使えるかわからないときは、NFCがあるか、オンになっているかをこのチェックで確認できます。</p>
+<span class="tool-index-go">スマホを確認する</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/ja/tools/ndef-decoder/">
+<h3>NDEFデコーダー</h3>
+<p>タグやメモリダンプの生バイトを貼り付けると、すべてのレコードを読み解いて表示します。</p>
+<span class="tool-index-go">バイトをデコードする</span>
+</a>
+
+</div>
+
+[無料ツールをすべて見る](/ja/tools/)
 
 </section>
 

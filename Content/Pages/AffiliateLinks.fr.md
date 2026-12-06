@@ -113,7 +113,7 @@ Les iPad et les Mac n'ont pas de puce NFC, et certaines cartes de transport, com
 
 <article class="page-card">
 <h3>NTAG213</h3>
-<p>Moins cher, mais seulement 144 octets d'espace inscriptible. Vite saturé pour tout ce qui dépasse une URL courte. Épargnez-vous les ennuis et payez 20 % de plus pour du NTAG216.</p>
+<p>Moins cher, mais seulement 144 octets d'espace inscriptible. Vite saturé pour tout ce qui dépasse une URL courte (<a href="/fr/tools/nfc-tag-size-calculator/">vérifiez ce qui tient dessus</a>). Épargnez-vous les ennuis et payez 20 % de plus pour du NTAG216.</p>
 </article>
 
 <article class="page-card">
@@ -143,10 +143,10 @@ Les iPad et les Mac n'ont pas de puce NFC, et certaines cartes de transport, com
 Ouvrez NFC.cool Tools, touchez **Écrire**, choisissez un type de contenu (URL, carte de visite, Wi-Fi, automatisation), placez un tag vierge en haut de votre téléphone, c'est fait. L'app gère l'encodage, la correction d'erreurs et (en option) le verrouillage permanent pour que le tag ne puisse pas être réécrit.
 
 <div class="landing-store-buttons">
-<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-affiliate-links-en&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=web-affiliate-links-fr&mt=8" class="landing-store-button is-apple" aria-label="Download on the App Store" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/AppStore.svg" alt="Download on the App Store" width="156" height="52"/>
 </a>
-<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-affiliate-links-en" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
+<a href="https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dweb%26utm_campaign%3Dweb-affiliate-links-fr" class="landing-store-button is-google" aria-label="Get it on Google Play" target="_blank" rel="noopener nofollow sponsored">
 <img src="/assets/theme/images/GooglePlay.svg" alt="Get it on Google Play" width="173" height="52"/>
 </a>
 </div>

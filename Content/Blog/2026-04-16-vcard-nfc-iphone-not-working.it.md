@@ -141,7 +141,7 @@ Solo con un'app di lettura NFC installata. Sia [NFC.cool Tools](https://apps.app
 
 **Quali tag NFC vanno meglio per i biglietti da visita digitali?**
 
-Vanno benissimo gli NTAG213 e gli NTAG215. Sul tag finisce solo un URL, quindi di memoria ne serve poca.
+Vanno benissimo gli NTAG213 e gli NTAG215. Sul tag finisce solo un URL, quindi di memoria ne serve poca: il mio [calcolatore della memoria dei tag](/it/tools/nfc-tag-size-calculator/) ti mostra i byte esatti del tuo link.
 
 **Posso scrivere i tag NFC con l'iPhone?**
 

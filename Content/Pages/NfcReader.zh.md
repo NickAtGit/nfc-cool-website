@@ -180,20 +180,20 @@ image: "/assets/images/og-landing-v2.webp"
 
 <div class="page-cards-grid">
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">01</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
 <h3>在 Android 手机上打开</h3>
 <p>用 Android 手机上的 Chrome 打开本页面。Chrome 有一项叫做 Web NFC 的功能，让网站能与手机的 NFC 芯片对话，这正是本页面背后的整套引擎。</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">02</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3-4 4 4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg></span>
 <h3>选择读取或写入</h3>
 <p>读取会向你显示标签里存储的一切。写入会把一个链接或一小段文本放到标签上。我会在第一次时向 Chrome 申请 NFC 权限，它会记住你的回答。</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">03</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"/><path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"/><path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"/><path d="M16.37 2a20.16 20.16 0 0 1 0 20"/></svg></span>
 <h3>把标签贴近手机</h3>
 <p>把标签贴到手机顶部。我会就地在你的设备上完成解码或写入，我永远看不到它，没有任何内容被上传，也没有任何内容被存储。</p>
 </article>
@@ -286,6 +286,36 @@ Apple 在所有 iOS 浏览器中都封锁了 NFC，因此没有任何网站能�
 <img src="/assets/theme/images/GooglePlay.svg" alt="在 Google Play 获取 NFC.cool" width="173" height="52"/>
 </a>
 </div>
+
+</section>
+
+<section class="page-section">
+
+## 更多免费 NFC 工具
+
+<div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/zh/tools/nfc-tag-size-calculator/">
+<h3>NFC 标签容量计算器</h3>
+<p>买标签之前，先看看你的链接、联系人或 Wi-Fi 网络放不放得进 NTAG213、NTAG215 或 NTAG216。</p>
+<span class="tool-index-go">找到合适的标签</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/zh/tools/does-my-phone-have-nfc/">
+<h3>我的手机有 NFC 吗？</h3>
+<p>不确定读取器能不能在你的手机上用？这个检测会告诉你手机有没有 NFC，以及它是否已开启。</p>
+<span class="tool-index-go">检查我的手机</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/zh/tools/ndef-decoder/">
+<h3>NDEF 解码器</h3>
+<p>粘贴标签或内存转储中的原始字节，把每一条记录都看个清楚。</p>
+<span class="tool-index-go">解码字节</span>
+</a>
+
+</div>
+
+[查看所有免费工具](/zh/tools/)
 
 </section>
 

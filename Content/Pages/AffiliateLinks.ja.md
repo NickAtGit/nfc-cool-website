@@ -113,7 +113,7 @@ iPadとMacにはNFCチップがありません。また、シンガポールのE
 
 <article class="page-card">
 <h3>NTAG213</h3>
-<p>安価ですが、書き込み容量は144バイトのみ。短いURL1本でほぼ一杯になります。20%多く払ってNTAG216にしましょう。</p>
+<p>安価ですが、書き込み容量は144バイトのみ。短いURL1本でほぼ一杯になります(<a href="/ja/tools/nfc-tag-size-calculator/">何が入るか確認する</a>)。20%多く払ってNTAG216にしましょう。</p>
 </article>
 
 <article class="page-card">

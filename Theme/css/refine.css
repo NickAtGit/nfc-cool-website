@@ -433,7 +433,6 @@ html.is-theme-fading *::after {
    .page-hero:has(> .promo-pill) { padding-top: calc(clamp(4rem, 9vw, 7rem) + 3.5rem); }
    .page-hero > .promo-pill { top: 1rem; padding-inline: 1rem; font-size: 0.9375rem; }
    .promo-pill a { gap: 0.6rem; }
-   .promo-pill-lead { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
    .promo-pill a, .promo-pill a:hover, .promo-pill a:active { transition: none; transform: none; }

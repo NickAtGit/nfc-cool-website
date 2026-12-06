@@ -113,7 +113,7 @@ iPad 和 Mac 没有 NFC 芯片，而有些交通卡，比如新加坡的 EZ-Link
 
 <article class="page-card">
 <h3>NTAG213</h3>
-<p>更便宜，但只有 144 字节可写空间。除了一个短网址之外，再多放点东西就会很快写满。省心一点，多花 20% 买 NTAG216 吧。</p>
+<p>更便宜，但只有 144 字节可写空间。除了一个短网址之外，再多放点东西就会很快写满（<a href="/zh/tools/nfc-tag-size-calculator/">看看放得下什么</a>）。省心一点，多花 20% 买 NTAG216 吧。</p>
 </article>
 
 <article class="page-card">

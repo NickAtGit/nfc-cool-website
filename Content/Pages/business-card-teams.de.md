@@ -66,7 +66,7 @@ Wie wir mit den Daten deines Teams und den gesammelten Leads umgehen, steht in d
 
 ## Was es kostet
 
-Teams zahlen pro Person, jährlich oder monatlich.
+Teams zahlen pro Person, jährlich oder monatlich. Wie sich das mit dem vergleicht, was dein Team für Papierkarten ausgibt, zeigt dir der [Visitenkarten-Kostenrechner](/de/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} pro Person im Jahr</h3><p>Oder {{PRICE:seat:month}} im Monat. Bei jährlicher Zahlung sparst du {{PRICE:seat:saving}} pro Person.</p></article>

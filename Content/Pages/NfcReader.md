@@ -180,20 +180,20 @@ The full app reads and writes any NFC tag on iPhone and Android.
 
 <div class="page-cards-grid">
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">01</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
 <h3>Open it on an Android phone</h3>
 <p>Open this page in Chrome on an Android phone. Chrome has a feature called Web NFC that lets a website talk to the phone's NFC chip - that is the whole engine behind this page.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">02</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3-4 4 4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg></span>
 <h3>Pick Read or Write</h3>
 <p>Reading shows you everything stored on a tag. Writing puts a link or a short piece of text onto one. I ask Chrome for NFC permission the first time, and it remembers your answer.</p>
 </article>
 
-<article class="page-card nfc-step">
-<span class="landing-feature-num">03</span>
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"/><path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"/><path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"/><path d="M16.37 2a20.16 20.16 0 0 1 0 20"/></svg></span>
 <h3>Hold a tag to your phone</h3>
 <p>Touch the tag to the top of your phone. I decode or write it right there on your device - I never see it, nothing is uploaded, and nothing is stored.</p>
 </article>
@@ -286,6 +286,36 @@ Apple blocks NFC in every iOS browser, so no website can read or write tags on a
 <img src="/assets/theme/images/GooglePlay.svg" alt="Get NFC.cool on Google Play" width="173" height="52"/>
 </a>
 </div>
+
+</section>
+
+<section class="page-section">
+
+## More Free NFC Tools
+
+<div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/tools/nfc-tag-size-calculator/">
+<h3>NFC Tag Size Calculator</h3>
+<p>See whether your link, contact or Wi-Fi network fits on an NTAG213, NTAG215 or NTAG216 before you buy tags.</p>
+<span class="tool-index-go">Find the right tag</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/tools/does-my-phone-have-nfc/">
+<h3>Does My Phone Have NFC?</h3>
+<p>Not sure the reader can work on your phone? This check tells you whether it has NFC and whether it is on.</p>
+<span class="tool-index-go">Check my phone</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/tools/ndef-decoder/">
+<h3>NDEF Decoder</h3>
+<p>Paste raw bytes from a tag or a memory dump and see every record spelled out.</p>
+<span class="tool-index-go">Decode bytes</span>
+</a>
+
+</div>
+
+[See all free tools](/tools/)
 
 </section>
 

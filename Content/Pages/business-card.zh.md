@@ -42,7 +42,7 @@ NFC.cool Business Card 是装在手机里的免费电子名片和 NFC 名片，�
 
 ## 什么是电子名片？
 
-电子名片就是一个装着你联系方式的链接：姓名、职位、电话、邮箱、网站和社交账号，都放在同一个页面上。不用再递纸质名片，只要 NFC 轻轻一触或出示二维码，对方点一下就能把你存进通讯录，而且不需要安装任何 App。换了号码或职位，只需改一次名片，你分享出去的每个标签和二维码都会显示最新信息。
+电子名片就是一个装着你联系方式的链接：姓名、职位、电话、邮箱、网站和社交账号，都放在同一个页面上。不用再递纸质名片，只要 NFC 轻轻一触或出示二维码，对方点一下就能把你存进通讯录，而且不需要安装任何 App。换了号码或职位，只需改一次名片，你分享出去的每个标签和二维码都会显示最新信息。把这个链接也放进你的邮件里：我的免费[邮件签名生成器](/zh/tools/email-signature-generator/)会帮你做好签名。
 
 </section>
 
@@ -213,7 +213,7 @@ NFC.cool Business Card 是装在手机里的免费电子名片和 NFC 名片，�
 
 ## 团队电子名片
 
-个人名片属于一个人。而在团队中，名片属于公司，它们能做的事也因此不同。进一步了解[团队电子名片](/zh/business-card/teams/)。
+个人名片属于一个人。而在团队中，名片属于公司，它们能做的事也因此不同。进一步了解[团队电子名片](/zh/business-card/teams/)。想知道你的团队现在在纸质名片上花了多少钱，可以试试[名片成本计算器](/zh/tools/business-card-cost-calculator/)。
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>所有线索，一个收件箱</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>团队收集的每条线索都进入同一个共享收件箱。看清归谁负责、进展如何，分配给合适的人，还能全部导出为电子表格。</p></article>

@@ -141,7 +141,7 @@ Nur mit einer NFC-Reader-App. [NFC.cool Tools](https://apps.apple.com/app/apple-
 
 **Welche NFC-Tags eignen sich am besten für digitale Visitenkarten?**
 
-Jeder NTAG213 oder NTAG215 reicht völlig. Auf den Tag kommt nur eine URL, viel Speicher brauchst du also nicht.
+Jeder NTAG213 oder NTAG215 reicht völlig. Auf den Tag kommt nur eine URL, viel Speicher brauchst du also nicht: Mein [NFC-Tag-Größenrechner](/de/tools/nfc-tag-size-calculator/) zeigt dir die genauen Bytes für deine.
 
 **Kann ich NFC-Tags mit dem iPhone beschreiben?**
 

@@ -49,7 +49,7 @@ Se dovessi sceglierne uno solo, per la maggior parte dei progetti l'**NTAG216** 
 - **NTAG215** (504 byte) - Basta per le schede contatto, le credenziali Wi-Fi e più record insieme.
 - **NTAG216** (888 byte) - Il migliore a tutto tondo. Ha il margine più ampio per schede contatto, credenziali Wi-Fi e contenuti lunghi come le vCard dettagliate: è quello che consiglio per quasi tutti i progetti.
 
-Se hai dei dubbi, parti da una confezione assortita di adesivi NTAG216 e non pensarci troppo: coprono il 90% dei casi. Per la panoramica chip per chip, compresi i tipi che gli iPhone digeriscono meglio, ho scritto [una guida ai tipi di tag NFC per iPhone](/it/blog/nfc-tag-types-for-iphones/).
+Se hai dei dubbi, parti da una confezione assortita di adesivi NTAG216 e non pensarci troppo: coprono il 90% dei casi. Per la panoramica chip per chip, compresi i tipi che gli iPhone digeriscono meglio, ho scritto [una guida ai tipi di tag NFC per iPhone](/it/blog/nfc-tag-types-for-iphones/). Per capire se il tuo link o il tuo contatto ci sta su un chip più piccolo, il mio [calcolatore della memoria dei tag NFC](/it/tools/nfc-tag-size-calculator/) conta i byte esatti.
 
 ### 3. Un'app per scrivere i tag
 

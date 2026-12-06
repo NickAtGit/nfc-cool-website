@@ -39,7 +39,7 @@ Ed è questo che rende i tag così comodi da avere intorno:
 - **Minuscoli**: più piccoli di una moneta, più sottili di una carta di credito
 - **Longevi**: un tag decente supera i dieci anni
 
-Ogni tag ha a disposizione una piccola quantità di memoria. Ci puoi mettere un URL, i dati di un contatto, le credenziali del Wi-Fi, del testo semplice oppure istruzioni che dicono al telefono che lo legge come comportarsi.
+Ogni tag ha a disposizione una piccola quantità di memoria ([il calcolatore della memoria dei tag](/it/tools/nfc-tag-size-calculator/) ti mostra quanta ne serve al tuo contenuto). Ci puoi mettere un URL, i dati di un contatto, le credenziali del Wi-Fi, del testo semplice oppure istruzioni che dicono al telefono che lo legge come comportarsi.
 
 ### Che differenza c'è tra NFC e RFID?
 

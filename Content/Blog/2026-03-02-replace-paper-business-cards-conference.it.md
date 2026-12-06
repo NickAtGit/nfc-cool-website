@@ -214,7 +214,7 @@ Tutti gli iPhone dall'iPhone 7 (2016) in poi e la stragrande maggioranza degli A
 
 ### Quanto costa rispetto alla stampa dei biglietti di carta?
 
-Su quasi tutte le piattaforme, NFC.cool compresa, un biglietto digitale di base è gratis. Una tessera o un adesivo NFC costano di solito tra i 5 e i 30 euro, una volta sola, e si riprogrammano a ogni evento. Dall'altra parte ci sono i 50-150 euro di ogni tiratura di biglietti di carta, che non si aggiornano e finiscono dritti nella raccolta differenziata.
+Su quasi tutte le piattaforme, NFC.cool compresa, un biglietto digitale di base è gratis. Una tessera o un adesivo NFC costano di solito tra i 5 e i 30 euro, una volta sola, e si riprogrammano a ogni evento. Dall'altra parte ci sono i 50-150 euro di ogni tiratura di biglietti di carta, che non si aggiornano e finiscono dritti nella raccolta differenziata. Per fare i conti per il tuo team, prova il mio [calcolatore del costo dei biglietti da visita](/it/tools/business-card-cost-calculator/), gratuito.
 
 ### E la privacy dei dati durante gli eventi?
 

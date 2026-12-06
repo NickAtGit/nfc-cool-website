@@ -49,7 +49,7 @@ ogDescription: "用 iPhone 写入 NFC 标签的分步指南：URL、Wi-Fi、联�
 - **NTAG215**（504 字节）：足够装下联系人名片、Wi-Fi 凭据和多条记录。
 - **NTAG216**（888 字节）：最全能的选手。对联系人名片、Wi-Fi 凭据，以及像详尽 vCard 这样较长的内容而言，留有最大的余量，是我对大多数项目的推荐。
 
-如果你拿不定主意，就从一包混装的 NTAG216 贴纸开始，别再纠结了：它们能搞定 90% 的使用场景。想要逐一了解每款芯片的完整介绍，包括 iPhone 实际偏爱哪些类型，我写过 [一份面向 iPhone 的 NFC 标签类型指南](/zh/blog/nfc-tag-types-for-iphones/)。
+如果你拿不定主意，就从一包混装的 NTAG216 贴纸开始，别再纠结了：它们能搞定 90% 的使用场景。想要逐一了解每款芯片的完整介绍，包括 iPhone 实际偏爱哪些类型，我写过 [一份面向 iPhone 的 NFC 标签类型指南](/zh/blog/nfc-tag-types-for-iphones/)。想确认你自己的链接或联系人能不能放进更小的芯片，我的 [NFC 标签容量计算器](/zh/tools/nfc-tag-size-calculator/)会算出确切的字节数。
 
 ### 3. 一款 NFC 写入 App
 

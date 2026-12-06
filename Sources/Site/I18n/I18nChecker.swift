@@ -193,7 +193,26 @@ enum I18nChecker {
          findings.append(.error(relPath, "contains untranslated scaffold TODO marker \(config.lint.todoMarker)"))
       }
       findings += self.lintQuoteStyle(text, relPath: relPath, lang: lang, kind: kind, config: config)
+      findings += self.lintCampaignIDs(text, relPath: relPath, lang: lang)
       return findings
+   }
+
+   /// Store links count installs per page and language through their campaign id: App Store
+   /// `ct=web-reviews-fr`, Google Play `utm_campaign%3Dweb-reviews-fr`. A translation copied from
+   /// the English page keeps `-en`, and its installs are then counted as English with nothing
+   /// visibly wrong (2026-12-06: 17 translated pages did exactly that). So every campaign id in a
+   /// file must end in that file's language.
+   private static func lintCampaignIDs(_ text: String, relPath: String, lang: String) -> [Finding] {
+      guard let regex = try? NSRegularExpression(pattern: #"(?:[?&]ct=|utm_campaign(?:%3D|=))([A-Za-z0-9_-]+)"#) else { return [] }
+      let range = NSRange(text.startIndex..., in: text)
+      var wrong: [String] = []
+      for match in regex.matches(in: text, range: range) {
+         guard let idRange = Range(match.range(at: 1), in: text) else { continue }
+         let id = String(text[idRange])
+         if !id.hasSuffix("-\(lang)"), !wrong.contains(id) { wrong.append(id) }
+      }
+      guard !wrong.isEmpty else { return [] }
+      return [.error(relPath, "store campaign id(s) not ending in -\(lang): \(wrong.joined(separator: ", "))")]
    }
 
    /// Flags ASCII `"` in the prose of a locale that has its own quotation

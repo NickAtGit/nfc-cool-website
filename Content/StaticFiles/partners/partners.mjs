@@ -4,7 +4,10 @@
 // like every other price on the site). The hero card's
 // rate and count come from the service. Without JS, or when either fails, the page keeps its
 // built text: 40% over a founding sentence with no number, and the United States example.
-import { priceFor, currencyFor, formatPrice } from '../prices/prices.mjs';
+import { priceFor, currencyFor, localNumber, money } from '../prices/prices.mjs';
+
+// Moved to prices.mjs so the /tools/ cost calculator shares them; still exported from here.
+export { localNumber, money };
 
 const FOUNDING_URL = 'https://business.nfc.cool/partners/founding.json';
 // The rates the calculator starts with, and keeps when the service's answer has none: 20% and the
@@ -72,33 +75,6 @@ const cents = n => Math.round(n * 100) / 100;
 export function seatShare(price) {
   const fee = cents(price * PARTNER_FEE);
   return { fee, base: cents(price - fee) };
-}
-
-// How each site language groups thousands and writes digits. Mirrors the build's
-// Sources/Site/Helpers/LocaleNumber.swift, so a figure the script writes looks like one the build
-// wrote. prices.json's formats leave grouping out because no price reaches four digits; the
-// calculator's yearly totals do.
-const NUMBER_STYLES = {
-  en: { grouping: ',' }, de: { grouping: '.' }, ja: { grouping: ',' }, pt: { grouping: '.' },
-  zh: { grouping: ',' }, id: { grouping: '.' }, es: { grouping: '.' }, fr: { grouping: ' ' },
-  ar: { grouping: '٬', digits: '٠١٢٣٤٥٦٧٨٩' }, it: { grouping: '.' }, tr: { grouping: '.' },
-  ru: { grouping: ' ' }, uk: { grouping: ' ' }, ko: { grouping: ',' },
-};
-const styleFor = locale => NUMBER_STYLES[String(locale || 'en').split(/[-_]/)[0].toLowerCase()] || NUMBER_STYLES.en;
-const groupRun = (run, sep) => run.replace(/(?<=.)(?=(?:.{3})+$)/gu, sep);
-
-// A whole number the way the page's language writes it: 1,200 (en), 1.200 (de), ١٬٢٠٠ (ar).
-export function localNumber(n, locale) {
-  const style = styleFor(locale);
-  const text = groupRun(String(Math.round(Math.abs(n))), style.grouping);
-  const signed = n < 0 ? `-${text}` : text;
-  return style.digits ? signed.replace(/[0-9]/g, d => style.digits[d]) : signed;
-}
-
-// A whole amount of money: prices.mjs's formatPrice (symbol side, digits), with thousands grouped.
-export function money(data, amount, currency, locale) {
-  const text = formatPrice(data, Math.round(amount), currency, locale);
-  return text.replace(/[0-9٠-٩]{4,}/u, run => groupRun(run, styleFor(locale).grouping));
 }
 
 // A tax rate in the page's own percent ("{n}%", "{n} %", "%{n}", "{n}٪"), with the language's

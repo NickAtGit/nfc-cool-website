@@ -141,7 +141,7 @@ Uniquement avec une application de lecture NFC installée. [NFC.cool Tools](http
 
 **Quels tags NFC conviennent le mieux aux cartes de visite numériques ?**
 
-N'importe quel tag NTAG213 ou NTAG215 fait parfaitement l'affaire. La donnée stockée n'est qu'une URL, vous n'avez donc pas besoin de beaucoup de mémoire.
+N'importe quel tag NTAG213 ou NTAG215 fait parfaitement l'affaire. La donnée stockée n'est qu'une URL, vous n'avez donc pas besoin de beaucoup de mémoire : mon [calculateur de taille de tag](/fr/tools/nfc-tag-size-calculator/) indique les octets exacts pour la vôtre.
 
 **Puis-je écrire des tags NFC avec mon iPhone ?**
 

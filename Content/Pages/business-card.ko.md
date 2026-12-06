@@ -43,7 +43,7 @@ NFC.cool Business Card는 휴대폰에 담는 무료 디지털 명함이자 NFC 
 
 ## 디지털 명함이란?
 
-디지털 명함은 연락처를 링크 하나에 담은 거예요. 이름, 직함, 전화번호, 이메일, 웹사이트, SNS 프로필이 한 페이지에 모여 있죠. 종이를 건네는 대신 NFC로 갖다 대거나 QR 코드를 보여 주면, 상대는 탭 한 번으로 연락처에 저장해요. 상대에게 앱은 필요 없어요. 번호나 직함이 바뀌면 명함을 한 번만 고치세요. 그동안 나눠 준 NFC 태그와 QR 코드가 모두 새 정보를 보여 줘요.
+디지털 명함은 연락처를 링크 하나에 담은 거예요. 이름, 직함, 전화번호, 이메일, 웹사이트, SNS 프로필이 한 페이지에 모여 있죠. 종이를 건네는 대신 NFC로 갖다 대거나 QR 코드를 보여 주면, 상대는 탭 한 번으로 연락처에 저장해요. 상대에게 앱은 필요 없어요. 번호나 직함이 바뀌면 명함을 한 번만 고치세요. 그동안 나눠 준 NFC 태그와 QR 코드가 모두 새 정보를 보여 줘요. 이메일에도 이 링크를 넣어 두세요. 제 무료 [이메일 서명 생성기](/ko/tools/email-signature-generator/)가 서명을 만들어 줘요.
 
 </section>
 
@@ -214,7 +214,7 @@ NFC.cool Business Card는 휴대폰에 담는 무료 디지털 명함이자 NFC 
 
 ## 팀을 위한 디지털 명함
 
-개인 명함은 한 사람의 것이에요. 팀에서는 명함이 회사의 것이 되고, 그래서 할 수 있는 일도 달라져요. 자세한 내용은 [팀을 위한 디지털 명함](/ko/business-card/teams/)에서 확인하세요.
+개인 명함은 한 사람의 것이에요. 팀에서는 명함이 회사의 것이 되고, 그래서 할 수 있는 일도 달라져요. 자세한 내용은 [팀을 위한 디지털 명함](/ko/business-card/teams/)에서 확인하세요. 지금 팀이 종이 명함에 얼마를 쓰는지 보려면 [명함 비용 계산기](/ko/tools/business-card-cost-calculator/)를 써 보세요.
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>모든 리드를 받은편지함 하나에</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>팀이 모은 리드는 모두 공유 연락처 받은편지함 하나에 들어와요. 누가 담당하고 어디까지 진행됐는지 보고, 알맞은 사람에게 맡기고, 전부 스프레드시트로 내보내세요.</p></article>

@@ -66,7 +66,7 @@ Come trattiamo i dati del team e i lead che raccoglie lo spiega l'[informativa s
 
 ## Quanto costa
 
-I team pagano a persona, all'anno o al mese.
+I team pagano a persona, all'anno o al mese. Per confrontare questa cifra con quello che il tuo team spende in biglietti di carta, prova il [calcolatore del costo dei biglietti da visita](/it/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} a persona all'anno</h3><p>Oppure {{PRICE:seat:month}} al mese. Pagando all'anno risparmi {{PRICE:seat:saving}} a persona.</p></article>

@@ -66,7 +66,7 @@ Single sign-on (SSO) dan sinkronisasi direktori (SCIM) ada di peta jalan kami. [
 
 ## Berapa biayanya
 
-Tim membayar per orang, tahunan atau bulanan.
+Tim membayar per orang, tahunan atau bulanan. Untuk membandingkannya dengan pengeluaran tim Anda untuk kartu kertas, coba [kalkulator biaya kartu nama](/id/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} per orang per tahun</h3><p>Atau {{PRICE:seat:month}} per bulan. Membayar tahunan menghemat {{PRICE:seat:saving}} per orang.</p></article>

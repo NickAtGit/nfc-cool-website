@@ -214,7 +214,7 @@ Alle iPhones seit dem iPhone 7 (2016) und die allermeisten Android-Handys ab 201
 
 ### Was kostet das im Vergleich zum Drucken?
 
-Eine einfache digitale Visitenkarte ist bei den meisten Anbietern kostenlos (auch bei NFC.cool). Eine physische NFC-Karte oder ein Sticker kostet in der Regel einmalig 5 bis 30 Euro und lässt sich für jedes Event neu beschreiben. Dagegen stehen 50 bis 150 Euro pro Druckauflage für Papierkarten, die sich nicht aktualisieren lassen und direkt im Altpapier landen.
+Eine einfache digitale Visitenkarte ist bei den meisten Anbietern kostenlos (auch bei NFC.cool). Eine physische NFC-Karte oder ein Sticker kostet in der Regel einmalig 5 bis 30 Euro und lässt sich für jedes Event neu beschreiben. Dagegen stehen 50 bis 150 Euro pro Druckauflage für Papierkarten, die sich nicht aktualisieren lassen und direkt im Altpapier landen. Wenn du das für dein eigenes Team durchrechnen willst, probier meinen kostenlosen [Visitenkarten-Kostenrechner](/de/tools/business-card-cost-calculator/) aus.
 
 ### Und der Datenschutz auf Konferenzen?
 

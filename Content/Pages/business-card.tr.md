@@ -42,7 +42,7 @@ NFC.cool Business Card, telefonunda taşıdığın ücretsiz dijital ve NFC kart
 
 ## Dijital kartvizit nedir?
 
-Dijital kartvizit, iletişim bilgilerini tek bağlantıda toplar: adın, unvanın, telefonun, e-postan, web siten ve sosyal medya profillerin tek sayfada. Kâğıt kartvizit vermek yerine NFC okutarak ya da QR kodla paylaşırsın, karşındaki de seni tek dokunuşla rehberine kaydeder. Bunun için uygulamaya ihtiyacı yok. Numaran ya da işin değişince kartı bir kez düzenlersin, paylaştığın her tag ve QR kod yeni bilgileri gösterir.
+Dijital kartvizit, iletişim bilgilerini tek bağlantıda toplar: adın, unvanın, telefonun, e-postan, web siten ve sosyal medya profillerin tek sayfada. Kâğıt kartvizit vermek yerine NFC okutarak ya da QR kodla paylaşırsın, karşındaki de seni tek dokunuşla rehberine kaydeder. Bunun için uygulamaya ihtiyacı yok. Numaran ya da işin değişince kartı bir kez düzenlersin, paylaştığın her tag ve QR kod yeni bilgileri gösterir. Bağlantıyı e-postalarına da koy: ücretsiz [e-posta imzası oluşturucum](/tr/tools/email-signature-generator/) imzayı senin için hazırlar.
 
 </section>
 
@@ -213,7 +213,7 @@ Tek kişi ya da koca bir ekip. Free dahil her kart kişi olarak kaydedilebilir. 
 
 ## Ekipler için dijital kartvizit
 
-Kişisel kart tek kişinindir. Ekipte ise kartlar şirketindir ve bu, kartların yapabileceklerini değiştirir. [Ekipler için dijital kartvizit](/tr/business-card/teams/) hakkında daha fazlasını oku.
+Kişisel kart tek kişinindir. Ekipte ise kartlar şirketindir ve bu, kartların yapabileceklerini değiştirir. [Ekipler için dijital kartvizit](/tr/business-card/teams/) hakkında daha fazlasını oku. Ekibinin bugün kâğıt kartlara ne harcadığını görmek için [kartvizit maliyet hesaplayıcıyı](/tr/tools/business-card-cost-calculator/) dene.
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>Tüm müşteri adayları için tek gelen kutusu</h3><span class="feature-subsection-platforms"><span class="platform-pill is-other is-team"><span class="platform-pill-label">Team</span></span></span><p>Ekibin topladığı her müşteri adayı tek ortak gelen kutusuna düşer. Kimde olduğunu ve ne durumda olduğunu gör, doğru kişiye ata, hepsini hesap tablosu olarak dışa aktar.</p></article>

@@ -126,7 +126,7 @@ Profesionales que hacen networking presencial con frecuencia y quieren una exper
 
 Los códigos QR son más versátiles para **compartir de forma amplia y flexible**:
 
-- **Firmas de correo electrónico** - Escaneables directamente desde la bandeja de entrada de alguien
+- **Firmas de correo electrónico** - Escaneables directamente desde la bandeja de entrada de alguien (mi [generador de firmas de correo electrónico](/es/tools/email-signature-generator/) gratis añade el enlace a tu tarjeta)
 - **Presentaciones y webinars** - Comparte con una sala de 100 personas a la vez
 - **Materiales impresos** - Folletos, carteles, embalajes de productos
 - **Stands en ferias** - Los visitantes pueden escanear desde lejos

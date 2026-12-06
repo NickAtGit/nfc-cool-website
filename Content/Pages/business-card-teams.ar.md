@@ -66,7 +66,7 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 ## كم يكلّف
 
-تدفع الفرق عن كل شخص، سنويًا أو شهريًا.
+تدفع الفرق عن كل شخص، سنويًا أو شهريًا. ولتقارن ذلك بما ينفقه فريقك على البطاقات الورقية، جرّب [حاسبة تكلفة بطاقات العمل](/ar/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} للشخص في السنة</h3><p>أو {{PRICE:seat:month}} في الشهر. والدفع السنوي يوفّر {{PRICE:seat:saving}} للشخص.</p></article>

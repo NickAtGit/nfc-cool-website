@@ -66,7 +66,7 @@ How we handle your team's data and the leads you collect is in the [privacy poli
 
 ## What It Costs
 
-Teams pay per person, yearly or monthly.
+Teams pay per person, yearly or monthly. To compare that with what your team spends on paper cards, try the [business card cost calculator](/tools/business-card-cost-calculator/).
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>{{PRICE:seat:year}} per person a year</h3><p>Or {{PRICE:seat:month}} a month. Paying yearly saves {{PRICE:seat:saving}} per person.</p></article>

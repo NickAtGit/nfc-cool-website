@@ -13,6 +13,7 @@ css:
    - "css/newsletter.css"
    - "css/marketing.css"
    - "css/nfc-reader.css"
+   - "css/tools.css"
    - "css/social.css"
    - "css/faq.css"
    - "css/blog.css"

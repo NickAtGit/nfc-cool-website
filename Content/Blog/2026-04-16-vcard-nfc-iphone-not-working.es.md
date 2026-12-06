@@ -141,7 +141,7 @@ Solo con una app lectora de NFC instalada. [NFC.cool Tools](https://apps.apple.c
 
 **¿Qué etiquetas NFC funcionan mejor para las tarjetas de visita digitales?**
 
-Cualquier etiqueta NTAG213 o NTAG215 funciona perfectamente. Los datos almacenados son solo una URL, así que no necesitas mucha memoria.
+Cualquier etiqueta NTAG213 o NTAG215 funciona perfectamente. Los datos almacenados son solo una URL, así que no necesitas mucha memoria: mi [calculadora de tamaño de etiquetas](/es/tools/nfc-tag-size-calculator/) te muestra los bytes exactos de la tuya.
 
 **¿Puedo escribir etiquetas NFC con mi iPhone?**
 
