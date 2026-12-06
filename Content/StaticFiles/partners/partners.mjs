@@ -54,7 +54,7 @@ export const DEFAULT_COUNTRY = 'US';
 // site's price is in dollars and EUR everywhere else, the UK included. The service's
 // page_plan.creem_catalog.currency_for.
 export function creemCurrency(data, country) {
-  return currencyFor(data, 'seat', country) === 'usd' ? 'usd' : 'eur';
+  return currencyFor(data, 'seat', country, { creem: true });
 }
 
 // An amount with its cents, for the per-person table: 50.00, 7.98 (prices.mjs's formatPrice

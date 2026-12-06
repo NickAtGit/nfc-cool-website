@@ -100,3 +100,35 @@ test('the Pages page is built, unlisted and priced', { skip: !built }, () => {
   assert.match(html, /<script type="module" src="\/pages\/make-page\.mjs"><\/script>/);
   assert.ok(!html.includes('Page Ordering'), 'legacy plan name');
 });
+
+test('every page loads partner-visit.mjs once (a partner\'s ?p goes on to every page), standalone ones never', { skip: !built }, () => {
+  for (const path of htmlFiles()) {
+    const html = readFileSync(path, 'utf8');
+    if (!html.includes('</body>')) continue;
+    const count = html.split('/partners/partner-visit.mjs').length - 1;
+    assert.equal(count, html.includes('<head data-standalone') ? 0 : 1, `${path} loads partner-visit.mjs ${count} times`);
+  }
+});
+
+test('the Teams page\'s Start a team buttons carry data-team-start', { skip: !built }, () => {
+  for (const path of ['business-card/teams/index.html', 'de/business-card/teams/index.html', 'business-card/index.html']) {
+    const html = read(path);
+    const starts = [...html.matchAll(/<a href="https:\/\/business\.nfc\.cool\/org\/start\/(?:\?[^"]*)?"([^>]*)>/g)];
+    assert.ok(starts.length > 0, `${path} has no Start a team button`);
+    for (const [, rest] of starts) assert.match(rest, /data-team-start/, `${path}: a Start a team link without data-team-start`);
+  }
+});
+
+// SiteKit's language redirect used to drop the query: a partner's ?p (and any campaign query) was
+// lost when a German or Portuguese browser was sent on to /de/ or /pt/ (LanguageRedirectQueryProcessor).
+test('the language redirect keeps the query and the hash on every page', { skip: !built }, () => {
+  let redirects = 0;
+  for (const path of htmlFiles()) {
+    const html = readFileSync(path, 'utf8');
+    if (!html.includes('location.replace(')) continue;
+    assert.doesNotMatch(html, /location\.replace\('\/' \+ preferred \+ location\.pathname\)/, `${path} drops the query`);
+    if (html.includes("location.replace('/' + preferred + location.pathname + location.search + location.hash)")) redirects += 1;
+  }
+  assert.ok(redirects > 50, `only ${redirects} pages carry the redirect that keeps the query`);
+  assert.match(read('business-card/teams/index.html'), /location\.pathname \+ location\.search \+ location\.hash\)/);
+});

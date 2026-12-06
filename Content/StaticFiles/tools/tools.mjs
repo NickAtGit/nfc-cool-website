@@ -406,15 +406,20 @@ async function wifiQr(root, t) {
 // The partner earnings calculator's parts (.partner-calc, sliders, .segmented, result cards),
 // with the design kit's choice chips as quality presets for the price slider.
 async function costCalculator(root, t) {
-  const [{ compare, QUALITY_PRICES, qualityFor }, prices] = await Promise.all([import('./costs.mjs'), import('/prices/prices.mjs')]);
+  const [{ compare, QUALITY_PRICES, qualityFor }, prices, { isPartnerVisit }] = await Promise.all([
+    import('./costs.mjs'), import('/prices/prices.mjs'), import('/partners/partner-visit.mjs'),
+  ]);
   let data = null;
   try { data = await (await fetch('/prices/prices.json')).json(); } catch { return; } // the built example stays
-  const country = prices.countryFromLanguage(navigator.language);
+  // The same country and currency the page's other prices use (prices.mjs): the IP's country,
+  // else the language region, and Creem's currency for a partner's visitor.
+  const country = await prices.visitorCountry(globalThis.fetch.bind(globalThis), navigator.language);
+  const creem = { creem: isPartnerVisit(location.search) };
   const locale = document.documentElement.lang || 'en';
   const lang = locale.split(/[-_]/)[0].toLowerCase();
   const fmt = data.formats[lang] || data.formats.en;
-  const month = prices.priceFor(data, 'seat', 'month', country);
-  const year = prices.priceFor(data, 'seat', 'year', country);
+  const month = prices.priceFor(data, 'seat', 'month', country, 1, creem);
+  const year = prices.priceFor(data, 'seat', 'year', country, 1, creem);
   const seat = { month: month.amount, year: year.amount };
   // Whole amounts with thousands grouped ($1,380): cents add nothing to a yearly estimate.
   const money = (n) => prices.money(data, n, year.currency, locale);

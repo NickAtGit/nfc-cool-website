@@ -2,7 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
-  countryFromLanguage, tierFor, currencyFor, priceFor, formatPrice,
+  countryFromLanguage, tierFor, currencyFor, priceFor, formatPrice, visitorCountry, applyRegionPrices,
+  COUNTRY_URL, COUNTRY_WAIT_MS, isTeamProduct,
 } from '../../../Content/StaticFiles/prices/prices.mjs';
 
 // The table is copied by hand from the service (web/page_plan/tiers.py). These tests pin it to
@@ -93,4 +94,81 @@ test('every site language has a price format', () => {
   const languages = ['en', ...others];
   assert.ok(languages.length >= 13, `read ${languages.length} languages from SiteConfig.yaml`);
   for (const lang of languages) assert.ok(data.formats[lang], `no price format for ${lang}`);
+});
+
+// The visitor's country: the service's answer from the IP (business.nfc.cool/prices/country/,
+// DB-IP Lite) within COUNTRY_WAIT_MS, else the browser's language region, as before.
+const answer = body => async () => ({ ok: true, json: async () => body });
+
+test('visitorCountry asks the service first', async () => {
+  let asked;
+  const fetchFn = async (url, init) => { asked = { url, init }; return { ok: true, json: async () => ({ country: 'BR' }) }; };
+  assert.equal(await visitorCountry(fetchFn, 'de-AT'), 'BR');
+  assert.equal(asked.url, 'https://business.nfc.cool/prices/country/');
+  assert.equal(COUNTRY_URL, 'https://business.nfc.cool/prices/country/');
+  assert.equal(asked.init.credentials, 'omit', 'no cookies to the service');
+});
+
+test('visitorCountry falls back to the language region', async () => {
+  assert.equal(await visitorCountry(answer({ country: null }), 'de-AT'), 'AT', 'unknown IP');
+  assert.equal(await visitorCountry(async () => { throw new Error('offline'); }, 'pt-BR'), 'BR', 'rejected');
+  assert.equal(await visitorCountry(async () => ({ ok: false, status: 500 }), 'de-CH'), 'CH', 'an error status');
+  assert.equal(await visitorCountry(answer({ country: '<b>' }), 'fr-FR'), 'FR', 'not a country code');
+  assert.equal(await visitorCountry(undefined, 'fr-BE'), 'BE', 'no fetch at all');
+  assert.equal(await visitorCountry(async () => { throw new Error('x'); }, 'en'), null);
+  assert.equal(await visitorCountry(answer({ country: 'gb' }), 'en'), 'GB', 'upper-cased');
+});
+
+test('visitorCountry gives up after the wait', async () => {
+  assert.equal(COUNTRY_WAIT_MS, 1500);
+  let signal;
+  const never = (url, init) => { signal = init.signal; return new Promise(() => {}); };
+  const started = Date.now();
+  assert.equal(await visitorCountry(never, 'it-IT', 30), 'IT');
+  assert.ok(Date.now() - started < 1000);
+  if (signal) assert.equal(signal.aborted, true, 'the late request is cancelled');
+});
+
+test('currencyFor with creem: Creem sells in USD where Stripe charges dollars, else EUR', () => {
+  assert.equal(currencyFor(data, 'seat', 'GB', { creem: true }), 'eur', 'no GBP on Creem');
+  assert.equal(currencyFor(data, 'seat', 'US', { creem: true }), 'usd');
+  assert.equal(currencyFor(data, 'seat', 'DE', { creem: true }), 'eur');
+  assert.equal(currencyFor(data, 'seat', 'BR', { creem: true }), 'usd', 'the seat sells in dollars there');
+  assert.equal(currencyFor(data, 'seat', null, { creem: true }), 'usd');
+  assert.equal(currencyFor(data, 'page', 'GB', { creem: true }), 'eur');
+  assert.equal(currencyFor(data, 'page', 'GB', { creem: false }), 'gbp');
+  assert.equal(currencyFor(data, 'seat', 'GB'), 'gbp', 'not a partner visit: as Stripe charges');
+});
+
+test('priceFor with creem keeps the tier and changes only the currency', () => {
+  assert.deepEqual(priceFor(data, 'seat', 'month', 'GB', 2, { creem: true }), { amount: 10, currency: 'eur' });
+  assert.deepEqual(priceFor(data, 'seat', 'month', 'GB', 2), { amount: 10, currency: 'gbp' });
+});
+
+// A tiny DOM: what applyRegionPrices touches.
+function fakeRoot(spans, lang = 'en') {
+  const els = spans.map(([product, interval, quantity]) => {
+    const attrs = { 'data-price': product, 'data-interval': interval };
+    if (quantity) attrs['data-quantity'] = String(quantity);
+    return { textContent: '', getAttribute: name => attrs[name] ?? null };
+  });
+  return { documentElement: { lang }, querySelectorAll: () => els, els };
+}
+
+test('applyRegionPrices writes the country\'s price, in Creem\'s currency for a partner visit', () => {
+  const root = fakeRoot([['seat', 'month', 2], ['seat', 'year']]);
+  applyRegionPrices(root, data, 'GB');
+  assert.deepEqual(root.els.map(e => e.textContent), ['£10', '£50']);
+  applyRegionPrices(root, data, 'GB', { creem: true });
+  assert.deepEqual(root.els.map(e => e.textContent), ['€10', '€50']);
+  applyRegionPrices(root, data, null);
+  assert.deepEqual(root.els.map(e => e.textContent), ['$10', '$50']);
+});
+
+test('Creem currency only on team products: a Page plan on the same page stays as Stripe charges it', () => {
+  for (const p of ['seat', 'team_page', 'team_page_pro', 'team_page_ordering']) assert.equal(isTeamProduct(p), true, p);
+  for (const p of ['page', 'page_pro', 'page_ordering']) assert.equal(isTeamProduct(p), false, p);
+  const root = fakeRoot([['seat', 'month'], ['team_page', 'month'], ['page', 'month']]);
+  applyRegionPrices(root, data, 'GB', { creem: true });
+  assert.deepEqual(root.els.map(e => e.textContent), ['€5', '€3.99', '£4.99']);
 });

@@ -14,7 +14,7 @@ description: "How the NFC.cool website and the NFC.cool Tools app for iPhone, iP
 
 What personal data the NFC.cool website and the NFC.cool Tools app process, why, who receives it, how long it is kept, and the rights you have under the GDPR.
 
-<strong>Last modified: December 2, 2026</strong>
+<strong>Last modified: December 4, 2026</strong>
 
 </div>
 
@@ -102,7 +102,11 @@ This section describes what data the website and the app process, why, and on wh
 
 <strong>Legal basis:</strong> our legitimate interest in delivering the website securely (Art. 6(1)(f) GDPR).
 
-<strong>No cookies, analytics or third-party scripts.</strong> The website sets no cookies. It uses no analytics, no tracking pixels and no ad networks, and loads no scripts, fonts or embedded content from other companies. Its fonts are served from nfc.cool itself. It keeps two settings in your browser's storage, described in [Cookies and similar technologies](#cookies-and-similar-technologies).
+<strong>No cookies, analytics or third-party scripts.</strong> The website sets no cookies. It uses no analytics, no tracking pixels and no ad networks, and loads no scripts, fonts or embedded content from other companies. Its fonts are served from nfc.cool itself. It keeps a few things in your browser's storage, described in [Cookies and similar technologies](#cookies-and-similar-technologies).
+
+<strong>Prices for your country.</strong> Pages with prices, such as the Teams page, ask our server at business.nfc.cool which country your IP address is in, so they show your country's price. Our server looks the address up in a file on the server itself, answers with the country only, and does not log or store the address or the answer; your browser keeps the answer for a day. If the question fails, the page uses your browser's language instead. IP to country data by [DB-IP](https://db-ip.com), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+<strong>Legal basis:</strong> our legitimate interest in showing each visitor the price they will be charged (Art. 6(1)(f) GDPR).
 
 <strong>Tools in your browser.</strong> The online NFC reader reads and writes tags with your browser's Web NFC feature. What it reads stays in your browser and is not sent to us. The tap counter page shows the count that a tag adds to the page's address, and your browser decodes it. Like any page request, that address, with the tag's serial number and count, reaches GitHub's servers.
 
@@ -469,14 +473,16 @@ You must be at least 16 to use the app. If you are under 18, you need a parent's
 
 ## Cookies and similar technologies
 
-<strong>The website</strong> sets no cookies. It keeps two settings in your browser's storage:
+<strong>The website</strong> sets no cookies. It keeps these in your browser's storage:
 
 <ul>
 <li><strong>theme:</strong> light or dark. On your first visit it stores your device's setting, and it changes when you switch the theme;</li>
-<li><strong>preferredLang:</strong> the language you picked in the language menu, if you picked one.</li>
+<li><strong>preferredLang:</strong> the language you picked in the language menu, if you picked one;</li>
 </ul>
 
-On your first visit, the website can also take you to the version in your browser's language. Both settings stay in your browser until you clear them, and neither is sent to us. They only show the website the way your device or your choice set it, which is why we do not ask for consent.
+On your first visit, the website can also take you to the version in your browser's language. The theme and language stay in your browser until you clear them, and neither is sent to us. They only show the website the way your device or your choice set it. None of these needs consent: each does only what you asked for, the page you opened or the link you followed.
+
+<strong>A partner's link:</strong> when you open a partner's link, the partner's code travels in the page address. The website adds it to the links you follow from there, including Start a team and Log in. Nothing about it is stored in your browser. If you then sign up or sign in at business.nfc.cool, NFC.cool keeps that code with your account for 30 days, so the partner who sent you is credited (see the [Business Card privacy policy](/privacy/business-card/#partners)).
 
 <strong>Keel's pages</strong> at keel.nfc.cool, for NFC.cool Business, set only the cookies they need to work: one that protects their forms against forgery, one that keeps you signed in to a licence page for up to 12 hours, and one that holds a new join link for two minutes so the page can show it to you once. They need no consent.
 
