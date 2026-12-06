@@ -450,9 +450,10 @@ function siteIcon(path) {
 }
 
 document.addEventListener('DOMContentLoaded', function() {
-   // Business Card page: click a tile and its scene zooms up to 80% of the screen.
+   // Business Card pages: click a tile and its scene (or its theme video, .theme-video) zooms up
+   // to 80% of the screen.
    (function sceneZoom() {
-      const MEDIA = 'img[data-scene^="bc/"], canvas[data-scene^="bc/"]';
+      const MEDIA = 'img[data-scene^="bc/"], canvas[data-scene^="bc/"], .theme-video';
       const tiles = Array.from(document.querySelectorAll('.page-card, .feature-subsection')).filter(function(tile) { return tile.querySelector(MEDIA); });
       if (!tiles.length || typeof HTMLDialogElement === 'undefined') return;
       const dialog = document.createElement('dialog');
@@ -488,7 +489,10 @@ document.addEventListener('DOMContentLoaded', function() {
          media.before(holder);
          media.style.width = '100%';
          media.style.height = 'auto';
-         dialog.setAttribute('aria-label', media.getAttribute('alt') || media.getAttribute('aria-label') || '');
+         const described = media.matches('img, canvas') ? media : media.querySelector('img[alt]:not([alt=""])');
+         dialog.setAttribute('aria-label', (described && (described.getAttribute('alt') || described.getAttribute('aria-label'))) || '');
+         // A 16:9 video gets a 16:9 panel; the scenes keep their 5:4 one.
+         dialog.classList.toggle('is-wide', media.classList.contains('theme-video'));
          dialog.prepend(media);
          opener = tile;
          byKeys = !!keys;

@@ -30,6 +30,18 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 </section>
 
+<section class="page-section teams-pipeline">
+
+## من اللمسة إلى المتابعة
+
+يقرّب زائر هاتفه من بطاقتك ويشارك بياناته. فيظهر العميل المحتمل في اللحظة نفسها على هاتفك وفي صندوق الوارد لدى الفريق، ويحصل على وسم، ثم تصل رسالة المتابعة منك إلى هاتفه.
+
+<div class="theme-video-wrap"><article class="feature-subsection feature-subsection--text-only"><figure class="theme-video"><img class="is-light" src="/video/teams-pipeline-light-v2.webp" alt="زائران يقرّبان هاتفيهما من بطاقة NFC.cool. يظهر كل عميل محتمل في الوقت نفسه على هاتف مندوب المبيعات وعلى الحاسوب المحمول لدى الفريق، ويحصل على وسم، ثم تعود رسالة متابعة إلى هاتف الزائر." width="1920" height="1080" loading="lazy" decoding="async"/><img class="is-dark" src="/video/teams-pipeline-dark-v2.webp" alt="" aria-hidden="true" width="1920" height="1080" loading="lazy" decoding="async"/><video muted loop playsinline preload="none" aria-hidden="true" data-light="/video/teams-pipeline-light-v2.mp4" data-dark="/video/teams-pipeline-dark-v2.mp4"></video></figure></article></div>
+
+<script type="module" src="/video/theme-video.mjs"></script>
+
+</section>
+
 <div class="feature-page">
 <section class="feature-subsections">
 <div class="landing-container">

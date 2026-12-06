@@ -30,6 +30,18 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 
 </section>
 
+<section class="page-section teams-pipeline">
+
+## タッチからフォローアップまで
+
+来場者がスマホであなたの名刺にタッチして、連絡先を共有します。リードはあなたのスマホとチームの受信箱に同時に届き、タグが付いて、フォローアップメールが相手のスマホに届きます。
+
+<div class="theme-video-wrap"><article class="feature-subsection feature-subsection--text-only"><figure class="theme-video"><img class="is-light" src="/video/teams-pipeline-light-v2.webp" alt="2人の来場者がスマホでNFC.coolの名刺にタッチします。それぞれのリードが営業担当者のスマホとチームのノートパソコンに同時に表示され、タグが付き、フォローアップメールが来場者のスマホに戻っていきます。" width="1920" height="1080" loading="lazy" decoding="async"/><img class="is-dark" src="/video/teams-pipeline-dark-v2.webp" alt="" aria-hidden="true" width="1920" height="1080" loading="lazy" decoding="async"/><video muted loop playsinline preload="none" aria-hidden="true" data-light="/video/teams-pipeline-light-v2.mp4" data-dark="/video/teams-pipeline-dark-v2.mp4"></video></figure></article></div>
+
+<script type="module" src="/video/theme-video.mjs"></script>
+
+</section>
+
 <div class="feature-page">
 <section class="feature-subsections">
 <div class="landing-container">

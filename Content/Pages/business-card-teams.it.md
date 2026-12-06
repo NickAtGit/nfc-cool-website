@@ -30,6 +30,18 @@ NFC.cool Business Card for Teams dà a ogni persona della tua azienda un bigliet
 
 </section>
 
+<section class="page-section teams-pipeline">
+
+## Dal primo contatto al follow-up
+
+Un visitatore avvicina lo smartphone al biglietto e condivide i suoi dati. Il lead compare nello stesso momento sul tuo smartphone e nella casella del team, riceve un tag, e l'email di follow-up arriva sul suo smartphone.
+
+<div class="theme-video-wrap"><article class="feature-subsection feature-subsection--text-only"><figure class="theme-video"><img class="is-light" src="/video/teams-pipeline-light-v2.webp" alt="Due visitatori avvicinano lo smartphone a un biglietto NFC.cool. Ogni lead compare insieme sullo smartphone del commerciale e sul portatile del team, riceve un tag, e un'email di follow-up torna sullo smartphone del visitatore." width="1920" height="1080" loading="lazy" decoding="async"/><img class="is-dark" src="/video/teams-pipeline-dark-v2.webp" alt="" aria-hidden="true" width="1920" height="1080" loading="lazy" decoding="async"/><video muted loop playsinline preload="none" aria-hidden="true" data-light="/video/teams-pipeline-light-v2.mp4" data-dark="/video/teams-pipeline-dark-v2.mp4"></video></figure></article></div>
+
+<script type="module" src="/video/theme-video.mjs"></script>
+
+</section>
+
 <div class="feature-page">
 <section class="feature-subsections">
 <div class="landing-container">

@@ -30,6 +30,18 @@ NFC.cool Business Card for Teams дає кожному в компанії ци�
 
 </section>
 
+<section class="page-section teams-pipeline">
+
+## Від візитівки до повторного контакту
+
+Відвідувач підносить телефон до твоєї візитівки й залишає свої контакти. Лід тієї ж миті з'являється в тебе в телефоні та в скриньці команди, отримує тег, а твій лист для повторного контакту приходить йому на телефон.
+
+<div class="theme-video-wrap"><article class="feature-subsection feature-subsection--text-only"><figure class="theme-video"><img class="is-light" src="/video/teams-pipeline-light-v2.webp" alt="Двоє відвідувачів підносять телефони до візитівки NFC.cool. Кожен лід одразу з'являється на телефоні менеджера й на ноутбуці команди, отримує тег, а лист для повторного контакту летить назад на телефон відвідувача." width="1920" height="1080" loading="lazy" decoding="async"/><img class="is-dark" src="/video/teams-pipeline-dark-v2.webp" alt="" aria-hidden="true" width="1920" height="1080" loading="lazy" decoding="async"/><video muted loop playsinline preload="none" aria-hidden="true" data-light="/video/teams-pipeline-light-v2.mp4" data-dark="/video/teams-pipeline-dark-v2.mp4"></video></figure></article></div>
+
+<script type="module" src="/video/theme-video.mjs"></script>
+
+</section>
+
 <div class="feature-page">
 <section class="feature-subsections">
 <div class="landing-container">

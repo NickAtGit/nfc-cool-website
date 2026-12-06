@@ -30,6 +30,18 @@ NFC.cool Business Card for Teams donne à chaque membre de votre entreprise une 
 
 </section>
 
+<section class="page-section teams-pipeline">
+
+## Du premier contact à la relance
+
+Un visiteur approche son téléphone de votre carte et partage ses coordonnées. Le prospect apparaît au même moment sur votre téléphone et dans la boîte de réception de l'équipe, reçoit une étiquette, et votre e-mail de relance arrive sur son téléphone.
+
+<div class="theme-video-wrap"><article class="feature-subsection feature-subsection--text-only"><figure class="theme-video"><img class="is-light" src="/video/teams-pipeline-light-v2.webp" alt="Deux visiteurs approchent leur téléphone d'une carte NFC.cool. Chaque prospect apparaît à la fois sur le téléphone du commercial et sur l'ordinateur portable de l'équipe, reçoit une étiquette, et un e-mail de relance revient vers le téléphone du visiteur." width="1920" height="1080" loading="lazy" decoding="async"/><img class="is-dark" src="/video/teams-pipeline-dark-v2.webp" alt="" aria-hidden="true" width="1920" height="1080" loading="lazy" decoding="async"/><video muted loop playsinline preload="none" aria-hidden="true" data-light="/video/teams-pipeline-light-v2.mp4" data-dark="/video/teams-pipeline-dark-v2.mp4"></video></figure></article></div>
+
+<script type="module" src="/video/theme-video.mjs"></script>
+
+</section>
+
 <div class="feature-page">
 <section class="feature-subsections">
 <div class="landing-container">

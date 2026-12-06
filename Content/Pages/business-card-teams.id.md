@@ -30,6 +30,18 @@ NFC.cool Business Card for Teams memberi semua orang di perusahaan Anda kartu na
 
 </section>
 
+<section class="page-section teams-pipeline">
+
+## Dari ketukan hingga tindak lanjut
+
+Pengunjung mengetukkan ponselnya ke kartu Anda dan membagikan datanya. Prospek muncul di ponsel Anda dan di kotak masuk tim pada saat yang sama, diberi tag, lalu email tindak lanjut Anda tiba di ponselnya.
+
+<div class="theme-video-wrap"><article class="feature-subsection feature-subsection--text-only"><figure class="theme-video"><img class="is-light" src="/video/teams-pipeline-light-v2.webp" alt="Dua pengunjung mengetukkan ponsel mereka ke kartu NFC.cool. Setiap prospek muncul bersamaan di ponsel tenaga penjual dan di laptop tim, diberi tag, lalu email tindak lanjut kembali ke ponsel pengunjung." width="1920" height="1080" loading="lazy" decoding="async"/><img class="is-dark" src="/video/teams-pipeline-dark-v2.webp" alt="" aria-hidden="true" width="1920" height="1080" loading="lazy" decoding="async"/><video muted loop playsinline preload="none" aria-hidden="true" data-light="/video/teams-pipeline-light-v2.mp4" data-dark="/video/teams-pipeline-dark-v2.mp4"></video></figure></article></div>
+
+<script type="module" src="/video/theme-video.mjs"></script>
+
+</section>
+
 <div class="feature-page">
 <section class="feature-subsections">
 <div class="landing-container">

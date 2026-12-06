@@ -30,6 +30,18 @@ NFC.cool Business Card for Teams da a todas las personas de tu empresa una tarje
 
 </section>
 
+<section class="page-section teams-pipeline">
+
+## Del toque al seguimiento
+
+Un visitante acerca el móvil a tu tarjeta y comparte sus datos. El lead aparece al mismo tiempo en tu móvil y en la bandeja del equipo, recibe una etiqueta, y tu correo de seguimiento llega a su móvil.
+
+<div class="theme-video-wrap"><article class="feature-subsection feature-subsection--text-only"><figure class="theme-video"><img class="is-light" src="/video/teams-pipeline-light-v2.webp" alt="Dos visitantes acercan el móvil a una tarjeta NFC.cool. Cada lead aparece a la vez en el móvil del comercial y en el portátil del equipo, recibe una etiqueta, y un correo de seguimiento vuelve al móvil del visitante." width="1920" height="1080" loading="lazy" decoding="async"/><img class="is-dark" src="/video/teams-pipeline-dark-v2.webp" alt="" aria-hidden="true" width="1920" height="1080" loading="lazy" decoding="async"/><video muted loop playsinline preload="none" aria-hidden="true" data-light="/video/teams-pipeline-light-v2.mp4" data-dark="/video/teams-pipeline-dark-v2.mp4"></video></figure></article></div>
+
+<script type="module" src="/video/theme-video.mjs"></script>
+
+</section>
+
 <div class="feature-page">
 <section class="feature-subsections">
 <div class="landing-container">

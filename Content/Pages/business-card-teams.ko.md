@@ -30,6 +30,18 @@ NFC.cool Business Card for Teams는 회사 모든 구성원에게 회사 브랜�
 
 </section>
 
+<section class="page-section teams-pipeline">
+
+## 갖다 대는 순간부터 후속 연락까지
+
+방문자가 휴대폰을 명함에 갖다 대고 연락처를 남겨요. 리드는 내 휴대폰과 팀 받은편지함에 동시에 들어오고, 태그가 붙은 뒤 후속 이메일이 방문자의 휴대폰으로 가요.
+
+<div class="theme-video-wrap"><article class="feature-subsection feature-subsection--text-only"><figure class="theme-video"><img class="is-light" src="/video/teams-pipeline-light-v2.webp" alt="두 방문자가 휴대폰을 NFC.cool 명함에 갖다 대요. 리드마다 영업 담당자의 휴대폰과 팀의 노트북에 동시에 나타나고, 태그가 붙은 뒤 후속 이메일이 방문자의 휴대폰으로 날아가요." width="1920" height="1080" loading="lazy" decoding="async"/><img class="is-dark" src="/video/teams-pipeline-dark-v2.webp" alt="" aria-hidden="true" width="1920" height="1080" loading="lazy" decoding="async"/><video muted loop playsinline preload="none" aria-hidden="true" data-light="/video/teams-pipeline-light-v2.mp4" data-dark="/video/teams-pipeline-dark-v2.mp4"></video></figure></article></div>
+
+<script type="module" src="/video/theme-video.mjs"></script>
+
+</section>
+
 <div class="feature-page">
 <section class="feature-subsections">
 <div class="landing-container">

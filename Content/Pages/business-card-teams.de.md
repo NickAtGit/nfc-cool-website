@@ -30,6 +30,18 @@ NFC.cool Business Card for Teams gibt allen in deiner Firma eine digitale Visite
 
 </section>
 
+<section class="page-section teams-pipeline">
+
+## Vom ersten Kontakt bis zum Follow-up
+
+Jemand hält das Smartphone an deine Karte und teilt die eigenen Kontaktdaten. Der Lead erscheint im selben Moment auf deinem Smartphone und im Postfach des Teams, bekommt ein Tag, und deine Follow-up-E-Mail landet auf dem Smartphone der Person.
+
+<div class="theme-video-wrap"><article class="feature-subsection feature-subsection--text-only"><figure class="theme-video"><img class="is-light" src="/video/teams-pipeline-light-v2.webp" alt="Zwei Besucher halten ihr Smartphone an eine NFC.cool-Karte. Jeder Lead erscheint gleichzeitig auf dem Smartphone des Vertriebsmitarbeiters und auf dem Laptop des Teams, bekommt ein Tag, und eine Follow-up-E-Mail fliegt zurück auf das Smartphone des Besuchers." width="1920" height="1080" loading="lazy" decoding="async"/><img class="is-dark" src="/video/teams-pipeline-dark-v2.webp" alt="" aria-hidden="true" width="1920" height="1080" loading="lazy" decoding="async"/><video muted loop playsinline preload="none" aria-hidden="true" data-light="/video/teams-pipeline-light-v2.mp4" data-dark="/video/teams-pipeline-dark-v2.mp4"></video></figure></article></div>
+
+<script type="module" src="/video/theme-video.mjs"></script>
+
+</section>
+
 <div class="feature-page">
 <section class="feature-subsections">
 <div class="landing-container">
