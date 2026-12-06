@@ -1,6 +1,8 @@
 # Small-team price comparison for /ko/business-card/teams/. Rendered by PricingTableRenderer via
 # the {{PRICING_TABLE:business-card-teams}} token in Content/Pages/business-card-teams.ko.md.
-# Every number was read off the vendor's pricing page on 2026-11-05. Re-read them, and change the
+# NFC.cool's prices are {{PRICE:…}} tokens, so its column shows the visitor's own price, the same
+# as the cards above the table; Scripts/prices/tests pins that. Every competitor number was read
+# off the vendor's pricing page on 2026-11-05. Re-read them, and change the
 # date in the page's text, before changing anything here. The page does not link to these:
 # https://wavecnct.com/pricing (its currency selector shows the USD monthly price)
 # https://blinq.me/pricing
@@ -15,10 +17,10 @@ rows:
   - label: "최소 팀 규모"
     values: ["2명", "사용자 3명", "카드 5장", "사용자 5명"]
   - label: "1인당, 연간 결제"
-    values: ["연 $50", "연 $60", "연 $59.88", "연 $60"]
+    values: ["연 {{PRICE:seat:year}}", "연 $60", "연 $59.88", "연 $60"]
   - label: "1년 최저 비용"
-    values: ["**$100**", "**$180**", "**$299.40**", "**$300**"]
+    values: ["**{{PRICE:seat:year:2}}**", "**$180**", "**$299.40**", "**$300**"]
   - label: "1인당, 월간 결제"
-    values: ["월 $5", "월 $7", "월 $6.99", "월 $6"]
+    values: ["월 {{PRICE:seat:month}}", "월 $7", "월 $6.99", "월 $6"]
   - label: "CRM 연동 포함"
     values: ["✓", "✓", "✓", "✓"]

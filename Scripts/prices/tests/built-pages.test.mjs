@@ -60,12 +60,21 @@ test('Teams and Business Card pages use region-aware seat prices in every langua
   }
 });
 
-test('the competitor comparison on Teams stays in the dollars each company listed', { skip: !built }, () => {
+// The NFC.cool column shows the visitor's own price, so it never contradicts the price cards above
+// it; the competitors stay in the dollars each company listed.
+test('the Teams comparison prices NFC.cool by region and the competitors in their listed dollars', { skip: !built }, () => {
   for (const lang of LANGS) {
     const html = read(lang + 'business-card/teams/index.html');
     const tables = html.split('class="feature-pricing-table"').slice(1).map(t => t.split('</table>')[0]);
     assert.ok(tables.length >= 1, `${lang} Teams has no comparison table`);
-    for (const table of tables) assert.doesNotMatch(table, /data-price=/, `${lang} comparison table has a region-aware price`);
+    for (const table of tables) {
+      const rows = table.split('<tr>').slice(1).map(r => r.split('<td>').slice(1));
+      const ours = rows.filter(cells => cells.length > 0 && /data-price="seat"/.test(cells[0]));
+      assert.equal(ours.length, 3, `${lang} comparison table: NFC.cool should have 3 region-aware prices (yearly, two seats, monthly)`);
+      for (const cells of rows) {
+        for (const cell of cells.slice(1)) assert.doesNotMatch(cell, /data-price=/, `${lang} comparison table: a competitor has a region-aware price`);
+      }
+    }
   }
 });
 

@@ -8,10 +8,10 @@ rows:
   - label: "Team più piccolo"
     values: ["2 posti", "3 utenti", "5 biglietti", "5 utenti"]
   - label: "A persona, con pagamento annuale"
-    values: ["$50 all'anno", "$60 all'anno", "$59,88 all'anno", "$60 all'anno"]
+    values: ["{{PRICE:seat:year}} all'anno", "$60 all'anno", "$59,88 all'anno", "$60 all'anno"]
   - label: "Spesa minima per un anno"
-    values: ["**$100**", "**$180**", "**$299,40**", "**$300**"]
+    values: ["**{{PRICE:seat:year:2}}**", "**$180**", "**$299,40**", "**$300**"]
   - label: "A persona, con pagamento mensile"
-    values: ["$5 al mese", "$7 al mese", "$6,99 al mese", "$6 al mese"]
+    values: ["{{PRICE:seat:month}} al mese", "$7 al mese", "$6,99 al mese", "$6 al mese"]
   - label: "Sincronizzazione del CRM inclusa"
     values: ["✓", "✓", "✓", "✓"]

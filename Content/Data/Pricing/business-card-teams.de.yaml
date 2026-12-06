@@ -7,10 +7,10 @@ rows:
   - label: "Kleinstes Team"
     values: ["2 Plätze", "3 Nutzer", "5 Karten", "5 Nutzer"]
   - label: "Pro Person, jährlich bezahlt"
-    values: ["50 $ im Jahr", "60 $ im Jahr", "59,88 $ im Jahr", "60 $ im Jahr"]
+    values: ["{{PRICE:seat:year}} im Jahr", "60 $ im Jahr", "59,88 $ im Jahr", "60 $ im Jahr"]
   - label: "Niedrigste Kosten für ein Jahr"
-    values: ["**100 $**", "**180 $**", "**299,40 $**", "**300 $**"]
+    values: ["**{{PRICE:seat:year:2}}**", "**180 $**", "**299,40 $**", "**300 $**"]
   - label: "Pro Person, monatlich bezahlt"
-    values: ["5 $ im Monat", "7 $ im Monat", "6,99 $ im Monat", "6 $ im Monat"]
+    values: ["{{PRICE:seat:month}} im Monat", "7 $ im Monat", "6,99 $ im Monat", "6 $ im Monat"]
   - label: "CRM-Sync inklusive"
     values: ["✓", "✓", "✓", "✓"]

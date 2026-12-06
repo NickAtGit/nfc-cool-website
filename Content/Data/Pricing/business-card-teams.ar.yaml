@@ -1,6 +1,8 @@
 # Small-team price comparison for /business-card/teams/. Rendered by PricingTableRenderer via
 # the {{PRICING_TABLE:business-card-teams}} token in Content/Pages/business-card-teams.md.
-# Every number was read off the vendor's pricing page on 2026-11-05. Re-read them, and change the
+# NFC.cool's prices are {{PRICE:…}} tokens, so its column shows the visitor's own price, the same
+# as the cards above the table; Scripts/prices/tests pins that. Every competitor number was read
+# off the vendor's pricing page on 2026-11-05. Re-read them, and change the
 # date in the page's text, before changing anything here. The page does not link to these:
 # https://wavecnct.com/pricing (its currency selector shows the USD monthly price)
 # https://blinq.me/pricing
@@ -15,10 +17,10 @@ rows:
   - label: "أصغر فريق"
     values: ["مقعدان", "٣ مستخدمين", "٥ بطاقات", "٥ مستخدمين"]
   - label: "للشخص، بالدفع السنوي"
-    values: ["$٥٠ في السنة", "$٦٠ في السنة", "$٥٩.٨٨ في السنة", "$٦٠ في السنة"]
+    values: ["{{PRICE:seat:year}} في السنة", "$٦٠ في السنة", "$٥٩.٨٨ في السنة", "$٦٠ في السنة"]
   - label: "أقل تكلفة لسنة واحدة"
-    values: ["**$١٠٠**", "**$١٨٠**", "**$٢٩٩.٤٠**", "**$٣٠٠**"]
+    values: ["**{{PRICE:seat:year:2}}**", "**$١٨٠**", "**$٢٩٩.٤٠**", "**$٣٠٠**"]
   - label: "للشخص، بالدفع الشهري"
-    values: ["$٥ في الشهر", "$٧ في الشهر", "$٦.٩٩ في الشهر", "$٦ في الشهر"]
+    values: ["{{PRICE:seat:month}} في الشهر", "$٧ في الشهر", "$٦.٩٩ في الشهر", "$٦ في الشهر"]
   - label: "المزامنة مع CRM مشمولة"
     values: ["✓", "✓", "✓", "✓"]
