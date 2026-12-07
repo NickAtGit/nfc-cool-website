@@ -510,3 +510,62 @@
    .blog-post-nav-newer { grid-column: 1; text-align: left; }
    .blog-post-nav-newer .blog-post-nav-label::after { content: ""; }
 }
+
+/* Click-to-load video (`<figure class="video-embed">` in a post). The
+   still and play button are ours; YouTube's player (youtube-nocookie)
+   loads only when the reader presses play, so nothing reaches Google
+   before that. Wired in Theme/js/theme.js. */
+.video-embed {
+   margin: 2rem 0;
+}
+.video-embed-frame {
+   position: relative;
+   aspect-ratio: 16 / 9;
+   border-radius: var(--radius-lg);
+   overflow: hidden;
+   background: #000;
+   box-shadow: 0 18px 44px -20px var(--color-shadow-lg);
+}
+.video-embed-play {
+   all: unset;
+   position: absolute;
+   inset: 0;
+   cursor: pointer;
+}
+.video-embed-play img,
+.video-embed-frame iframe {
+   position: absolute;
+   inset: 0;
+   width: 100%;
+   height: 100%;
+   border: 0;
+   object-fit: cover;
+   display: block;
+}
+.video-embed-play::after {
+   content: "";
+   position: absolute;
+   left: 50%;
+   top: 50%;
+   width: 76px;
+   height: 54px;
+   transform: translate(-50%, -50%);
+   border-radius: 14px;
+   background: rgba(0, 0, 0, 0.72) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M8 5v14l11-7z'/%3E%3C/svg%3E") center / 30px no-repeat;
+   transition: background-color var(--transition), transform var(--transition);
+}
+.video-embed-play:hover::after,
+.video-embed-play:focus-visible::after {
+   background-color: #e00;
+   transform: translate(-50%, -50%) scale(1.06);
+}
+.video-embed-play:focus-visible {
+   outline: 3px solid var(--color-primary, #1A60CE);
+   outline-offset: -3px;
+}
+.video-embed figcaption {
+   margin-top: 0.6rem;
+   font-size: 0.9rem;
+   color: var(--color-text-muted, inherit);
+   text-align: center;
+}

@@ -109,6 +109,8 @@
       inline link from 3.99:1 down to 2.60:1 on hover. */
    --color-link-hover: #1754B5;
    --color-link-light: rgba(26, 96, 206, 0.12);
+   /* How much of the link colour an inline link's underline takes. */
+   --link-underline-strength: 80%;
    /* The design kit's main-button fill (nfc-cool-design src/brands/nfccool.css), for the
       kit's chosen chip (marketing.css .choice-chip): solid blue here, a soft tint in dark. */
    --btn-primary-bg: #128CF0;
@@ -129,6 +131,7 @@
    --color-link: var(--color-accent);
    --color-link-hover: var(--color-accent-hover);
    --color-link-light: var(--color-accent-light);
+   --link-underline-strength: 70%;
    --btn-primary-bg: rgba(255, 199, 0, 0.14);
    --btn-primary-fg: #FFC700;
    --btn-primary-border: rgba(255, 199, 0, 0.45);
@@ -491,9 +494,9 @@ body.landing .sk-main {
 .faq-item a {
    color: var(--color-text);
    text-decoration: underline;
-   text-decoration-color: var(--color-link);
+   text-decoration-color: color-mix(in srgb, var(--color-link) var(--link-underline-strength), transparent);
    text-underline-offset: 3px;
-   text-decoration-thickness: 2px;
+   text-decoration-thickness: 1px;
 }
 .sk-static-page a:hover,
 .page-section a:not(.landing-cta-button):hover,

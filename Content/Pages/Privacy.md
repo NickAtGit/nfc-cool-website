@@ -104,6 +104,8 @@ This section describes what data the website and the app process, why, and on wh
 
 <strong>No cookies, analytics or third-party scripts.</strong> The website sets no cookies. It uses no analytics, no tracking pixels and no ad networks, and loads no scripts, fonts or embedded content from other companies. Its fonts are served from nfc.cool itself. It keeps a few things in your browser's storage, described in [Cookies and similar technologies](#cookies-and-similar-technologies).
 
+<strong>Videos.</strong> Some blog posts show a video from YouTube, a service of Google Ireland Limited. Until you press play, the page shows only an image from nfc.cool and contacts no one else. When you press play, your browser loads the video from youtube-nocookie.com, YouTube's privacy-enhanced mode, and Google receives your IP address and the details your browser sends, under the [Google Privacy Policy](https://policies.google.com/privacy). Legal basis: your consent, given by pressing play (Art. 6(1)(a) GDPR).
+
 <strong>Prices for your country.</strong> Pages with prices, such as the Teams page, ask our server at business.nfc.cool which country your IP address is in, so they show your country's price. Our server looks the address up in a file on the server itself, answers with the country only, and does not log or store the address or the answer; your browser keeps the answer for a day. If the question fails, the page uses your browser's language instead. IP to country data by [DB-IP](https://db-ip.com), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 <strong>Legal basis:</strong> our legitimate interest in showing each visitor the price they will be charged (Art. 6(1)(f) GDPR).

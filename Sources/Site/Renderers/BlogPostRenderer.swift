@@ -124,7 +124,12 @@ struct BlogPostRenderer: Renderer {
          image: page.image,
          datePublished: isoDate,
          dateModified: lastModified,
-         locale: page.locale
+         locale: page.locale,
+         video: (page.extensionValue("videoYouTube") as String?).flatMap { id in
+            (page.extensionValue("videoUploadDate") as String?).map { uploaded in
+               BlogPostVideo(youTubeID: id, uploadDate: uploaded, duration: page.extensionValue("videoDuration"))
+            }
+         }
       )
       let jsonLD = StructuredData.blogPostGraph(
          baseURL: context.config.baseURL,

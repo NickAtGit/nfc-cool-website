@@ -599,3 +599,22 @@ document.addEventListener('DOMContentLoaded', function() {
       });
    });
 });
+
+// Click-to-load video (`.video-embed` in blog posts). The button shows our own
+// still; only a press swaps in YouTube's privacy-enhanced player, so the page
+// makes no request to Google before that.
+document.addEventListener('DOMContentLoaded', function() {
+   document.querySelectorAll('.video-embed-play[data-youtube]').forEach(function(button) {
+      button.addEventListener('click', function() {
+         const id = encodeURIComponent(button.getAttribute('data-youtube'));
+         const iframe = document.createElement('iframe');
+         iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&hl=' + encodeURIComponent(document.documentElement.lang || 'en');
+         iframe.title = button.getAttribute('data-title') || button.getAttribute('aria-label') || '';
+         iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+         iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+         iframe.allowFullscreen = true;
+         button.replaceWith(iframe);
+         iframe.focus();
+      });
+   });
+});

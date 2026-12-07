@@ -168,6 +168,9 @@ enum StructuredData {
          self.person(baseURL: baseURL),
          self.organization(baseURL: baseURL, siteName: siteName),
       ]
+      if let video = post.video {
+         nodes.append(self.videoObject(baseURL: baseURL, post: post, video: video))
+      }
       // Posts with a question-and-answer section (see BlogFAQExtractor) get
       // the same FAQPage node the feature and marketing pages emit.
       if let faq, !faq.isEmpty {
@@ -392,10 +395,22 @@ enum StructuredData {
       let descriptionJSON = post.description.map { ",\"description\":\"\($0.jsonEscaped)\"" } ?? ""
       let inLanguageJSON = ",\"inLanguage\":\"\(post.locale)\""
       let articleSectionJSON = ",\"articleSection\":\"\(sectionName.jsonEscaped)\""
+      let videoJSON = post.video == nil ? "" : ",\"video\":{\"@id\":\"\(baseURL)\(post.path)#video\"}"
       let datePublished = post.datePublished
       let dateModified = post.dateModified ?? post.datePublished
       return """
-      {"@type":"BlogPosting","@id":"\(baseURL)\(post.path)#blogpost","headline":"\(post.title.jsonEscaped)","url":"\(baseURL)\(post.path)","mainEntityOfPage":{"@type":"WebPage","@id":"\(baseURL)\(post.path)"},"datePublished":"\(datePublished)","dateModified":"\(dateModified)"\(imageJSON)\(descriptionJSON)\(articleSectionJSON)\(inLanguageJSON),"author":{"@id":"\(baseURL)/about/#person"},"publisher":{"@id":"\(baseURL)/#organization"}}
+      {"@type":"BlogPosting","@id":"\(baseURL)\(post.path)#blogpost","headline":"\(post.title.jsonEscaped)","url":"\(baseURL)\(post.path)","mainEntityOfPage":{"@type":"WebPage","@id":"\(baseURL)\(post.path)"},"datePublished":"\(datePublished)","dateModified":"\(dateModified)"\(imageJSON)\(descriptionJSON)\(articleSectionJSON)\(inLanguageJSON)\(videoJSON),"author":{"@id":"\(baseURL)/about/#person"},"publisher":{"@id":"\(baseURL)/#organization"}}
+      """
+   }
+
+   /// The video a post embeds, named and described by the post in its own language.
+   private static func videoObject(baseURL: String, post: BlogPostMeta, video: BlogPostVideo) -> String {
+      let id = video.youTubeID.jsonEscaped
+      let thumbnail = post.image.map { $0.hasPrefix("http") ? $0 : "\(baseURL)\($0)" } ?? "https://i.ytimg.com/vi/\(id)/maxresdefault.jpg"
+      let descriptionJSON = ",\"description\":\"\((post.description ?? post.title).jsonEscaped)\""
+      let durationJSON = video.duration.map { ",\"duration\":\"\($0.jsonEscaped)\"" } ?? ""
+      return """
+      {"@type":"VideoObject","@id":"\(baseURL)\(post.path)#video","name":"\(post.title.jsonEscaped)"\(descriptionJSON),"thumbnailUrl":"\(thumbnail)","uploadDate":"\(video.uploadDate.jsonEscaped)"\(durationJSON),"embedUrl":"https://www.youtube-nocookie.com/embed/\(id)","contentUrl":"https://www.youtube.com/watch?v=\(id)","publisher":{"@id":"\(baseURL)/#organization"}}
       """
    }
 
@@ -471,6 +486,16 @@ struct BlogPostMeta: Sendable {
    let datePublished: String  // "yyyy-MM-dd"
    let dateModified: String?  // "yyyy-MM-dd" — falls back to datePublished when nil
    let locale: String      // "en", "de", "ja"
+   var video: BlogPostVideo? = nil
+}
+
+/// A YouTube video a post embeds (frontmatter `videoYouTube`, `videoUploadDate`,
+/// `videoDuration`). The post's click-to-load player hides the video from
+/// crawlers, so this VideoObject is how search engines learn the page has one.
+struct BlogPostVideo: Sendable {
+   let youTubeID: String
+   let uploadDate: String  // ISO 8601, e.g. "2026-12-06T12:51:01-08:00"
+   let duration: String?   // ISO 8601 duration, e.g. "PT10M14S"
 }
 
 extension String {
