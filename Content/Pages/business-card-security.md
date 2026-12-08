@@ -62,7 +62,6 @@ Your card, the contacts you collect and your team's leads are yours. We protect 
 <article class="page-card"><h3>Sign out everywhere</h3><p>The apps sign in with access tokens that last 15 minutes. "Sign out everywhere", a password change or a reset ends every other session at once.</p></article>
 <article class="page-card"><h3>Tokens for AI assistants</h3><p>A token reaches one team, reads only unless you allow changes, expires after 90 days unless you choose otherwise, and ends when its holder leaves the team. Admins see every call it makes.</p></article>
 <article class="page-card"><h3>Limits against guessing</h3><p>Sign-in, PIN entry and contact forms are rate limited. The counters are kept for a day at most.</p></article>
-<article class="page-card"><h3>Our own access</h3><p>Admin access to our server needs two-factor authentication.</p></article>
 </div>
 
 </section>
@@ -73,7 +72,7 @@ Your card, the contacts you collect and your team's leads are yours. We protect 
 
 <div class="page-cards-grid">
 <article class="page-card"><h3>Regular internal security reviews</h3><p>We review the service for security problems regularly and fix what we find. The full test suite runs before every release, and nothing ships when it fails.</p></article>
-<article class="page-card"><h3>Least privilege on the server</h3><p>The service runs without administrator rights. When it reads a website for you, for example to build a card from your site, it reaches only public addresses, never our internal network.</p></article>
+<article class="page-card"><h3>Least privilege on the server</h3><p>The service runs without administrator rights, and our own admin access needs two-factor authentication. When it reads a website for you, for example to build a card from your site, it reaches only public addresses, never our internal network.</p></article>
 <article class="page-card"><h3>Logs with less in them</h3><p>Our request logs have PINs and sign-in tokens removed, stay on our server and are deleted after 14 days. Error reports reach Sentry without IP addresses, contact details, email addresses, PINs or tokens. <a href="/privacy/business-card/#technical-data-errors-and-security">Privacy policy</a></p></article>
 <article class="page-card"><h3>Backups that expire</h3><p>Deleted data stays in our database backups for up to 7 days, until they are overwritten. <a href="/privacy/business-card/#how-long-we-keep-data">How long we keep data</a></p></article>
 </div>
