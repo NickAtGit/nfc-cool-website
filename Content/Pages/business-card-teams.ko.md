@@ -62,10 +62,10 @@ NFC.cool Business Card for Teams는 회사 모든 구성원에게 회사 브랜�
 ## 이것도 들어 있어요
 
 <div class="page-cards-grid">
-<article class="page-card"><h3>1인당 명함 최대 10장</h3><p>처음에는 한 사람에 한 장이에요. 관리자가 허용하면 역할이나 브랜드별로 최대 10장까지 추가 요금 없이 만들어요.</p></article>
-<article class="page-card"><h3>회사 도메인</h3><p>cards.yourcompany.com처럼 회사가 소유한 도메인으로 명함 링크를 운영하세요. DNS 레코드로 소유를 확인하면 인증서는 저희가 처리해요.</p></article>
-<article class="page-card"><h3>AI 어시스턴트 연결</h3><p>Claude Code, Codex, Cursor처럼 MCP 서버를 추가할 수 있는 어시스턴트라면 리드를 읽고, 초대장을 작성하고, 명함을 만들고, 후속 이메일을 보내요. 토큰은 변경을 허용하지 않는 한 읽기만 하고, 팀 하나에만 접근하며, 관리자는 토큰이 한 모든 호출을 확인해요.</p></article>
-<article class="page-card"><h3>유료 명함의 모든 기능</h3><p>NFC, QR 코드, 링크로 공유하기, Apple 지갑, 회의 모드, 연락처 수집, 통계까지 모두 들어 있고, 명함에 “Made with NFC.cool”도 붙지 않아요. <a href="/ko/business-card/">Business Card 앱의 기능</a>을 확인해 보세요.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg></span><h3>1인당 명함 최대 10장</h3><p>처음에는 한 사람에 한 장이에요. 관리자가 허용하면 역할이나 브랜드별로 최대 10장까지 추가 요금 없이 만들어요.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><h3>회사 도메인</h3><p>cards.yourcompany.com처럼 회사가 소유한 도메인으로 명함 링크를 운영하세요. DNS 레코드로 소유를 확인하면 인증서는 저희가 처리해요.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.14-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.14a.5.5 0 0 1 .96 0l1.58 6.14a2 2 0 0 0 1.44 1.44l6.14 1.58a.5.5 0 0 1 0 .96l-6.14 1.58a2 2 0 0 0-1.44 1.44l-1.58 6.14a.5.5 0 0 1-.96 0z"/></svg></span><h3>AI 어시스턴트 연결</h3><p>Claude Code, Codex, Cursor처럼 MCP 서버를 추가할 수 있는 어시스턴트라면 리드를 읽고, 초대장을 작성하고, 명함을 만들고, 후속 이메일을 보내요. 토큰은 변경을 허용하지 않는 한 읽기만 하고, 팀 하나에만 접근하며, 관리자는 토큰이 한 모든 호출을 확인해요.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"/><path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"/><path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"/><path d="M16.37 2a20.16 20.16 0 0 1 0 20"/></svg></span><h3>유료 명함의 모든 기능</h3><p>NFC, QR 코드, 링크로 공유하기, Apple 지갑, 회의 모드, 연락처 수집, 통계까지 모두 들어 있고, 명함에 “Made with NFC.cool”도 붙지 않아요. <a href="/ko/business-card/">Business Card 앱의 기능</a>을 확인해 보세요.</p></article>
 </div>
 
 싱글 사인온(SSO)과 디렉터리 동기화(SCIM)는 로드맵에 있어요. 회사에서 쓰는 시스템을 [알려 주세요](/ko/contact/).
@@ -96,9 +96,9 @@ NFC.cool Business Card for Teams는 회사 모든 구성원에게 회사 브랜�
 팀 요금제는 1인당 연간 또는 월간으로 결제해요. 팀이 종이 명함에 쓰는 돈과 비교해 보려면 [명함 비용 계산기](/ko/tools/business-card-cost-calculator/)를 써 보세요.
 
 <div class="page-cards-grid">
-<article class="page-card"><h3>1인당 연 {{PRICE:seat:year}}</h3><p>월간으로는 {{PRICE:seat:month}}예요. 연간 결제하면 1인당 {{PRICE:seat:saving}}씩 아껴요.</p></article>
-<article class="page-card"><h3>2명부터 시작</h3><p>2명 팀이면 연 {{PRICE:seat:year:2}}, 또는 월 {{PRICE:seat:month:2}}예요. 인원은 언제든 직접 바꾸고, 최대 500명까지 늘려요. 그보다 많다면 <a href="mailto:business@nfc.cool">메일로 문의하세요</a>.</p></article>
-<article class="page-card"><h3>14일 무료</h3><p>무료 체험에는 결제 카드가 필요해요. 해지하지 않으면 체험이 끝날 때 결제돼요. 무료 체험은 한 사람당 한 번이에요.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><h3>1인당 연 {{PRICE:seat:year}}</h3><p>월간으로는 {{PRICE:seat:month}}예요. 연간 결제하면 1인당 {{PRICE:seat:saving}}씩 아껴요.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></span><h3>2명부터 시작</h3><p>2명 팀이면 연 {{PRICE:seat:year:2}}, 또는 월 {{PRICE:seat:month:2}}예요. 인원은 언제든 직접 바꾸고, 최대 500명까지 늘려요. 그보다 많다면 <a href="mailto:business@nfc.cool">메일로 문의하세요</a>.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></span><h3>14일 무료</h3><p>무료 체험에는 결제 카드가 필요해요. 해지하지 않으면 체험이 끝날 때 결제돼요. 무료 체험은 한 사람당 한 번이에요.</p></article>
 </div>
 
 혼자 쓰시나요? Personal과 Pro 요금제는 앱에서 구매해요. [모든 요금제 비교하기](/ko/business-card/#pricing)

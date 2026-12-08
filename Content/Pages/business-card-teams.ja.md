@@ -62,10 +62,10 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 ## そのほかに含まれるもの
 
 <div class="page-cards-grid">
-<article class="page-card"><h3>1人あたり最大10枚のカード</h3><p>最初は1人につき1枚です。管理者が許可すれば、役割やブランドごとに最大10枚まで持てます。追加料金はかかりません。</p></article>
-<article class="page-card"><h3>自社ドメイン</h3><p>cards.yourcompany.comのような自社ドメインで、カードのリンクを運用できます。DNSレコードで所有を確認すれば、証明書の管理はこちらで行います。</p></article>
-<article class="page-card"><h3>AIアシスタントとつなぐ</h3><p>Claude Code、Codex、Cursorのほか、MCPサーバーを追加できるアシスタントなら、リードの読み取り、招待の下書き、カードの作成、フォローアップの送信まで行えます。トークンは変更を許可しない限り読み取り専用で、アクセスできるのは1つのチームだけ。その呼び出しはすべて管理者が確認できます。</p></article>
-<article class="page-card"><h3>有料カードのすべての機能</h3><p>NFCタッチ、QRコード、リンクでの共有、Apple Wallet、カンファレンスモード、リード取得、アナリティクスが使え、カードに「Made with NFC.cool」は表示されません。詳しくは<a href="/ja/business-card/">Business Cardアプリでできること</a>をご覧ください。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg></span><h3>1人あたり最大10枚のカード</h3><p>最初は1人につき1枚です。管理者が許可すれば、役割やブランドごとに最大10枚まで持てます。追加料金はかかりません。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><h3>自社ドメイン</h3><p>cards.yourcompany.comのような自社ドメインで、カードのリンクを運用できます。DNSレコードで所有を確認すれば、証明書の管理はこちらで行います。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.14-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.14a.5.5 0 0 1 .96 0l1.58 6.14a2 2 0 0 0 1.44 1.44l6.14 1.58a.5.5 0 0 1 0 .96l-6.14 1.58a2 2 0 0 0-1.44 1.44l-1.58 6.14a.5.5 0 0 1-.96 0z"/></svg></span><h3>AIアシスタントとつなぐ</h3><p>Claude Code、Codex、Cursorのほか、MCPサーバーを追加できるアシスタントなら、リードの読み取り、招待の下書き、カードの作成、フォローアップの送信まで行えます。トークンは変更を許可しない限り読み取り専用で、アクセスできるのは1つのチームだけ。その呼び出しはすべて管理者が確認できます。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"/><path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"/><path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"/><path d="M16.37 2a20.16 20.16 0 0 1 0 20"/></svg></span><h3>有料カードのすべての機能</h3><p>NFCタッチ、QRコード、リンクでの共有、Apple Wallet、カンファレンスモード、リード取得、アナリティクスが使え、カードに「Made with NFC.cool」は表示されません。詳しくは<a href="/ja/business-card/">Business Cardアプリでできること</a>をご覧ください。</p></article>
 </div>
 
 シングルサインオン（SSO）とディレクトリ同期（SCIM）は、今後の対応を予定しています。お使いのシステムを添えて[お問い合わせください](/ja/contact/)。
@@ -96,9 +96,9 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 チームの料金は1人あたりで、年払いか月払いを選べます。チームが紙の名刺に使っている費用と比べるなら、[名刺コスト計算ツール](/ja/tools/business-card-cost-calculator/)をお試しください。
 
 <div class="page-cards-grid">
-<article class="page-card"><h3>1人あたり年{{PRICE:seat:year}}</h3><p>または月{{PRICE:seat:month}}です。年払いなら1人あたり{{PRICE:seat:saving}}お得です。</p></article>
-<article class="page-card"><h3>2シートから</h3><p>2人のチームなら年{{PRICE:seat:year:2}}、または月{{PRICE:seat:month:2}}です。シート数はいつでも変更でき、500シートまではご自身で設定できます。それ以上は<a href="mailto:business@nfc.cool">メールでご相談ください</a>。</p></article>
-<article class="page-card"><h3>14日間無料</h3><p>トライアルには支払い用カードの登録が必要です。解約しない限り、終了時に課金されます。トライアルは1人につき1回です。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><h3>1人あたり年{{PRICE:seat:year}}</h3><p>または月{{PRICE:seat:month}}です。年払いなら1人あたり{{PRICE:seat:saving}}お得です。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></span><h3>2シートから</h3><p>2人のチームなら年{{PRICE:seat:year:2}}、または月{{PRICE:seat:month:2}}です。シート数はいつでも変更でき、500シートまではご自身で設定できます。それ以上は<a href="mailto:business@nfc.cool">メールでご相談ください</a>。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></span><h3>14日間無料</h3><p>トライアルには支払い用カードの登録が必要です。解約しない限り、終了時に課金されます。トライアルは1人につき1回です。</p></article>
 </div>
 
 おひとりでのご利用なら、PersonalとProをアプリ内で購入できます。[すべてのプランを比較する](/ja/business-card/#料金プラン)。

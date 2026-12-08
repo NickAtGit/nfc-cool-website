@@ -62,10 +62,10 @@ NFC.cool Business Card for Teams 让公司里的每个人都拥有一张符合�
 ## 还包括这些
 
 <div class="page-cards-grid">
-<article class="page-card"><h3>每人最多 10 张名片</h3><p>每人起步一张名片。管理员可以放宽到最多 10 张，用于不同的身份或品牌，不额外收费。</p></article>
-<article class="page-card"><h3>你自己的域名</h3><p>让名片链接使用你自己的域名，比如 cards.yourcompany.com。你只需通过 DNS 记录确认，证书由我们处理。</p></article>
-<article class="page-card"><h3>连接你的 AI 助手</h3><p>Claude Code、Codex、Cursor，或任何可以添加 MCP 服务器的助手，都能读取线索、起草邀请、创建名片并发送跟进邮件。令牌默认只读，除非你允许修改；它只能访问一个团队，管理员可以看到它的每一次调用。</p></article>
-<article class="page-card"><h3>付费名片的全部功能</h3><p>可以通过 NFC 轻触、二维码或链接分享，还有 Apple Wallet、会议模式、线索获取和数据分析，名片上也不会出现“Made with NFC.cool”。看看 <a href="/zh/business-card/">NFC.cool Business Card App 能做什么</a>。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg></span><h3>每人最多 10 张名片</h3><p>每人起步一张名片。管理员可以放宽到最多 10 张，用于不同的身份或品牌，不额外收费。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><h3>你自己的域名</h3><p>让名片链接使用你自己的域名，比如 cards.yourcompany.com。你只需通过 DNS 记录确认，证书由我们处理。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.14-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.14a.5.5 0 0 1 .96 0l1.58 6.14a2 2 0 0 0 1.44 1.44l6.14 1.58a.5.5 0 0 1 0 .96l-6.14 1.58a2 2 0 0 0-1.44 1.44l-1.58 6.14a.5.5 0 0 1-.96 0z"/></svg></span><h3>连接你的 AI 助手</h3><p>Claude Code、Codex、Cursor，或任何可以添加 MCP 服务器的助手，都能读取线索、起草邀请、创建名片并发送跟进邮件。令牌默认只读，除非你允许修改；它只能访问一个团队，管理员可以看到它的每一次调用。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"/><path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"/><path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"/><path d="M16.37 2a20.16 20.16 0 0 1 0 20"/></svg></span><h3>付费名片的全部功能</h3><p>可以通过 NFC 轻触、二维码或链接分享，还有 Apple Wallet、会议模式、线索获取和数据分析，名片上也不会出现“Made with NFC.cool”。看看 <a href="/zh/business-card/">NFC.cool Business Card App 能做什么</a>。</p></article>
 </div>
 
 单点登录（SSO）和目录同步（SCIM）已在我们的开发计划中。[联系我们](/zh/contact/)，告诉我们你们公司用的是什么。
@@ -96,9 +96,9 @@ NFC.cool Business Card for Teams 让公司里的每个人都拥有一张符合�
 团队按人数付费，可选按年或按月。想拿它和你的团队在纸质名片上的花费比一比，可以试试[名片成本计算器](/zh/tools/business-card-cost-calculator/)。
 
 <div class="page-cards-grid">
-<article class="page-card"><h3>每人每年 {{PRICE:seat:year}}</h3><p>或每月 {{PRICE:seat:month}}。按年付费，每人可省 {{PRICE:seat:saving}}。</p></article>
-<article class="page-card"><h3>两个席位起</h3><p>两人团队每年 {{PRICE:seat:year:2}}，或每月 {{PRICE:seat:month:2}}。席位可以随时调整，自助最多可增加到 500 个。需要更多，请<a href="mailto:business@nfc.cool">写信给我们</a>。</p></article>
-<article class="page-card"><h3>免费试用 14 天</h3><p>试用需要绑定支付卡。除非你取消，否则试用结束时开始收费。每人只能试用一次。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><h3>每人每年 {{PRICE:seat:year}}</h3><p>或每月 {{PRICE:seat:month}}。按年付费，每人可省 {{PRICE:seat:saving}}。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></span><h3>两个席位起</h3><p>两人团队每年 {{PRICE:seat:year:2}}，或每月 {{PRICE:seat:month:2}}。席位可以随时调整，自助最多可增加到 500 个。需要更多，请<a href="mailto:business@nfc.cool">写信给我们</a>。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></span><h3>免费试用 14 天</h3><p>试用需要绑定支付卡。除非你取消，否则试用结束时开始收费。每人只能试用一次。</p></article>
 </div>
 
 只有你一个人？Personal 和 Pro 在 App 内销售。[比较所有方案](/zh/business-card/#价格)。
