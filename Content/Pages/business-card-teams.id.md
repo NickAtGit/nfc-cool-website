@@ -70,7 +70,7 @@ Pengunjung mengetukkan ponselnya ke kartu Anda dan membagikan datanya. Prospek m
 
 Single sign-on (SSO) dan sinkronisasi direktori (SCIM) ada di peta jalan kami. [Hubungi kami](/id/contact/) dan sebutkan apa yang dipakai perusahaan Anda.
 
-[Kebijakan privasi](/privacy/business-card/) menjelaskan cara kami menangani data tim Anda dan prospek yang dikumpulkannya.
+Cara kami melindungi data tim Anda ada di [halaman keamanan](/id/business-card/security/) kami, dan cara kami menanganinya serta prospek yang Anda kumpulkan ada di [kebijakan privasi](/privacy/business-card/).
 
 </section>
 

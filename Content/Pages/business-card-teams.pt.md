@@ -70,7 +70,7 @@ Um visitante aproxima o telemóvel do seu cartão e partilha os dados dele. O le
 
 O início de sessão único (SSO) e a sincronização de diretório (SCIM) estão no nosso roteiro. [Contacte-nos](/pt/contact/) e diga-nos o que a sua empresa usa.
 
-A [política de privacidade](/privacy/business-card/) explica como tratamos os dados da sua equipa e os leads que ela recolhe.
+A nossa [página de segurança](/pt/business-card/security/) explica como protegemos os dados da sua equipa, e a [política de privacidade](/privacy/business-card/) explica como os tratamos, a eles e aos leads que ela recolhe.
 
 </section>
 

@@ -70,7 +70,7 @@ Bir ziyaretçi telefonunu kartına yaklaştırır ve bilgilerini paylaşır. Mü
 
 Tek oturum açma (SSO) ve dizin eşitlemesi (SCIM) yol haritamızda. Şirketinin ne kullandığını yazıp [bize ulaş](/tr/contact/).
 
-Ekibinin verilerini ve topladığı müşteri adaylarını nasıl işlediğimizi [gizlilik politikası](/privacy/business-card/) anlatıyor.
+Ekibinin verilerini nasıl koruduğumuzu [güvenlik sayfamız](/tr/business-card/security/), bu verileri ve topladığın müşteri adaylarını nasıl işlediğimizi de [gizlilik politikası](/privacy/business-card/) anlatıyor.
 
 </section>
 

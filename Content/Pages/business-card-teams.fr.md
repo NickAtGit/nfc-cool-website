@@ -70,7 +70,7 @@ Un visiteur approche son téléphone de votre carte et partage ses coordonnées.
 
 L'authentification unique (SSO) et la synchronisation d'annuaire (SCIM) figurent sur notre feuille de route. [Contactez-nous](/fr/contact/) en nous indiquant ce qu'utilise votre entreprise.
 
-La [politique de confidentialité](/privacy/business-card/) explique comment nous traitons les données de votre équipe et les prospects qu'elle collecte.
+Notre [page sécurité](/fr/business-card/security/) explique comment nous protégeons les données de votre équipe, et la [politique de confidentialité](/privacy/business-card/) comment nous les traitons, ainsi que les prospects qu'elle collecte.
 
 </section>
 

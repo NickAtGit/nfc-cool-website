@@ -70,7 +70,7 @@ NFC.cool Business Card for Teams는 회사 모든 구성원에게 회사 브랜�
 
 싱글 사인온(SSO)과 디렉터리 동기화(SCIM)는 로드맵에 있어요. 회사에서 쓰는 시스템을 [알려 주세요](/ko/contact/).
 
-팀 데이터와 수집한 리드를 어떻게 다루는지는 [개인정보 처리방침](/privacy/business-card/)에서 확인하세요.
+팀 데이터를 어떻게 보호하는지는 [보안 페이지](/ko/business-card/security/)에서, 팀 데이터와 수집한 리드를 어떻게 다루는지는 [개인정보 처리방침](/privacy/business-card/)에서 확인하세요.
 
 </section>
 

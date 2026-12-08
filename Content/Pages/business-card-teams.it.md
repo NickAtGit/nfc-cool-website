@@ -70,7 +70,7 @@ Un visitatore avvicina lo smartphone al biglietto e condivide i suoi dati. Il le
 
 Il single sign-on (SSO) e la sincronizzazione della directory (SCIM) sono nella nostra roadmap. [Contattaci](/it/contact/) e dicci cosa usa la tua azienda.
 
-Come trattiamo i dati del team e i lead che raccoglie lo spiega l'[informativa sulla privacy](/privacy/business-card/).
+Come proteggiamo i dati del tuo team lo trovi nella nostra [pagina sulla sicurezza](/it/business-card/security/), mentre come li trattiamo, insieme ai lead che raccoglie, lo spiega l'[informativa sulla privacy](/privacy/business-card/).
 
 </section>
 

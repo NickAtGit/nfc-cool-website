@@ -32,8 +32,6 @@ enOnly:
     - "Content/Data/Pricing/business-card-vs-blinq.yaml"
     - "Content/Data/Pricing/business-card-vs-hihello.yaml"
     - "Content/Data/Pricing/business-card-vs-popl.yaml"
-    # Translate after Nico has read the English (like the Teams page).
-    - "Content/Pages/business-card-security.md"
     - "Content/Pages/Privacy.md"
     - "Content/Pages/XCallbackURLReadUID.md"
     - "Content/Pages/BusinessLicence.md"

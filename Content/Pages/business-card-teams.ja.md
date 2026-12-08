@@ -70,7 +70,7 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 
 シングルサインオン（SSO）とディレクトリ同期（SCIM）は、今後の対応を予定しています。お使いのシステムを添えて[お問い合わせください](/ja/contact/)。
 
-チームのデータと集めたリードをどう扱うかは、[プライバシーポリシー](/privacy/business-card/)で説明しています。
+チームのデータをどう守っているかは[セキュリティのページ](/ja/business-card/security/)で、そのデータと集めたリードをどう扱うかは[プライバシーポリシー](/privacy/business-card/)で説明しています。
 
 </section>
 

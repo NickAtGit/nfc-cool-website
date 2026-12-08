@@ -70,7 +70,7 @@ Un visitante acerca el móvil a tu tarjeta y comparte sus datos. El lead aparece
 
 El inicio de sesión único (SSO) y la sincronización de directorios (SCIM) están en nuestra hoja de ruta. [Contacta con nosotros](/es/contact/) y cuéntanos qué usa tu empresa.
 
-La [política de privacidad](/privacy/business-card/) explica cómo tratamos los datos de tu equipo y los leads que recoge.
+Nuestra [página de seguridad](/es/business-card/security/) explica cómo protegemos los datos de tu equipo, y la [política de privacidad](/privacy/business-card/), cómo los tratamos, junto con los leads que recoge.
 
 </section>
 

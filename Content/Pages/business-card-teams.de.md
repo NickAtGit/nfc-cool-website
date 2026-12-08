@@ -70,7 +70,7 @@ Jemand hält das Smartphone an deine Karte und teilt die eigenen Kontaktdaten. D
 
 Single Sign-on (SSO) und Verzeichnis-Sync (SCIM) stehen auf unserer Roadmap. [Schreib uns](/de/contact/), was deine Firma nutzt.
 
-Wie wir mit den Daten deines Teams und den gesammelten Leads umgehen, steht in der [Datenschutzerklärung](/privacy/business-card/).
+Wie wir die Daten deines Teams schützen, steht auf unserer [Sicherheitsseite](/de/business-card/security/), und wie wir mit ihnen und den gesammelten Leads umgehen, in der [Datenschutzerklärung](/privacy/business-card/).
 
 </section>
 
