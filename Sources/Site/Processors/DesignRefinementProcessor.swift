@@ -32,7 +32,8 @@ struct DesignRefinementProcessor: OutputProcessor {
 
       let root = outputDirectory.standardizedFileURL.path
       guard let enumerator = FileManager.default.enumerator(at: outputDirectory, includingPropertiesForKeys: nil) else { return }
-      for case let url as URL in enumerator where url.lastPathComponent == "index.html" {
+      // Every page with the site nav, the 404s too (they are `404.html`, not `index.html`).
+      for case let url as URL in enumerator where url.pathExtension == "html" {
          guard let original = try? String(contentsOf: url, encoding: .utf8),
                original.contains("sk-site-nav")
          else { continue }
@@ -77,7 +78,7 @@ struct DesignRefinementProcessor: OutputProcessor {
          return .products
       case "/blog/", "/developers/", "/changelog/", "/reviews/":
          return .resources
-      case "/privacy/", "/terms/", "/impressum/":
+      case "/privacy/", "/terms/", "/impressum/", "/business-card/security/":
          return .legal
       default:
          return .company

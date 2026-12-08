@@ -1,4 +1,4 @@
-Contact: mailto:info@nfc.cool
+Contact: https://nfc.cool/business-card/security/#report
 Expires: 2027-12-01T00:00:00.000Z
 Preferred-Languages: en, de, pt
 Canonical: https://nfc.cool/.well-known/security.txt

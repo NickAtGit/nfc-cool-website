@@ -1,7 +1,8 @@
 import Foundation
 import SiteKit
 
-/// Wraps the literal "NFC.cool" inside `<h1>` / `<h2>` headings with the brand
+/// Wraps the literal "NFC.cool" inside `<h1>` / `<h2>` headings (and the footer's
+/// copyright line) with the brand
 /// wordmark markup so the script ".cool" tail renders the same on every page:
 ///
 ///   NFC.cool  ->  <span class="brand-name">NFC<em class="brand-tail">.cool</em></span>
@@ -30,9 +31,11 @@ struct BrandWordmarkProcessor: OutputProcessor {
       }
    }
 
-   /// Rewrites the inner content of every `<h1>` / `<h2>`, branding "NFC.cool".
+   /// Rewrites the inner content of every `<h1>` / `<h2>` and the copyright line,
+   /// branding "NFC.cool".
    private func brandHeadings(in html: String) -> String {
-      let pattern = #"(<h[12](?:\s[^>]*)?>)(.*?)(</h[12]>)"#
+      // Also the footer's copyright line (SiteKit's `<p class="sk-copyright">`).
+      let pattern = #"(<h[12](?:\s[^>]*)?>|<p class="sk-copyright">)(.*?)(</h[12]>|</p>)"#
       guard let regex = try? NSRegularExpression(pattern: pattern, options: [.caseInsensitive, .dotMatchesLineSeparators]) else {
          return html
       }

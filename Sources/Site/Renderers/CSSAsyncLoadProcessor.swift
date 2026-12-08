@@ -39,10 +39,11 @@ struct CSSAsyncLoadProcessor: OutputProcessor {
    /// paint the page left-to-right and then flip it; `nfc-reader.css` styles the
    /// widget panels that are the whole point of `/online-nfc-reader/`. On every
    /// other page each matches nothing and can load late. The free tools under
-   /// `/tools/` reuse the reader's inputs and cards, so both sheets block there.
+   /// `/tools/` reuse the reader's inputs and cards, so both sheets block there;
+   /// the security page reuses its icon cards.
    private let criticalUnderPath: [String: [String]] = [
       "rtl": ["/ar/"],
-      "nfc-reader": ["/online-nfc-reader/", "/tools/"],
+      "nfc-reader": ["/online-nfc-reader/", "/tools/", "/business-card/security/"],
       "tools": ["/tools/"],
    ]
 
