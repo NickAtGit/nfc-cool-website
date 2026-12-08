@@ -74,7 +74,7 @@ Single sign-on (SSO) dan sinkronisasi direktori (SCIM) ada di peta jalan kami. [
 
 <section class="page-section" id="security">
 
-## Data Tim Anda, Terlindungi
+## Data Tim Anda Terlindungi
 
 Kartu Anda, kontak yang Anda kumpulkan, dan prospek tim Anda adalah milik Anda. Kami melindunginya saat dikirim, di tempat penyimpanannya, dan di dalam tim Anda, hanya menyimpan yang kami perlukan selama kami memerlukannya, dan tidak pernah menjual apa pun darinya.
 

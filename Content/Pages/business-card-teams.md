@@ -74,7 +74,7 @@ Single sign-on (SSO) and directory sync (SCIM) are on our roadmap. [Contact us](
 
 <section class="page-section" id="security">
 
-## Your Team's Data, Protected
+## Your Team's Data Is Protected
 
 Your card, the contacts you collect and your team's leads are yours. We protect them on the way, where they are stored and inside your team, keep only what we need for as long as we need it, and never sell any of it.
 

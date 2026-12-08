@@ -74,7 +74,7 @@ El inicio de sesión único (SSO) y la sincronización de directorios (SCIM) est
 
 <section class="page-section" id="security">
 
-## Los datos de tu equipo, protegidos
+## Los datos de tu equipo están protegidos
 
 Tu tarjeta, los contactos que recoges y los leads de tu equipo son tuyos. Los protegemos en tránsito, allí donde se guardan y dentro de tu equipo, guardamos solo lo que necesitamos durante el tiempo que lo necesitamos y nunca vendemos nada de ello.
 

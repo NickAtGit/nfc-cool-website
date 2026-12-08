@@ -74,7 +74,7 @@ Il single sign-on (SSO) e la sincronizzazione della directory (SCIM) sono nella 
 
 <section class="page-section" id="security">
 
-## I dati del tuo team, protetti
+## I dati del tuo team sono protetti
 
 Il tuo biglietto, i contatti che raccogli e i lead del tuo team sono tuoi. Li proteggiamo mentre viaggiano, dove sono conservati e all'interno del tuo team, teniamo solo ciò che ci serve e solo per il tempo necessario, e non ne vendiamo nulla.
 

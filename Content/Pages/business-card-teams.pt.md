@@ -74,7 +74,7 @@ O início de sessão único (SSO) e a sincronização de diretório (SCIM) estã
 
 <section class="page-section" id="security">
 
-## Os dados da sua equipa, protegidos
+## Os dados da sua equipa estão protegidos
 
 O seu cartão, os contactos que recolhe e os leads da sua equipa são seus. Protegemo-los em trânsito, onde estão guardados e dentro da sua equipa, guardamos apenas o que precisamos durante o tempo de que precisamos, e nunca vendemos nada disso.
 

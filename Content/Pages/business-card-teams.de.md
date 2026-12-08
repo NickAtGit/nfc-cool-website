@@ -74,7 +74,7 @@ Single Sign-on (SSO) und Verzeichnis-Sync (SCIM) stehen auf unserer Roadmap. [Sc
 
 <section class="page-section" id="security">
 
-## Die Daten deines Teams, geschützt
+## Die Daten deines Teams sind geschützt
 
 Deine Karte, die Kontakte, die du sammelst, und die Leads deines Teams gehören dir. Wir schützen sie bei der Übertragung, dort, wo sie gespeichert sind, und innerhalb deines Teams, behalten nur, was wir brauchen, so lange wir es brauchen, und verkaufen nichts davon.
 

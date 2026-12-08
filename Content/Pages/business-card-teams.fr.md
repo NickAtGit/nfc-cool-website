@@ -74,7 +74,7 @@ L'authentification unique (SSO) et la synchronisation d'annuaire (SCIM) figurent
 
 <section class="page-section" id="security">
 
-## Les données de votre équipe, protégées
+## Les données de votre équipe sont protégées
 
 Votre carte, les contacts que vous collectez et les prospects de votre équipe vous appartiennent. Nous les protégeons pendant leur transfert, là où ils sont stockés et au sein de votre équipe, nous ne gardons que ce dont nous avons besoin, le temps qu'il le faut, et nous n'en vendons jamais rien.
 
