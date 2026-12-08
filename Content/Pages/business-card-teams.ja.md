@@ -70,6 +70,21 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 
 シングルサインオン（SSO）とディレクトリ同期（SCIM）は、今後の対応を予定しています。お使いのシステムを添えて[お問い合わせください](/ja/contact/)。
 
+</section>
+
+<section class="page-section" id="security">
+
+## チームのデータを守ります
+
+あなたの名刺、集めた連絡先、チームのリードは、あなたのものです。通信中も、保存先でも、チームの中でもしっかり守り、保管するのは必要なものを必要な期間だけ。どれも販売することはありません。
+
+<div class="page-cards-grid">
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><h3>すべての通信をHTTPSで</h3><p>アプリ、カードのページ、Webダッシュボードは、HTTPSでのみ当社のサーバーと通信します。ブラウザにも、HTTPS以外は使わないよう指示しています。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>チームの役割</h3><p>オーナー、管理者、マネージャー、請求担当、メンバーの役割があります。メンバーが見られるのは自分のカードと連絡先だけです。請求担当は連絡先を一切見られません。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><h3>すべてのチームにデータ処理契約</h3><p>GDPR第28条に基づく当社の契約は利用規約の一部で、署名の手続きなしにすべてのチームに適用されます。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h3>48時間以内にお知らせ</h3><p>チームのデータに影響する侵害が起きた場合は、チームのオーナーに不当な遅滞なくメールでお知らせします。可能な場合は48時間以内にご連絡します。</p></article>
+</div>
+
 チームのデータをどう守っているかは[セキュリティのページ](/ja/business-card/security/)で、そのデータと集めたリードをどう扱うかは[プライバシーポリシー](/privacy/business-card/)で説明しています。
 
 </section>
@@ -187,6 +202,11 @@ NFC.cool Business Card for Teamsは、社員全員に自社ブランドのデジ
 <details class="faq-item">
 <summary>メンバーが抜けると、リードはどうなりますか？</summary>
 <p>リードもカードもチームに残ります。マネージャーが別のメンバーに引き継ぐことができ、抜けた人のシートも空きます。</p>
+</details>
+
+<details class="faq-item">
+<summary>データはどのように守られていますか？</summary>
+<p>すべての通信はHTTPSで行われ、データベースは保存時に暗号化されています。メンバーが見られるのは自分の連絡先だけで、すべてのチームにデータ処理契約が適用され、署名は必要ありません。詳しくは<a href="/ja/business-card/security/">セキュリティのページ</a>をご覧ください。</p>
 </details>
 
 <details class="faq-item">

@@ -70,6 +70,21 @@ A visitor taps your card and shares their details. The lead shows up on your pho
 
 Single sign-on (SSO) and directory sync (SCIM) are on our roadmap. [Contact us](/contact/) with what your company uses.
 
+</section>
+
+<section class="page-section" id="security">
+
+## Your Team's Data, Protected
+
+Your card, the contacts you collect and your team's leads are yours. We protect them on the way, where they are stored and inside your team, keep only what we need for as long as we need it, and never sell any of it.
+
+<div class="page-cards-grid">
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><h3>HTTPS on every connection</h3><p>The apps, the card pages and the web console talk to our servers only over HTTPS, and browsers are told to use nothing else.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>Roles in a team</h3><p>Owner, admin, manager, billing or member. Members see only their own cards and contacts. The billing role sees no contacts at all.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><h3>A data processing agreement for every team</h3><p>Our agreement under Art. 28 GDPR is part of our terms and applies to every team, with nothing to sign.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h3>Told within 48 hours</h3><p>If a breach affects your team's data, we email the team's owners without undue delay, and where we can within 48 hours.</p></article>
+</div>
+
 How we protect your team's data is on our [security page](/business-card/security/), and how we handle it and the leads you collect is in the [privacy policy](/privacy/business-card/).
 
 </section>
@@ -187,6 +202,11 @@ Recommend NFC.cool Business Card for Teams to the businesses you work with and e
 <details class="faq-item">
 <summary>What happens to the leads when someone leaves?</summary>
 <p>They stay with your team, and so does the card. A manager can hand them to someone else, and the person's seat is free again.</p>
+</details>
+
+<details class="faq-item">
+<summary>How do you keep our data safe?</summary>
+<p>Every connection runs over HTTPS and the database is encrypted at rest. Members see only their own contacts, and a data processing agreement applies to every team with nothing to sign. The details are on our <a href="/business-card/security/">security page</a>.</p>
 </details>
 
 <details class="faq-item">

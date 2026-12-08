@@ -70,6 +70,21 @@ NFC.cool Business Card for Teams дає кожному в компанії ци�
 
 Єдиний вхід (SSO) і синхронізація каталогів (SCIM) є в наших планах. [Напиши нам](/uk/contact/), чим користується твоя компанія.
 
+</section>
+
+<section class="page-section" id="security">
+
+## Дані команди під захистом
+
+Твоя візитівка, зібрані контакти й ліди команди належать тобі. Ми захищаємо їх під час передавання, там, де вони зберігаються, і всередині команди, зберігаємо лише те, що потрібно, і лише доки це потрібно, і ніколи нічого з цього не продаємо.
+
+<div class="page-cards-grid">
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><h3>HTTPS для кожного з'єднання</h3><p>Застосунки, сторінки візитівок і вебпанель зв'язуються з нашими серверами лише через HTTPS, а браузерам вказано не використовувати нічого іншого.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>Ролі в команді</h3><p>Власник, адміністратор, менеджер, білінг або учасник. Учасники бачать лише свої візитівки й контакти. Роль білінгу не бачить жодних контактів.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><h3>Угода про обробку даних для кожної команди</h3><p>Наша угода за ст. 28 GDPR є частиною наших умов і діє для кожної команди, нічого не треба підписувати.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h3>Повідомимо протягом 48 годин</h3><p>Якщо витік зачепить дані твоєї команди, ми без невиправданої затримки напишемо власникам команди електронною поштою, а де можемо, протягом 48 годин.</p></article>
+</div>
+
 Як ми захищаємо дані команди, описано на [сторінці про безпеку](/uk/business-card/security/), а як ми поводимося з ними та зібраними лідами, у [Політиці конфіденційності](/privacy/business-card/).
 
 </section>
@@ -187,6 +202,11 @@ NFC.cool Business Card for Teams дає кожному в компанії ци�
 <details class="faq-item">
 <summary>Що буде з лідами, коли хтось іде?</summary>
 <p>Вони лишаються в команді, як і візитівка. Менеджер може передати їх іншій людині, а місце знову стає вільним.</p>
+</details>
+
+<details class="faq-item">
+<summary>Як захищені дані команди?</summary>
+<p>Кожне з'єднання йде через HTTPS, а база даних зашифрована під час зберігання. Учасники бачать лише власні контакти, а угода про обробку даних діє для кожної команди, підписувати нічого не треба. Подробиці на нашій <a href="/uk/business-card/security/">сторінці про безпеку</a>.</p>
 </details>
 
 <details class="faq-item">

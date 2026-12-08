@@ -70,6 +70,21 @@ Um visitante aproxima o telemóvel do seu cartão e partilha os dados dele. O le
 
 O início de sessão único (SSO) e a sincronização de diretório (SCIM) estão no nosso roteiro. [Contacte-nos](/pt/contact/) e diga-nos o que a sua empresa usa.
 
+</section>
+
+<section class="page-section" id="security">
+
+## Os dados da sua equipa, protegidos
+
+O seu cartão, os contactos que recolhe e os leads da sua equipa são seus. Protegemo-los em trânsito, onde estão guardados e dentro da sua equipa, guardamos apenas o que precisamos durante o tempo de que precisamos, e nunca vendemos nada disso.
+
+<div class="page-cards-grid">
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><h3>HTTPS em todas as ligações</h3><p>As apps, as páginas dos cartões e o painel web comunicam com os nossos servidores apenas por HTTPS, e os navegadores são instruídos a não usar mais nada.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>Funções numa equipa</h3><p>Proprietário, administrador, gestor, faturação ou membro. Os membros veem apenas os seus próprios cartões e contactos. A função de faturação não vê contacto nenhum.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><h3>Um acordo de tratamento de dados para cada equipa</h3><p>O nosso acordo ao abrigo do art. 28.º do RGPD faz parte dos nossos termos e aplica-se a todas as equipas, sem nada para assinar.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h3>Avisados em 48 horas</h3><p>Se uma violação afetar os dados da sua equipa, enviamos um e-mail aos proprietários da equipa sem demora injustificada e, sempre que possível, no prazo de 48 horas.</p></article>
+</div>
+
 A nossa [página de segurança](/pt/business-card/security/) explica como protegemos os dados da sua equipa, e a [política de privacidade](/privacy/business-card/) explica como os tratamos, a eles e aos leads que ela recolhe.
 
 </section>
@@ -187,6 +202,11 @@ Recomende o NFC.cool Business Card for Teams às empresas com quem trabalha e ga
 <details class="faq-item">
 <summary>O que acontece aos leads quando alguém sai?</summary>
 <p>Ficam com a sua equipa, tal como o cartão. Um gestor pode passá-los a outra pessoa, e o lugar volta a ficar livre.</p>
+</details>
+
+<details class="faq-item">
+<summary>Como protegem os nossos dados?</summary>
+<p>Todas as ligações passam por HTTPS e a base de dados está cifrada em repouso. Os membros só veem os seus próprios contactos, e um acordo de tratamento de dados aplica-se a todas as equipas, sem nada para assinar. Os pormenores estão na nossa <a href="/pt/business-card/security/">página de segurança</a>.</p>
 </details>
 
 <details class="faq-item">

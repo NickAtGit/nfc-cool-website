@@ -70,6 +70,21 @@ Un visiteur approche son téléphone de votre carte et partage ses coordonnées.
 
 L'authentification unique (SSO) et la synchronisation d'annuaire (SCIM) figurent sur notre feuille de route. [Contactez-nous](/fr/contact/) en nous indiquant ce qu'utilise votre entreprise.
 
+</section>
+
+<section class="page-section" id="security">
+
+## Les données de votre équipe, protégées
+
+Votre carte, les contacts que vous collectez et les prospects de votre équipe vous appartiennent. Nous les protégeons pendant leur transfert, là où ils sont stockés et au sein de votre équipe, nous ne gardons que ce dont nous avons besoin, le temps qu'il le faut, et nous n'en vendons jamais rien.
+
+<div class="page-cards-grid">
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><h3>HTTPS sur chaque connexion</h3><p>Les apps, les pages des cartes et le tableau de bord web ne communiquent avec nos serveurs qu'en HTTPS, et les navigateurs ont pour consigne de n'utiliser rien d'autre.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>Des rôles dans l'équipe</h3><p>Propriétaire, administrateur, responsable, facturation ou membre. Les membres ne voient que leurs propres cartes et contacts. Le rôle facturation ne voit aucun contact.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><h3>Un accord de traitement des données pour chaque équipe</h3><p>Notre accord au titre de l'art. 28 du RGPD fait partie de nos conditions et s'applique à chaque équipe, sans rien à signer.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h3>Prévenus sous 48 heures</h3><p>Si une violation touche les données de votre équipe, nous envoyons un e-mail à ses propriétaires dans les meilleurs délais, et si possible sous 48 heures.</p></article>
+</div>
+
 Notre [page sécurité](/fr/business-card/security/) explique comment nous protégeons les données de votre équipe, et la [politique de confidentialité](/privacy/business-card/) comment nous les traitons, ainsi que les prospects qu'elle collecte.
 
 </section>
@@ -187,6 +202,11 @@ Recommandez NFC.cool Business Card for Teams aux entreprises avec qui vous trava
 <details class="faq-item">
 <summary>Que deviennent les prospects quand quelqu'un s'en va ?</summary>
 <p>Ils restent dans votre équipe, tout comme la carte. Un responsable peut les confier à quelqu'un d'autre, et la place de cette personne se libère.</p>
+</details>
+
+<details class="faq-item">
+<summary>Comment protégez-vous nos données ?</summary>
+<p>Chaque connexion passe par HTTPS et la base de données est chiffrée au repos. Les membres ne voient que leurs propres contacts, et un accord de traitement des données s'applique à chaque équipe, sans rien à signer. Tous les détails sont sur notre <a href="/fr/business-card/security/">page sécurité</a>.</p>
 </details>
 
 <details class="faq-item">

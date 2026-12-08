@@ -70,6 +70,21 @@ NFC.cool Business Card for Teams는 회사 모든 구성원에게 회사 브랜�
 
 싱글 사인온(SSO)과 디렉터리 동기화(SCIM)는 로드맵에 있어요. 회사에서 쓰는 시스템을 [알려 주세요](/ko/contact/).
 
+</section>
+
+<section class="page-section" id="security">
+
+## 팀 데이터를 안전하게
+
+명함과 수집한 연락처, 팀의 리드는 모두 사용자의 것이에요. 저희는 전송 중에도, 저장된 곳에서도, 팀 안에서도 이를 보호하고, 필요한 것만 필요한 기간 동안 보관하며, 무엇도 팔지 않아요.
+
+<div class="page-cards-grid">
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><h3>모든 연결에 HTTPS</h3><p>앱, 명함 페이지, 웹 대시보드는 HTTPS로만 저희 서버와 통신하고, 브라우저에도 HTTPS 외에는 쓰지 않도록 알려요.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>팀 안의 역할</h3><p>소유자, 관리자, 매니저, 결제 담당, 멤버가 있어요. 멤버는 자기 명함과 연락처만 봐요. 결제 담당은 연락처를 전혀 보지 못해요.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><h3>모든 팀에 데이터 처리 계약</h3><p>GDPR 제28조에 따른 저희 계약은 이용약관에 포함되어 있어서, 따로 서명하지 않아도 모든 팀에 적용돼요.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h3>48시간 안에 알림</h3><p>팀 데이터에 영향을 주는 침해가 생기면 부당한 지체 없이, 가능하면 48시간 안에 팀 소유자에게 이메일로 알려요.</p></article>
+</div>
+
 팀 데이터를 어떻게 보호하는지는 [보안 페이지](/ko/business-card/security/)에서, 팀 데이터와 수집한 리드를 어떻게 다루는지는 [개인정보 처리방침](/privacy/business-card/)에서 확인하세요.
 
 </section>
@@ -187,6 +202,11 @@ NFC.cool Business Card for Teams는 회사 모든 구성원에게 회사 브랜�
 <details class="faq-item">
 <summary>누군가 퇴사하면 리드는 어떻게 되나요?</summary>
 <p>명함과 함께 팀에 남아요. 매니저가 다른 사람에게 넘기면 되고, 그 사람의 자리는 다시 비어요.</p>
+</details>
+
+<details class="faq-item">
+<summary>데이터는 어떻게 보호되나요?</summary>
+<p>모든 연결은 HTTPS로 이루어지고 데이터베이스는 저장 시 암호화돼요. 멤버는 자신의 연락처만 볼 수 있고, 모든 팀에 데이터 처리 계약이 적용되며 따로 서명할 필요가 없어요. 자세한 내용은 <a href="/ko/business-card/security/">보안 페이지</a>에서 확인하세요.</p>
 </details>
 
 <details class="faq-item">

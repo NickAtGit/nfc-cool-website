@@ -70,6 +70,21 @@ Jemand hält das Smartphone an deine Karte und teilt die eigenen Kontaktdaten. D
 
 Single Sign-on (SSO) und Verzeichnis-Sync (SCIM) stehen auf unserer Roadmap. [Schreib uns](/de/contact/), was deine Firma nutzt.
 
+</section>
+
+<section class="page-section" id="security">
+
+## Die Daten deines Teams, geschützt
+
+Deine Karte, die Kontakte, die du sammelst, und die Leads deines Teams gehören dir. Wir schützen sie bei der Übertragung, dort, wo sie gespeichert sind, und innerhalb deines Teams, behalten nur, was wir brauchen, so lange wir es brauchen, und verkaufen nichts davon.
+
+<div class="page-cards-grid">
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><h3>HTTPS bei jeder Verbindung</h3><p>Die Apps, die Kartenseiten und das Web-Dashboard sprechen mit unseren Servern nur über HTTPS, und Browser werden angewiesen, nichts anderes zu verwenden.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>Rollen im Team</h3><p>Inhaber, Admin, Manager, Abrechnung oder Mitglied. Mitglieder sehen nur ihre eigenen Karten und Kontakte. Die Rolle Abrechnung sieht überhaupt keine Kontakte.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><h3>Ein Auftragsverarbeitungsvertrag für jedes Team</h3><p>Unser Vertrag nach Art. 28 DSGVO ist Teil unserer Bedingungen und gilt für jedes Team, ohne dass jemand etwas unterschreiben muss.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h3>Informiert innerhalb von 48 Stunden</h3><p>Betrifft eine Datenpanne die Daten deines Teams, schreiben wir den Inhabern des Teams unverzüglich eine E-Mail, wo möglich innerhalb von 48 Stunden.</p></article>
+</div>
+
 Wie wir die Daten deines Teams schützen, steht auf unserer [Sicherheitsseite](/de/business-card/security/), und wie wir mit ihnen und den gesammelten Leads umgehen, in der [Datenschutzerklärung](/privacy/business-card/).
 
 </section>
@@ -187,6 +202,11 @@ Empfiehl NFC.cool Business Card for Teams den Firmen, mit denen du arbeitest, un
 <details class="faq-item">
 <summary>Was passiert mit den Leads, wenn jemand geht?</summary>
 <p>Sie bleiben in deinem Team, die Karte auch. Ein Manager kann sie jemand anderem übergeben, und der Platz der Person wird wieder frei.</p>
+</details>
+
+<details class="faq-item">
+<summary>Wie schützt ihr unsere Daten?</summary>
+<p>Jede Verbindung läuft über HTTPS, und die Datenbank ist im Ruhezustand verschlüsselt. Mitglieder sehen nur ihre eigenen Kontakte, und für jedes Team gilt ein Auftragsverarbeitungsvertrag, ohne dass du etwas unterschreiben musst. Die Einzelheiten stehen auf unserer <a href="/de/business-card/security/">Sicherheitsseite</a>.</p>
 </details>
 
 <details class="faq-item">

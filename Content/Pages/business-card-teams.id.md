@@ -70,6 +70,21 @@ Pengunjung mengetukkan ponselnya ke kartu Anda dan membagikan datanya. Prospek m
 
 Single sign-on (SSO) dan sinkronisasi direktori (SCIM) ada di peta jalan kami. [Hubungi kami](/id/contact/) dan sebutkan apa yang dipakai perusahaan Anda.
 
+</section>
+
+<section class="page-section" id="security">
+
+## Data Tim Anda, Terlindungi
+
+Kartu Anda, kontak yang Anda kumpulkan, dan prospek tim Anda adalah milik Anda. Kami melindunginya saat dikirim, di tempat penyimpanannya, dan di dalam tim Anda, hanya menyimpan yang kami perlukan selama kami memerlukannya, dan tidak pernah menjual apa pun darinya.
+
+<div class="page-cards-grid">
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><h3>HTTPS di setiap koneksi</h3><p>Aplikasi, halaman kartu, dan dasbor web berkomunikasi dengan server kami hanya lewat HTTPS, dan browser diminta untuk tidak memakai yang lain.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>Peran dalam tim</h3><p>Pemilik, admin, manajer, penagihan, atau anggota. Anggota hanya melihat kartu dan kontak mereka sendiri. Peran penagihan tidak melihat kontak sama sekali.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><h3>Perjanjian pemrosesan data untuk setiap tim</h3><p>Perjanjian kami berdasarkan Pasal 28 GDPR adalah bagian dari ketentuan kami dan berlaku untuk setiap tim, tanpa ada yang perlu ditandatangani.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h3>Diberi tahu dalam 48 jam</h3><p>Jika terjadi pelanggaran yang memengaruhi data tim Anda, kami mengirim email kepada pemilik tim tanpa penundaan yang tidak semestinya, dan jika memungkinkan dalam 48 jam.</p></article>
+</div>
+
 Cara kami melindungi data tim Anda ada di [halaman keamanan](/id/business-card/security/) kami, dan cara kami menanganinya serta prospek yang Anda kumpulkan ada di [kebijakan privasi](/privacy/business-card/).
 
 </section>
@@ -187,6 +202,11 @@ Rekomendasikan NFC.cool Business Card for Teams kepada bisnis yang bekerja sama 
 <details class="faq-item">
 <summary>Apa yang terjadi pada prospek saat seseorang keluar?</summary>
 <p>Prospeknya tetap bersama tim Anda, begitu juga kartunya. Manajer bisa menyerahkannya ke orang lain, dan kursi orang itu kembali tersedia.</p>
+</details>
+
+<details class="faq-item">
+<summary>Bagaimana Anda menjaga data kami?</summary>
+<p>Setiap koneksi berjalan lewat HTTPS dan database dienkripsi saat disimpan. Anggota hanya melihat kontak mereka sendiri, dan perjanjian pemrosesan data berlaku untuk setiap tim tanpa perlu menandatangani apa pun. Rinciannya ada di <a href="/id/business-card/security/">halaman keamanan</a> kami.</p>
 </details>
 
 <details class="faq-item">

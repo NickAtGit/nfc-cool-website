@@ -70,6 +70,21 @@ Bir ziyaretçi telefonunu kartına yaklaştırır ve bilgilerini paylaşır. Mü
 
 Tek oturum açma (SSO) ve dizin eşitlemesi (SCIM) yol haritamızda. Şirketinin ne kullandığını yazıp [bize ulaş](/tr/contact/).
 
+</section>
+
+<section class="page-section" id="security">
+
+## Ekibinin Verileri Güvende
+
+Kartın, topladığın kişiler ve ekibinin müşteri adayları sana aittir. Onları aktarılırken, saklandıkları yerde ve ekibinin içinde koruyor, yalnızca ihtiyacımız olanı ve yalnızca gerektiği sürece tutuyor, hiçbirini satmıyoruz.
+
+<div class="page-cards-grid">
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><h3>Her bağlantıda HTTPS</h3><p>Uygulamalar, kart sayfaları ve web paneli sunucularımızla yalnızca HTTPS üzerinden konuşur; tarayıcılara da başka bir yol kullanmamaları bildirilir.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>Ekipteki roller</h3><p>Sahip, yönetici, müdür, faturalama ya da üye. Üyeler yalnızca kendi kartlarını ve kişilerini görür. Faturalama rolü hiçbir kişiyi görmez.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><h3>Her ekip için veri işleme sözleşmesi</h3><p>GDPR'ın 28. maddesi kapsamındaki sözleşmemiz koşullarımızın bir parçasıdır ve her ekip için geçerlidir; imzalaman gereken bir şey yoktur.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h3>48 saat içinde haber</h3><p>Bir ihlal ekibinin verilerini etkilerse ekip sahiplerine gereksiz gecikme olmadan, mümkünse 48 saat içinde e-posta göndeririz.</p></article>
+</div>
+
 Ekibinin verilerini nasıl koruduğumuzu [güvenlik sayfamız](/tr/business-card/security/), bu verileri ve topladığın müşteri adaylarını nasıl işlediğimizi de [gizlilik politikası](/privacy/business-card/) anlatıyor.
 
 </section>
@@ -187,6 +202,11 @@ NFC.cool Business Card for Teams'i birlikte çalıştığın işletmelere öner,
 <details class="faq-item">
 <summary>Biri ayrılınca müşteri adaylarına ne olur?</summary>
 <p>Ekibinde kalırlar, kart da kalır. Müdür onları başka birine devredebilir, o kişinin kullanıcı hakkı da yeniden boşa çıkar.</p>
+</details>
+
+<details class="faq-item">
+<summary>Verilerimizi nasıl koruyorsunuz?</summary>
+<p>Her bağlantı HTTPS üzerinden kurulur ve veritabanı depolanırken şifrelenir. Üyeler yalnızca kendi kişilerini görür ve her ekip için bir veri işleme sözleşmesi geçerlidir, imzalaman gereken bir şey yoktur. Ayrıntılar <a href="/tr/business-card/security/">güvenlik sayfamızda</a>.</p>
 </details>
 
 <details class="faq-item">

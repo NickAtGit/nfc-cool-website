@@ -70,6 +70,21 @@ NFC.cool Business Card for Teams 让公司里的每个人都拥有一张符合�
 
 单点登录（SSO）和目录同步（SCIM）已在我们的开发计划中。[联系我们](/zh/contact/)，告诉我们你们公司用的是什么。
 
+</section>
+
+<section class="page-section" id="security">
+
+## 团队数据，安全无虞
+
+你的名片、你收集的联系人和你们团队的线索都属于你。无论是在传输途中、在存储的地方，还是在团队内部，我们都会保护它们；只保留需要的数据，只保留必要的时间，也绝不出售其中任何内容。
+
+<div class="page-cards-grid">
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><h3>所有连接都使用 HTTPS</h3><p>App、名片页面和网页仪表盘只通过 HTTPS 与我们的服务器通信，浏览器也会被告知不得使用其他方式。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>团队中的角色</h3><p>所有者、管理员、经理、账单负责人或成员。成员只能看到自己的名片和联系人。账单负责人完全看不到任何联系人。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><h3>每个团队都有数据处理协议</h3><p>我们依据 GDPR 第 28 条订立的协议是服务条款的一部分，适用于每个团队，无需另行签署。</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h3>48 小时内通知</h3><p>如果发生影响你们团队数据的泄露事件，我们会毫不延误地发邮件通知团队所有者，并尽可能在 48 小时内通知。</p></article>
+</div>
+
 我们如何保护你们团队的数据，详见[安全页面](/zh/business-card/security/)；我们如何处理这些数据和你们收集到的线索，详见[隐私政策](/privacy/business-card/)。
 
 </section>
@@ -187,6 +202,11 @@ NFC.cool Business Card for Teams 让公司里的每个人都拥有一张符合�
 <details class="faq-item">
 <summary>有人离职后，线索会怎样？</summary>
 <p>线索会留在你的团队里，名片也一样。经理可以把它们交给其他人，这个席位也会空出来。</p>
+</details>
+
+<details class="faq-item">
+<summary>你们如何保护我们的数据？</summary>
+<p>所有连接都经由 HTTPS，数据库在存储时加密。成员只能看到自己的联系人，每个团队都适用数据处理协议，无需签署任何文件。详情请见我们的<a href="/zh/business-card/security/">安全页面</a>。</p>
 </details>
 
 <details class="faq-item">

@@ -70,6 +70,21 @@ Un visitatore avvicina lo smartphone al biglietto e condivide i suoi dati. Il le
 
 Il single sign-on (SSO) e la sincronizzazione della directory (SCIM) sono nella nostra roadmap. [Contattaci](/it/contact/) e dicci cosa usa la tua azienda.
 
+</section>
+
+<section class="page-section" id="security">
+
+## I dati del tuo team, protetti
+
+Il tuo biglietto, i contatti che raccogli e i lead del tuo team sono tuoi. Li proteggiamo mentre viaggiano, dove sono conservati e all'interno del tuo team, teniamo solo ciò che ci serve e solo per il tempo necessario, e non ne vendiamo nulla.
+
+<div class="page-cards-grid">
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><h3>HTTPS su ogni connessione</h3><p>Le app, le pagine dei biglietti e la dashboard web comunicano con i nostri server solo tramite HTTPS, e ai browser indichiamo di non usare nient'altro.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>I ruoli nel team</h3><p>Proprietario, amministratore, manager, fatturazione o membro. I membri vedono solo i propri biglietti e contatti. Il ruolo fatturazione non vede nessun contatto.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><h3>Un accordo sul trattamento dei dati per ogni team</h3><p>Il nostro accordo ai sensi dell'art. 28 del GDPR fa parte dei nostri termini e vale per ogni team, senza nulla da firmare.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h3>Avvisati entro 48 ore</h3><p>Se una violazione riguarda i dati del tuo team, scriviamo ai proprietari del team senza ingiustificato ritardo e, quando possibile, entro 48 ore.</p></article>
+</div>
+
 Come proteggiamo i dati del tuo team lo trovi nella nostra [pagina sulla sicurezza](/it/business-card/security/), mentre come li trattiamo, insieme ai lead che raccoglie, lo spiega l'[informativa sulla privacy](/privacy/business-card/).
 
 </section>
@@ -187,6 +202,11 @@ Consiglia NFC.cool Business Card for Teams alle aziende con cui lavori e guadagn
 <details class="faq-item">
 <summary>Che fine fanno i lead quando qualcuno se ne va?</summary>
 <p>Restano al team, insieme al biglietto. Un manager può passarli a un'altra persona, e il posto di chi se n'è andato torna libero.</p>
+</details>
+
+<details class="faq-item">
+<summary>Come proteggete i nostri dati?</summary>
+<p>Ogni connessione passa da HTTPS e il database è cifrato a riposo. I membri vedono solo i propri contatti, e un accordo sul trattamento dei dati vale per ogni team, senza nulla da firmare. I dettagli sono nella nostra <a href="/it/business-card/security/">pagina sulla sicurezza</a>.</p>
 </details>
 
 <details class="faq-item">

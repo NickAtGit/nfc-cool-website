@@ -70,6 +70,21 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 
 تسجيل الدخول الموحّد (SSO) ومزامنة الدليل (SCIM) ضمن خطتنا القادمة. [تواصل معنا](/ar/contact/) وأخبرنا بما تستخدمه شركتك.
 
+</section>
+
+<section class="page-section" id="security">
+
+## بيانات فريقك محمية
+
+بطاقتك وجهات الاتصال التي تجمعها والعملاء المحتملون لفريقك ملكٌ لك. نحميها أثناء انتقالها وحيث تُخزَّن وداخل فريقك، ولا نحتفظ إلا بما نحتاج إليه وللمدة التي نحتاج إليها، ولا نبيع أي شيء منها أبدًا.
+
+<div class="page-cards-grid">
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><h3>HTTPS في كل اتصال</h3><p>لا تتواصل التطبيقات وصفحات البطاقات ولوحة الإدارة على الويب مع خوادمنا إلا عبر HTTPS، ويُطلب من المتصفحات ألا تستخدم غيره.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>الأدوار في الفريق</h3><p>مالك أو مشرف أو مدير أو مسؤول فوترة أو عضو. لا يرى الأعضاء إلا بطاقاتهم وجهات اتصالهم. ولا يرى مسؤول الفوترة أي جهات اتصال على الإطلاق.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><h3>اتفاقية معالجة بيانات لكل فريق</h3><p>اتفاقيتنا بموجب المادة ٢٨ من GDPR جزء من شروطنا وتسري على كل فريق، دون أن تحتاج إلى توقيع أي شيء.</p></article>
+<article class="page-card nfc-feature-card"><span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h3>نُبلغك خلال ٤٨ ساعة</h3><p>إذا طال خرقٌ بيانات فريقك، نراسل مالكي الفريق عبر البريد الإلكتروني دون تأخير غير مبرَّر، وخلال ٤٨ ساعة حيثما أمكننا ذلك.</p></article>
+</div>
+
 توضّح [صفحة الأمان](/ar/business-card/security/) كيف نحمي بيانات فريقك، وتوضّح [سياسة الخصوصية](/privacy/business-card/) كيف نتعامل معها ومع العملاء المحتملين الذين يجمعهم.
 
 </section>
@@ -187,6 +202,11 @@ image: "/assets/images/BusinessCard/og-business-card.webp"
 <details class="faq-item">
 <summary>ماذا يحدث للعملاء المحتملين عندما يغادر شخص ما؟</summary>
 <p>يبقون مع فريقك، وكذلك البطاقة. ويمكن للمدير تسليمهم إلى شخص آخر، ويصبح مقعد ذلك الشخص شاغرًا من جديد.</p>
+</details>
+
+<details class="faq-item">
+<summary>كيف تحمون بياناتنا؟</summary>
+<p>يمر كل اتصال عبر HTTPS، وقاعدة البيانات مشفّرة أثناء التخزين. لا يرى الأعضاء إلا جهات اتصالهم، وتنطبق اتفاقية معالجة البيانات على كل فريق دون أن توقّع شيئًا. التفاصيل في <a href="/ar/business-card/security/">صفحة الأمان</a>.</p>
 </details>
 
 <details class="faq-item">
