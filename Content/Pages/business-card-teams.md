@@ -70,7 +70,7 @@ A visitor taps your card and shares their details. The lead shows up on your pho
 
 Single sign-on (SSO) and directory sync (SCIM) are on our roadmap. [Contact us](/contact/) with what your company uses.
 
-How we handle your team's data and the leads you collect is in the [privacy policy](/privacy/business-card/).
+How we protect your team's data is on our [security page](/business-card/security/), and how we handle it and the leads you collect is in the [privacy policy](/privacy/business-card/).
 
 </section>
 

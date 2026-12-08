@@ -920,6 +920,8 @@ footer:
       url: "/contact/"
     - title: "Press"
       url: "/press/"
+    - title: "Security"
+      url: "/business-card/security/"
     - title: "Privacy"
       url: "/privacy/"
     - title: "Terms"
