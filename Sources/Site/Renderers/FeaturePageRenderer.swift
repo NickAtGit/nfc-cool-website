@@ -102,9 +102,9 @@ struct FeaturePageRenderer: Renderer {
          let featuresIndexPath = "\(basePath)features/"
 
          var sections: [String] = []
-         sections.append(self.renderHero(feature.hero, slug: slug, backLinkText: backLinkText, backHref: featuresIndexPath, appStoreURL: appStoreURL, googlePlayURL: googlePlayURL))
+         sections.append(self.renderHero(feature.hero, slug: slug, projectDirectory: context.projectDirectory, backLinkText: backLinkText, backHref: featuresIndexPath, appStoreURL: appStoreURL, googlePlayURL: googlePlayURL))
          if let capabilities = feature.capabilities, !capabilities.isEmpty {
-            sections.append(self.renderCapabilities(capabilities, title: feature.capabilitiesTitle))
+            sections.append(self.renderCapabilities(capabilities, title: feature.capabilitiesTitle, slug: slug))
          }
          if let subsections = feature.subsections, !subsections.isEmpty {
             sections.append(self.renderSubsections(subsections, title: feature.subsectionsTitle))
@@ -156,7 +156,7 @@ struct FeaturePageRenderer: Renderer {
 
    // MARK: - Sections
 
-   private func renderHero(_ hero: FeatureHero, slug: String, backLinkText: String, backHref: String, appStoreURL: String, googlePlayURL: String?) -> String {
+   private func renderHero(_ hero: FeatureHero, slug: String, projectDirectory: URL?, backLinkText: String, backHref: String, appStoreURL: String, googlePlayURL: String?) -> String {
       let platformsHTML: String = {
          guard let platforms = hero.platforms else { return "" }
          return PlatformBadge.render(platforms: platforms, wrapperClass: "feature-hero-platforms")
@@ -169,17 +169,29 @@ struct FeaturePageRenderer: Renderer {
       <p>\(hero.subtitle.htmlEscaped)</p>
       <div class="landing-hero-actions">\(storeButtons)</div>
       """
-      let visual = hero.heroImagePath.map { path in
-         PageHeroVisual(src: path, alt: (hero.heroImageAlt ?? hero.title).htmlEscaped)
-      }
+      // The hero plays the feature's live 3D scene (the same one as its card, but playing on
+      // its own, not on hover). The YAML's hero image (a blog cover) is only the fallback for
+      // a feature without a scene or before its still is rendered.
+      let alt = (hero.heroImageAlt ?? hero.title).htmlEscaped
+      let visual: PageHeroVisual? = {
+         if let scene = featureCardScenes[slug] {
+            let still = "/assets/images/Features/Scenes/\(scene.scene)-v1.webp"
+            let stillFile = projectDirectory?.appendingPathComponent("Content/Assets/images/Features/Scenes/\(scene.scene)-v1.webp")
+            if let stillFile, FileManager.default.fileExists(atPath: stillFile.path) {
+               return PageHeroVisual(src: still, alt: alt, width: 960, height: 960, scene: scene.scene, posterFrame: scene.frame)
+            }
+         }
+         return hero.heroImagePath.map { PageHeroVisual(src: $0, alt: alt) }
+      }()
       return renderPageHero(text: text, visual: visual)
    }
 
-   private func renderCapabilities(_ capabilities: [FeatureCapability], title: String?) -> String {
+   private func renderCapabilities(_ capabilities: [FeatureCapability], title: String?, slug: String) -> String {
       let heading = (title ?? "").isEmpty ? "" : "<h2 class=\"landing-section-title\">\(title!.htmlEscaped)</h2>"
-      let cards = capabilities.map { cap in
+      let cards = capabilities.enumerated().map { index, cap in
          """
          <article class="feature-capability-card">
+            \(featureCapabilityIcon(slug: slug, index: index))
             <h3>\(cap.title.htmlEscaped)</h3>
             <p>\(cap.description.htmlEscaped)</p>
          </article>

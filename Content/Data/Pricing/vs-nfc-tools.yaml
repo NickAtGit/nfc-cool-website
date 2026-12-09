@@ -9,57 +9,59 @@
 # Re-read the sources, and change the date in the page's text, before changing anything here.
 columns: ["NFC.cool iPhone", "NFC.cool Android", "NFC Tools iPhone", "NFC Tools Android"]
 rows:
-  - label: "Read tags and their memory"
+  - label: "NFC Reader"
     values: ["✓", "✓", "✓", "✓"]
-  - label: "Write links, text, contacts, phone and email"
+  - label: "NFC Writer"
     values: ["✓", "✓", "✓", "✓"]
-  - label: "Several records on one tag"
+  - label: "Multiple Records"
     values: ["✓", "✓", "✓", "✓"]
-  - label: "Google review link from a Maps place"
-    values: ["Platinum", "Platinum", "✗", "✗"]
-  - label: "Copy, format, lock and password-protect"
-    values: ["Platinum", "Platinum", "✓", "✓"]
-  - label: "Raw commands"
-    values: ["Platinum", "Platinum", "✓", "✓"]
-  - label: "Batch writing from a CSV file"
-    values: ["Platinum", "Platinum", "✓", "✗"]
-  - label: "Tap counter and ID written into the tag's link"
-    values: ["Platinum", "Platinum", "Counter only", "✗"]
-  - label: "Encrypted secrets on a tag (NFC Safe)"
-    values: ["Platinum", "Platinum", "✗", "✗"]
-  - label: "NXP originality check"
+  - label: "Google Review Link"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Copy, Format, Lock & Password"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC Expert Mode"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "CSV Batch Write"
     values: ["✓", "✓", "✓", "✗"]
-  - label: "NTAG 424 DNA: links that sign every tap, keys, verification"
-    values: ["Platinum", "Platinum", "✗", "✗"]
-  - label: "ICODE and NTAG 5: passwords, privacy mode, anti-theft"
-    values: ["Platinum", "Platinum", "✗", "✗"]
-  - label: "Passport and ID card chip"
+  - label: "NFC Tap Counter"
+    values: ["✓", "✓", "Counter only", "✗"]
+  - label: "NFC Safe"
     values: ["✓", "✓", "✗", "✗"]
-  - label: "Transit card balance and trips"
+  - label: "Originality Signature"
+    values: ["✓", "✓", "✓", "✗"]
+  - label: "NTAG 424 DNA"
     values: ["✓", "✓", "✗", "✗"]
-  - label: "Payment, access cards and security keys"
+  - label: "NXP ICODE & NTAG 5"
     values: ["✓", "✓", "✗", "✗"]
-  - label: "Amiibo: identify and collect"
+  - label: "Passport & ID"
     values: ["✓", "✓", "✗", "✗"]
-  - label: "Amiibo: back up your own figures"
-    values: ["Platinum", "Platinum", "✗", "✗"]
-  - label: "Alarm that stops only when you scan a tag"
+  - label: "Passport & ID: Save as PDF"
     values: ["✓", "✓", "✗", "✗"]
-  - label: "Lock apps until you scan a tag"
-    values: ["Platinum", "-", "✗", "✗"]
-  - label: "OpenPrintTag filament spools"
+  - label: "IC Card Reader: Transit & e-money"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "IC Card Reader: Payment & Security Keys"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Back Up & Restore Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC Alarm"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC App Blocker"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "OpenPrintTag"
     values: ["✓", "✓", "✓", "✗"]
   - label: "Digital Product Passport"
     values: ["✓", "✓", "✗", "✗"]
-  - label: "Sonicare brush head reset"
+  - label: "Sonicare Reset"
     values: ["✓", "✓", "✗", "✗"]
-  - label: "E-ink phone cases"
+  - label: "E-ink Cases"
     values: ["✓", "-", "✗", "✗"]
-  - label: "Webhook when a tag is read"
-    values: ["Platinum", "Platinum", "✗", "With NFC Tasks"]
-  - label: "Shortcuts actions"
+  - label: "NFC & QR Webhook"
+    values: ["✓", "✓", "✗", "With NFC Tasks"]
+  - label: "Shortcuts"
     values: ["✓", "-", "✗", "✗"]
-  - label: "Scan from a widget or Control Center"
+  - label: "Widgets & Controls"
     values: ["✓", "-", "✗", "✗"]
-  - label: "Sync across iPhone, iPad and Mac"
+  - label: "iCloud Sync"
     values: ["✓", "-", "✗", "✗"]

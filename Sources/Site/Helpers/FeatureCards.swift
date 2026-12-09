@@ -34,13 +34,13 @@ func loadFeatures(context: BuildContext) throws -> [(slug: String, data: Feature
 /// plays the scene while it is hovered (`data-scene-play="hover"`, `Scripts/scenes/live-scenes.mjs`).
 /// The still is `Content/Assets/images/Features/Scenes/<scene>-v1.webp`, rendered by
 /// `Scripts/scenes/render-poster.mjs`; until it exists the card keeps its YAML image.
-private let featureCardScenes: [String: (scene: String, frame: Int)] = [
+let featureCardScenes: [String: (scene: String, frame: Int)] = [
    "nfc-reader-writer": ("nfc", 102),
    "passport-reader": ("passport", 188),
    "nfc-alarm": ("alarm", 146),
    "ic-card-reader": ("iccard", 160),
    "ntag-424-dna": ("ntag424", 128),
-  "nfc-app-blocker": ("appblocker", 120),
+   "nfc-app-blocker": ("appblocker", 120),
    "amiibo": ("amiibo", 179),
    "qr-scanner": ("qrstudio", 108),
    "barcode-scanner": ("barcode", 102),
