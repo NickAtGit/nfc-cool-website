@@ -36,6 +36,9 @@ func loadFeatures(context: BuildContext) throws -> [(slug: String, data: Feature
 /// `Scripts/scenes/render-poster.mjs`; until it exists the card keeps its YAML image.
 private let featureCardScenes: [String: (scene: String, frame: Int)] = [
    "nfc-reader-writer": ("nfc", 102),
+   "passport-reader": ("passport", 188),
+   "nfc-alarm": ("alarm", 146),
+   "amiibo": ("amiibo", 179),
    "qr-scanner": ("qrstudio", 108),
    "barcode-scanner": ("barcode", 102),
    "document-scanner": ("document", 99),
