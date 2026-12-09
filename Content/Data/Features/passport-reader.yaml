@@ -1,0 +1,90 @@
+slug: "passport-reader"
+backLinkText: "← All features"
+
+card:
+  title: "Passport & ID Reader"
+  description: "Read the chip in your passport, ID card or residence permit: the photo and details it stores, and whether the document looks genuine."
+  imagePath: "/assets/images/Blog/read-passport-nfc-chip.webp"
+  imageAlt: "A passport lying on a phone that reads its chip"
+  platforms: "iOS · Android"
+
+hero:
+  title: "Passport & ID Reader"
+  subtitle: "Your passport has had an NFC chip in it for years. NFC.cool reads it on your phone: the photo and personal details the issuing country stored, checked against the country's own signature so you know the document looks genuine."
+  platforms: "iOS · Android"
+  heroImagePath: "/assets/images/Blog/read-passport-nfc-chip.webp"
+  heroImageAlt: "A passport lying on a phone that reads its chip"
+
+capabilitiesTitle: "What You Can Do"
+capabilities:
+  - title: "Unlock the Chip From the Document"
+    description: "The chip only answers once you prove you hold the document. Point the camera at the machine-readable zone, or type the document number, date of birth and expiry date."
+  - title: "Read What the Chip Stores"
+    description: "The photo the issuing authority stored, your name, nationality, document number, date of birth and expiry, and on some documents a little more."
+  - title: "Check That It Looks Genuine"
+    description: "The issuing country signs what is on the chip. NFC.cool checks that signature, so you see whether anything was changed since the document was issued."
+  - title: "Keep Your Documents"
+    description: "Save each document you read to My Documents, on your device. On iPhone it syncs through your own iCloud, never through a server of ours."
+  - title: "A PDF Report"
+    description: "Export what the chip holds and the result of the check as a PDF."
+
+subsectionsTitle: "How It Works"
+subsections:
+  - title: "The Key Is Printed on Your Document"
+    body: "<p>You can't read a passport by waving a phone over it. The chip stays silent until it gets a key, and that key is made from what is printed on the document itself: the document number, your date of birth and the expiry date. So nobody can read your passport while it is closed in your bag.</p><p>NFC.cool reads those three things from the machine-readable zone with the camera, the band of <code>&lt;&lt;&lt;</code> characters on the photo page or on the back of an ID card, or you type them in. Then you hold the document flat against the top of your phone until the read finishes.</p>"
+    platforms: "iOS · Android"
+
+  - title: "Appears Genuine, or Can't Confirm"
+    body: "<p>A modern passport chip is signed by the country that issued it, like a wax seal on the data. NFC.cool checks that seal and the certificate behind it. If every check passes, it says the document appears genuine. If something doesn't line up, or the issuer can't be confirmed, it says exactly that, and never calls your document fake.</p>"
+    platforms: "iOS · Android"
+
+  - title: "It Stays With You"
+    body: "<p>Reading a document happens on your phone. Saved documents live in My Documents on your device, and on iPhone they sync through your own iCloud. Nothing is sent to us. Fingerprints and iris data, which some chips also carry, sit behind keys only border control holds, and NFC.cool doesn't read them.</p><p>Want the whole story? <a href=\"/blog/read-passport-nfc-chip/\">Read the passport guide on the blog</a>.</p>"
+    platforms: "iOS · Android"
+
+specsTitle: "Documents and Phones"
+specs:
+  - title: "Documents"
+    items:
+      - "Biometric passports (ICAO 9303 eMRTD)"
+      - "ID cards with a chip"
+      - "Residence permits with a chip"
+  - title: "Phones"
+    items:
+      - "iPhone with NFC"
+      - "Android phone with NFC"
+
+pricing:
+  title: "Free vs Platinum"
+  columns: ["Free", "Platinum"]
+  rows:
+    - label: "Scan the machine-readable zone or type it in"
+      values: ["✓", "✓"]
+    - label: "Read the chip's photo and details"
+      values: ["✓", "✓"]
+    - label: "Genuineness check"
+      values: ["✗", "✓"]
+    - label: "My Documents wallet"
+      values: ["✗", "✓"]
+    - label: "PDF report"
+      values: ["✗", "✓"]
+
+faqTitle: "Frequently Asked"
+faq:
+  - question: "Does it work with every passport?"
+    answer: "It works with biometric passports, ID cards and residence permits that carry a chip, and most read cleanly. Documents differ a little from country to country, so an unusual one may not read."
+  - question: "Can someone read my passport from my pocket?"
+    answer: "No. The chip only answers to a key made from the details printed inside the document, so it has to be open in front of whoever reads it."
+  - question: "Is my passport data sent anywhere?"
+    answer: "No. The chip is read on your phone, and saved documents stay on your device. On iPhone they sync through your own iCloud."
+  - question: "Does it read fingerprints?"
+    answer: "No. Fingerprints and iris data sit behind keys only government inspection systems hold."
+  - question: "Why did the read stop halfway?"
+    answer: "The connection to the chip is delicate. Keep the document flat against the top of the phone and hold still until the read finishes."
+
+relatedReadingTitle: "Keep Reading"
+relatedReading:
+  - title: "Read Your Passport's NFC Chip With Your Phone"
+    url: "/blog/read-passport-nfc-chip/"
+  - title: "NFC Reader & Writer"
+    url: "/features/nfc-reader-writer/"

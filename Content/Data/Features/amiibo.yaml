@@ -1,0 +1,77 @@
+slug: "amiibo"
+backLinkText: "← All features"
+
+card:
+  title: "Amiibo"
+  description: "Hold an Amiibo to your phone to see which figure it is, keep a collection, and back up your own figures to a blank NTAG215."
+  imagePath: "/assets/images/Blog/amiibo-iphone-android-read-collect-backup.webp"
+  imageAlt: "A figure on a stand next to a phone that reads it"
+  platforms: "iOS · Android"
+
+hero:
+  title: "Amiibo"
+  subtitle: "Inside every Amiibo is an NTAG215, the same chip in a blank NFC sticker. NFC.cool reads it: which character it is, from which series, with its artwork. Collect what you own, and back up your own figures to a blank tag."
+  platforms: "iOS · Android"
+  heroImagePath: "/assets/images/Blog/amiibo-iphone-android-read-collect-backup.webp"
+  heroImageAlt: "A figure on a stand next to a phone that reads it"
+
+capabilitiesTitle: "What You Can Do"
+capabilities:
+  - title: "Identify a Figure"
+    description: "Hold an Amiibo to your phone to see the character, the game series, the Amiibo series, the figure type and the artwork."
+  - title: "My Collection"
+    description: "Every figure you scan is saved to a grid of everything you own. On iPhone it syncs through your own iCloud."
+  - title: "Back Up a Figure"
+    description: "With your own keys imported, write a copy of a figure you own to a blank NTAG215."
+  - title: "Restore From a Dump"
+    description: "Restore a saved .bin dump from your device to a blank NTAG215."
+
+subsectionsTitle: "How It Works"
+subsections:
+  - title: "Reading and Collecting"
+    body: "<p>Reading only touches the open part of the tag, the block that says which character it is, so it works out of the box. Each figure you scan lands in My Collection, with its artwork cached so the collection still looks right offline.</p>"
+    platforms: "iOS · Android"
+
+  - title: "Backups Need Your Own Keys"
+    body: "<p>An Amiibo's save data is encrypted with keys derived from the tag's own serial number, so a straight copy never works. NFC.cool re-derives the keys for the blank tag and signs the data for it. That needs the master keys, and NFC.cool doesn't ship them: if you have your own, you import them, and they stay on your device.</p><p>The backup tools are for figures you already own: a spare for the one your kid keeps dropping, or a cheap tag for daily use while the original stays boxed. More in the <a href=\"/blog/amiibo-iphone-android-read-collect-backup/\">Amiibo guide on the blog</a>.</p>"
+    platforms: "iOS · Android"
+
+specsTitle: "Details"
+specs:
+  - title: "Tags"
+    items:
+      - "Amiibo figures and cards (NTAG215)"
+      - "Blank NTAG215 tags for backups"
+  - title: "Good to Know"
+    items:
+      - "No keys or Amiibo data are included in the app"
+      - "NFC.cool is not made by, affiliated with or endorsed by Nintendo"
+
+pricing:
+  title: "Free vs Platinum"
+  columns: ["Free", "Platinum"]
+  rows:
+    - label: "Identify figures"
+      values: ["✓", "✓"]
+    - label: "My Collection"
+      values: ["✓", "✓"]
+    - label: "Back up and restore"
+      values: ["✗", "✓"]
+
+faqTitle: "Frequently Asked"
+faq:
+  - question: "Do I need anything to read a figure?"
+    answer: "No. Hold it to the back of your phone and NFC.cool identifies it."
+  - question: "Why can't I just copy a figure?"
+    answer: "Its data is tied to the chip's serial number. A blank tag has a different one, so the keys have to be derived again and the data signed for the new tag."
+  - question: "Where do I get the keys?"
+    answer: "NFC.cool doesn't include them. Backups only work with keys you already have and import yourself."
+  - question: "Which blank tags work?"
+    answer: "Blank NTAG215 tags, the same chip that's inside an Amiibo."
+
+relatedReadingTitle: "Keep Reading"
+relatedReading:
+  - title: "Read, Collect, and Back Up Amiibo on iPhone and Android"
+    url: "/blog/amiibo-iphone-android-read-collect-backup/"
+  - title: "NFC Reader & Writer"
+    url: "/features/nfc-reader-writer/"

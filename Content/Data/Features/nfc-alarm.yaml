@@ -1,0 +1,81 @@
+slug: "nfc-alarm"
+backLinkText: "← All features"
+
+card:
+  title: "NFC Alarm"
+  description: "An alarm that only stops when you scan your NFC tags, in the order you set. Put the last one by the coffee machine."
+  imagePath: "/assets/images/Blog/nfc-alarm-clock.webp"
+  imageAlt: "An alarm on a phone that stops when an NFC tag is scanned"
+  platforms: "iOS · Android"
+
+hero:
+  title: "NFC Alarm"
+  subtitle: "An alarm you can't snooze from bed. It keeps ringing until you scan your NFC tags, one after the other, along a route you choose: from the bed to the hallway to the coffee machine."
+  platforms: "iOS · Android"
+  heroImagePath: "/assets/images/Blog/nfc-alarm-clock.webp"
+  heroImageAlt: "An alarm on a phone that stops when an NFC tag is scanned"
+
+capabilitiesTitle: "What You Can Do"
+capabilities:
+  - title: "A Trail of Tags"
+    description: "Pick one tag or several. They have to be scanned in order, so you can't keep them all on the nightstand."
+  - title: "A Real Alarm"
+    description: "It rings over the lock screen like a clock alarm. On iPhone it rings in silent mode too."
+  - title: "Scan to Stop, No Snooze"
+    description: "There is no snooze button. The alarm stops when the last tag on the route is scanned."
+  - title: "It Doesn't Give Up"
+    description: "On Android it keeps ringing until the last tag. On iPhone, follow-up alerts keep coming: 5, 10, 15 or 20 of them, a few minutes apart."
+  - title: "An Emergency Exit"
+    description: "Lost a tag? Type the emergency sentence to stop the alarm, then set up your tags again."
+
+subsectionsTitle: "How It Works"
+subsections:
+  - title: "Your Route, in Order"
+    body: "<p>Create an alarm, pick the time and the days, and scan the tags you want in the order you want them. When it rings, the app waits for the next tag on the route, and if you hold up the wrong one it tells you which one it wants. While you're scanning, the ringing pauses. Give up halfway, and the next alert comes back anyway.</p>"
+    platforms: "iOS · Android"
+
+  - title: "No Easy Way Out"
+    body: "<p>While the alarm is ringing, you can't switch it off, edit it or delete it from the list. On Android it shows over the lock screen and rings until the route is done; unlock the phone to start scanning, and it keeps ringing meanwhile. On iPhone, NFC Alarm uses Apple's AlarmKit, so it rings like a real alarm, even in silent mode, and the Lock Screen's button next to Stop is Scan to stop. Behind the time you set, the app schedules a chain of follow-up alerts, so pressing Stop only buys a minute.</p>"
+    platforms: "iOS · Android"
+
+  - title: "The Emergency Stop"
+    body: "<p>Tags fall off and get lost. The scan screen has an emergency stop that always works, but it asks you to type a whole sentence first, and afterwards you set up your tags again, so it's never the lazy option.</p><p>The whole story is on the blog: <a href=\"/blog/nfc-alarm-clock/\">NFC Alarm Clock for iPhone and Android</a>.</p>"
+    platforms: "iOS · Android"
+
+specsTitle: "What You Need"
+specs:
+  - title: "Phones"
+    items:
+      - "iPhone with iOS 26 or later"
+      - "Android 8.0 or later with NFC"
+  - title: "Tags"
+    items:
+      - "Any NFC tag: a sticker, a card or a key fob"
+      - "Find it in the NFC tab, under NFC Apps"
+
+pricing:
+  title: "Free vs Platinum"
+  columns: ["Free", "Platinum"]
+  rows:
+    - label: "NFC Alarm"
+      values: ["✓", "✓"]
+
+faqTitle: "Frequently Asked"
+faq:
+  - question: "Which tags do I need?"
+    answer: "Any NFC tag works: a sticker, a card or a key fob. The alarm only needs to recognise each one."
+  - question: "Why does my iPhone need iOS 26?"
+    answer: "NFC Alarm uses AlarmKit, which Apple added in iOS 26, so the alarm rings like a real one, even in silent mode."
+  - question: "What if I lose a tag?"
+    answer: "Use the emergency stop on the scan screen. Type the sentence it shows, and set up your tags again afterwards."
+  - question: "Does it cost anything?"
+    answer: "No. NFC Alarm is free."
+
+relatedReadingTitle: "Keep Reading"
+relatedReading:
+  - title: "NFC Alarm Clock for iPhone and Android"
+    url: "/blog/nfc-alarm-clock/"
+  - title: "NFC Tags Explained: A Complete Beginner's Guide"
+    url: "/blog/nfc-tags-beginners-guide/"
+  - title: "NFC Reader & Writer"
+    url: "/features/nfc-reader-writer/"

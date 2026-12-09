@@ -32,6 +32,13 @@ enOnly:
     - "Content/Data/Pricing/business-card-vs-blinq.yaml"
     - "Content/Data/Pricing/business-card-vs-hihello.yaml"
     - "Content/Data/Pricing/business-card-vs-popl.yaml"
+    # NFC feature pages, English first (spec 2026-12-08); translate in the second round.
+    - "Content/Data/Features/passport-reader.yaml"
+    - "Content/Data/Features/ic-card-reader.yaml"
+    - "Content/Data/Features/ntag-424-dna.yaml"
+    - "Content/Data/Features/nfc-app-blocker.yaml"
+    - "Content/Data/Features/nfc-alarm.yaml"
+    - "Content/Data/Features/amiibo.yaml"
     - "Content/Pages/Privacy.md"
     - "Content/Pages/XCallbackURLReadUID.md"
     - "Content/Pages/BusinessLicence.md"

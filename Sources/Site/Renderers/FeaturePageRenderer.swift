@@ -13,6 +13,12 @@ struct FeaturePageRenderer: Renderer {
    /// `Content/Data/Features/{slug}.yaml` for the default locale.
    static let slugs: [String] = [
       "nfc-reader-writer",
+      "passport-reader",
+      "ic-card-reader",
+      "ntag-424-dna",
+      "nfc-app-blocker",
+      "nfc-alarm",
+      "amiibo",
       "qr-scanner",
       "barcode-scanner",
       "document-scanner",
