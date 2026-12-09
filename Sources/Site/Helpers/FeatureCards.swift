@@ -40,6 +40,7 @@ private let featureCardScenes: [String: (scene: String, frame: Int)] = [
    "nfc-alarm": ("alarm", 146),
    "ic-card-reader": ("iccard", 160),
    "ntag-424-dna": ("ntag424", 128),
+  "nfc-app-blocker": ("appblocker", 120),
    "amiibo": ("amiibo", 179),
    "qr-scanner": ("qrstudio", 108),
    "barcode-scanner": ("barcode", 102),
