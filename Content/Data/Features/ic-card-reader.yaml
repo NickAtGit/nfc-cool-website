@@ -1,0 +1,88 @@
+slug: "ic-card-reader"
+backLinkText: "← All features"
+
+card:
+  title: "IC Card Reader"
+  description: "Hold a transit card to your phone to see its balance and recent trips: Suica, Octopus, T-money, Clipper, Navigo and many more. Payment cards and security keys too."
+  imagePath: "/assets/images/Blog/check-transit-card-balance-iphone-v4.webp"
+  imageAlt: "A transit card held to a phone that shows its balance and trips"
+  platforms: "iOS · Android"
+
+hero:
+  title: "IC Card Reader"
+  subtitle: "Your transit card knows its balance and your last trips. Hold it to your phone and NFC.cool reads them, for cards from Tokyo to Hong Kong, Seoul, San Francisco, Paris and Lisbon. It also tells you what a payment card, an access card or a security key is."
+  platforms: "iOS · Android"
+  heroImagePath: "/assets/images/Blog/check-transit-card-balance-iphone-v4.webp"
+  heroImageAlt: "A transit card held to a phone that shows its balance and trips"
+
+capabilitiesTitle: "What You Can Do"
+capabilities:
+  - title: "Balance and Trips"
+    description: "See what's left on a transit or e-money card and the trips and payments stored on its chip."
+  - title: "Transit Cards From Many Cities"
+    description: "Japan's IC cards, Octopus, EZ-Link, T-money, Clipper, ORCA, Opal, Navigo, Lisboa Viva, HSL, Chinese city cards and more."
+  - title: "Payment Cards"
+    description: "See which network a contactless card belongs to. On Android, also the masked number and the expiry date."
+  - title: "Access Cards and Security Keys"
+    description: "Browse what a DESFire access card shows openly, and recognise a security key such as a FIDO key."
+  - title: "Read Only"
+    description: "Nothing on the card is ever changed. Payment card numbers are shown masked and never stored."
+
+subsectionsTitle: "How It Works"
+subsections:
+  - title: "Just Scan"
+    body: "<p>Hold the card to your phone with a normal scan. NFC.cool works out what kind of card it is and shows everything it can read: for a transit card the balance and the recent trips, with station names where the card stores them; for anything else, its type, ID and memory.</p>"
+    platforms: "iOS · Android"
+
+  - title: "Which Cards"
+    body: "<p>Japan's FeliCa cards such as Suica, PASMO, ICOCA, nanaco and WAON, Hong Kong's Octopus, Singapore's EZ-Link, Korea's T-money and Cashbee, and city cards from Beijing, Shenzhen and Wuhan. In the Americas and Oceania: Clipper, ORCA, Ventra, Compass, Hop, Opal, Myki and Snapper. In Europe: Navigo, Lisboa Viva, OV-chipkaart, HSL, Leap, Venezia Unica, Troika and IstanbulKart. Cards differ from city to city, and some only show part of what they hold.</p><p>More on the blog: <a href=\"/blog/check-transit-card-balance-iphone/\">How to check your transit and IC card balance</a>.</p>"
+    platforms: "iOS · Android"
+
+  - title: "Safe With Payment Cards"
+    body: "<p>A payment card only gives away what any contactless terminal can see. NFC.cool shows the network on every phone, and on Android the masked card number and expiry date. It never shows the full number, never stores it, and never writes to the card.</p>"
+    platforms: "iOS · Android"
+
+specsTitle: "Supported Cards"
+specs:
+  - title: "Transit and e-money"
+    items:
+      - "FeliCa: Suica, PASMO, ICOCA, nanaco, WAON, Octopus and others"
+      - "EZ-Link, T-money, Cashbee, Beijing, Shenzhen, Wuhan"
+      - "Clipper, ORCA, Ventra, Compass, Hop, Opal, Myki, Snapper"
+      - "Calypso: Navigo, Lisboa Viva and others"
+      - "OV-chipkaart, HSL, Leap, Venezia Unica, Troika, IstanbulKart"
+  - title: "Other cards"
+    items:
+      - "Contactless Visa, Mastercard and American Express"
+      - "MIFARE DESFire access and transit cards"
+      - "Security keys (FIDO)"
+      - "MIFARE, NTAG and ISO 15693 tags: type, UID and memory"
+
+pricing:
+  title: "Free vs Platinum"
+  columns: ["Free", "Platinum"]
+  rows:
+    - label: "Transit balance and trips"
+      values: ["✓", "✓"]
+    - label: "Payment card network"
+      values: ["✓", "✓"]
+    - label: "DESFire and security keys"
+      values: ["✓", "✓"]
+
+faqTitle: "Frequently Asked"
+faq:
+  - question: "Can it top up my card?"
+    answer: "No. NFC.cool only reads cards and never changes anything on them."
+  - question: "Is it safe to scan my bank card?"
+    answer: "Yes. It reads only what any contactless terminal can see, shows the number masked, and stores nothing."
+  - question: "My city's card isn't listed. Will it work?"
+    answer: "Try it: NFC.cool always shows the card's type and what it can read. Balance and trips need a card whose format it knows."
+  - question: "Do I need an internet connection?"
+    answer: "No. The card is read on your phone."
+
+relatedReadingTitle: "Keep Reading"
+relatedReading:
+  - title: "How to Check Your Transit and IC Card Balance on iPhone"
+    url: "/blog/check-transit-card-balance-iphone/"
+  - title: "NFC Reader & Writer"
+    url: "/features/nfc-reader-writer/"

@@ -87,7 +87,9 @@ struct FeaturePageRenderer: Renderer {
 
          let page = "web-feature-\(slug)"
          let appStoreURL = StoreLink.appStore(app: .tools, page: page, locale: locale)
-         let googlePlayURL = StoreLink.googlePlay(app: .tools, page: page, locale: locale)
+         // An iPhone-only feature (hero platforms without Android) gets no Google Play button.
+         let onAndroid = feature.hero.platforms.map { $0.contains("Android") } ?? true
+         let googlePlayURL = onAndroid ? StoreLink.googlePlay(app: .tools, page: page, locale: locale) : nil
          let backLinkText = feature.backLinkText ?? context.s(.featuresBackAll)
          let featuresIndexPath = "\(basePath)features/"
 

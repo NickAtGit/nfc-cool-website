@@ -1,0 +1,98 @@
+slug: "ntag-424-dna"
+backLinkText: "← All features"
+
+card:
+  title: "NTAG 424 DNA & ICODE"
+  description: "Set up and verify secure NFC chips on your phone: NTAG 424 DNA links that sign every tap, ICODE passwords and privacy mode, NTAG 5, and NXP's originality check."
+  imagePath: "/assets/images/Blog/ntag-424-dna-counterfeit-proof-nfc-tags.webp"
+  imageAlt: "A secure NFC tag on a product, verified by a phone"
+  platforms: "iOS · Android"
+
+hero:
+  title: "NTAG 424 DNA & ICODE"
+  subtitle: "Some NFC chips can prove they are genuine. NFC.cool sets them up and checks them on your phone: an NTAG 424 DNA link that signs every tap, ICODE and NTAG 5 security settings, and NXP's own originality signature."
+  platforms: "iOS · Android"
+  heroImagePath: "/assets/images/Blog/ntag-424-dna-counterfeit-proof-nfc-tags.webp"
+  heroImageAlt: "A secure NFC tag on a product, verified by a phone"
+
+capabilitiesTitle: "What You Can Do"
+capabilities:
+  - title: "Is This Chip Genuine?"
+    description: "Check NXP's originality signature on NTAG 424 DNA and ICODE chips, for free."
+  - title: "Links That Sign Every Tap"
+    description: "Write a URL and switch on SUN, so every tap adds a fresh encrypted ID, counter and signature a copy can't fake. Then verify a tap on your phone."
+  - title: "Keys and Access Rights"
+    description: "Change, reset and verify the chip's five AES keys, set who may read and write each file, and keep the keys in your phone's secure sync."
+  - title: "ICODE and NTAG 5"
+    description: "Passwords, privacy mode, anti-theft and library flags, block protection, AES authentication and NTAG 5's chip settings."
+  - title: "Many Chips From a Spreadsheet"
+    description: "Set up a batch of NTAG 424 DNA or ICODE chips from a CSV file, with a log of every chip and a result file to export."
+
+subsectionsTitle: "How It Works"
+subsections:
+  - title: "SUN: a Link That Rewrites Itself"
+    body: "<p>An NTAG 424 DNA holds AES keys that never leave the chip. With SUN (Secure Unique NFC, also called SDM) switched on, every tap adds an encrypted copy of the chip's ID and tap counter to its link, plus a signature over both. A counterfeiter can copy the link, but not produce the next valid signature, so a server checking the counter catches the copy.</p><p>NFC.cool writes the link, switches SUN on or off, verifies a tap with AES or LRP, reads the tamper status on TT chips and the read counter. It also uses the chip's encrypted file as a small vault. The full explanation is on the blog: <a href=\"/blog/ntag-424-dna-counterfeit-proof-nfc-tags/\">NTAG 424 DNA: the NFC tags that prove they aren't fakes</a>.</p>"
+    platforms: "iOS · Android"
+
+  - title: "Keys That Stay Yours"
+    body: "<p>A secure chip is only as safe as its keys. NFC.cool changes and verifies them on the chip, and keeps the ones you save in iCloud Keychain on iPhone and in Google's Block Store on Android, shown only after you authenticate.</p>"
+    platforms: "iOS · Android"
+
+  - title: "ICODE 3, SLIX and ICODE DNA"
+    body: "<p>Libraries and shops use ICODE tags for their range. NFC.cool reads and verifies them for free, and sets what's underneath: the six ICODE 3 passwords, page and block protection, the privacy mode that hides the tag until it gets its password, the EAS anti-theft flag and the AFI library byte, the counter, your own signature, and destroy. With ICODE DNA, it challenges the chip with your AES key to prove it's not a copy.</p><p>More on the blog: <a href=\"/blog/nxp-icode-3-slix-ntag-5/\">ICODE 3, SLIX, ICODE DNA and NTAG 5 in NFC.cool</a>.</p>"
+    platforms: "iOS · Android"
+
+  - title: "NTAG 5 for Makers"
+    body: "<p>NTAG 5 sits on a circuit board and talks to a microcontroller. NFC.cool sets its configuration, reads and writes its SRAM and works with its I2C link, so you can test a board from your phone.</p>"
+    platforms: "iOS · Android"
+
+specsTitle: "Supported Chips"
+specs:
+  - title: "NXP"
+    items:
+      - "NTAG 424 DNA and NTAG 424 DNA TagTamper"
+      - "ICODE 3 and SLIX 3, SLIX2, SLIX, SLIX-S, SLIX-L, SLI"
+      - "ICODE DNA"
+      - "NTAG 5 (switch, link, boost)"
+  - title: "Security"
+    items:
+      - "AES-128 keys, SUN/SDM with AES or LRP"
+      - "NXP originality signature check"
+      - "ISO 29167 AES authentication on ICODE DNA"
+
+pricing:
+  title: "Free vs Platinum"
+  columns: ["Free", "Platinum"]
+  rows:
+    - label: "Read and inspect the chip"
+      values: ["✓", "✓"]
+    - label: "Originality signature check"
+      values: ["✓", "✓"]
+    - label: "SUN verification, tamper status and counter"
+      values: ["✗", "✓"]
+    - label: "Write the link, SUN on or off, keys and access rights"
+      values: ["✗", "✓"]
+    - label: "ICODE and NTAG 5 configuration"
+      values: ["✗", "✓"]
+    - label: "Batch setup from a CSV file"
+      values: ["✗", "✓"]
+
+faqTitle: "Frequently Asked"
+faq:
+  - question: "Can a plain NTAG215 do this?"
+    answer: "No. A plain tag has no keys, so anyone can copy it. SUN needs a chip that can sign, like the NTAG 424 DNA."
+  - question: "Do I need a server?"
+    answer: "To check taps from the public, yes: your server verifies the signature and the counter. To check a tag yourself, NFC.cool verifies it on your phone."
+  - question: "What happens if I lose a key?"
+    answer: "Without its master key, a chip's settings can't be changed any more. Save your keys in NFC.cool, which keeps them in iCloud Keychain or Google's Block Store."
+  - question: "Which ICODE tags are supported?"
+    answer: "ICODE 3 and SLIX 3, SLIX2, SLIX, SLIX-S, SLIX-L, SLI and ICODE DNA, plus NTAG 5."
+
+relatedReadingTitle: "Keep Reading"
+relatedReading:
+  - title: "NTAG 424 DNA: The NFC Tags That Prove They Aren't Fakes"
+    url: "/blog/ntag-424-dna-counterfeit-proof-nfc-tags/"
+  - title: "ICODE 3, SLIX, ICODE DNA and NTAG 5 in NFC.cool Tools"
+    url: "/blog/nxp-icode-3-slix-ntag-5/"
+  - title: "NFC Reader & Writer"
+    url: "/features/nfc-reader-writer/"

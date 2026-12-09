@@ -82,3 +82,6 @@ https://www.wakdev.com/en/. Google Play pages could not be read.
 - PC/Mac/Linux (free, PC/SC reader): read; write URL, text, contact, address, Wi-Fi, Bluetooth, email, phone, SMS.
 - Chips listed: NTAG 203-216, 413/424 DNA, Ultralight/C/EV1, ICODE SLI to SLIX2 and DNA, DESFire EV1-3 (Android also LIGHT), ST25TV/TA, FeliCa; Android also MIFARE Classic, Topaz, EM4x3x, STLRI2K.
 - Not stated on its pages: passport/eMRTD reading, transit/IC card balances, NTAG 424 SUN verification or configuration, ICODE configuration, originality checks, encrypted secrets, app blocker, alarm, Amiibo, Sonicare, e-ink cases, DPP, webhooks on read (iOS), Shortcuts actions, widgets, iCloud sync.
+
+### IC cards on Android (checked 2026-12-09, NFC-Android origin/main, NFCService-Android pinned a224c90)
+- Same reader set as iOS: FeliCa (Japan, Octopus), CEPAS (EZ-Link), T-money/Cashbee, China purse (Beijing, Shenzhen, Wuhan), DESFire transit (Clipper, ORCA, Opal, Myki and more), HSL, Calypso (Navigo, Lisboa Viva), Ultralight tickets, EMV (network, masked number, expiry), security keys, DESFire browser. Not on Android: Rejsekort. Free on both (no Platinum gating in the IC card screens).

@@ -1,0 +1,90 @@
+slug: "nfc-app-blocker"
+backLinkText: "← All features"
+
+card:
+  title: "NFC App Blocker"
+  description: "Lock the apps that eat your time, and put the key somewhere you have to walk to: an NFC tag. Any tag works."
+  imagePath: "/assets/images/Blog/nfc-app-blocker-iphone.webp"
+  imageAlt: "Locked apps on an iPhone that open with an NFC tag"
+  platforms: "iOS"
+
+hero:
+  title: "NFC App Blocker"
+  subtitle: "Screen Time limits come with a button to ignore them. NFC App Blocker doesn't: the apps you pick stay locked until you scan your NFC tag, and the tag can be in the garage. It's built on Apple's Screen Time, and any NFC tag works."
+  platforms: "iOS"
+  heroImagePath: "/assets/images/Blog/nfc-app-blocker-iphone.webp"
+  heroImageAlt: "Locked apps on an iPhone that open with an NFC tag"
+
+capabilitiesTitle: "What You Can Do"
+capabilities:
+  - title: "Lock Apps, Categories or Websites"
+    description: "Pick them in Apple's own picker and give the profile a name, like Social media."
+  - title: "Your Tag Is the Key"
+    description: "Pair up to four tags with a profile. Any one unlocks it, or ask for every tag."
+  - title: "Lock on a Schedule or a Focus"
+    description: "Lock automatically on weekdays from 9 to 5, while a Focus is on, or overnight until your NFC Alarm is stopped."
+  - title: "Strict Mode"
+    description: "No breaks, no emergency unlock and no deleting apps while a strict profile is locked."
+  - title: "Count Your Walk-Aways"
+    description: "Every time you open a locked app and leave it locked, the app counts it."
+
+subsectionsTitle: "How It Works"
+subsections:
+  - title: "Set It Up in a Minute"
+    body: "<p>In the NFC tab, under NFC Apps, allow Screen Time access once, create a profile, pick what it locks, and pair a tag. Scan the tag, and the apps are locked. NFC.cool can also write an unlock link to the tag, so holding your iPhone to it opens the unlock screen straight away.</p>"
+    platforms: "iOS"
+
+  - title: "When You Open a Locked App"
+    body: "<p>iOS shows a block screen with the profile's name and the tag that unlocks it. Scan tag takes you to NFC.cool, ready to scan; Not now closes the app. Ending a lock early always takes the tag. A schedule ends with its window and a Focus lock with the Focus, and a Live Activity shows how long the lock has left.</p>"
+    platforms: "iOS"
+
+  - title: "Softer Profiles, if You Want Them"
+    body: "<p>Switch strict mode off and a profile gets breaks of 5, 10 or 15 minutes, a set number a day, and an emergency unlock for a lost tag: you type a sentence letter by letter, and the next one is available 24 hours later.</p>"
+    platforms: "iOS"
+
+  - title: "Private by Design"
+    body: "<p>You pick the apps in Apple's picker, and iOS shows their names. NFC.cool never learns which apps you chose. The weekly report of time and pickups is drawn by iOS inside the app and never reaches us.</p><p>The story behind it is on the blog: <a href=\"/blog/nfc-app-blocker-iphone/\">I locked my social media apps behind an NFC tag in the garage</a>.</p>"
+    platforms: "iOS"
+
+specsTitle: "Details"
+specs:
+  - title: "Locks"
+    items:
+      - "Apps, app categories and websites"
+      - "Up to four tags per profile"
+      - "Schedules, Focus filters, overnight with NFC Alarm"
+      - "Control Center, widget, Siri and Shortcuts"
+  - title: "What You Need"
+    items:
+      - "iPhone with NFC"
+      - "Any NFC tag: a sticker, a card or a key fob"
+      - "Screen Time access for NFC.cool"
+
+pricing:
+  title: "Free vs Platinum"
+  columns: ["Free", "Platinum"]
+  rows:
+    - label: "Unlock a locked profile with your tag"
+      values: ["✓", "✓"]
+    - label: "Create profiles and lock apps"
+      values: ["✗", "✓"]
+
+faqTitle: "Frequently Asked"
+faq:
+  - question: "Do I need a special NFC tag?"
+    answer: "No. Any NFC tag works: a sticker, a card or a key fob."
+  - question: "What if I lose the tag?"
+    answer: "A profile that isn't strict has an emergency unlock. And iOS Settings can always turn off NFC.cool's Screen Time access, which ends every lock."
+  - question: "Can NFC.cool see which apps I lock?"
+    answer: "No. You pick them in Apple's picker, and iOS keeps the choice from NFC.cool."
+  - question: "Is it on Android or Mac?"
+    answer: "NFC App Blocker is for iPhone, because it's built on Apple's Screen Time."
+
+relatedReadingTitle: "Keep Reading"
+relatedReading:
+  - title: "I Locked My Social Media Apps Behind an NFC Tag in the Garage"
+    url: "/blog/nfc-app-blocker-iphone/"
+  - title: "NFC Alarm"
+    url: "/features/nfc-alarm/"
+  - title: "NFC Reader & Writer"
+    url: "/features/nfc-reader-writer/"
