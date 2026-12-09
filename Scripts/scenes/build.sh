@@ -17,7 +17,7 @@ ESBUILD_VERSION=0.28.2
 GLTF_TRANSFORM_VERSION=4.5.1
 MESHOPTIMIZER_VERSION=1.2.0
 # bizcardroom: the Business Card banner. The others: the feature cards (FeatureCards.swift).
-SCENES=(bizcardroom nfc qrstudio barcode document object3d room webhook passport alarm amiibo iccard)
+SCENES=(bizcardroom nfc qrstudio barcode document object3d room webhook passport alarm amiibo iccard ntag424)
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 SCENES_REPO="${SCENES_REPO:-$ROOT/../NFCcoolScenes}"
 OUT="$ROOT/Content/StaticFiles/scenes"
