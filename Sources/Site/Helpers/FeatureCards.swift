@@ -38,6 +38,7 @@ private let featureCardScenes: [String: (scene: String, frame: Int)] = [
    "nfc-reader-writer": ("nfc", 102),
    "passport-reader": ("passport", 188),
    "nfc-alarm": ("alarm", 146),
+   "ic-card-reader": ("iccard", 160),
    "amiibo": ("amiibo", 179),
    "qr-scanner": ("qrstudio", 108),
    "barcode-scanner": ("barcode", 102),
