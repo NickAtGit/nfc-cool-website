@@ -55,6 +55,7 @@ let featureCardScenes: [String: (scene: String, frame: Int)] = [
 /// Any other blog cover (`/assets/images/Blog/...`) is left out of feature pages.
 let subsectionScenes: [String: (scene: String, frame: Int)] = [
    "/assets/images/Blog/nfc-safe-encrypted-secrets.webp": ("safevault", 76),
+   "/assets/images/Blog/count-nfc-tag-scans.webp": ("tapcounter", 209),
    "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp": ("openprinttag", 200),
    "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp": ("sonicare", 90),
    "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp": ("csvbatch", 135),
