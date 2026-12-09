@@ -107,7 +107,7 @@ struct FeaturePageRenderer: Renderer {
             sections.append(self.renderCapabilities(capabilities, title: feature.capabilitiesTitle, slug: slug))
          }
          if let subsections = feature.subsections, !subsections.isEmpty {
-            sections.append(self.renderSubsections(subsections, title: feature.subsectionsTitle))
+            sections.append(self.renderSubsections(subsections, title: feature.subsectionsTitle, projectDirectory: context.projectDirectory))
          }
          if let body = feature.docsBody, !body.isEmpty {
             sections.append(self.renderDocsBody(body))
@@ -207,7 +207,7 @@ struct FeaturePageRenderer: Renderer {
       """
    }
 
-   private func renderSubsections(_ subsections: [FeatureSubsection], title: String?) -> String {
+   private func renderSubsections(_ subsections: [FeatureSubsection], title: String?, projectDirectory: URL?) -> String {
       let heading = (title ?? "").isEmpty ? "" : "<h2 class=\"landing-section-title\">\(title!.htmlEscaped)</h2>"
       let blocks = subsections.enumerated().map { index, sub in
          let imageFirst = index.isMultiple(of: 2) == false // 0 = text-left, 1 = image-left, alternating
@@ -217,6 +217,16 @@ struct FeaturePageRenderer: Renderer {
          let imageHTML: String = {
             guard let path = sub.imagePath else { return "" }
             let alt = (sub.imageAlt ?? sub.title).htmlEscaped
+            // A section whose picture has a live scene shows that scene, played while the
+            // section is hovered; other blog covers stay on the blog, so that section is text only.
+            if let scene = subsectionScenes[path] {
+               let still = "/assets/images/Features/Scenes/\(scene.scene)-v1.webp"
+               let stillFile = projectDirectory?.appendingPathComponent("Content/Assets/images/Features/Scenes/\(scene.scene)-v1.webp")
+               if let stillFile, FileManager.default.fileExists(atPath: stillFile.path) {
+                  return "<div class=\"feature-subsection-visual is-scene\"><img src=\"\(still)\" data-scene=\"\(scene.scene)\" data-poster-frame=\"\(scene.frame)\" data-scene-play=\"hover\" alt=\"\(alt)\" width=\"960\" height=\"960\" loading=\"lazy\"/></div>"
+               }
+            }
+            if path.hasPrefix("/assets/images/Blog/") { return "" }
             return "<div class=\"feature-subsection-visual\"><img src=\"\(path)\" alt=\"\(alt)\" loading=\"lazy\"/></div>"
          }()
          let textHTML = """
@@ -233,7 +243,7 @@ struct FeaturePageRenderer: Renderer {
             ? "feature-subsection feature-subsection--text-only"
             : (imageFirst ? "feature-subsection feature-subsection--image-left" : "feature-subsection feature-subsection--image-right")
          return """
-         <article class="\(rowClass)">\(inner)</article>
+         <article class="\(rowClass)"\(imageHTML.contains("data-scene-play") ? " data-scene-trigger" : "")>\(inner)</article>
          """
       }.joined()
       return """

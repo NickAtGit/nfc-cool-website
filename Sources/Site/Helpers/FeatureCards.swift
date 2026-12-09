@@ -50,6 +50,17 @@ let featureCardScenes: [String: (scene: String, frame: Int)] = [
    "webhooks": ("webhook", 158),
 ]
 
+/// Feature-page sections whose picture is replaced by a live scene, keyed by the section's
+/// `imagePath` (the same in every language) and played while the section is hovered.
+/// Any other blog cover (`/assets/images/Blog/...`) is left out of feature pages.
+let subsectionScenes: [String: (scene: String, frame: Int)] = [
+   "/assets/images/Blog/nfc-safe-encrypted-secrets.webp": ("safevault", 76),
+   "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp": ("openprinttag", 200),
+   "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp": ("sonicare", 90),
+   "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp": ("csvbatch", 135),
+   "/assets/images/Blog/mac-3d-detail.webp": ("room", 126),
+]
+
 func renderFeatureCards(_ features: [(slug: String, data: FeatureData)], basePath: String, projectDirectory: URL? = nil) -> String {
    features.enumerated().map { index, entry in
       let card = entry.data.card
