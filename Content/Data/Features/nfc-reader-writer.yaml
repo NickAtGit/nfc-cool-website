@@ -59,10 +59,10 @@ subsections:
     platforms: "iOS · Android"
 
   - title: "Cryptocurrency on a Tap"
-    body: "<p>Encode Bitcoin, Ethereum, Solana, Lightning, or any wallet address as a payment-URI NDEF record. Tap to share a static wallet at conferences, embed in a sticker on your product, or hand someone a metal card with a permanent address. Reading is reciprocal - scan a crypto tag, deep-link straight into your wallet app.</p>"
+    body: "<p>On Android, encode a Bitcoin, Ethereum or Litecoin address as a payment-URI NDEF record. Tap to share a static wallet at conferences, embed in a sticker on your product, or hand someone a metal card with a permanent address. Reading is reciprocal - scan a crypto tag, deep-link straight into your wallet app.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-cryptocurrency-tap.webp"
     imageAlt: "iPhone sharing a crypto wallet through an NFC tag"
-    platforms: "iOS · Android"
+    platforms: "Android"
 
   - title: "Wi-Fi Onboarding Without Typing the Password"
     body: "<p>Write your Wi-Fi SSID, security type, and password to a tag once. From then on, anyone who taps it joins the network - no spelling out the password, no scribbled sticky note in the AirBnB. Reverse it: read a Wi-Fi tag from someone else's house and let the OS prompt to join.</p>"
@@ -108,7 +108,6 @@ specs:
       - "Text (language-tagged)"
       - "vCard / contact"
       - "Wi-Fi credentials, Bluetooth pairing"
-      - "Smart Poster (composite)"
       - "Application launch"
       - "Cryptocurrency address (URI-based)"
       - "OpenPrintTag (3D-printer filament metadata)"

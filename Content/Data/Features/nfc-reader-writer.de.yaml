@@ -59,10 +59,10 @@ subsections:
     platforms: "iOS · Android"
 
   - title: "Kryptowährung per Tap"
-    body: "<p>Codiere Bitcoin, Ethereum, Solana, Lightning oder jede Wallet-Adresse als Payment-URI-NDEF-Datensatz. Teile eine statische Wallet auf Konferenzen per Tap, klebe einen Sticker auf dein Produkt oder gib jemandem eine Metallkarte mit dauerhafter Adresse. Lesen geht reziprok - scanne einen Krypto-Tag und lande direkt im Deeplink deiner Wallet-App.</p>"
+    body: "<p>Codiere auf Android eine Bitcoin-, Ethereum- oder Litecoin-Adresse als Payment-URI-NDEF-Datensatz. Teile eine statische Wallet auf Konferenzen per Tap, klebe einen Sticker auf dein Produkt oder gib jemandem eine Metallkarte mit dauerhafter Adresse. Lesen geht reziprok - scanne einen Krypto-Tag und lande direkt im Deeplink deiner Wallet-App.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-cryptocurrency-tap.webp"
     imageAlt: "Krypto-Wallet wird per iPhone und NFC-Tag geteilt"
-    platforms: "iOS · Android"
+    platforms: "Android"
 
   - title: "WLAN teilen, ohne das Passwort zu tippen"
     body: "<p>Schreibe SSID, Sicherheitstyp und Passwort einmal auf einen Tag. Ab dann verbindet sich jeder, der sein Telefon an ihn hält, mit dem Netz - kein Passwort buchstabieren, kein gekritzelter Zettel im Airbnb. Umgekehrt geht's auch: lies einen fremden WLAN-Tag, und das Betriebssystem fragt dich, ob du beitreten möchtest.</p>"
@@ -108,7 +108,6 @@ specs:
       - "Text (mit Sprach-Tag)"
       - "vCard / Kontakt"
       - "WLAN-Daten, Bluetooth-Pairing"
-      - "Smart Poster (zusammengesetzt)"
       - "App-Start"
       - "Kryptowährungs-Adresse (URI-basiert)"
       - "OpenPrintTag (3D-Drucker-Filament-Metadaten)"

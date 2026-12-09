@@ -59,10 +59,10 @@ subsections:
     platforms: "iOS · Android"
 
   - title: "Okutunca kripto para"
-    body: "<p>Bitcoin, Ethereum, Solana, Lightning ya da herhangi bir cüzdan adresini ödeme URI'li bir NDEF kaydı olarak yaz. Konferanslarda sabit cüzdanını okutarak paylaş, ürününün üstündeki etikete göm ya da birine kalıcı adres taşıyan metal kart ver. Okuma da karşılıklı: kripto tag'i okut, doğrudan cüzdan uygulamana geç.</p>"
+    body: "<p>Android'de bir Bitcoin, Ethereum ya da Litecoin adresini ödeme URI'li bir NDEF kaydı olarak yaz. Konferanslarda sabit cüzdanını okutarak paylaş, ürününün üstündeki etikete göm ya da birine kalıcı adres taşıyan metal kart ver. Okuma da karşılıklı: kripto tag'i okut, doğrudan cüzdan uygulamana geç.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-cryptocurrency-tap.webp"
     imageAlt: "NFC tag üzerinden kripto cüzdanı paylaşan iPhone"
-    platforms: "iOS · Android"
+    platforms: "Android"
 
   - title: "Parolayı yazmadan Wi-Fi'ye bağlanma"
     body: "<p>Wi-Fi ağ adını, güvenlik türünü ve parolanı tag'e bir kez yaz. O andan sonra tag'i okutan herkes ağa katılır: parolayı harf harf söylemek yok, kiralık evde duvara yapıştırılmış not yok. Tersi de geçerli: başkasının evindeki Wi-Fi tag'ini okut, bağlanmayı işletim sistemi sana sorsun.</p>"
@@ -108,7 +108,6 @@ specs:
       - "Metin (dil etiketli)"
       - "vCard / kişi"
       - "Wi-Fi bilgileri, Bluetooth eşleştirme"
-      - "Smart Poster (bileşik)"
       - "Uygulama açma"
       - "Kripto para adresi (URI tabanlı)"
       - "OpenPrintTag (3B yazıcı filament bilgileri)"

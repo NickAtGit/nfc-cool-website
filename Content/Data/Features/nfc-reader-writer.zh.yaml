@@ -59,10 +59,10 @@ subsections:
     platforms: "iOS · Android"
 
   - title: "轻触即可分享加密货币"
-    body: "<p>把 Bitcoin、Ethereum、Solana、Lightning 或任意钱包地址编码为支付 URI 的 NDEF 记录。在大会上轻触即可分享一个静态钱包、把它嵌入产品上的贴纸里，或递给别人一张带有永久地址的金属卡片。读取也是双向的：扫描一枚加密货币标签，便可深度链接直接跳转到你的钱包应用。</p>"
+    body: "<p>在 Android 上，把 Bitcoin、Ethereum 或 Litecoin 地址编码为支付 URI 的 NDEF 记录。在大会上轻触即可分享一个静态钱包、把它嵌入产品上的贴纸里，或递给别人一张带有永久地址的金属卡片。读取也是双向的：扫描一枚加密货币标签，便可深度链接直接跳转到你的钱包应用。</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-cryptocurrency-tap.webp"
     imageAlt: "iPhone 通过 NFC 标签分享加密货币钱包"
-    platforms: "iOS · Android"
+    platforms: "Android"
 
   - title: "无需输入密码即可接入 Wi-Fi"
     body: "<p>只需把你的 Wi-Fi SSID、安全类型和密码写入标签一次。从此以后，任何人轻触它就能加入网络：不用逐字念出密码，也不用在民宿里贴一张潦草的便利贴。反过来也行：读取别人家的一枚 Wi-Fi 标签，让系统弹出提示询问是否加入。</p>"
@@ -108,7 +108,6 @@ specs:
       - "文本（带语言标记）"
       - "vCard ／联系人"
       - "Wi-Fi 凭据、蓝牙配对"
-      - "Smart Poster（复合记录）"
       - "应用启动"
       - "加密货币地址（基于 URI）"
       - "OpenPrintTag（3D 打印机耗材元数据）"

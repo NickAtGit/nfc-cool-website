@@ -59,10 +59,10 @@ subsections:
     platforms: "iOS · Android"
 
   - title: "Mata uang kripto dengan satu ketukan"
-    body: "<p>Enkode Bitcoin, Ethereum, Solana, Lightning, atau alamat dompet apa pun sebagai rekaman NDEF payment-URI. Ketuk untuk berbagi dompet statis di konferensi, sematkan dalam stiker di produk Anda, atau serahkan kartu logam dengan alamat permanen kepada seseorang. Membaca bersifat timbal balik - pindai tag kripto, buka langsung ke aplikasi dompet Anda.</p>"
+    body: "<p>Di Android, enkode alamat Bitcoin, Ethereum, atau Litecoin sebagai rekaman NDEF payment-URI. Ketuk untuk berbagi dompet statis di konferensi, sematkan dalam stiker di produk Anda, atau serahkan kartu logam dengan alamat permanen kepada seseorang. Membaca bersifat timbal balik - pindai tag kripto, buka langsung ke aplikasi dompet Anda.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-cryptocurrency-tap.webp"
     imageAlt: "iPhone berbagi dompet kripto melalui tag NFC"
-    platforms: "iOS · Android"
+    platforms: "Android"
 
   - title: "Onboarding Wi-Fi tanpa mengetik kata sandi"
     body: "<p>Tulis SSID Wi-Fi, jenis keamanan, dan kata sandi ke tag sekali saja. Mulai saat itu, siapapun yang mengetuknya bergabung ke jaringan - tidak perlu mengeja kata sandi, tidak perlu catatan tempel yang dicoret di AirBnB. Balik arahnya: baca tag Wi-Fi dari rumah orang lain dan biarkan OS meminta untuk bergabung.</p>"
@@ -108,7 +108,6 @@ specs:
       - "Teks (berlabel bahasa)"
       - "vCard / kontak"
       - "Kredensial Wi-Fi, pemasangan Bluetooth"
-      - "Smart Poster (gabungan)"
       - "Peluncuran aplikasi"
       - "Alamat mata uang kripto (berbasis URI)"
       - "OpenPrintTag (metadata filamen printer 3D)"

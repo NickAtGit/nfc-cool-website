@@ -59,10 +59,10 @@ subsections:
     platforms: "iOS · Android"
 
   - title: "Criptovalute con un avvicinamento"
-    body: "<p>Scrivi un indirizzo Bitcoin, Ethereum, Solana, Lightning o di qualunque altro wallet come record NDEF con URI di pagamento. Condividi un wallet fisso alle conferenze con un semplice avvicinamento, nascondilo in un adesivo sul tuo prodotto oppure consegna una tessera di metallo con un indirizzo permanente. Vale anche al contrario: scansiona un tag di questo tipo e si apre direttamente la tua app di wallet.</p>"
+    body: "<p>Su Android, scrivi un indirizzo Bitcoin, Ethereum o Litecoin come record NDEF con URI di pagamento. Condividi un wallet fisso alle conferenze con un semplice avvicinamento, nascondilo in un adesivo sul tuo prodotto oppure consegna una tessera di metallo con un indirizzo permanente. Vale anche al contrario: scansiona un tag di questo tipo e si apre direttamente la tua app di wallet.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-cryptocurrency-tap.webp"
     imageAlt: "iPhone che condivide un wallet di criptovalute tramite un tag NFC"
-    platforms: "iOS · Android"
+    platforms: "Android"
 
   - title: "Wi-Fi senza dettare la password"
     body: "<p>Scrivi una volta sola su un tag l'SSID della rete, il tipo di sicurezza e la password. Da quel momento chiunque avvicini il telefono entra nella rete: niente password da dettare lettera per lettera, niente foglietto appiccicato al frigo dell'AirBnB. Funziona anche al contrario: leggi il tag Wi-Fi di casa d'altri e lascia che sia il sistema a proporti di connetterti.</p>"
@@ -108,7 +108,6 @@ specs:
       - "Testo (con indicazione della lingua)"
       - "vCard / contatto"
       - "Credenziali Wi-Fi, associazione Bluetooth"
-      - "Smart Poster (composito)"
       - "Avvio di un'applicazione"
       - "Indirizzo di criptovaluta (basato su URI)"
       - "OpenPrintTag (dati del filamento per stampanti 3D)"

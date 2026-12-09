@@ -59,10 +59,10 @@ subsections:
     platforms: "iOS · Android"
 
   - title: "Criptomonedas con un toque"
-    body: "<p>Codifica direcciones de Bitcoin, Ethereum, Solana, Lightning o cualquier monedero como un registro NDEF de URI de pago. Toca para compartir un monedero estático en conferencias, incrústalo en una pegatina de tu producto, o entrégale a alguien una tarjeta metálica con una dirección permanente. La lectura es recíproca - escanea una etiqueta de cripto y entra directamente en tu app de monedero.</p>"
+    body: "<p>En Android, codifica una dirección de Bitcoin, Ethereum o Litecoin como un registro NDEF de URI de pago. Toca para compartir un monedero estático en conferencias, incrústalo en una pegatina de tu producto, o entrégale a alguien una tarjeta metálica con una dirección permanente. La lectura es recíproca - escanea una etiqueta de cripto y entra directamente en tu app de monedero.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-cryptocurrency-tap.webp"
     imageAlt: "iPhone compartiendo un monedero de cripto a través de una etiqueta NFC"
-    platforms: "iOS · Android"
+    platforms: "Android"
 
   - title: "Conéctate al Wi-Fi sin escribir la contraseña"
     body: "<p>Graba en una etiqueta, una sola vez, el SSID, el tipo de seguridad y la contraseña de tu Wi-Fi. A partir de ahí, quien la toque entra en la red - sin deletrear la contraseña, sin el post-it garabateado en el AirBnB. Invierte el proceso: lee la etiqueta de Wi-Fi de la casa de otra persona y deja que el sistema operativo te pida conectarte.</p>"
@@ -108,7 +108,6 @@ specs:
       - "Texto (con etiqueta de idioma)"
       - "vCard / contacto"
       - "Credenciales de Wi-Fi, emparejamiento Bluetooth"
-      - "Smart Poster (compuesto)"
       - "Lanzamiento de aplicación"
       - "Dirección de criptomoneda (basada en URI)"
       - "OpenPrintTag (metadatos de filamento de impresora 3D)"

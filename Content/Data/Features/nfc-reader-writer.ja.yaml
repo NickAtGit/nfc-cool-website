@@ -59,10 +59,10 @@ subsections:
     platforms: "iOS · Android"
 
   - title: "タップで暗号通貨"
-    body: "<p>Bitcoin、Ethereum、Solana、Lightning、あるいは任意のウォレットアドレスを支払いURIのNDEFレコードとして書き込めます。カンファレンスで静的ウォレットを共有したり、製品のステッカーに埋め込んだり、永続的なアドレスを刻んだメタルカードを手渡したり。読み取りも双方向 - 暗号通貨タグをスキャンすれば、お使いのウォレットアプリへディープリンクします。</p>"
+    body: "<p>Androidでは、Bitcoin、Ethereum、Litecoinのアドレスを支払いURIのNDEFレコードとして書き込めます。カンファレンスで静的ウォレットを共有したり、製品のステッカーに埋め込んだり、永続的なアドレスを刻んだメタルカードを手渡したり。読み取りも双方向 - 暗号通貨タグをスキャンすれば、お使いのウォレットアプリへディープリンクします。</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-cryptocurrency-tap.webp"
     imageAlt: "iPhoneとNFCタグで暗号資産ウォレットを共有"
-    platforms: "iOS · Android"
+    platforms: "Android"
 
   - title: "Wi-Fiパスワードを打たずに参加"
     body: "<p>Wi-FiのSSID、セキュリティタイプ、パスワードを一度だけタグに書き込みます。以降、タッチした人は誰でもネットワークに参加 - パスワードを口で説明する必要も、Airbnbの走り書きメモも不要です。逆もできる - 他人の家のWi-Fiタグを読み取れば、OSが参加するか尋ねます。</p>"
@@ -108,7 +108,6 @@ specs:
       - "テキスト(言語タグ付き)"
       - "vCard / 連絡先"
       - "Wi-Fiクレデンシャル、Bluetoothペアリング"
-      - "Smart Poster(複合)"
       - "アプリ起動"
       - "暗号通貨アドレス(URIベース)"
       - "OpenPrintTag(3Dプリンター・フィラメント・メタデータ)"

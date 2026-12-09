@@ -59,10 +59,10 @@ subsections:
     platforms: "iOS · Android"
 
   - title: "Criptomoeda num Toque"
-    body: "<p>Codifique endereços de Bitcoin, Ethereum, Solana, Lightning ou qualquer carteira como um registo NDEF de URI de pagamento. Toque para partilhar uma carteira estática em conferências, incorpore-a num autocolante no seu produto, ou entregue a alguém um cartão metálico com um endereço permanente. A leitura é recíproca - leia uma tag de cripto e abra diretamente a sua aplicação de carteira."
+    body: "<p>No Android, codifique um endereço de Bitcoin, Ethereum ou Litecoin como um registo NDEF de URI de pagamento. Toque para partilhar uma carteira estática em conferências, incorpore-a num autocolante no seu produto, ou entregue a alguém um cartão metálico com um endereço permanente. A leitura é recíproca - leia uma tag de cripto e abra diretamente a sua aplicação de carteira."
     imagePath: "/assets/images/Features/nfc-reader-writer-cryptocurrency-tap.webp"
     imageAlt: "iPhone a partilhar uma carteira de cripto através de uma tag NFC"
-    platforms: "iOS · Android"
+    platforms: "Android"
 
   - title: "Acesso ao Wi-Fi Sem Escrever a Palavra-Passe"
     body: "<p>Grave numa tag, uma única vez, o SSID, o tipo de segurança e a palavra-passe do seu Wi-Fi. A partir daí, quem lhe tocar entra na rede - sem soletrar a palavra-passe, sem o post-it rabiscado no AirBnB. Inverta o processo: leia a tag de Wi-Fi da casa de outra pessoa e deixe o sistema operativo pedir para entrar.</p>"
@@ -108,7 +108,6 @@ specs:
       - "Texto (com etiqueta de idioma)"
       - "vCard / contacto"
       - "Credenciais de Wi-Fi, emparelhamento Bluetooth"
-      - "Smart Poster (composto)"
       - "Lançamento de aplicação"
       - "Endereço de criptomoeda (baseado em URI)"
       - "OpenPrintTag (metadados de filamento de impressora 3D)"

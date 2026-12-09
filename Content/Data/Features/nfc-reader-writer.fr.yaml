@@ -59,10 +59,10 @@ subsections:
     platforms: "iOS · Android"
 
   - title: "La cryptomonnaie en une approche"
-    body: "<p>Encodez une adresse Bitcoin, Ethereum, Solana, Lightning ou tout autre portefeuille sous forme d'enregistrement NDEF de type payment-URI. Approchez votre téléphone pour partager un portefeuille statique lors d'une conférence, intégrez-le dans un autocollant sur votre produit, ou remettez à quelqu'un une carte en métal avec une adresse permanente. La lecture est réciproque - scannez un tag crypto et ouvrez directement votre app de portefeuille.</p>"
+    body: "<p>Sur Android, encodez une adresse Bitcoin, Ethereum ou Litecoin sous forme d'enregistrement NDEF de type payment-URI. Approchez votre téléphone pour partager un portefeuille statique lors d'une conférence, intégrez-le dans un autocollant sur votre produit, ou remettez à quelqu'un une carte en métal avec une adresse permanente. La lecture est réciproque - scannez un tag crypto et ouvrez directement votre app de portefeuille.</p>"
     imagePath: "/assets/images/Features/nfc-reader-writer-cryptocurrency-tap.webp"
     imageAlt: "Un iPhone partageant un portefeuille crypto via un tag NFC"
-    platforms: "iOS · Android"
+    platforms: "Android"
 
   - title: "Se connecter au Wi-Fi sans saisir le mot de passe"
     body: "<p>Écrivez une fois sur un tag le SSID, le type de sécurité et le mot de passe de votre Wi-Fi. Ensuite, toute personne qui l'approche rejoint le réseau - sans épeler le mot de passe, sans post-it gribouillé dans l'AirBnB. Et inversement : lisez le tag Wi-Fi du logement de quelqu'un d'autre et laissez le système vous proposer de vous connecter.</p>"
@@ -108,7 +108,6 @@ specs:
       - "Texte (avec balise de langue)"
       - "vCard / contact"
       - "Identifiants Wi-Fi, appairage Bluetooth"
-      - "Smart Poster (composite)"
       - "Lancement d'application"
       - "Adresse de cryptomonnaie (basée sur URI)"
       - "OpenPrintTag (métadonnées de filament d'imprimante 3D)"
