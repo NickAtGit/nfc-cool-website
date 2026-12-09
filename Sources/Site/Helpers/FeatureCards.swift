@@ -60,8 +60,20 @@ let subsectionScenes: [String: (scene: String, frame: Int)] = [
    "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp": ("sonicare", 90),
    "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp": ("csvbatch", 135),
    "/assets/images/Blog/nfc-cool-comes-to-mac.webp": ("icloudsync", 140),
+   "/assets/images/Features/nfc-reader-writer-shortcuts-app-intents.webp": ("siri", 198),
    "/assets/images/Blog/mac-3d-detail.webp": ("room", 126),
 ]
+
+/// Scenes whose subject runs to the edge of the square frame get a little room: the live
+/// player's `data-frame-fill` (below 1 shows more around the subject). Used by card and hero alike,
+/// so the still and the live scene frame the same way.
+let sceneFrameFill: [String: Double] = [
+   "ntag424": 0.86,
+]
+
+func sceneFrameFillAttribute(_ scene: String) -> String {
+   sceneFrameFill[scene].map { " data-frame-fill=\"\($0)\"" } ?? ""
+}
 
 func renderFeatureCards(_ features: [(slug: String, data: FeatureData)], basePath: String, projectDirectory: URL? = nil) -> String {
    features.enumerated().map { index, entry in
@@ -78,7 +90,7 @@ func renderFeatureCards(_ features: [(slug: String, data: FeatureData)], basePat
          let still = "/assets/images/Features/Scenes/\(scene.scene)-v1.webp"
          let stillFile = projectDirectory?.appendingPathComponent("Content\(still.replacingOccurrences(of: "/assets/", with: "/Assets/"))")
          if let stillFile, FileManager.default.fileExists(atPath: stillFile.path) { image = still }
-         sceneAttributes = " data-scene=\"\(scene.scene)\" data-poster-frame=\"\(scene.frame)\" data-scene-play=\"hover\""
+         sceneAttributes = " data-scene=\"\(scene.scene)\" data-poster-frame=\"\(scene.frame)\"\(sceneFrameFillAttribute(scene.scene)) data-scene-play=\"hover\""
       }
       return """
       <a class="landing-feature-card is-linked" href="\(href)">

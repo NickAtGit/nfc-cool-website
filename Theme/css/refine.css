@@ -437,3 +437,18 @@ html.is-theme-fading *::after {
 @media (prefers-reduced-motion: reduce) {
    .promo-pill a, .promo-pill a:hover, .promo-pill a:active { transition: none; transform: none; }
 }
+
+/* ------------------------------------------------------------
+   12. Scene boxes keep their round corners while the scene plays
+   ------------------------------------------------------------ */
+
+/* The box rounds its corners, but the still and the live canvas inside it are
+   square: a scene that draws to its edges (a table, a floor) showed square
+   corners while it played. The canvas rounds its own corners, so the box's
+   shadow is untouched (a mask or overflow clip would cut it or trip WebKit). */
+.page-hero-visual.is-scene.is-boxed > img,
+.page-hero-visual.is-scene.is-boxed > canvas,
+.landing-feature-banner-scene > img,
+.landing-feature-banner-scene > canvas {
+   border-radius: inherit;
+}

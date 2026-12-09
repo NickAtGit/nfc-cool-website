@@ -27,6 +27,10 @@ I build NFC.cool Tools, so read this with that in mind. NFC Tools by wakdev has 
 
 </div>
 
+<div class="page-hero-visual is-scene is-boxed">
+<img src="/assets/images/Features/Scenes/nfc-v1.webp" data-scene="nfc" data-poster-frame="102" alt="An NFC.cool card tapped on the back of a phone, which reads it" width="960" height="960" loading="eager" fetchpriority="high"/>
+</div>
+
 </div>
 
 </section>

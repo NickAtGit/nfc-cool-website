@@ -178,7 +178,7 @@ struct FeaturePageRenderer: Renderer {
             let still = "/assets/images/Features/Scenes/\(scene.scene)-v1.webp"
             let stillFile = projectDirectory?.appendingPathComponent("Content/Assets/images/Features/Scenes/\(scene.scene)-v1.webp")
             if let stillFile, FileManager.default.fileExists(atPath: stillFile.path) {
-               return PageHeroVisual(src: still, alt: alt, width: 960, height: 960, scene: scene.scene, posterFrame: scene.frame)
+               return PageHeroVisual(src: still, alt: alt, width: 960, height: 960, scene: scene.scene, posterFrame: scene.frame, frameFill: sceneFrameFill[scene.scene])
             }
          }
          return hero.heroImagePath.map { PageHeroVisual(src: $0, alt: alt) }

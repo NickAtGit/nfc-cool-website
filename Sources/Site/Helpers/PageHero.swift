@@ -24,6 +24,8 @@ struct PageHeroVisual {
    var scene: String? = nil
    /// The scene frame the still shows, emitted as `data-poster-frame`.
    var posterFrame: Int? = nil
+   /// The live player's `data-frame-fill` (below 1 leaves room around the subject).
+   var frameFill: Double? = nil
 }
 
 /// Emits the canonical brand-gradient split hero shared by the landing page,
@@ -56,7 +58,7 @@ func renderPageHero(modifier: String? = nil, text: String, visual: PageHeroVisua
       }()
       let widthAttr = visual.width.map { " width=\"\($0)\"" } ?? ""
       let heightAttr = visual.height.map { " height=\"\($0)\"" } ?? ""
-      let sceneAttrs = visual.scene.map { " data-scene=\"\($0)\" data-poster-frame=\"\(visual.posterFrame ?? 0)\"" } ?? ""
+      let sceneAttrs = visual.scene.map { " data-scene=\"\($0)\" data-poster-frame=\"\(visual.posterFrame ?? 0)\"" + (visual.frameFill.map { " data-frame-fill=\"\($0)\"" } ?? "") } ?? ""
       return """
       <div class="\(visualClass)">
          <img src="\(visual.src)"\(sceneAttrs) alt="\(visual.alt)"\(widthAttr)\(heightAttr) loading="eager" fetchpriority="high"/>
