@@ -85,3 +85,8 @@ https://www.wakdev.com/en/. Google Play pages could not be read.
 
 ### IC cards on Android (checked 2026-12-09, NFC-Android origin/main, NFCService-Android pinned a224c90)
 - Same reader set as iOS: FeliCa (Japan, Octopus), CEPAS (EZ-Link), T-money/Cashbee, China purse (Beijing, Shenzhen, Wuhan), DESFire transit (Clipper, ORCA, Opal, Myki and more), HSL, Calypso (Navigo, Lisboa Viva), Ultralight tickets, EMV (network, masked number, expiry), security keys, DESFire browser. Not on Android: Rejsekort. Free on both (no Platinum gating in the IC card screens).
+
+### NFC Tools re-read 2026-12-09 (App Store, wakdev iOS, Android, Pro pages; Play unreadable)
+- iOS 3.6 (Nov 15), 4.6 from 15K ratings, IAP Pro $3.99. Recent: 3.2 originality signature for ICODE SLIX2/3/DNA (3.0 also NTAG21x, Ultralight EV1, NTAG424, DESFire), 3.3 OpenPrintTag/OpenTag3D/OpenSpool, 3.4 CSV import, 3.5 tag actions (password, NFC counter, lock, format, erase, memory), 3.6 history.
+- Both: dump/export memory, advanced commands, copy/clone, erase/format/lock/password, multiple records.
+- Not stated on either: passports, transit, EMV, NTAG 424 SUN or keys, ICODE configuration, encrypted secrets, app blocker, alarm stopped by tag, Amiibo, Sonicare, e-ink, DPP, Shortcuts actions, iCloud. Android: CSV, OpenPrintTag, originality not stated; HTTP request only via tasks (NFC Tasks / Pro).

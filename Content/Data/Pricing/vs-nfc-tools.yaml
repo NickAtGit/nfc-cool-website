@@ -1,0 +1,65 @@
+# NFC.cool Tools vs NFC Tools (wakdev), for /vs/nfc-tools/. Rendered by PricingTableRenderer via
+# {{PRICING_TABLE:vs-nfc-tools}} in Content/Pages/vs-nfc-tools.md.
+# NFC Tools' cells come from what its own pages state, read on 2026-12-09:
+# https://apps.apple.com/us/app/nfc-tools/id1252962749 (features and version history),
+# https://www.wakdev.com/en/apps/nfc-tools-ios.html, https://www.wakdev.com/en/apps/nfc-tools-android.html,
+# https://www.wakdev.com/en/apps/other-apps/nfc-tools-pro-edition.html. Google Play could not be read.
+# "✗" for NFC Tools means its pages don't list it. NFC.cool's cells come from the apps' main branches
+# (docs/superpowers/specs/2026-12-08-nfc-feature-pages-research.md). Only features NFC.cool has.
+# Re-read the sources, and change the date in the page's text, before changing anything here.
+columns: ["NFC.cool iPhone", "NFC.cool Android", "NFC Tools iPhone", "NFC Tools Android"]
+rows:
+  - label: "Read tags and their memory"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Write links, text, contacts, phone and email"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Several records on one tag"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Google review link from a Maps place"
+    values: ["Platinum", "Platinum", "✗", "✗"]
+  - label: "Copy, format, lock and password-protect"
+    values: ["Platinum", "Platinum", "✓", "✓"]
+  - label: "Raw commands"
+    values: ["Platinum", "Platinum", "✓", "✓"]
+  - label: "Batch writing from a CSV file"
+    values: ["Platinum", "Platinum", "✓", "✗"]
+  - label: "Tap counter and ID written into the tag's link"
+    values: ["Platinum", "Platinum", "Counter only", "✗"]
+  - label: "Encrypted secrets on a tag (NFC Safe)"
+    values: ["Platinum", "Platinum", "✗", "✗"]
+  - label: "NXP originality check"
+    values: ["✓", "✓", "✓", "✗"]
+  - label: "NTAG 424 DNA: links that sign every tap, keys, verification"
+    values: ["Platinum", "Platinum", "✗", "✗"]
+  - label: "ICODE and NTAG 5: passwords, privacy mode, anti-theft"
+    values: ["Platinum", "Platinum", "✗", "✗"]
+  - label: "Passport and ID card chip"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Transit card balance and trips"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Payment, access cards and security keys"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo: identify and collect"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo: back up your own figures"
+    values: ["Platinum", "Platinum", "✗", "✗"]
+  - label: "Alarm that stops only when you scan a tag"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Lock apps until you scan a tag"
+    values: ["Platinum", "✗", "✗", "✗"]
+  - label: "OpenPrintTag filament spools"
+    values: ["✓", "✓", "✓", "✗"]
+  - label: "Digital Product Passport"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Sonicare brush head reset"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "E-ink phone cases"
+    values: ["✓", "✗", "✗", "✗"]
+  - label: "Webhook when a tag is read"
+    values: ["Platinum", "Platinum", "✗", "With NFC Tasks"]
+  - label: "Shortcuts actions"
+    values: ["✓", "✗", "✗", "✗"]
+  - label: "Scan from a widget or Control Center"
+    values: ["✓", "✗", "✗", "✗"]
+  - label: "Sync across iPhone, iPad and Mac"
+    values: ["✓", "✗", "✗", "✗"]
