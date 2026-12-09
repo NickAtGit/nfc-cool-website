@@ -59,6 +59,7 @@ let subsectionScenes: [String: (scene: String, frame: Int)] = [
    "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp": ("openprinttag", 200),
    "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp": ("sonicare", 90),
    "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp": ("csvbatch", 135),
+   "/assets/images/Blog/nfc-cool-comes-to-mac.webp": ("icloudsync", 140),
    "/assets/images/Blog/mac-3d-detail.webp": ("room", 126),
 ]
 
