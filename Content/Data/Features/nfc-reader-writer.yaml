@@ -18,7 +18,7 @@ capabilities:
   - title: "Read Every NDEF Tag"
     description: "Tap any NFC tag and inspect its NDEF records - URLs, contacts, plain text, MIME data, app launches, custom payloads - plus raw bytes and tech type."
   - title: "Write 25+ Message Types"
-    description: "Websites, phone numbers, vCards, Wi-Fi credentials, PayPal, Cash App & Venmo, Spotify, YouTube, Shortcuts, Instagram, X, LinkedIn, TikTok, WhatsApp, and more."
+    description: "Websites, phone numbers, contacts, Wi-Fi, Bluetooth, Google reviews, Instagram, LinkedIn, TikTok, WhatsApp, YouTube and more. iPhone adds Shortcuts, FaceTime, PayPal, Cash App and Venmo; Android adds app launches, crypto addresses and 18 social networks."
   - title: "Lock & Password-Protect"
     description: "Make a tag permanently read-only, or password-protect it so only authorised devices can read or write. Industrial-grade tag hardening."
   - title: "Format, Batch-Write, Clone"
@@ -94,6 +94,50 @@ subsections:
     imageAlt: "NFC.cool syncing across iPhone, iPad, and Mac"
     platforms: "iOS"
 
+  - title: "Passports and ID Cards"
+    body: "<p>Read the chip in a passport, ID card or residence permit: the photo and personal details stored on it, checked against the issuing country's signature so you know the document looks genuine. <a href=\"/features/passport-reader/\">Passport & ID Reader</a></p>"
+    platforms: "iOS · Android"
+
+  - title: "Transit, Payment and Access Cards"
+    body: "<p>Hold a Suica, Octopus, T-money, Clipper or Navigo card to your phone to see its balance and recent trips, and find out what a payment card, an access card or a security key is. <a href=\"/features/ic-card-reader/\">IC Card Reader</a></p>"
+    platforms: "iOS · Android"
+
+  - title: "NTAG 424 DNA, ICODE and NTAG 5"
+    body: "<p>Check whether a chip is a genuine NXP one, set up NTAG 424 DNA links that sign every tap, and configure ICODE passwords, privacy mode and NTAG 5, one chip or a whole batch from a CSV file. <a href=\"/features/ntag-424-dna/\">NTAG 424 DNA & ICODE</a></p>"
+    platforms: "iOS · Android"
+
+  - title: "NFC App Blocker"
+    body: "<p>Lock the apps that eat your time and put the key somewhere you have to walk to: an NFC tag. Built on Apple's Screen Time, and any tag works. <a href=\"/features/nfc-app-blocker/\">NFC App Blocker</a></p>"
+    platforms: "iOS"
+
+  - title: "NFC Alarm"
+    body: "<p>An alarm that only stops when you scan your tags, in the order you set: from the bed to the hallway to the coffee machine. <a href=\"/features/nfc-alarm/\">NFC Alarm</a></p>"
+    platforms: "iOS · Android"
+
+  - title: "Amiibo"
+    body: "<p>Hold an Amiibo to your phone to see which figure it is, keep a collection, and back up your own figures to a blank NTAG215 with keys you import. <a href=\"/features/amiibo/\">Amiibo</a></p>"
+    platforms: "iOS · Android"
+
+  - title: "E-Ink Phone Cases"
+    body: "<p>Some phone cases have a battery-free e-ink screen on the back that's powered and updated over NFC. NFC.cool sends them a photo, and a calendar, a QR code or a cut-out design. Read the <a href=\"/blog/nfc-e-ink-phone-case-iphone/\">e-ink phone case guide</a>.</p>"
+    platforms: "iOS"
+
+  - title: "Digital Product Passports"
+    body: "<p>The EU's Digital Product Passport puts a product's origin, materials and repair details on a tag. NFC.cool reads them, and writes your own in the NFC Forum's format. Read <a href=\"/blog/eu-digital-product-passport-2026/\">what the Digital Product Passport means</a>.</p>"
+    platforms: "iOS · Android"
+
+  - title: "Several Records on One Tag"
+    body: "<p>Put a link, a contact and a Wi-Fi network on the same tag. Pick saved messages, put them in order, and see how many bytes they take before you write.</p>"
+    platforms: "iOS · Android"
+
+  - title: "Read a Tag From Your Web Page"
+    body: "<p>A web page or another app can ask NFC.cool for a tag's ID, and its content if you allow it, through an x-callback-url. The answer goes back to an HTTPS address. <a href=\"/x-callback-url/\">How x-callback-url works</a></p>"
+    platforms: "iOS"
+
+  - title: "Scan From Anywhere"
+    body: "<p>Start a scan from a Home Screen or Lock Screen widget, or from a button in Control Center on iOS 18, without opening the app first.</p>"
+    platforms: "iOS"
+
 specsTitle: "Supported Tags & Technologies"
 specs:
   - title: "Tag Families"
@@ -150,6 +194,34 @@ pricing:
       values: ["✗", "✓"]
     - label: "OpenPrintTag (3D Printing)"
       values: ["✓", "✓"]
+    - label: "Multiple records on one tag"
+      values: ["✓", "✓"]
+    - label: "Passport & ID: read the chip"
+      values: ["✓", "✓"]
+    - label: "Passport & ID: genuineness check, wallet, PDF"
+      values: ["✗", "✓"]
+    - label: "IC Card Reader"
+      values: ["✓", "✓"]
+    - label: "NTAG 424 DNA & ICODE: read and originality"
+      values: ["✓", "✓"]
+    - label: "NTAG 424 DNA & ICODE: setup and verification"
+      values: ["✗", "✓"]
+    - label: "NFC App Blocker: lock apps"
+      values: ["✗", "✓"]
+    - label: "NFC Alarm"
+      values: ["✓", "✓"]
+    - label: "Amiibo: identify and collect"
+      values: ["✓", "✓"]
+    - label: "Amiibo: back up and restore"
+      values: ["✗", "✓"]
+    - label: "Digital Product Passport: read"
+      values: ["✓", "✓"]
+    - label: "Digital Product Passport: write"
+      values: ["✗", "✓"]
+    - label: "E-ink phone case: photo"
+      values: ["✓", "✓"]
+    - label: "E-ink phone case: other designs"
+      values: ["✗", "✓"]
 
 featuredReviewsTitle: "What People Say About NFC"
 featuredReviews:
