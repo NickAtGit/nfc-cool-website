@@ -74,7 +74,7 @@ faq:
   - question: "Can it top up my card?"
     answer: "No. NFC.cool only reads cards and never changes anything on them."
   - question: "Is it safe to scan my bank card?"
-    answer: "Yes. It reads only what any contactless terminal can see, shows the number masked, and stores nothing."
+    answer: "Yes. It reads only what any contactless terminal can see, shows the number masked on Android, and stores nothing."
   - question: "My city's card isn't listed. Will it work?"
     answer: "Try it: NFC.cool always shows the card's type and what it can read. Balance and trips need a card whose format it knows."
   - question: "Do I need an internet connection?"

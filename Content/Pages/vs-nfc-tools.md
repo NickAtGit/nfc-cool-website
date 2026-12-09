@@ -46,7 +46,7 @@ I build NFC.cool Tools, so read this with that in mind. NFC Tools by wakdev has 
 
 <div class="pricing-table-mount">{{PRICING_TABLE:vs-nfc-tools}}</div>
 
-NFC Tools' features as its [App Store listing](https://apps.apple.com/us/app/nfc-tools/id1252962749), its [iPhone page](https://www.wakdev.com/en/apps/nfc-tools-ios.html) and its [Android page](https://www.wakdev.com/en/apps/nfc-tools-android.html) described them on December 9, 2026. A ✗ in its columns means those pages don't list the feature. On NFC.cool, ✓ is free and Platinum is the paid plan. Apps change, so check before you choose.
+NFC Tools' features as its [App Store listing](https://apps.apple.com/us/app/nfc-tools/id1252962749), its [iPhone page](https://www.wakdev.com/en/apps/nfc-tools-ios.html) and its [Android page](https://www.wakdev.com/en/apps/nfc-tools-android.html) described them on December 9, 2026. A ✗ in its columns means those pages don't list the feature. On NFC.cool, ✓ is free, Platinum is the paid plan and - is iPhone only. Apps change, so check before you choose.
 
 </section>
 
@@ -62,7 +62,7 @@ NTAG 424 DNA chips can prove they're genuine: each tap adds a fresh signature to
 
 ## Passports and Cards
 
-NFC.cool reads the chip in a passport or ID card, with the photo and a check that the document looks genuine. It shows the balance and recent trips of transit cards from Suica to Navigo, and tells you what a payment card, an access card or a security key is. See the [Passport & ID Reader](/features/passport-reader/) and the [IC Card Reader](/features/ic-card-reader/).
+NFC.cool reads the chip in a passport or ID card, with the photo, and with Platinum a check that the document looks genuine. It shows the balance and recent trips of transit cards from Suica to Navigo, and tells you what a payment card, an access card or a security key is. See the [Passport & ID Reader](/features/passport-reader/) and the [IC Card Reader](/features/ic-card-reader/).
 
 </section>
 
@@ -94,8 +94,8 @@ On both platforms, NFC.cool can send a webhook to your server the moment a tag i
 </details>
 
 <details class="faq-item">
-<summary>Can NFC.cool read the same tags as NFC Tools?</summary>
-<p>For NFC tags, yes: NTAG, Ultralight, ICODE, DESFire, NTAG 424 DNA and more. On Android, NFC.cool also reads and formats MIFARE Classic.</p>
+<summary>Which tags does NFC.cool read?</summary>
+<p>NTAG, Ultralight, ICODE, NTAG 5, DESFire, NTAG 424 DNA and FeliCa, on iPhone and Android. On Android it also reads and formats MIFARE Classic.</p>
 </details>
 
 <details class="faq-item">

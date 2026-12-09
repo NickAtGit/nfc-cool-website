@@ -6,12 +6,12 @@ card:
   description: "Lock the apps that eat your time, and put the key somewhere you have to walk to: an NFC tag. Any tag works."
   imagePath: "/assets/images/Blog/nfc-app-blocker-iphone.webp"
   imageAlt: "Locked apps on an iPhone that open with an NFC tag"
-  platforms: "iOS"
+  platforms: "iOS only"
 
 hero:
   title: "NFC App Blocker"
   subtitle: "Screen Time limits come with a button to ignore them. NFC App Blocker doesn't: the apps you pick stay locked until you scan your NFC tag, and the tag can be in the garage. It's built on Apple's Screen Time, and any NFC tag works."
-  platforms: "iOS"
+  platforms: "iOS only"
   heroImagePath: "/assets/images/Blog/nfc-app-blocker-iphone.webp"
   heroImageAlt: "Locked apps on an iPhone that open with an NFC tag"
 

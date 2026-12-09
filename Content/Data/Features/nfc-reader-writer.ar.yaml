@@ -101,7 +101,7 @@ specs:
       - "NFC Forum Type 1, 2, 3, 4, 5"
       - "NTAG 213, 215, 216, 424 DNA، ومتغيّرات NTAG I²C"
       - "MIFARE Classic 1K/4K وMIFARE Ultralight وMIFARE DESFire"
-      - "ISO 14443 A/B وISO 15693 وFeliCa (على iOS)"
+      - "ISO 14443 A/B وISO 15693 وFeliCa"
   - title: "أنواع السجلات"
     items:
       - "URI (web وmailto وtel وsms وgeo ومخطّطات مخصّصة)"

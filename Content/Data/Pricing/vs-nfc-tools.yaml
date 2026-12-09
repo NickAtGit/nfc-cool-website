@@ -4,7 +4,7 @@
 # https://apps.apple.com/us/app/nfc-tools/id1252962749 (features and version history),
 # https://www.wakdev.com/en/apps/nfc-tools-ios.html, https://www.wakdev.com/en/apps/nfc-tools-android.html,
 # https://www.wakdev.com/en/apps/other-apps/nfc-tools-pro-edition.html. Google Play could not be read.
-# "✗" for NFC Tools means its pages don't list it. NFC.cool's cells come from the apps' main branches
+# "✗" for NFC Tools means its pages don't list it; "-" in NFC.cool Android marks an iPhone-only feature. NFC.cool's cells come from the apps' main branches
 # (docs/superpowers/specs/2026-12-08-nfc-feature-pages-research.md). Only features NFC.cool has.
 # Re-read the sources, and change the date in the page's text, before changing anything here.
 columns: ["NFC.cool iPhone", "NFC.cool Android", "NFC Tools iPhone", "NFC Tools Android"]
@@ -46,7 +46,7 @@ rows:
   - label: "Alarm that stops only when you scan a tag"
     values: ["✓", "✓", "✗", "✗"]
   - label: "Lock apps until you scan a tag"
-    values: ["Platinum", "✗", "✗", "✗"]
+    values: ["Platinum", "-", "✗", "✗"]
   - label: "OpenPrintTag filament spools"
     values: ["✓", "✓", "✓", "✗"]
   - label: "Digital Product Passport"
@@ -54,12 +54,12 @@ rows:
   - label: "Sonicare brush head reset"
     values: ["✓", "✓", "✗", "✗"]
   - label: "E-ink phone cases"
-    values: ["✓", "✗", "✗", "✗"]
+    values: ["✓", "-", "✗", "✗"]
   - label: "Webhook when a tag is read"
     values: ["Platinum", "Platinum", "✗", "With NFC Tasks"]
   - label: "Shortcuts actions"
-    values: ["✓", "✗", "✗", "✗"]
+    values: ["✓", "-", "✗", "✗"]
   - label: "Scan from a widget or Control Center"
-    values: ["✓", "✗", "✗", "✗"]
+    values: ["✓", "-", "✗", "✗"]
   - label: "Sync across iPhone, iPad and Mac"
-    values: ["✓", "✗", "✗", "✗"]
+    values: ["✓", "-", "✗", "✗"]

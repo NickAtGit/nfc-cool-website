@@ -145,7 +145,7 @@ specs:
       - "NFC Forum Type 1, 2, 3, 4, 5"
       - "NTAG 213, 215, 216, 424 DNA, NTAG I²C variants"
       - "MIFARE Classic 1K/4K, MIFARE Ultralight, MIFARE DESFire"
-      - "ISO 14443 A/B, ISO 15693, FeliCa (iOS)"
+      - "ISO 14443 A/B, ISO 15693, FeliCa"
   - title: "Record Types"
     items:
       - "URI (web, mailto, tel, sms, geo, custom schemes)"
@@ -204,7 +204,7 @@ pricing:
       values: ["✓", "✓"]
     - label: "NTAG 424 DNA & ICODE: read and originality"
       values: ["✓", "✓"]
-    - label: "NTAG 424 DNA & ICODE: setup and verification"
+    - label: "NTAG 424 DNA & ICODE: setup and SUN verification"
       values: ["✗", "✓"]
     - label: "NFC App Blocker: lock apps"
       values: ["✗", "✓"]
@@ -249,6 +249,8 @@ faq:
 
 relatedReadingTitle: "Keep Reading"
 relatedReading:
+  - title: "NFC.cool Tools vs NFC Tools"
+    url: "/vs/nfc-tools/"
   - title: "Digital Business Card App"
     url: "/business-card/"
   - title: "Read NFC Tags Online in Your Browser"

@@ -56,6 +56,16 @@ struct FeaturePageRenderer: Renderer {
          let feature = try YAMLDecoder().decode(FeatureData.self, from: yamlData)
 
          let pageTitle = "\(feature.hero.title) - \(context.config.name)"
+         // Only the languages this page is written in: an English-first page must not offer
+         // the language picker (which reads these links) or search engines 13 missing pages.
+         let featuresDir = yamlPath.deletingLastPathComponent()
+         let writtenIn = Set(context.config.allLanguages.filter { lang in
+            let name = lang == defaultLang ? "\(slug).yaml" : "\(slug).\(lang).yaml"
+            return FileManager.default.fileExists(atPath: featuresDir.appendingPathComponent(name).path)
+         })
+         let availableHreflang = helper.buildHreflangForAllLanguages { router in
+            "\(router.homePath())features/\(slug)/"
+         }?.filter { $0.key == "x-default" || writtenIn.contains($0.key) }
          let basePath = context.router.homePath() // "/" or "/{locale}/"
          let pagePath = "\(basePath)features/\(slug)/"
 
@@ -80,9 +90,7 @@ struct FeaturePageRenderer: Renderer {
             image: ogImageAbsolute,
             imageAlt: feature.hero.heroImageAlt ?? feature.hero.title,
             jsonLD: jsonLD,
-            hreflang: helper.buildHreflangForAllLanguages { router in
-               "\(router.homePath())features/\(slug)/"
-            }
+            hreflang: availableHreflang
          )
 
          let page = "web-feature-\(slug)"

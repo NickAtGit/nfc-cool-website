@@ -101,7 +101,7 @@ specs:
       - "NFC Forum Type 1, 2, 3, 4, 5"
       - "NTAG 213, 215, 216, 424 DNA, NTAG I²C 계열"
       - "MIFARE Classic 1K/4K, MIFARE Ultralight, MIFARE DESFire"
-      - "ISO 14443 A/B, ISO 15693, FeliCa(iOS)"
+      - "ISO 14443 A/B, ISO 15693, FeliCa"
   - title: "레코드 종류"
     items:
       - "URI(웹, mailto, tel, sms, geo, 사용자 지정 스킴)"
