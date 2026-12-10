@@ -2,7 +2,7 @@
 title: "NFC.cool Tools vs NFC Tools: NFC Features Compared"
 slug: "vs/nfc-tools"
 relatedPosts: [ntag-424-dna-counterfeit-proof-nfc-tags, read-passport-nfc-chip, check-transit-card-balance-iphone]
-description: "NFC.cool Tools vs NFC Tools, compared feature by feature on iPhone and Android: NTAG 424 DNA, passports, transit cards, NFC Safe, alarms and more. Checked December 9, 2026."
+description: "NFC.cool Tools vs NFC Tools, compared feature by feature on iPhone and Android: NTAG 424 DNA, passports, transit cards, NFC Safe, alarms and more. Checked December 10, 2026."
 image: "/assets/images/Webflow/nfc-scan-tag.webp"
 ---
 
@@ -63,7 +63,7 @@ I build NFC.cool Tools, so read this with that in mind. NFC Tools by wakdev has 
 
 <div class="pricing-table-mount">{{PRICING_TABLE:vs-nfc-tools}}</div>
 
-NFC Tools' features as its [App Store listing](https://apps.apple.com/us/app/nfc-tools/id1252962749), its [iPhone page](https://www.wakdev.com/en/apps/nfc-tools-ios.html) and its [Android page](https://www.wakdev.com/en/apps/nfc-tools-android.html) described them on December 9, 2026. A ✗ in its columns means those pages don't list the feature. On NFC.cool, - means iPhone only. Apps change, so check before you choose.
+NFC Tools' features as its [App Store listing](https://apps.apple.com/us/app/nfc-tools/id1252962749), its [iPhone page](https://www.wakdev.com/en/apps/nfc-tools-ios.html), its [Android page](https://www.wakdev.com/en/apps/nfc-tools-android.html) and their release notes described them on December 10, 2026. A ✗ in its columns means those pages don't list the feature. On NFC.cool, - means iPhone only. Apps change, so check before you choose.
 
 </section>
 
@@ -76,7 +76,7 @@ NFC Tools' features as its [App Store listing](https://apps.apple.com/us/app/nfc
 <article class="page-card nfc-feature-card">
 <span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg></span>
 <h3>Secure Chips</h3>
-<p>NTAG 424 DNA chips can prove they're genuine: each tap adds a fresh signature to the chip's link that a copy can't produce. NFC.cool writes that link, switches the signature on, changes the chip's keys and verifies a tap on the phone. It also sets ICODE passwords, privacy mode and the anti-theft flag, and configures NTAG 5. NFC Tools reads these chips and, on iPhone, checks NXP's originality signature; its pages don't mention setting them up. More on the <a href="/features/ntag-424-dna/">NTAG 424 DNA &amp; ICODE page</a>.</p>
+<p>NTAG 424 DNA chips can prove they're genuine: each tap adds a fresh signature to the chip's link that a copy can't produce. NFC.cool writes that link, switches the signature on, changes the chip's keys and verifies a tap on the phone. It also sets ICODE passwords, privacy mode and the anti-theft flag, and configures NTAG 5. NFC Tools reads these chips and checks NXP's originality signature; its pages don't mention setting them up. More on the <a href="/features/ntag-424-dna/">NTAG 424 DNA &amp; ICODE page</a>.</p>
 </article>
 
 <article class="page-card nfc-feature-card">

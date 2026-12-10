@@ -1,9 +1,12 @@
 # NFC.cool Tools vs NFC Tools (wakdev), for /vs/nfc-tools/. Rendered by PricingTableRenderer via
 # {{PRICING_TABLE:vs-nfc-tools}} in Content/Pages/vs-nfc-tools.md.
-# NFC Tools' cells come from what its own pages state, read on 2026-12-09:
+# NFC Tools' cells come from what its own pages state, read again on 2026-12-10:
 # https://apps.apple.com/us/app/nfc-tools/id1252962749 (features and version history),
-# https://www.wakdev.com/en/apps/nfc-tools-ios.html, https://www.wakdev.com/en/apps/nfc-tools-android.html,
-# https://www.wakdev.com/en/apps/other-apps/nfc-tools-pro-edition.html. Google Play could not be read.
+# https://www.wakdev.com/en/apps/nfc-tools-ios.html and its release-notes.html (3.6),
+# https://www.wakdev.com/en/apps/nfc-tools-android.html and its release-notes.html (9.9),
+# https://www.wakdev.com/en/apps/other-apps/nfc-tools-pro-edition.html, .../nfc-tasks.html, the wakdev FAQ.
+# The release notes list more than the product pages (Android: CSV import 9.8, signature check and
+# OpenPrintTag 9.7, counter 9.5/9.9). Google Play could not be read.
 # "✗" for NFC Tools means its pages don't list it; "-" in NFC.cool Android marks an iPhone-only feature. NFC.cool's cells come from the apps' main branches
 # (docs/superpowers/specs/2026-12-08-nfc-feature-pages-research.md). Only features NFC.cool has.
 # Re-read the sources, and change the date in the page's text, before changing anything here.
@@ -22,17 +25,17 @@ rows:
   - label: "NFC Expert Mode"
     values: ["✓", "✓", "✓", "✓"]
   - label: "CSV Batch Write"
-    values: ["✓", "✓", "✓", "✗"]
+    values: ["✓", "✓", "✓", "✓"]
   - label: "NFC Tap Counter"
-    values: ["✓", "✓", "Counter only", "✗"]
+    values: ["✓", "✓", "Counter only", "Counter only"]
   - label: "NFC Safe"
     values: ["✓", "✓", "✗", "✗"]
   - label: "Originality Signature"
-    values: ["✓", "✓", "✓", "✗"]
+    values: ["✓", "✓", "✓", "✓"]
   - label: "NTAG 424 DNA"
-    values: ["✓", "✓", "✗", "✗"]
+    values: ["✓", "✓", "Reads only", "Reads only"]
   - label: "NXP ICODE & NTAG 5"
-    values: ["✓", "✓", "✗", "✗"]
+    values: ["✓", "✓", "Reads ICODE", "Reads ICODE"]
   - label: "Passport & ID"
     values: ["✓", "✓", "✗", "✗"]
   - label: "Passport & ID: Save as PDF"
@@ -50,7 +53,7 @@ rows:
   - label: "NFC App Blocker"
     values: ["✓", "-", "✗", "✗"]
   - label: "OpenPrintTag"
-    values: ["✓", "✓", "✓", "✗"]
+    values: ["✓", "✓", "✓", "✓"]
   - label: "Digital Product Passport"
     values: ["✓", "✓", "✗", "✗"]
   - label: "Sonicare Reset"
@@ -60,8 +63,8 @@ rows:
   - label: "NFC & QR Webhook"
     values: ["✓", "✓", "✗", "With NFC Tasks"]
   - label: "Shortcuts"
-    values: ["✓", "-", "✗", "✗"]
+    values: ["✓", "-", "Shortcut record", "✗"]
   - label: "Widgets & Controls"
-    values: ["✓", "-", "✗", "✗"]
+    values: ["✓", "-", "✗", "Pro Edition"]
   - label: "iCloud Sync"
     values: ["✓", "-", "✗", "✗"]
