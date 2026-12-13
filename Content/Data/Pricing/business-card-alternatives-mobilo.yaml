@@ -7,7 +7,7 @@ rows:
   - label: "Best for"
     values: ["People and small teams", "A free card with a lead form", "Directory sync", "AI enrichment and notes", "A premium card, no subscription"]
   - label: "Free plan"
-    values: ["1 card", "✓", "2 cards", "2 cards", "5% fee on services"]
+    values: ["1 card", "1 card", "2 cards", "2 cards", "5% fee on services"]
   - label: "Smallest team"
     values: ["2 seats", "3 users", "5 users", "5 cards", "Not published"]
   - label: "Lowest team cost, a year"
