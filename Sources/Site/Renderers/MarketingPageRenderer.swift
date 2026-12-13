@@ -82,6 +82,17 @@ struct MarketingPageRenderer: Renderer {
             pagePath: pagePath,
             faq: Self.faqItems(inHTML: pricedContent)
          )
+      case let slug where slug.hasPrefix("alternatives/") || slug.hasPrefix("business-card/alternatives/"):
+         // The roundups: the apps and the FAQ are read from the page itself, so the
+         // markup always lists exactly what a visitor sees.
+         jsonLD = StructuredData.alternativesPageGraph(
+            baseURL: context.config.baseURL,
+            homePath: context.router.homePath(),
+            pageTitle: Self.heading(inHTML: page.htmlContent) ?? page.title,
+            pagePath: pagePath,
+            apps: Self.altApps(inHTML: pricedContent),
+            faq: Self.faqItems(inHTML: pricedContent)
+         )
       case "business-card":
          // Read from the page's own FAQ, so every language gets its visible text.
          jsonLD = StructuredData.businessCardPageGraph(
@@ -419,6 +430,22 @@ struct MarketingPageRenderer: Renderer {
          .replacingOccurrences(of: #"<[^>]+>"#, with: "", options: .regularExpression)
          .trimmingCharacters(in: .whitespacesAndNewlines)
       return inner.isEmpty ? nil : inner
+   }
+
+   /// The apps a roundup recommends, in page order: each
+   /// `<article class="… alt-app" data-alt-name="…" data-alt-url="…">` card.
+   private static func altApps(inHTML html: String) -> [(name: String, url: String)] {
+      let pattern = #"<article class="[^"]*\balt-app\b[^"]*" data-alt-name="([^"]+)" data-alt-url="([^"]+)""#
+      guard let regex = try? NSRegularExpression(pattern: pattern) else { return [] }
+      let decode = { (raw: String) in
+         raw.replacingOccurrences(of: "&quot;", with: "\"")
+            .replacingOccurrences(of: "&#39;", with: "'")
+            .replacingOccurrences(of: "&amp;", with: "&")
+      }
+      return regex.matches(in: html, range: NSRange(html.startIndex..., in: html)).compactMap { match in
+         guard let name = Range(match.range(at: 1), in: html), let url = Range(match.range(at: 2), in: html) else { return nil }
+         return (decode(String(html[name])), decode(String(html[url])))
+      }
    }
 
    private static func faqItems(inHTML html: String) -> [FAQItem] {

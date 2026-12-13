@@ -128,6 +128,12 @@ jobs:
       - name: Fix portrait image variants
         run: python3 Scripts/fix-portrait-variants.py
 
+      # The "Best <X> Alternatives" roundups, checked on the built pages: the
+      # ItemList and FAQ markup match the visible cards and questions, every
+      # page is dated, and store links carry the page's own campaign id.
+      - name: Alternatives pages tests
+        run: node --test "Scripts/alternatives/tests/*.test.mjs"
+
       # Compares the built pages with the fingerprints the live site published on
       # its last deploy, and adds the new fingerprints to _Site for the next one.
       # Its failure only costs one announcement, never the deploy.

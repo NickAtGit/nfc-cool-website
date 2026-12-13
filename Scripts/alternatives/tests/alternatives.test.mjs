@@ -1,0 +1,87 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+// Checks the built "Best <X> Alternatives" roundups (run `swift run Site build` first);
+// skips when _Site/ is missing. See docs/superpowers/specs/2026-12-13-competitor-alternatives-design.md.
+const site = fileURLToPath(new URL('../../../_Site/', import.meta.url));
+const built = existsSync(site);
+const read = path => readFileSync(join(site, path), 'utf8');
+
+// slug -> [competitor's display name, NFC.cool product the page promotes, vs page or null]
+const COMPETITORS = {
+  'nfc-tools': ['NFC Tools', 'NFC.cool Tools', '/vs/nfc-tools/'],
+  blinq: ['Blinq', 'NFC.cool Business Card', '/business-card/vs/blinq/'],
+  hihello: ['HiHello', 'NFC.cool Business Card', '/business-card/vs/hihello/'],
+  popl: ['Popl', 'NFC.cool Business Card', '/business-card/vs/popl/'],
+  wave: ['Wave', 'NFC.cool Business Card', null],
+  mobilo: ['Mobilo', 'NFC.cool Business Card', null],
+  v1ce: ['V1CE', 'NFC.cool Business Card', null],
+};
+
+function roundups() {
+  const out = [];
+  for (const [dir, prefix] of [['alternatives', 'alternatives'], ['business-card/alternatives', 'business-card/alternatives']]) {
+    const abs = join(site, dir);
+    if (!existsSync(abs)) continue;
+    for (const slug of readdirSync(abs)) {
+      if (existsSync(join(abs, slug, 'index.html'))) out.push({ slug, path: `${prefix}/${slug}/index.html` });
+    }
+  }
+  return out;
+}
+
+const decode = s => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+const graph = html => {
+  const nodes = [];
+  for (const [, json] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    const data = JSON.parse(json);
+    nodes.push(...(data['@graph'] ?? [data]));
+  }
+  return nodes;
+};
+const mainText = html => (html.match(/<main[\s\S]*?<\/main>/)?.[0] ?? '')
+  .replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ');
+
+test('the Blinq roundup is built', { skip: !built }, () => {
+  assert.ok(existsSync(join(site, 'business-card/alternatives/blinq/index.html')));
+});
+
+test('every roundup is honest, dated, marked up and tracked to itself', { skip: !built }, () => {
+  const pages = roundups();
+  assert.ok(pages.length > 0, 'no roundup was built');
+  for (const { slug, path } of pages) {
+    const html = read(path);
+    const known = COMPETITORS[slug];
+    assert.ok(known, `${path}: unknown competitor slug ${slug}`);
+    const [competitor, product] = known;
+
+    const shown = [...html.matchAll(/<article class="[^"]*\balt-app\b[^"]*" data-alt-name="([^"]+)" data-alt-url="([^"]+)"/g)].map(m => decode(m[1]));
+    assert.ok(shown.length >= 4, `${path}: only ${shown.length} alternatives shown`);
+    assert.equal(shown[0], product, `${path}: NFC.cool must come first`);
+    assert.ok(!shown.includes(competitor), `${path}: ${competitor} is listed in its own roundup`);
+
+    const nodes = graph(html);
+    const list = nodes.find(n => n['@type'] === 'ItemList');
+    assert.ok(list, `${path}: no ItemList`);
+    assert.deepEqual(list.itemListElement.map(e => e.item.name), shown, `${path}: ItemList differs from the cards`);
+    assert.ok(list.itemListElement.every(e => e.item['@type'] === 'SoftwareApplication' && !e.item.aggregateRating && !e.item.review), `${path}: rating markup on an app`);
+
+    const faq = nodes.find(n => n['@type'] === 'FAQPage');
+    const questions = html.match(/<details class="faq-item">/g)?.length ?? 0;
+    assert.ok(questions >= 3, `${path}: fewer than 3 questions`);
+    assert.equal(faq?.mainEntity.length, questions, `${path}: FAQPage differs from the page's questions`);
+
+    const text = mainText(html);
+    assert.match(text, /Checked on (January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, 20\d\d/, `${path}: no check date`);
+    assert.ok(!/[–—]/.test(text), `${path}: em or en dash in the text`);
+    assert.match(html.match(/<title>([^<]*)<\/title>/)[1], /Alternatives/, `${path}: title lacks "Alternatives"`);
+
+    const main = html.match(/<main[\s\S]*?<\/main>/)?.[0] ?? '';
+    const campaigns = [...main.matchAll(/[?&](?:amp;)?ct=([^&"]+)/g), ...main.matchAll(/utm_campaign%3D([^&"%]+)/g)].map(m => m[1]);
+    assert.ok(campaigns.length >= 2, `${path}: store links missing`);
+    for (const c of campaigns) assert.equal(c, `web-alt-${slug}-en`, `${path}: campaign ${c}`);
+  }
+});

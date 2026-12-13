@@ -1,0 +1,14 @@
+# The Short Version table on /business-card/alternatives/blinq/, rendered by PricingTableRenderer
+# via {{PRICING_TABLE:business-card-alternatives-blinq}}. Facts from docs/marketing/alternatives-research.md,
+# read off each company's pricing page on 2026-12-13. Re-read them, and change the date on the page, before editing.
+columns: ["NFC.cool", "Wave", "HiHello", "Popl", "Mobilo"]
+columnPills: ["is-team"]
+rows:
+  - label: "Best for"
+    values: ["People and small teams", "A free card with a lead form", "Directory sync", "Trade show leads", "A cheap physical card"]
+  - label: "Free plan"
+    values: ["1 card", "✓", "2 cards", "For individuals", "Digital card"]
+  - label: "Smallest team"
+    values: ["2 seats", "3 users", "5 users", "Quote after a demo", "Not stated"]
+  - label: "Lowest team cost, a year"
+    values: ["**$100**", "$180", "$300", "Not published", "$48, per user not stated"]

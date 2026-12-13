@@ -217,6 +217,30 @@ enum StructuredData {
       """
    }
 
+   /// Graph for a "Best <competitor> Alternatives" roundup (`/alternatives/…`,
+   /// `/business-card/alternatives/…`): the breadcrumb, an `ItemList` of the apps
+   /// the page recommends, in the page's order, and the page's FAQ. The apps carry
+   /// a name and URL only: no ratings or reviews of other companies' products.
+   static func alternativesPageGraph(baseURL: String, homePath: String, pageTitle: String, pagePath: String, apps: [(name: String, url: String)], faq: [FAQItem]) -> String {
+      let breadcrumb = """
+      {"@type":"BreadcrumbList","itemListElement":[\(self.listItem(position: 1, name: "Home", url: "\(baseURL)\(homePath)")),\(self.listItem(position: 2, name: pageTitle, url: "\(baseURL)\(pagePath)"))]}
+      """
+      let entries = apps.enumerated().map { index, app in
+         """
+         {"@type":"ListItem","position":\(index + 1),"item":{"@type":"SoftwareApplication","name":"\(app.name.jsonEscaped)","url":"\(app.url.jsonEscaped)"}}
+         """
+      }.joined(separator: ",")
+      var nodes = [breadcrumb, """
+      {"@type":"ItemList","name":"\(pageTitle.jsonEscaped)","itemListElement":[\(entries)]}
+      """]
+      if !faq.isEmpty {
+         nodes.append(self.faqPage(faq))
+      }
+      return """
+      {"@context":"https://schema.org","@graph":[\(nodes.joined(separator: ","))]}
+      """
+   }
+
    /// Graph for an `/apps/{slug}/` subpage: a 3-level BreadcrumbList
    /// (Home → {appsLabel} → {app}) plus a `SoftwareApplication` node for the
    /// promoted app. `aggregateRating` is included only when the catalog entry

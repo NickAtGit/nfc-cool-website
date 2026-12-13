@@ -787,6 +787,12 @@
 @media (prefers-reduced-motion: reduce), (max-width: 639px) { .scene-zoom::backdrop { animation: none; } }
 
 /* A card grid that scrolls sideways instead of showing every card at once (Theme/js/theme.js adds the buttons). */
+/* A ranked list of cards, one per row (the "Best <X> Alternatives" roundups):
+   long cards read top to bottom, and an odd count leaves no orphan. */
+.page-cards-grid.is-list {
+   grid-template-columns: 1fr;
+   max-width: 52rem;
+}
 .page-cards-grid.is-carousel {
    display: grid;
    grid-template-columns: none;

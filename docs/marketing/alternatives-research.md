@@ -272,3 +272,9 @@ Dropped:
 
 Verdict: build
 
+
+## Approved pattern (Nico, 2026-12-13, on the Blinq pilot)
+
+- Hero: the disclosure, then "<X> is a good app, and most people who leave it leave over <the two biggest reasons>. These are the <n> apps I'd look at instead, with what each does better and worse." Hero visual: the Business Card lanyard scene (`bizcardroom`), the NFC scene on the NFC Tools page.
+- Sections in order: Why People Look for a <X> Alternative (3 bullets, sourced, then "Checked on ..."), The Short Version (PricingTableRenderer YAML, NFC.cool column first, then one line on <X> itself), The Alternatives (`.page-cards-grid.is-list`), How I Checked, Questions (4), final CTA.
+- Each card: "Better than <X>:", "Not as good:", "Pick it if", with NFC.cool's own weaknesses stated as plainly as the others'. Link the vs page from the cards where one exists.
