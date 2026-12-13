@@ -87,7 +87,7 @@ Blinq itself: free for 2 cards, and teams from 5 cards at $299.40 a year.
 <h3>1. NFC.cool Business Card</h3>
 <p><strong>Better than Blinq:</strong> teams start at two seats, at $50 per person a year, so two people pay $100 a year. You can write your card to any NFC tag on every plan, the App Clip opens your card on an iPhone with nothing to install, and the App Store listing is in 35 languages.</p>
 <p><strong>Not as good:</strong> no AI contact enrichment or note taker, HubSpot is the only native CRM (others go through a webhook), and SSO is still on my roadmap.</p>
-<p><strong>Pick it if</strong> you're one person or a small team and want to pay less. <a href="/business-card/vs/blinq/">The full NFC.cool vs Blinq comparison</a>.</p>
+<p><strong>Pick it if</strong> you're one person or a team of any size and want to pay less per person. <a href="/business-card/vs/blinq/">The full NFC.cool vs Blinq comparison</a>.</p>
 </article>
 
 <article class="page-card nfc-feature-card alt-app" data-alt-name="Wave Connect" data-alt-url="https://wavecnct.com/">

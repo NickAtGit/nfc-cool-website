@@ -5,7 +5,7 @@ columns: ["NFC.cool", "Blinq", "HiHello", "Wave", "Mobilo"]
 columnPills: ["is-team"]
 rows:
   - label: "Best for"
-    values: ["People and small teams", "Events with badge scanning", "Directory sync", "A free card with a lead form", "A cheap physical card"]
+    values: ["Individuals and teams of any size", "Events with badge scanning", "Directory sync", "A free card with a lead form", "A cheap physical card"]
   - label: "Team price published"
     values: ["✓", "✓", "✓", "✓", "✓"]
   - label: "Smallest team"

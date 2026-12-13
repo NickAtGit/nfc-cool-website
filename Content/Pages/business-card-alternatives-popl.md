@@ -85,9 +85,9 @@ Popl itself: team prices on request after a demo. For one person, Pro is $7.99 a
 <article class="page-card nfc-feature-card alt-app" data-alt-name="NFC.cool Business Card" data-alt-url="https://nfc.cool/business-card/">
 <span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.801 10A10 10 0 1 1 17 3.335" /><path d="m9 11 3 3L22 4" /></svg></span>
 <h3>1. NFC.cool Business Card</h3>
-<p><strong>Better than Popl:</strong> the price is on the page: $50 per person a year, or $5 a month, from two seats, and a small team can start today without a call. The free plan stays free, with one card, sharing by NFC, QR code or link, and Apple Wallet.</p>
+<p><strong>Better than Popl:</strong> the price is on the page: $50 per person a year, or $5 a month, from two seats, and a team of any size can start today without a call. The free plan stays free, with one card, sharing by NFC, QR code or link, and Apple Wallet.</p>
 <p><strong>Not as good:</strong> no badge scanning, no recording of conversations and HubSpot is the only native CRM. Conference Mode works the other way around: people scan the QR code on your Lock Screen.</p>
-<p><strong>Pick it if</strong> you want a business card with a price you can see, for yourself or a small team. <a href="/business-card/vs/popl/">The full NFC.cool vs Popl comparison</a>.</p>
+<p><strong>Pick it if</strong> you want a business card with a price you can see, for yourself or your whole team. <a href="/business-card/vs/popl/">The full NFC.cool vs Popl comparison</a>.</p>
 </article>
 
 <article class="page-card nfc-feature-card alt-app" data-alt-name="Blinq" data-alt-url="https://blinq.me/">

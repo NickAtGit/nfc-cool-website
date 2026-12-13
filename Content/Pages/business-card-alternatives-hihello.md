@@ -87,7 +87,7 @@ HiHello itself: free for 2 cards, and teams from 5 users at $300 a year.
 <h3>1. NFC.cool Business Card</h3>
 <p><strong>Better than HiHello:</strong> teams start at two seats, at $50 per person a year, so two people pay $100 a year. Each person gets up to 10 cards, where HiHello pools 4 per user, and Team includes a signed webhook for every lead, which HiHello keeps for Enterprise. The App Store listing is in 35 languages.</p>
 <p><strong>Not as good:</strong> no contact enrichment or paper card scanning, HubSpot is the only native CRM, and SSO and directory sync are still on my roadmap.</p>
-<p><strong>Pick it if</strong> you're a small team that wants to pay less and connect leads to your own tools. <a href="/business-card/vs/hihello/">The full NFC.cool vs HiHello comparison</a>.</p>
+<p><strong>Pick it if</strong> you want to pay less per person, from a team of two to a whole company, and connect leads to your own tools. <a href="/business-card/vs/hihello/">The full NFC.cool vs HiHello comparison</a>.</p>
 </article>
 
 <article class="page-card nfc-feature-card alt-app" data-alt-name="Blinq" data-alt-url="https://blinq.me/">

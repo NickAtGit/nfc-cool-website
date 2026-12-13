@@ -5,7 +5,7 @@ columns: ["NFC.cool", "Blinq", "Wave", "Popl", "Mobilo"]
 columnPills: ["is-team"]
 rows:
   - label: "Best for"
-    values: ["People and small teams", "AI enrichment and notes", "A free card with a lead form", "Trade show leads", "A cheap physical card"]
+    values: ["Individuals and teams of any size", "AI enrichment and notes", "A free card with a lead form", "Trade show leads", "A cheap physical card"]
   - label: "Free plan"
     values: ["1 card", "2 cards", "1 card", "For individuals", "Digital card"]
   - label: "Smallest team"

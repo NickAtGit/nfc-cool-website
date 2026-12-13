@@ -40,7 +40,7 @@ the vs pages and the roundups as of 2026-12-13; re-check prices before pasting.
 ### NFC.cool Business Card
 
 - **Name:** NFC.cool Business Card
-- **One line (60 characters max):** Digital business cards for people and small teams
+- **One line (60 characters max):** Digital business cards for individuals and teams
 - **Short description (about 250 characters):**
   A digital business card you share by NFC tap, QR code or link. The other person needs no app:
   it opens in an App Clip on iPhone and in the browser elsewhere. Teams start at two seats, at $50
@@ -134,7 +134,7 @@ the vs pages and the roundups as of 2026-12-13; re-check prices before pasting.
 1. Open the product page from your maker profile, or search for "NFC.cool". If neither app has a
    product page yet, create the page without scheduling a launch ("Create a product" adds the
    page; a launch is a separate step you skip).
-2. Tagline (60 characters max): "Digital business cards for people and small teams".
+2. Tagline (60 characters max): "Digital business cards for individuals and teams".
 3. Description (260 characters max): "Share your card by NFC tap, QR code or link. The other person
    needs no app: it opens in an App Clip on iPhone and in the browser elsewhere. Teams start at two
    seats, at $50 per person a year."

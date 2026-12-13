@@ -5,7 +5,7 @@ columns: ["NFC.cool", "Wave", "HiHello", "Blinq", "V1CE"]
 columnPills: ["is-team"]
 rows:
   - label: "Best for"
-    values: ["People and small teams", "A free card with a lead form", "Directory sync", "AI enrichment and notes", "A premium card, no subscription"]
+    values: ["Individuals and teams of any size", "A free card with a lead form", "Directory sync", "AI enrichment and notes", "A premium card, no subscription"]
   - label: "Free plan"
     values: ["1 card", "1 card", "2 cards", "2 cards", "5% fee on services"]
   - label: "Smallest team"
