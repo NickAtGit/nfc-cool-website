@@ -85,3 +85,15 @@ test('every roundup is honest, dated, marked up and tracked to itself', { skip: 
     for (const c of campaigns) assert.equal(c, `web-alt-${slug}-en`, `${path}: campaign ${c}`);
   }
 });
+
+test('each vs page answers "alternative" searches and links its roundup, and back', { skip: !built }, () => {
+  for (const [slug, [, , vs]] of Object.entries(COMPETITORS)) {
+    if (!vs) continue;
+    const roundup = `${slug === 'nfc-tools' ? '' : '/business-card'}/alternatives/${slug}/`;
+    if (!existsSync(join(site, roundup, 'index.html'))) continue;
+    const vsHTML = read(`${vs}index.html`);
+    assert.match(vsHTML.match(/<title>([^<]*)<\/title>/)[1], /Alternative/, `${vs}: title lacks "Alternative"`);
+    assert.ok(vsHTML.includes(`href="${roundup}"`), `${vs} does not link ${roundup}`);
+    assert.ok(read(`${roundup}index.html`).includes(`href="${vs}"`), `${roundup} does not link ${vs}`);
+  }
+});
