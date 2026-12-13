@@ -52,6 +52,8 @@ I looked at the same things for each one:
 
 Weighing NFC.cool against one rival? I wrote side-by-side pages for [Blinq](/business-card/vs/blinq/), [HiHello](/business-card/vs/hihello/) and [Popl](/business-card/vs/popl/).
 
+Leaving one of them? I also wrote up the best alternatives to [Blinq](/business-card/alternatives/blinq/), [HiHello](/business-card/alternatives/hihello/), [Popl](/business-card/alternatives/popl/), [Wave](/business-card/alternatives/wave/), [Mobilo](/business-card/alternatives/mobilo/) and [V1CE](/business-card/alternatives/v1ce/).
+
 ---
 
 ## If you want a free digital business card
