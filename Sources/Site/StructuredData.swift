@@ -219,15 +219,16 @@ enum StructuredData {
 
    /// Graph for a "Best <competitor> Alternatives" roundup (`/alternatives/…`,
    /// `/business-card/alternatives/…`): the breadcrumb, an `ItemList` of the apps
-   /// the page recommends, in the page's order, and the page's FAQ. The apps carry
-   /// a name and URL only: no ratings or reviews of other companies' products.
+   /// the page recommends, in the page's order, and the page's FAQ. A summary list:
+   /// each `ListItem` carries a name and URL only, not a `SoftwareApplication`, which
+   /// Google expects to have offers and ratings, and we never rate other companies' apps.
    static func alternativesPageGraph(baseURL: String, homePath: String, pageTitle: String, pagePath: String, apps: [(name: String, url: String)], faq: [FAQItem]) -> String {
       let breadcrumb = """
       {"@type":"BreadcrumbList","itemListElement":[\(self.listItem(position: 1, name: "Home", url: "\(baseURL)\(homePath)")),\(self.listItem(position: 2, name: pageTitle, url: "\(baseURL)\(pagePath)"))]}
       """
       let entries = apps.enumerated().map { index, app in
          """
-         {"@type":"ListItem","position":\(index + 1),"item":{"@type":"SoftwareApplication","name":"\(app.name.jsonEscaped)","url":"\(app.url.jsonEscaped)"}}
+         {"@type":"ListItem","position":\(index + 1),"name":"\(app.name.jsonEscaped)","url":"\(app.url.jsonEscaped)"}
          """
       }.joined(separator: ",")
       var nodes = [breadcrumb, """

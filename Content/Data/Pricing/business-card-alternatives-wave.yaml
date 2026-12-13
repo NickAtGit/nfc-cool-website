@@ -7,8 +7,8 @@ rows:
   - label: "Best for"
     values: ["People and small teams", "Directory sync", "AI enrichment and notes", "A cheap physical card", "A premium card, no subscription"]
   - label: "Free plan"
-    values: ["1 card", "2 cards", "2 cards", "Digital card", "With a card"]
+    values: ["1 card", "2 cards", "2 cards", "Digital card", "5% fee on services"]
   - label: "Smallest team"
-    values: ["2 seats", "5 users", "5 cards", "Not stated", "Card per person"]
+    values: ["2 seats", "5 users", "5 cards", "Not stated", "Not published"]
   - label: "Lowest team cost, a year"
-    values: ["**$100**", "$300", "$299.40", "$48, per user not stated", "€74 per card, once"]
+    values: ["**$100**", "$300", "$299.40", "$48, per user not stated", "Not published"]

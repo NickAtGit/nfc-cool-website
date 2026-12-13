@@ -40,9 +40,27 @@ I build NFC.cool Business Card, so read this with that in mind. Popl is a good a
 
 ## Why People Look for a Popl Alternative
 
-- **No price without a meeting.** [Popl's pricing page](https://popl.co/pages/pricing) says "we quote pricing over a meeting instead of publishing it on our website", and its 60-day evaluation is "not self-serve".
-- **The free plan keeps shrinking.** App Store reviewers say Popl "keep taking features away from the free version", and that it greys out your contacts until you pay for Pro.
-- **It's turning into an AI event tool.** The App Store listing is now called "Popl: AI Lead Capture". Some reviewers who only want a business card aren't happy: "I don't want AI in my stuff… Please stop forcing it."
+<div class="page-cards-grid">
+
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg></span>
+<h3>No Price Without a Meeting</h3>
+<p><a href="https://popl.co/pages/pricing">Popl's pricing page</a> says "we quote pricing over a meeting instead of publishing it on our website", and its 60-day evaluation is "not self-serve".</p>
+</article>
+
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1" /><path d="M12 8v13" /><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" /><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5" /></svg></span>
+<h3>The Free Plan Keeps Shrinking</h3>
+<p>App Store reviewers say Popl "keep taking features away from the free version", and that it greys out your contacts until you pay for Pro.</p>
+</article>
+
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z" /></svg></span>
+<h3>It's Turning Into an AI Event Tool</h3>
+<p>The App Store listing is now called "Popl: AI Lead Capture". Some reviewers who only want a business card aren't happy: "I don't want AI in my stuff… Please stop forcing it."</p>
+</article>
+
+</div>
 
 Checked on December 13, 2026, on Popl's pricing page and its US App Store listing and reviews.
 
@@ -65,6 +83,7 @@ Popl itself: team prices on request after a demo. For one person, Pro is $7.99 a
 <div class="page-cards-grid">
 
 <article class="page-card nfc-feature-card alt-app" data-alt-name="NFC.cool Business Card" data-alt-url="https://nfc.cool/business-card/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.801 10A10 10 0 1 1 17 3.335" /><path d="m9 11 3 3L22 4" /></svg></span>
 <h3>1. NFC.cool Business Card</h3>
 <p><strong>Better than Popl:</strong> the price is on the page: $50 per person a year, or $5 a month, from two seats, and a small team can start today without a call. The free plan stays free, with one card, sharing by NFC, QR code or link, and Apple Wallet.</p>
 <p><strong>Not as good:</strong> no badge scanning, no recording of conversations and HubSpot is the only native CRM. Conference Mode works the other way around: people scan the QR code on your Lock Screen.</p>
@@ -72,6 +91,7 @@ Popl itself: team prices on request after a demo. For one person, Pro is $7.99 a
 </article>
 
 <article class="page-card nfc-feature-card alt-app" data-alt-name="Blinq" data-alt-url="https://blinq.me/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z" /></svg></span>
 <h3>2. Blinq</h3>
 <p><strong>Better than Popl:</strong> published prices, and <a href="https://blinq.me/pricing">Business</a> includes unlimited lead capture and badge scanning. For trade shows it sells an event add-on at $500 an event.</p>
 <p><strong>Not as good:</strong> Business starts at five cards, $299.40 a year, and free cards carry Blinq's branding.</p>
@@ -79,6 +99,7 @@ Popl itself: team prices on request after a demo. For one person, Pro is $7.99 a
 </article>
 
 <article class="page-card nfc-feature-card alt-app" data-alt-name="HiHello" data-alt-url="https://www.hihello.com/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2" /><path d="M9 22v-4h6v4" /><path d="M8 6h.01" /><path d="M16 6h.01" /><path d="M8 10h.01" /><path d="M16 10h.01" /><path d="M8 14h.01" /><path d="M16 14h.01" /></svg></span>
 <h3>3. HiHello</h3>
 <p><strong>Better than Popl:</strong> a self-serve <a href="https://www.hihello.com/pricing">Business plan</a> with 50 scans per user a month, pooled, plus CRM sync and directory sync.</p>
 <p><strong>Not as good:</strong> Business starts at five users, $300 a year, and webhooks are Enterprise only.</p>
@@ -86,6 +107,7 @@ Popl itself: team prices on request after a demo. For one person, Pro is $7.99 a
 </article>
 
 <article class="page-card nfc-feature-card alt-app" data-alt-name="Wave Connect" data-alt-url="https://wavecnct.com/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1" /><path d="M12 8v13" /><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" /><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5" /></svg></span>
 <h3>4. Wave Connect</h3>
 <p><strong>Better than Popl:</strong> a <a href="https://wavecnct.com/pricing">published team price</a>, $5 per user a month billed yearly from three users, and a lead form on the free plan.</p>
 <p><strong>Not as good:</strong> event badge scans are sold separately, in credits, and removing Wave's branding needs Pro.</p>
@@ -93,6 +115,7 @@ Popl itself: team prices on request after a demo. For one person, Pro is $7.99 a
 </article>
 
 <article class="page-card nfc-feature-card alt-app" data-alt-name="Mobilo" data-alt-url="https://www.mobilocard.com/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2" /><line x1="2" x2="22" y1="10" y2="10" /></svg></span>
 <h3>5. Mobilo</h3>
 <p><strong>Better than Popl:</strong> the lowest team price I saw, $4 a month billed yearly on <a href="https://www.mobilocard.com/pricing">its pricing page</a>, and physical cards from a few dollars.</p>
 <p><strong>Not as good:</strong> the pricing page doesn't say whether Teams is per user, and Mobilo's Trustpilot reviews keep coming back to yearly renewals people didn't expect.</p>
@@ -107,7 +130,14 @@ Popl itself: team prices on request after a demo. For one person, Pro is $7.99 a
 
 ## How I Checked
 
-I read each company's own pricing page and its US App Store listing on December 13, 2026, and quoted reviews only where several said the same thing. Prices change, so check before you buy. Nobody paid to be on this list. For more apps, sorted by who's buying, see [the best digital business card apps in 2026](/blog/best-digital-business-card-apps-2026/).
+<div class="page-cards-grid">
+
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="m9 14 2 2 4-4" /></svg></span>
+<p>I read each company's own pricing page on December 13, 2026, and, where I quote them, its US App Store or Trustpilot reviews. Prices change, so check before you buy. Nobody paid to be on this list. For more apps, sorted by who's buying, see <a href="/blog/best-digital-business-card-apps-2026/">the best digital business card apps in 2026</a>.</p>
+</article>
+
+</div>
 
 </section>
 

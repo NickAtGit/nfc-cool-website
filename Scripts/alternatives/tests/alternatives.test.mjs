@@ -61,13 +61,15 @@ test('every roundup is honest, dated, marked up and tracked to itself', { skip: 
     const shown = [...html.matchAll(/<article class="[^"]*\balt-app\b[^"]*" data-alt-name="([^"]+)" data-alt-url="([^"]+)"/g)].map(m => decode(m[1]));
     assert.ok(shown.length >= 4, `${path}: only ${shown.length} alternatives shown`);
     assert.equal(shown[0], product, `${path}: NFC.cool must come first`);
-    assert.ok(!shown.includes(competitor), `${path}: ${competitor} is listed in its own roundup`);
+    assert.ok(!shown.some(n => n.toLowerCase().startsWith(competitor.toLowerCase())), `${path}: ${competitor} is listed in its own roundup`);
 
     const nodes = graph(html);
     const list = nodes.find(n => n['@type'] === 'ItemList');
     assert.ok(list, `${path}: no ItemList`);
-    assert.deepEqual(list.itemListElement.map(e => e.item.name), shown, `${path}: ItemList differs from the cards`);
-    assert.ok(list.itemListElement.every(e => e.item['@type'] === 'SoftwareApplication' && !e.item.aggregateRating && !e.item.review), `${path}: rating markup on an app`);
+    assert.deepEqual(list.itemListElement.map(e => e.name), shown, `${path}: ItemList differs from the cards`);
+    // A summary list (name + url per ListItem), not SoftwareApplication items: those need offers
+    // and ratings for Google's software report, and we never rate other companies' apps.
+    assert.ok(list.itemListElement.every(e => e['@type'] === 'ListItem' && e.name && e.url && !e.item), `${path}: ItemList entries must be plain ListItems with name and url`);
 
     const faq = nodes.find(n => n['@type'] === 'FAQPage');
     const questions = html.match(/<details class="faq-item">/g)?.length ?? 0;

@@ -30,8 +30,8 @@ the vs pages and the roundups as of 2026-12-13; re-check prices before pasting.
 - **Categories:** NFC tools, Utilities, Developer tools
 - **Tags:** nfc, nfc-reader, nfc-writer, ntag, ntag424, rfid, passport-reader, qr-scanner
 - **Links:** website `https://nfc.cool/?utm_source=<site>`, App Store
-  `https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=dir-<site>&mt=8`, Google Play
-  `https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3D<site>`
+  `https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=dir-<site>-en&mt=8`, Google Play
+  `https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3D<site>%26utm_campaign%3Ddir-<site>-en`
 - **Screenshots:** `Content/Assets/images/Tools-iOS/Screenshot-1.webp` to `-4.webp` (convert to
   PNG if a site refuses WebP: `magick in.webp out.png`). Note: these are iPad captures (punch-list
   item in AGENTS.md); swap them for iPhone shots once that's done.
@@ -60,8 +60,8 @@ the vs pages and the roundups as of 2026-12-13; re-check prices before pasting.
 - **Categories:** Digital business cards, Lead capture, Contact management
 - **Tags:** digital-business-card, nfc-business-card, lead-capture, qr-code, app-clip, vcard
 - **Links:** website `https://nfc.cool/business-card/?utm_source=<site>`, App Store
-  `https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=dir-<site>&mt=8`, Google Play
-  `https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3D<site>`
+  `https://apps.apple.com/app/apple-store/id6502926572?pt=106913804&ct=dir-<site>-en&mt=8`, Google Play
+  `https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3D<site>%26utm_campaign%3Ddir-<site>-en`
 - **Screenshots:** `Content/Assets/images/BusinessCard/Screenshot-1.webp` to `-5.webp`, plus
   `01AppClip.webp` for the "no app needed" point
 - **Logo:** `Content/Assets/images/BusinessCard/AppIcon-512.webp` (a flat 1024 px export is still on
@@ -79,7 +79,7 @@ the vs pages and the roundups as of 2026-12-13; re-check prices before pasting.
 3. On each competitor's page, use "Suggest alternative" and pick the NFC.cool app. The roundup
    pages give one sentence to paste as the reason.
    - NFC.cool Tools as an alternative to: NFC Tools (`/software/nfc-tools/`), NFC TagInfo by NXP,
-     NFC TagWriter by NXP, Smart NFC, NFC Assistant.
+     NFC TagWriter by NXP.
      Reason: "Reads and writes everyday tags on iPhone and Android, and also sets up NTAG 424 DNA,
      reads passports and transit cards, and sends a webhook when a tag is read."
    - NFC.cool Business Card as an alternative to: Blinq, HiHello, Popl, Wave Connect, Mobilo, V1CE.
@@ -96,8 +96,9 @@ the vs pages and the roundups as of 2026-12-13; re-check prices before pasting.
    adds it free. Claim it with the same email domain as the website.
 2. Category: **Digital Business Card Software**. Paste the Business Card copy above. Set the
    pricing with the free plan and Team at $50 per person a year.
-3. Competitors to list in the profile: Blinq, HiHello, Popl, Wave Connect, Mobilo. That's what puts
-   NFC.cool on their "Alternatives" pages.
+3. Competitors to list in the profile: Blinq, HiHello, Popl, Wave Connect, Mobilo. G2 builds its
+   "Alternatives" pages from category, competitors and reviews, so this is the part that can put
+   NFC.cool there.
 4. G2 only shows a product once it has reviews. Ask a few real customers (Team admins) through
    G2's review invite link, and say nothing about rewards unless you use G2's own program.
 5. NFC.cool Tools doesn't fit a G2 category well; skip it on G2.

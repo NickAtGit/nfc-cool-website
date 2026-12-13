@@ -116,7 +116,14 @@ NFC.cool Team connects HubSpot directly, and a signed webhook sends each lead an
 
 ## Other Blinq Alternatives
 
-Want more than one option? I also wrote up [the best Blinq alternatives](/business-card/alternatives/blinq/), with what each does better and worse than Blinq.
+<div class="page-cards-grid">
+
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z" /><path d="m2 17 10 5 10-5" /><path d="m2 12 10 5 10-5" /></svg></span>
+<p>Want more than one option? I also wrote up <a href="/business-card/alternatives/blinq/">the best Blinq alternatives</a>, with what each does better and worse than Blinq.</p>
+</article>
+
+</div>
 
 </section>
 

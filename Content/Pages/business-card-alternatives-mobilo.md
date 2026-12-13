@@ -40,9 +40,27 @@ I build NFC.cool Business Card, so read this with that in mind. Mobilo sells goo
 
 ## Why People Look for a Mobilo Alternative
 
-- **Renewals people didn't expect.** Mobilo's [Trustpilot page](https://www.trustpilot.com/review/mobilocard.com) shows 3.3 from 312 reviews, and several from autumn 2026 describe yearly charges after a trial, with refunds refused: "they will charge you without any warning." Mobilo replies that the terms are shown at checkout.
-- **Hard to cancel.** Reviewers on Trustpilot and the [App Store](https://apps.apple.com/us/app/mobilo-card/id1520791968) say cancelling is difficult and that there is "no phone to call to cancel".
-- **A pricing page that's hard to read.** [Mobilo's pricing page](https://www.mobilocard.com/pricing) shows Teams at $4 a month billed yearly without saying whether that's per user, team cards add $4 a month each, and it showed two different sale prices for the same cards when I read it.
+<div class="page-cards-grid">
+
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2" /><path d="M16 2v4" /><path d="M8 2v4" /><path d="M3 10h18" /></svg></span>
+<h3>Renewals People Didn't Expect</h3>
+<p>Mobilo's <a href="https://www.trustpilot.com/review/mobilocard.com">Trustpilot page</a> shows 3.3 from 312 reviews, and several from autumn 2026 describe yearly renewals they didn't expect, with refunds refused: "they will charge you without any warning." Mobilo replies that the terms are shown at checkout.</p>
+</article>
+
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" /><path d="M12 17h.01" /></svg></span>
+<h3>Hard to Cancel</h3>
+<p>Reviewers on Trustpilot and the <a href="https://apps.apple.com/us/app/mobilo-card/id1520791968">App Store</a> say cancelling is difficult and that there is "no phone to call to cancel".</p>
+</article>
+
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2" /><line x1="2" x2="22" y1="10" y2="10" /></svg></span>
+<h3>A Pricing Page That's Hard to Read</h3>
+<p><a href="https://www.mobilocard.com/pricing">Mobilo's pricing page</a> shows Teams at $4 a month billed yearly without saying whether that's per user, team cards add $4 a month each, and it showed two different sale prices for the same cards when I read it.</p>
+</article>
+
+</div>
 
 Checked on December 13, 2026, on Mobilo's pricing page, its US App Store listing and its Trustpilot reviews.
 
@@ -65,6 +83,7 @@ Mobilo itself: a free digital card, Pro at $3 a month, and Teams at $4 a month b
 <div class="page-cards-grid">
 
 <article class="page-card nfc-feature-card alt-app" data-alt-name="NFC.cool Business Card" data-alt-url="https://nfc.cool/business-card/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.801 10A10 10 0 1 1 17 3.335" /><path d="m9 11 3 3L22 4" /></svg></span>
 <h3>1. NFC.cool Business Card</h3>
 <p><strong>Better than Mobilo:</strong> no card to buy: you write your card to any NFC tag, or share it by QR code or link. Personal and Pro are bought in the app, so you see and cancel them in your App Store or Google Play subscriptions like any other. Teams start at two seats, at $50 per person a year.</p>
 <p><strong>Not as good:</strong> NFC.cool doesn't sell metal or wooden cards, and SSO and HR directory sync are still on my roadmap.</p>
@@ -72,6 +91,7 @@ Mobilo itself: a free digital card, Pro at $3 a month, and Teams at $4 a month b
 </article>
 
 <article class="page-card nfc-feature-card alt-app" data-alt-name="Wave Connect" data-alt-url="https://wavecnct.com/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1" /><path d="M12 8v13" /><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" /><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5" /></svg></span>
 <h3>2. Wave Connect</h3>
 <p><strong>Better than Mobilo:</strong> the <a href="https://wavecnct.com/pricing">free plan</a> includes a lead form and wallet passes, and Wave sells its own NFC cards too.</p>
 <p><strong>Not as good:</strong> removing Wave's branding needs Pro, at $7 a month billed yearly, and Teams starts at three users.</p>
@@ -79,6 +99,7 @@ Mobilo itself: a free digital card, Pro at $3 a month, and Teams at $4 a month b
 </article>
 
 <article class="page-card nfc-feature-card alt-app" data-alt-name="HiHello" data-alt-url="https://www.hihello.com/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2" /><path d="M9 22v-4h6v4" /><path d="M8 6h.01" /><path d="M16 6h.01" /><path d="M8 10h.01" /><path d="M16 10h.01" /><path d="M8 14h.01" /><path d="M16 14h.01" /></svg></span>
 <h3>3. HiHello</h3>
 <p><strong>Better than Mobilo:</strong> you can program any NFC card you own, so there's nothing to buy, and <a href="https://www.hihello.com/pricing">Professional</a> can be paid monthly, $8 a month.</p>
 <p><strong>Not as good:</strong> Business starts at five users, $300 a year.</p>
@@ -86,6 +107,7 @@ Mobilo itself: a free digital card, Pro at $3 a month, and Teams at $4 a month b
 </article>
 
 <article class="page-card nfc-feature-card alt-app" data-alt-name="Blinq" data-alt-url="https://blinq.me/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z" /></svg></span>
 <h3>4. Blinq</h3>
 <p><strong>Better than Mobilo:</strong> every <a href="https://blinq.me/pricing">Blinq plan</a> can be paid monthly, so you can stop any month, and the free plan has two cards.</p>
 <p><strong>Not as good:</strong> free cards carry Blinq's branding, and Business starts at five cards.</p>
@@ -93,6 +115,7 @@ Mobilo itself: a free digital card, Pro at $3 a month, and Teams at $4 a month b
 </article>
 
 <article class="page-card nfc-feature-card alt-app" data-alt-name="V1CE" data-alt-url="https://v1ce.co/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 13L2 9z" /><path d="M11 3 8 9l4 13 4-13-3-6" /><path d="M2 9h20" /></svg></span>
 <h3>5. V1CE</h3>
 <p><strong>Better than Mobilo:</strong> you <a href="https://v1ce.co/pricing">buy the card once</a>, from €74, and the software comes free with it, with no subscription needed.</p>
 <p><strong>Not as good:</strong> €74 per card is a lot for a team, and the free plan takes 5% when you sell services through your page.</p>
@@ -107,7 +130,14 @@ Mobilo itself: a free digital card, Pro at $3 a month, and Teams at $4 a month b
 
 ## How I Checked
 
-I read each company's own pricing page and its US App Store listing on December 13, 2026, and quoted reviews only where several said the same thing. Prices change, so check before you buy. Nobody paid to be on this list. For more apps, sorted by who's buying, see [the best digital business card apps in 2026](/blog/best-digital-business-card-apps-2026/).
+<div class="page-cards-grid">
+
+<article class="page-card nfc-feature-card">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="m9 14 2 2 4-4" /></svg></span>
+<p>I read each company's own pricing page on December 13, 2026, and, where I quote them, its US App Store or Trustpilot reviews. Prices change, so check before you buy. Nobody paid to be on this list. For more apps, sorted by who's buying, see <a href="/blog/best-digital-business-card-apps-2026/">the best digital business card apps in 2026</a>.</p>
+</article>
+
+</div>
 
 </section>
 
