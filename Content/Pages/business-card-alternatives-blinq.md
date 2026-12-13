@@ -62,7 +62,7 @@ Blinq itself: free for 2 cards, and teams from 5 cards at $299.40 a year.
 
 ## The Alternatives
 
-<div class="page-cards-grid is-list">
+<div class="page-cards-grid">
 
 <article class="page-card nfc-feature-card alt-app" data-alt-name="NFC.cool Business Card" data-alt-url="https://nfc.cool/business-card/">
 <h3>1. NFC.cool Business Card</h3>

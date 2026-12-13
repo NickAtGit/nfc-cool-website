@@ -1,0 +1,14 @@
+# The Short Version table on /business-card/alternatives/v1ce/, rendered by PricingTableRenderer via
+# {{PRICING_TABLE:business-card-alternatives-v1ce}}. Facts from docs/marketing/alternatives-research.md, checked 2026-12-13.
+# Re-read the sources, and change the date on the page, before editing.
+columns: ["NFC.cool", "Wave", "Mobilo", "HiHello", "Blinq"]
+columnPills: ["is-team"]
+rows:
+  - label: "Best for"
+    values: ["People and small teams", "A free card with a lead form", "A cheap physical card", "Directory sync", "AI enrichment and notes"]
+  - label: "Free plan"
+    values: ["1 card", "✓", "Digital card", "2 cards", "2 cards"]
+  - label: "Fee on your sales"
+    values: ["None", "None listed", "None listed", "None listed", "None listed"]
+  - label: "Lowest team cost, a year"
+    values: ["**$100**", "$180", "$48, per user not stated", "$300", "$299.40"]

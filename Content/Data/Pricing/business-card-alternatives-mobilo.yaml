@@ -1,0 +1,14 @@
+# The Short Version table on /business-card/alternatives/mobilo/, rendered by PricingTableRenderer via
+# {{PRICING_TABLE:business-card-alternatives-mobilo}}. Facts from docs/marketing/alternatives-research.md, checked 2026-12-13.
+# Re-read the sources, and change the date on the page, before editing.
+columns: ["NFC.cool", "Wave", "HiHello", "Blinq", "V1CE"]
+columnPills: ["is-team"]
+rows:
+  - label: "Best for"
+    values: ["People and small teams", "A free card with a lead form", "Directory sync", "AI enrichment and notes", "A premium card, no subscription"]
+  - label: "Free plan"
+    values: ["1 card", "✓", "2 cards", "2 cards", "With a card"]
+  - label: "Smallest team"
+    values: ["2 seats", "3 users", "5 users", "5 cards", "Card per person"]
+  - label: "Lowest team cost, a year"
+    values: ["**$100**", "$180", "$300", "$299.40", "€74 per card, once"]

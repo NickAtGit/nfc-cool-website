@@ -1,0 +1,14 @@
+# The Short Version table on /business-card/alternatives/popl/, rendered by PricingTableRenderer via
+# {{PRICING_TABLE:business-card-alternatives-popl}}. Facts from docs/marketing/alternatives-research.md, checked 2026-12-13.
+# Re-read the sources, and change the date on the page, before editing.
+columns: ["NFC.cool", "Blinq", "HiHello", "Wave", "Mobilo"]
+columnPills: ["is-team"]
+rows:
+  - label: "Best for"
+    values: ["People and small teams", "Events with badge scanning", "Directory sync", "A free card with a lead form", "A cheap physical card"]
+  - label: "Team price published"
+    values: ["✓", "✓", "✓", "✓", "✓"]
+  - label: "Smallest team"
+    values: ["2 seats", "5 cards", "5 users", "3 users", "Not stated"]
+  - label: "Lowest team cost, a year"
+    values: ["**$100**", "$299.40", "$300", "$180", "$48, per user not stated"]

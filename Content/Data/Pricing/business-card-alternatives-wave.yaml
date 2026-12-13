@@ -1,0 +1,14 @@
+# The Short Version table on /business-card/alternatives/wave/, rendered by PricingTableRenderer via
+# {{PRICING_TABLE:business-card-alternatives-wave}}. Facts from docs/marketing/alternatives-research.md, checked 2026-12-13.
+# Re-read the sources, and change the date on the page, before editing.
+columns: ["NFC.cool", "HiHello", "Blinq", "Mobilo", "V1CE"]
+columnPills: ["is-team"]
+rows:
+  - label: "Best for"
+    values: ["People and small teams", "Directory sync", "AI enrichment and notes", "A cheap physical card", "A premium card, no subscription"]
+  - label: "Free plan"
+    values: ["1 card", "2 cards", "2 cards", "Digital card", "With a card"]
+  - label: "Smallest team"
+    values: ["2 seats", "5 users", "5 cards", "Not stated", "Card per person"]
+  - label: "Lowest team cost, a year"
+    values: ["**$100**", "$300", "$299.40", "$48, per user not stated", "€74 per card, once"]
