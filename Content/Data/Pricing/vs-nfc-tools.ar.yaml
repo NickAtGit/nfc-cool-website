@@ -1,0 +1,59 @@
+# Arabic sibling of vs-nfc-tools.yaml (see that file for sources and rules). Keep rows and values in sync.
+columns: ["NFC.cool iPhone", "NFC.cool Android", "NFC Tools iPhone", "NFC Tools Android"]
+rows:
+  - label: "قارئ NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "كاتب NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "سجلات متعددة"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "رابط مراجعات Google"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "النسخ والتهيئة والقفل وكلمة المرور"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "وضع خبير NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "كتابة جماعية من ملف CSV"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC Tap Counter"
+    values: ["✓", "✓", "العدّاد فقط", "العدّاد فقط"]
+  - label: "NFC Safe"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "توقيع الأصالة"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NTAG 424 DNA"
+    values: ["✓", "✓", "قراءة فقط", "قراءة فقط"]
+  - label: "NXP ICODE وNTAG 5"
+    values: ["✓", "✓", "يقرأ ICODE", "يقرأ ICODE"]
+  - label: "جواز السفر والهوية"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "جواز السفر والهوية: الحفظ كملف PDF"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "قارئ البطاقات الذكية: المواصلات والنقود الإلكترونية"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "قارئ البطاقات الذكية: بطاقات الدفع ومفاتيح الأمان"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "النسخ الاحتياطي لـAmiibo واستعادته"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC Alarm"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC App Blocker"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "OpenPrintTag"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "جواز المنتج الرقمي"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "إعادة ضبط Sonicare"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "أغطية الحبر الإلكتروني"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "Webhook لـNFC وQR"
+    values: ["✓", "✓", "✗", "مع NFC Tasks"]
+  - label: "الاختصارات"
+    values: ["✓", "-", "سجل اختصار", "✗"]
+  - label: "الأدوات وعناصر التحكم"
+    values: ["✓", "-", "✗", "Pro Edition"]
+  - label: "مزامنة iCloud"
+    values: ["✓", "-", "✗", "✗"]

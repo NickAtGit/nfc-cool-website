@@ -1,0 +1,13 @@
+# Tabella "In breve" di /it/alternatives/nfc-tools/, generata da PricingTableRenderer tramite
+# {{PRICING_TABLE:alternatives-nfc-tools}}. Fonti: vedi Content/Data/Pricing/alternatives-nfc-tools.yaml.
+
+columns: ["NFC.cool Tools", "NXP TagInfo", "NXP TagWriter", "Simply NFC", "MIFARE Classic Tool"]
+rows:
+  - label: "Ideale per"
+    values: ["Tag di tutti i giorni e chip sicuri", "Vedere cosa c'è su un chip", "Chip NXP NTAG", "Accessibilità e HomeKit", "Carte MIFARE Classic"]
+  - label: "iPhone"
+    values: ["✓", "✓", "✓", "✓", "✗"]
+  - label: "Android"
+    values: ["✓", "✓", "✓", "✗", "✓"]
+  - label: "Scrive i tag"
+    values: ["✓", "✗", "✓", "✓", "✓"]

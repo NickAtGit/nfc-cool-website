@@ -177,6 +177,10 @@ faq:
 
 relatedReadingTitle: "Что почитать дальше"
 relatedReading:
+  - title: "NFC.cool Tools против NFC Tools"
+    url: "/vs/nfc-tools/"
+  - title: "Лучшие альтернативы NFC Tools"
+    url: "/alternatives/nfc-tools/"
   - title: "Приложение для цифровой визитки"
     url: "/business-card/"
   - title: "Считать NFC-метку онлайн, прямо в браузере"

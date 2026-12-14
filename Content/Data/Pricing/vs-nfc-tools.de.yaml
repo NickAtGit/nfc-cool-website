@@ -1,0 +1,59 @@
+# German sibling of vs-nfc-tools.yaml (see that file for sources and rules). Keep rows and values in sync.
+columns: ["NFC.cool iPhone", "NFC.cool Android", "NFC Tools iPhone", "NFC Tools Android"]
+rows:
+  - label: "NFC lesen"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC schreiben"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Mehrere Datensätze"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Google-Bewertungslink"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Kopieren, Formatieren, Sperren & Passwort"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC-Expertenmodus"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Mehrfachschreiben per CSV"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC-Tap-Zähler"
+    values: ["✓", "✓", "Nur Zähler", "Nur Zähler"]
+  - label: "NFC Safe"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Originalitätssignatur"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NTAG 424 DNA"
+    values: ["✓", "✓", "Nur lesen", "Nur lesen"]
+  - label: "NXP ICODE & NTAG 5"
+    values: ["✓", "✓", "Liest ICODE", "Liest ICODE"]
+  - label: "Reisepass & Ausweis"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Reisepass & Ausweis: Als PDF sichern"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Smartcard-Leser: Nahverkehr und E-Geld"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Smartcard-Leser: Zahlungskarten & Sicherheitsschlüssel"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo sichern & wiederherstellen"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC Alarm"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC App Blocker"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "OpenPrintTag"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Digitaler Produktpass"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Sonicare zurücksetzen"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "E-Ink-Hüllen"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "NFC- & QR-Webhook"
+    values: ["✓", "✓", "✗", "Mit NFC Tasks"]
+  - label: "Kurzbefehle"
+    values: ["✓", "-", "Kurzbefehl-Datensatz", "✗"]
+  - label: "Widgets & Steuerelemente"
+    values: ["✓", "-", "✗", "Pro Edition"]
+  - label: "iCloud-Sync"
+    values: ["✓", "-", "✗", "✗"]

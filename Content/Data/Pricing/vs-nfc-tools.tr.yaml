@@ -1,0 +1,62 @@
+# NFC.cool Tools ve NFC Tools (wakdev) karşılaştırması, /tr/vs/nfc-tools/ için. PricingTableRenderer,
+# Content/Pages/vs-nfc-tools.tr.md içindeki {{PRICING_TABLE:vs-nfc-tools}} ile çizer.
+# Hücreler ve kaynaklar Content/Data/Pricing/vs-nfc-tools.yaml ile aynı (2026-12-10). Değiştirmeden önce
+# İngilizce dosyadaki kaynakları yeniden oku ve sayfadaki tarihi güncelle.
+columns: ["NFC.cool iPhone", "NFC.cool Android", "NFC Tools iPhone", "NFC Tools Android"]
+rows:
+  - label: "NFC okuma"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC yazma"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Birden fazla kayıt"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Google değerlendirme bağlantısı"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Kopyalama, biçimlendirme, kilit ve parola"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC Uzman Modu"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "CSV'den toplu yazma"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC okutma sayacı"
+    values: ["✓", "✓", "Yalnızca sayaç", "Yalnızca sayaç"]
+  - label: "NFC Safe"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Orijinallik imzası"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NTAG 424 DNA"
+    values: ["✓", "✓", "Yalnızca okur", "Yalnızca okur"]
+  - label: "NXP ICODE ve NTAG 5"
+    values: ["✓", "✓", "ICODE'u okur", "ICODE'u okur"]
+  - label: "Pasaport ve Kimlik"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Pasaport ve Kimlik: PDF olarak kaydet"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Akıllı kart okuyucu: ulaşım ve e-para"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Akıllı kart okuyucu: ödeme ve güvenlik anahtarları"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo yedekleme ve geri yükleme"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC Alarmı"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC App Blocker"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "OpenPrintTag"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Dijital Ürün Pasaportu"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Sonicare sıfırlama"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "E-ink kılıflar"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "NFC ve QR webhook"
+    values: ["✓", "✓", "✗", "NFC Tasks ile"]
+  - label: "Kestirmeler"
+    values: ["✓", "-", "Kestirme kaydı", "✗"]
+  - label: "Widget'lar ve denetimler"
+    values: ["✓", "-", "✗", "Pro Edition"]
+  - label: "iCloud eşitleme"
+    values: ["✓", "-", "✗", "✗"]

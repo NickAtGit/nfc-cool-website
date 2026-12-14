@@ -1,0 +1,13 @@
+# Таблиця «Коротко» на /uk/alternatives/nfc-tools/, відмальовує PricingTableRenderer за токеном
+# {{PRICING_TABLE:alternatives-nfc-tools}}. Факти ті самі, що в англійському файлі, перевірені 2026-12-13.
+# Перед правкою перечитай джерела і зміни дату на сторінці.
+columns: ["NFC.cool Tools", "NXP TagInfo", "NXP TagWriter", "Simply NFC", "MIFARE Classic Tool"]
+rows:
+  - label: "Для чого найкраще"
+    values: ["Звичайні мітки й захищені чипи", "Побачити, що на чипі", "Чипи NXP NTAG", "Доступність і HomeKit", "Картки MIFARE Classic"]
+  - label: "iPhone"
+    values: ["✓", "✓", "✓", "✓", "✗"]
+  - label: "Android"
+    values: ["✓", "✓", "✓", "✗", "✓"]
+  - label: "Записує мітки"
+    values: ["✓", "✗", "✓", "✓", "✓"]

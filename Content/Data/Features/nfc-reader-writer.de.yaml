@@ -177,5 +177,9 @@ faq:
 
 relatedReadingTitle: "Weiterlesen"
 relatedReading:
+  - title: "NFC.cool Tools vs NFC Tools"
+    url: "/vs/nfc-tools/"
+  - title: "Die besten Alternativen zu NFC Tools"
+    url: "/alternatives/nfc-tools/"
   - title: "Digitale Visitenkarten-App"
     url: "/business-card/"

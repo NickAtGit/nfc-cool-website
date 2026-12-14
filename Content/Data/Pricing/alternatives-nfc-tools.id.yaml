@@ -1,0 +1,13 @@
+# Tabel "Ringkasnya" di /id/alternatives/nfc-tools/, dirender oleh PricingTableRenderer melalui
+# {{PRICING_TABLE:alternatives-nfc-tools}}. Sumber: lihat Content/Data/Pricing/alternatives-nfc-tools.yaml.
+
+columns: ["NFC.cool Tools", "NXP TagInfo", "NXP TagWriter", "Simply NFC", "MIFARE Classic Tool"]
+rows:
+  - label: "Paling cocok untuk"
+    values: ["Tag sehari-hari dan chip aman", "Melihat isi chip", "Chip NXP NTAG", "Aksesibilitas dan HomeKit", "Kartu MIFARE Classic"]
+  - label: "iPhone"
+    values: ["✓", "✓", "✓", "✓", "✗"]
+  - label: "Android"
+    values: ["✓", "✓", "✓", "✗", "✓"]
+  - label: "Menulis tag"
+    values: ["✓", "✗", "✓", "✓", "✓"]

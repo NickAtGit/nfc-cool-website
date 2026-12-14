@@ -1,0 +1,13 @@
+# The Short Version table on /alternatives/nfc-tools/, rendered by PricingTableRenderer via
+# {{PRICING_TABLE:alternatives-nfc-tools}}. Facts from docs/marketing/alternatives-research.md, checked 2026-12-13.
+# Re-read the sources, and change the date on the page, before editing.
+columns: ["NFC.cool Tools", "NXP TagInfo", "NXP TagWriter", "Simply NFC", "MIFARE Classic Tool"]
+rows:
+  - label: "추천 용도"
+    values: ["일상 태그와 보안 칩", "칩 내용 확인", "NXP NTAG 칩", "접근성과 HomeKit", "MIFARE Classic 카드"]
+  - label: "iPhone"
+    values: ["✓", "✓", "✓", "✓", "✗"]
+  - label: "Android"
+    values: ["✓", "✓", "✓", "✗", "✓"]
+  - label: "태그 쓰기"
+    values: ["✓", "✗", "✓", "✓", "✓"]

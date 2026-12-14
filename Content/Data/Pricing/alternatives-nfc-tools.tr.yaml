@@ -1,0 +1,13 @@
+# /tr/alternatives/nfc-tools/ sayfasındaki Kısaca tablosu, PricingTableRenderer ile
+# {{PRICING_TABLE:alternatives-nfc-tools}} üzerinden çizilir. Bilgiler İngilizce dosyayla aynı, 2026-12-13.
+# Değiştirmeden önce kaynakları yeniden oku ve sayfadaki tarihi güncelle.
+columns: ["NFC.cool Tools", "NXP TagInfo", "NXP TagWriter", "Simply NFC", "MIFARE Classic Tool"]
+rows:
+  - label: "En uygun olduğu iş"
+    values: ["Günlük tag'ler ve güvenli çipler", "Çipte ne olduğunu görmek", "NXP NTAG çipleri", "Erişilebilirlik ve HomeKit", "MIFARE Classic kartları"]
+  - label: "iPhone"
+    values: ["✓", "✓", "✓", "✓", "✗"]
+  - label: "Android"
+    values: ["✓", "✓", "✓", "✗", "✓"]
+  - label: "Tag yazar"
+    values: ["✓", "✗", "✓", "✓", "✓"]

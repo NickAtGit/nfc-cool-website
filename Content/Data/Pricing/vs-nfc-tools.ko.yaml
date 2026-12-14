@@ -1,0 +1,70 @@
+# NFC.cool Tools vs NFC Tools (wakdev), for /vs/nfc-tools/. Rendered by PricingTableRenderer via
+# {{PRICING_TABLE:vs-nfc-tools}} in Content/Pages/vs-nfc-tools.md.
+# NFC Tools' cells come from what its own pages state, read again on 2026-12-10:
+# https://apps.apple.com/us/app/nfc-tools/id1252962749 (features and version history),
+# https://www.wakdev.com/en/apps/nfc-tools-ios.html and its release-notes.html (3.6),
+# https://www.wakdev.com/en/apps/nfc-tools-android.html and its release-notes.html (9.9),
+# https://www.wakdev.com/en/apps/other-apps/nfc-tools-pro-edition.html, .../nfc-tasks.html, the wakdev FAQ.
+# The release notes list more than the product pages (Android: CSV import 9.8, signature check and
+# OpenPrintTag 9.7, counter 9.5/9.9). Google Play could not be read.
+# "✗" for NFC Tools means its pages don't list it; "-" in NFC.cool Android marks an iPhone-only feature. NFC.cool's cells come from the apps' main branches
+# (docs/superpowers/specs/2026-12-08-nfc-feature-pages-research.md). Only features NFC.cool has.
+# Re-read the sources, and change the date in the page's text, before changing anything here.
+columns: ["NFC.cool iPhone", "NFC.cool Android", "NFC Tools iPhone", "NFC Tools Android"]
+rows:
+  - label: "NFC 읽기"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC 쓰기"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "여러 레코드"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Google 리뷰 링크"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "복사, 포맷, 잠금, 비밀번호"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC 전문가 모드"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "CSV 일괄 쓰기"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC 탭 카운터"
+    values: ["✓", "✓", "카운터만", "카운터만"]
+  - label: "NFC 금고"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "정품 인증 서명"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NTAG 424 DNA"
+    values: ["✓", "✓", "읽기만", "읽기만"]
+  - label: "NXP ICODE 및 NTAG 5"
+    values: ["✓", "✓", "ICODE 읽기만", "ICODE 읽기만"]
+  - label: "여권 및 신분증"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "여권 및 신분증: PDF로 저장"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "스마트 카드 리더: 교통 및 전자화폐"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "스마트 카드 리더: 결제 카드 및 보안 키"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo 백업과 복원"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC 알람"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC 앱 차단기"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "OpenPrintTag"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "디지털 제품 여권"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Sonicare 리셋"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "E-ink 케이스"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "NFC 및 QR 웹훅"
+    values: ["✓", "✓", "✗", "NFC Tasks 필요"]
+  - label: "단축어"
+    values: ["✓", "-", "단축어 레코드", "✗"]
+  - label: "위젯 및 컨트롤"
+    values: ["✓", "-", "✗", "Pro Edition 필요"]
+  - label: "iCloud 동기화"
+    values: ["✓", "-", "✗", "✗"]

@@ -1,0 +1,11 @@
+# German sibling of alternatives-nfc-tools.yaml (see that file for sources and rules). Keep rows and values in sync.
+columns: ["NFC.cool Tools", "NXP TagInfo", "NXP TagWriter", "Simply NFC", "MIFARE Classic Tool"]
+rows:
+  - label: "Am besten für"
+    values: ["Alltägliche Tags und sichere Chips", "Sehen, was auf einem Chip ist", "NXP-NTAG-Chips", "Barrierefreiheit und HomeKit", "MIFARE-Classic-Karten"]
+  - label: "iPhone"
+    values: ["✓", "✓", "✓", "✓", "✗"]
+  - label: "Android"
+    values: ["✓", "✓", "✓", "✗", "✓"]
+  - label: "Beschreibt Tags"
+    values: ["✓", "✗", "✓", "✓", "✓"]

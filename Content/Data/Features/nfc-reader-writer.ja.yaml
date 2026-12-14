@@ -177,5 +177,9 @@ faq:
 
 relatedReadingTitle: "あわせて読みたい"
 relatedReading:
+  - title: "NFC.cool ToolsとNFC Toolsの比較"
+    url: "/vs/nfc-tools/"
+  - title: "NFC Toolsのおすすめ代替アプリ"
+    url: "/alternatives/nfc-tools/"
   - title: "デジタル名刺アプリ"
     url: "/business-card/"

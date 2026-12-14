@@ -177,6 +177,10 @@ faq:
 
 relatedReadingTitle: "Continue a Ler"
 relatedReading:
+  - title: "NFC.cool Tools vs NFC Tools"
+    url: "/vs/nfc-tools/"
+  - title: "As melhores alternativas ao NFC Tools"
+    url: "/alternatives/nfc-tools/"
   - title: "App de cartão de visita digital"
     url: "/business-card/"
   - title: "Ler Tags NFC Online no Seu Navegador"

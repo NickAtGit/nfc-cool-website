@@ -1,0 +1,11 @@
+# Arabic sibling of alternatives-nfc-tools.yaml (see that file for sources and rules). Keep rows and values in sync.
+columns: ["NFC.cool Tools", "NXP TagInfo", "NXP TagWriter", "Simply NFC", "MIFARE Classic Tool"]
+rows:
+  - label: "الأنسب لـ"
+    values: ["الوسوم اليومية والشرائح الآمنة", "رؤية ما على الشريحة", "شرائح NXP NTAG", "إمكانية الوصول وHomeKit", "بطاقات MIFARE Classic"]
+  - label: "iPhone"
+    values: ["✓", "✓", "✓", "✓", "✗"]
+  - label: "Android"
+    values: ["✓", "✓", "✓", "✗", "✓"]
+  - label: "يكتب على الوسوم"
+    values: ["✓", "✗", "✓", "✓", "✓"]

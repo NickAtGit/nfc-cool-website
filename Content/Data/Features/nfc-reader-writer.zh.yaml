@@ -177,6 +177,10 @@ faq:
 
 relatedReadingTitle: "继续阅读"
 relatedReading:
+  - title: "NFC.cool Tools 与 NFC Tools 对比"
+    url: "/vs/nfc-tools/"
+  - title: "最好的 NFC Tools 替代品"
+    url: "/alternatives/nfc-tools/"
   - title: "电子名片 App"
     url: "/business-card/"
   - title: "在浏览器中在线读取 NFC 标签"

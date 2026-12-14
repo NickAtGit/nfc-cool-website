@@ -1,0 +1,61 @@
+# NFC.cool Tools vs NFC Tools (wakdev), para /pt/vs/nfc-tools/. Gerado pelo PricingTableRenderer através de
+# {{PRICING_TABLE:vs-nfc-tools}} em Content/Pages/vs-nfc-tools.pt.md. Fontes e regras: ver Content/Data/Pricing/vs-nfc-tools.yaml.
+
+columns: ["NFC.cool iPhone", "NFC.cool Android", "NFC Tools iPhone", "NFC Tools Android"]
+rows:
+  - label: "Leitor NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Gravador NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Vários registos numa tag"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Ligação para avaliações Google"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Copiar, formatar, bloquear e palavra-passe"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Modo NFC Expert"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Gravação em lote por CSV"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Contador de toques NFC"
+    values: ["✓", "✓", "Só contador", "Só contador"]
+  - label: "NFC Safe"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Assinatura de originalidade"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NTAG 424 DNA"
+    values: ["✓", "✓", "Só leitura", "Só leitura"]
+  - label: "NXP ICODE e NTAG 5"
+    values: ["✓", "✓", "Lê ICODE", "Lê ICODE"]
+  - label: "Passaporte e identificação"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Passaporte e identificação: guardar em PDF"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Leitor de cartões inteligentes: transportes e dinheiro eletrónico"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Leitor de cartões inteligentes: pagamentos e chaves de segurança"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Cópia de segurança e restauro de Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Alarme NFC"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC App Blocker"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "OpenPrintTag"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Passaporte Digital de Produto"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Reposição Sonicare"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Capas e-ink"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "Webhook NFC e QR"
+    values: ["✓", "✓", "✗", "Com NFC Tasks"]
+  - label: "Atalhos"
+    values: ["✓", "-", "Registo de Atalho", "✗"]
+  - label: "Widgets e controlos"
+    values: ["✓", "-", "✗", "Pro Edition"]
+  - label: "Sincronização iCloud"
+    values: ["✓", "-", "✗", "✗"]

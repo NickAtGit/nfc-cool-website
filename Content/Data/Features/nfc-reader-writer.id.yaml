@@ -177,6 +177,10 @@ faq:
 
 relatedReadingTitle: "Lanjutkan membaca"
 relatedReading:
+  - title: "NFC.cool Tools vs NFC Tools"
+    url: "/vs/nfc-tools/"
+  - title: "Alternatif NFC Tools terbaik"
+    url: "/alternatives/nfc-tools/"
   - title: "Aplikasi kartu nama digital"
     url: "/business-card/"
   - title: "Baca tag NFC secara online di browser Anda"

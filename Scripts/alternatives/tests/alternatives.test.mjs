@@ -99,3 +99,32 @@ test('each vs page answers "alternative" searches and links its roundup, and bac
     assert.ok(read(`${roundup}index.html`).includes(`href="${vs}"`), `${roundup} does not link ${vs}`);
   }
 });
+
+// The NFC Tools comparison and roundup ship in every language (the Business Card roundups are English-only).
+const LANGS = JSON.parse(readFileSync(new URL('../../../SiteConfig.yaml', import.meta.url), 'utf8').match(/languages:\s*(\[[^\]]*\])/)[1]);
+
+test('the NFC Tools roundup and comparison are translated, marked up, tracked and linked in every language', { skip: !built }, () => {
+  for (const lang of LANGS) {
+    const alt = `${lang}/alternatives/nfc-tools/index.html`, vs = `${lang}/vs/nfc-tools/index.html`;
+    for (const path of [alt, vs]) {
+      assert.ok(existsSync(join(site, path)), `${path} missing`);
+      assert.ok(!read(path).includes('http-equiv="refresh"'), `${path} is a redirect, not a translation`);
+    }
+    const html = read(alt);
+    const shown = [...html.matchAll(/<article class="[^"]*\balt-app\b[^"]*" data-alt-name="([^"]+)"/g)].map(m => decode(m[1]));
+    const nodes = graph(html);
+    assert.deepEqual(nodes.find(n => n['@type'] === 'ItemList')?.itemListElement.map(e => e.name), shown, `${alt}: ItemList differs from the cards`);
+    assert.equal(shown[0], 'NFC.cool Tools', `${alt}: NFC.cool must come first`);
+    assert.equal(nodes.find(n => n['@type'] === 'FAQPage')?.mainEntity.length, html.match(/<details class="faq-item">/g)?.length, `${alt}: FAQPage differs`);
+    for (const [path, id] of [[alt, `web-alt-nfc-tools-${lang}`], [vs, `web-vs-nfc-tools-${lang}`]]) {
+      const page = read(path);
+      const main = page.match(/<main[\s\S]*?<\/main>/)?.[0] ?? '';
+      const campaigns = [...main.matchAll(/[?&](?:amp;)?ct=([^&"]+)/g), ...main.matchAll(/utm_campaign%3D([^&"%]+)/g)].map(m => m[1]);
+      assert.ok(campaigns.length >= 2, `${path}: store links missing`);
+      for (const c of campaigns) assert.equal(c, id, `${path}: campaign ${c}`);
+      assert.ok(!/[–—]/.test(mainText(page)), `${path}: em or en dash in the text`);
+    }
+    assert.ok(read(vs).includes(`href="/${lang}/alternatives/nfc-tools/"`), `${vs} does not link the ${lang} roundup`);
+    assert.ok(html.includes(`href="/${lang}/vs/nfc-tools/"`), `${alt} does not link the ${lang} comparison`);
+  }
+});

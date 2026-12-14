@@ -1,0 +1,61 @@
+# NFC.cool Tools vs NFC Tools (wakdev), untuk /id/vs/nfc-tools/. Dirender oleh PricingTableRenderer melalui
+# {{PRICING_TABLE:vs-nfc-tools}} di Content/Pages/vs-nfc-tools.id.md. Sumber dan aturan: lihat Content/Data/Pricing/vs-nfc-tools.yaml.
+
+columns: ["NFC.cool iPhone", "NFC.cool Android", "NFC Tools iPhone", "NFC Tools Android"]
+rows:
+  - label: "Pembaca NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Penulis NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Beberapa record dalam satu tag"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Tautan ulasan Google"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Salin, format, kunci, dan kata sandi"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Mode Pakar NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Tulis massal dari CSV"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Penghitung ketukan NFC"
+    values: ["✓", "✓", "Hanya penghitung", "Hanya penghitung"]
+  - label: "NFC Safe"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Tanda tangan keaslian"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NTAG 424 DNA"
+    values: ["✓", "✓", "Hanya membaca", "Hanya membaca"]
+  - label: "NXP ICODE & NTAG 5"
+    values: ["✓", "✓", "Membaca ICODE", "Membaca ICODE"]
+  - label: "Paspor & Identitas"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Paspor & Identitas: simpan sebagai PDF"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Pembaca kartu pintar: transportasi dan uang elektronik"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Pembaca kartu pintar: pembayaran dan kunci keamanan"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Cadangkan & pulihkan Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Alarm NFC"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC App Blocker"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "OpenPrintTag"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Paspor Produk Digital"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Reset Sonicare"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Casing e-ink"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "Webhook NFC & QR"
+    values: ["✓", "✓", "✗", "Dengan NFC Tasks"]
+  - label: "Pintasan"
+    values: ["✓", "-", "Record Pintasan", "✗"]
+  - label: "Widget & kontrol"
+    values: ["✓", "-", "✗", "Pro Edition"]
+  - label: "Sinkronisasi iCloud"
+    values: ["✓", "-", "✗", "✗"]

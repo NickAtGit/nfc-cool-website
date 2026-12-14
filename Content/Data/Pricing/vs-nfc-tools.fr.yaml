@@ -1,0 +1,59 @@
+# French sibling of vs-nfc-tools.yaml (see that file for sources and rules). Keep rows and values in sync.
+columns: ["NFC.cool iPhone", "NFC.cool Android", "NFC Tools iPhone", "NFC Tools Android"]
+rows:
+  - label: "Lecteur NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Enregistreur NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Enregistrements multiples"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Lien d'avis Google"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Copier, formater, verrouiller et mot de passe"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Mode expert NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Écriture par lot depuis un CSV"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC Tap Counter"
+    values: ["✓", "✓", "Compteur seul", "Compteur seul"]
+  - label: "NFC Safe"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Signature d'originalité"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NTAG 424 DNA"
+    values: ["✓", "✓", "Lecture seule", "Lecture seule"]
+  - label: "NXP ICODE et NTAG 5"
+    values: ["✓", "✓", "Lit les ICODE", "Lit les ICODE"]
+  - label: "Passeport et pièce d'identité"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Passeport et pièce d'identité : enregistrer en PDF"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Lecteur de cartes à puce : transport et monnaie électronique"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Lecteur de cartes à puce : paiement et clés de sécurité"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Sauvegarder et restaurer des Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC Alarm"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC App Blocker"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "OpenPrintTag"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Passeport numérique de produit"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Réinitialisation Sonicare"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Coques e-ink"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "Webhook NFC et QR"
+    values: ["✓", "✓", "✗", "Avec NFC Tasks"]
+  - label: "Raccourcis"
+    values: ["✓", "-", "Enregistrement Raccourci", "✗"]
+  - label: "Widgets et commandes"
+    values: ["✓", "-", "✗", "Pro Edition"]
+  - label: "Synchronisation iCloud"
+    values: ["✓", "-", "✗", "✗"]

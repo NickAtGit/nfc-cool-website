@@ -177,6 +177,10 @@ faq:
 
 relatedReadingTitle: "تابع القراءة"
 relatedReading:
+  - title: "NFC.cool Tools مقابل NFC Tools"
+    url: "/vs/nfc-tools/"
+  - title: "أفضل بدائل NFC Tools"
+    url: "/alternatives/nfc-tools/"
   - title: "تطبيق بطاقة العمل الرقمية"
     url: "/business-card/"
   - title: "اقرأ وسوم NFC عبر الإنترنت في متصفّحك"

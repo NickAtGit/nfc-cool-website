@@ -1,0 +1,62 @@
+# NFC.cool Tools проти NFC Tools (wakdev) для /uk/vs/nfc-tools/. Відмальовує PricingTableRenderer
+# за токеном {{PRICING_TABLE:vs-nfc-tools}} у Content/Pages/vs-nfc-tools.uk.md.
+# Клітинки й джерела ті самі, що в Content/Data/Pricing/vs-nfc-tools.yaml (2026-12-10). Перед правкою
+# перечитай джерела і зміни дату в тексті сторінки.
+columns: ["NFC.cool iPhone", "NFC.cool Android", "NFC Tools iPhone", "NFC Tools Android"]
+rows:
+  - label: "Читання NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Запис NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Кілька записів"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Посилання на відгук у Google"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Копіювання, форматування, блокування і пароль"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Експертний режим NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Пакетний запис із CSV"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Лічильник дотиків NFC"
+    values: ["✓", "✓", "Лише лічильник", "Лише лічильник"]
+  - label: "NFC Safe"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Підпис оригінальності"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NTAG 424 DNA"
+    values: ["✓", "✓", "Лише читання", "Лише читання"]
+  - label: "NXP ICODE і NTAG 5"
+    values: ["✓", "✓", "Читає ICODE", "Читає ICODE"]
+  - label: "Паспорт і посвідчення"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Паспорт і посвідчення: збереження в PDF"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Зчитувач смарт-карток: транспорт і електронні гроші"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Зчитувач смарт-карток: платіжні картки й ключі безпеки"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Резервне копіювання і відновлення Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC-будильник"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC App Blocker"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "OpenPrintTag"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Цифровий паспорт продукту"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Скидання Sonicare"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Чохли з e-ink"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "Вебхук для NFC і QR"
+    values: ["✓", "✓", "✗", "Через NFC Tasks"]
+  - label: "Швидкі команди"
+    values: ["✓", "-", "Запис для Швидких команд", "✗"]
+  - label: "Віджети й елементи керування"
+    values: ["✓", "-", "✗", "Pro Edition"]
+  - label: "Синхронізація через iCloud"
+    values: ["✓", "-", "✗", "✗"]

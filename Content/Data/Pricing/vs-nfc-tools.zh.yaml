@@ -1,0 +1,70 @@
+# NFC.cool Tools vs NFC Tools (wakdev), for /vs/nfc-tools/. Rendered by PricingTableRenderer via
+# {{PRICING_TABLE:vs-nfc-tools}} in Content/Pages/vs-nfc-tools.md.
+# NFC Tools' cells come from what its own pages state, read again on 2026-12-10:
+# https://apps.apple.com/us/app/nfc-tools/id1252962749 (features and version history),
+# https://www.wakdev.com/en/apps/nfc-tools-ios.html and its release-notes.html (3.6),
+# https://www.wakdev.com/en/apps/nfc-tools-android.html and its release-notes.html (9.9),
+# https://www.wakdev.com/en/apps/other-apps/nfc-tools-pro-edition.html, .../nfc-tasks.html, the wakdev FAQ.
+# The release notes list more than the product pages (Android: CSV import 9.8, signature check and
+# OpenPrintTag 9.7, counter 9.5/9.9). Google Play could not be read.
+# "✗" for NFC Tools means its pages don't list it; "-" in NFC.cool Android marks an iPhone-only feature. NFC.cool's cells come from the apps' main branches
+# (docs/superpowers/specs/2026-12-08-nfc-feature-pages-research.md). Only features NFC.cool has.
+# Re-read the sources, and change the date in the page's text, before changing anything here.
+columns: ["NFC.cool iPhone", "NFC.cool Android", "NFC Tools iPhone", "NFC Tools Android"]
+rows:
+  - label: "NFC 读取器"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC 写入器"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "多条记录"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Google 评价链接"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "拷贝、格式化、锁定与密码"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC 专家模式"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "CSV 批量写入"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NFC 轻触计数器"
+    values: ["✓", "✓", "仅计数器", "仅计数器"]
+  - label: "NFC Safe"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "原厂签名"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NTAG 424 DNA"
+    values: ["✓", "✓", "仅读取", "仅读取"]
+  - label: "NXP ICODE 与 NTAG 5"
+    values: ["✓", "✓", "仅读取 ICODE", "仅读取 ICODE"]
+  - label: "护照与身份证"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "护照与身份证：保存为 PDF"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "智能卡读卡器：交通卡与电子钱包"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "智能卡读卡器：支付卡与安全密钥"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo 备份与恢复"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC 闹钟"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC 应用拦截器"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "OpenPrintTag"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "数字产品护照"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Sonicare 重置"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "墨水屏手机壳"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "NFC 与 QR Webhook"
+    values: ["✓", "✓", "✗", "需配合 NFC Tasks"]
+  - label: "快捷指令"
+    values: ["✓", "-", "快捷指令记录", "✗"]
+  - label: "小组件与控件"
+    values: ["✓", "-", "✗", "需 Pro Edition"]
+  - label: "iCloud 同步"
+    values: ["✓", "-", "✗", "✗"]

@@ -178,6 +178,10 @@ faq:
 
 relatedReadingTitle: "더 읽어 보기"
 relatedReading:
+  - title: "NFC.cool Tools와 NFC Tools 비교"
+    url: "/vs/nfc-tools/"
+  - title: "추천 NFC Tools 대안"
+    url: "/alternatives/nfc-tools/"
   - title: "디지털 명함 앱"
     url: "/ko/business-card/"
   - title: "브라우저에서 NFC 태그 온라인으로 읽기"

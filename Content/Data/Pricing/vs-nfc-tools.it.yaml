@@ -1,0 +1,61 @@
+# NFC.cool Tools e NFC Tools (wakdev) a confronto, per /it/vs/nfc-tools/. Generato da PricingTableRenderer tramite
+# {{PRICING_TABLE:vs-nfc-tools}} in Content/Pages/vs-nfc-tools.it.md. Fonti e regole: vedi Content/Data/Pricing/vs-nfc-tools.yaml.
+
+columns: ["NFC.cool iPhone", "NFC.cool Android", "NFC Tools iPhone", "NFC Tools Android"]
+rows:
+  - label: "Lettore NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Scrittore NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Più record su un tag"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Link alle recensioni Google"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Copia, formattazione, blocco e password"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Modalità esperto NFC"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Scrittura in serie da CSV"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Contatore degli avvicinamenti NFC"
+    values: ["✓", "✓", "Solo contatore", "Solo contatore"]
+  - label: "NFC Safe"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Firma di originalità"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "NTAG 424 DNA"
+    values: ["✓", "✓", "Solo lettura", "Solo lettura"]
+  - label: "NXP ICODE e NTAG 5"
+    values: ["✓", "✓", "Legge ICODE", "Legge ICODE"]
+  - label: "Passaporto e documenti"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Passaporto e documenti: salva in PDF"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Lettore di smart card: trasporti e moneta elettronica"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Lettore di smart card: pagamenti e chiavi di sicurezza"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Backup e ripristino degli Amiibo"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Sveglia NFC"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "NFC App Blocker"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "OpenPrintTag"
+    values: ["✓", "✓", "✓", "✓"]
+  - label: "Passaporto digitale del prodotto"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Azzeramento Sonicare"
+    values: ["✓", "✓", "✗", "✗"]
+  - label: "Cover e-ink"
+    values: ["✓", "-", "✗", "✗"]
+  - label: "Webhook NFC e QR"
+    values: ["✓", "✓", "✗", "Con NFC Tasks"]
+  - label: "Comandi Rapidi"
+    values: ["✓", "-", "Record Comando rapido", "✗"]
+  - label: "Widget e controlli"
+    values: ["✓", "-", "✗", "Pro Edition"]
+  - label: "Sincronizzazione iCloud"
+    values: ["✓", "-", "✗", "✗"]
