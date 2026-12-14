@@ -2,10 +2,6 @@
 
 What is still open, checked against the repo on 2026-12-14. Almost everything here needs input or a device that the repo cannot supply. The site ships in the 14 locales listed in `localization.languages` in `SiteConfig.yaml`; AGENTS.md is the reference for how it is built.
 
-## Legal (blocking)
-
-- [ ] **Impressum page** - `Content/Pages/Impressum.md` does not exist yet. TMG § 5 requires the full postal address. Write it in German (`legalLanguage`), with the address, the VAT number (`Terms.md` names NIF PT315901934) and the EU Online Dispute Resolution link. It is already listed under `enOnly.files` in `i18n.yaml`, so no locale siblings are needed; add a footer link once it exists.
-
 ## Needs your accounts or DNS
 
 - [ ] **blog.nfc.cool subdomain** - a DNS or host-level redirect so `blog.nfc.cool/blog/{slug}` lands on the new site. The path entries in `redirects.yaml` only fire on the main domain.
@@ -48,6 +44,7 @@ What is still open, checked against the repo on 2026-12-14. Almost everything he
 - Online NFC reader at `/online-nfc-reader/` in all 14 locales.
 - Press page with the real iCloud Drive press and brand kit links, colour palette, typography and logo rules.
 - About page with the founder photo.
+- Legal notice for Portugal: `Terms.md` names the provider, the Coimbra address, NIF and email, lists the consumer arbitration centres (CACCDC, CNIACC), and the footer links the Livro de Reclamações. No German Impressum is needed since the business moved to Portugal.
 - Contact FAQ grouped into four sections; Terms with the Portugal address, governing law and refund handling.
 - `/reviews/` includes Google Play.
 - Image roles in `Content/ImageManifest.yaml`.

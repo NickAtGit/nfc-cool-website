@@ -273,7 +273,6 @@ The newsletter form posts cross-origin to a shared Cloudflare Worker; this repo 
 
 The full open list, with device checks and translation review, is `TODO.md`.
 
-- [ ] **Create the Impressum page** (`Content/Pages/Impressum.md`, in the `legalLanguage` = de) with the postal address (TMG § 5 compliance - required before launch). It does not exist yet; it is listed under `enOnly.files` in `i18n.yaml` so `i18n-check` does not demand per-locale siblings for it.
 - [ ] **Replace the `iPad` screenshots in Tools-iOS with proper `iPhone` screenshots** (iTunes Lookup currently returns iPad-only - likely an App Store Connect config). The current `Content/Assets/images/Tools-iOS/Screenshot-N.webp` are 576×768 (4:3).
 - [ ] **Provide a flat 1024px PNG export of the current Business Card "glass" icon** - the Xcode 16 layered icon at `~/Developer/DigitalBusinessCardApp/AppIcon.icon/` can't be flattened by shell tools. The current `AppIcon-512.webp` is the App Store thumbnail.
 - [ ] **Android App Links for Tools and Business Card** - `Content/StaticFiles/.well-known/assetlinks.json` exists but lists only HoldEm (`cool.nfc.holdem`); add `cool.nfc` / `cool.nfc.businesscard` with their Play signing fingerprints if those apps should open nfc.cool URLs.
