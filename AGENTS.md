@@ -107,7 +107,7 @@ Ukrainian-only: a missing apostrophe in the fixed list of words that need one (`
 `об'єкт`, `пам'ять`, `з'єднання`), and the homoglyph check, which matters more here than
 anywhere else because Latin `i` and Cyrillic `і` are the same glyph.
 
-Run `--selftest` to check the RULES rather than the content: it pins 95 cases, and three of
+Run `--selftest` to check the RULES rather than the content: it pins 98 cases, and three of
 them exist because a rule flagged CORRECT Ukrainian on the first pass over the locale. The
 apostrophe is not a word character, so `\bявля…` also matched inside `з'являється`; the verbal
 noun `включення` ("inclusion") is ordinary Ukrainian and only the device sense of `включити` is
@@ -115,7 +115,9 @@ wrong; and the copula's clause boundary used to swallow a blank line, so a colon
 `### Heading:` reached into the next paragraph. A fourth case runs the other way: the URL
 stripper was blanking the bare brand `NFC.cool`, which hid every `NFC.cool це …` from the
 copula rule, on the one subject the site names most, so a schemeless domain is now stripped
-only when it carries a path. The register the lint cannot check (informal `ти`, the fixed
+only when it carries a path. Later, `додаток` (app, a russianism) also flagged a numbered annex
+(`Угода про обробку даних, додаток 2`), which is correct, so a `додаток` followed by a number or a
+capital letter is skipped. The register the lint cannot check (informal `ти`, the fixed
 glossary, the Ukrainian calque traps, the dash-avoidance playbook, and euphony - `у`/`в` and
 `і`/`й`, which need a phonetic model) is in `Scripts/ukrainian-style-guide.md`; read it before
 editing any `.uk` file.
@@ -269,14 +271,16 @@ The newsletter form posts cross-origin to a shared Cloudflare Worker; this repo 
 
 ## Tasks still on the punch-list
 
+The full open list, with device checks and translation review, is `TODO.md`.
+
 - [ ] **Create the Impressum page** (`Content/Pages/Impressum.md`, in the `legalLanguage` = de) with the postal address (TMG § 5 compliance - required before launch). It does not exist yet; it is listed under `enOnly.files` in `i18n.yaml` so `i18n-check` does not demand per-locale siblings for it.
 - [ ] **Replace the `iPad` screenshots in Tools-iOS with proper `iPhone` screenshots** (iTunes Lookup currently returns iPad-only - likely an App Store Connect config). The current `Content/Assets/images/Tools-iOS/Screenshot-N.webp` are 576×768 (4:3).
 - [ ] **Provide a flat 1024px PNG export of the current Business Card "glass" icon** - the Xcode 16 layered icon at `~/Developer/DigitalBusinessCardApp/AppIcon.icon/` can't be flattened by shell tools. The current `AppIcon-512.webp` is the App Store thumbnail.
-- [ ] **Android `assetlinks.json`** at `/.well-known/assetlinks.json` if the Android Tools app uses App Links (drop it into `Content/StaticFiles/.well-known/`).
+- [ ] **Android App Links for Tools and Business Card** - `Content/StaticFiles/.well-known/assetlinks.json` exists but lists only HoldEm (`cool.nfc.holdem`); add `cool.nfc` / `cool.nfc.businesscard` with their Play signing fingerprints if those apps should open nfc.cool URLs.
 - [ ] **blog.nfc.cool subdomain** - needs a DNS/host-level redirect so `blog.nfc.cool/blog/{slug}` lands on the new site; the path entries in `redirects.yaml` only fire on the main domain (see TODO.md).
 - [ ] **Re-evaluate `redirects.yaml` around 2027-05.** The 70 legacy→new-URL bridge pages are currently emitted with `noindex,follow` (via `RedirectNoindexProcessor`) so old inbound links keep working without polluting search. Once Google has re-indexed the new URLs and most external backlinks have updated (roughly 12 months after cutover), the bridge layer becomes pure overhead and `redirects.yaml` can be deleted along with the corresponding `HTMLRedirectPageRenderer` files.
 
-Done since the original list (kept here so nobody re-opens them): blog migration + all-locale siblings (33 posts × 9 locales, gated by `i18n-check`), real iCloud press/brand-kit links on `/press/`, AASA + `app-ads.txt` via `Content/StaticFiles/`, Google Search Console meta (`GoogleSiteVerificationProcessor`), `twitter:site` + default OG image (`TwitterSiteProcessor`, `og-landing.webp`), ImageMagick on CI (`deploy.yml`).
+Done since the original list (kept here so nobody re-opens them): blog migration + all-locale siblings (every post in every locale, gated by `i18n-check`), real iCloud press/brand-kit links on `/press/`, AASA + `app-ads.txt` via `Content/StaticFiles/`, Google Search Console meta (`GoogleSiteVerificationProcessor`), `twitter:site` + default OG image (`TwitterSiteProcessor`, `og-landing.webp`), ImageMagick on CI (`deploy.yml`).
 
 ## SiteKit references
 
