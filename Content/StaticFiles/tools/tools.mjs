@@ -1,11 +1,11 @@
 /* The free tools under /tools/: the NFC tag size calculator, the "Does my
-   phone have NFC?" check, the NDEF decoder, the business card QR code
-   generator, the Wi-Fi QR code generator, the paper vs digital business card
-   cost calculator and the email signature generator. One module for all three; each
-   wires itself up only when its element is on the page. The arithmetic lives
-   in ndef.mjs, bizcard.mjs, wifi.mjs and costs.mjs (tested in Scripts/tools/tests); the
-   business card tools load bizcard.mjs and the vendored qrcode.mjs only on
-   their own pages.
+   phone have NFC?" check, the NDEF decoder, the QR code generator, the barcode
+   generator, the business card QR code generator, the Wi-Fi QR code generator,
+   the paper vs digital business card cost calculator and the email signature
+   generator. One module for all of them; each wires itself up only when its
+   element is on the page. The arithmetic lives in ndef.mjs, qr.mjs, barcode.mjs,
+   bizcard.mjs, wifi.mjs and costs.mjs (tested in Scripts/tools/tests); the QR and
+   barcode tools load those and the vendored qrcode.mjs only on their own pages.
 
    Strings: English defaults below; a page can override any key with
    <script type="application/json" id="tool-i18n">{...}</script>, the same
@@ -56,6 +56,21 @@ const DEFAULTS = {
   'qr.size': '{b} bytes of data, a {m} x {m} QR code.',
   'qr.dense': 'This code is dense. Print it at least 3 cm (1.2 in) wide, or leave out the address and note.',
   'qr.label': 'QR code that saves {name} as a contact',
+  'qr.tooLong': 'That is too much for one QR code. Shorten it, or put it on a web page and make a code for its link.',
+  'qrgen.empty': 'Type a link or some text.',
+  'qrgen.link': 'Opens {url} when scanned.',
+  'qrgen.text': 'Shows this text when scanned.',
+  'qrgen.dense': 'This code is dense. Print it at least 3 cm (1.2 in) wide, or use a shorter link.',
+  'qrgen.low': 'These two colours are too close: some cameras will not read the code. Make the code darker or the background lighter.',
+  'qrgen.inverted': 'A light code on a dark background does not scan on many phones. Swap the two colours.',
+  'qrgen.label': 'QR code: {text}',
+  'bc.empty': 'Type the number or text for your barcode, for example {example}',
+  'bc.ok': 'Scan it once with your phone before you print a batch.',
+  'bc.err.check': 'The check digit does not match. Leave the last digit off and the right one is added for you.',
+  'bc.err.tooLong': 'That is too long for {format}. Shorten it, or pick a type that holds more.',
+  'bc.err.gs1': '{format} takes GS1 data with each application identifier in brackets, for example {example}',
+  'bc.err.format': '{format} does not take this. It looks like this: {example}',
+  'bc.label': '{format}: {value}',
   'wifi.empty': 'Type the name of your Wi-Fi network.',
   'wifi.label': 'QR code that joins the Wi-Fi network {ssid}',
   'cost.paperHow': '{n} boxes at {p}',
@@ -94,6 +109,34 @@ const el = (tag, cls, text) => {
 };
 const docLang = () => (document.documentElement.getAttribute('lang') || 'en').slice(0, 2);
 const number = (n) => n.toLocaleString(document.documentElement.getAttribute('lang') || 'en');
+
+// --- Downloads: shared by every tool that makes a picture ---------------------------
+/** A file name from what the picture shows: "nfc-cool-qr.svg", never empty. */
+const fileName = (name, kind, ext) =>
+  (String(name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || kind) + '-' + kind + '.' + ext;
+function save(blob, file) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = file;
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+/** Draws an SVG at width x height pixels, without smoothing, and saves it as a PNG. */
+function savePng(svg, width, height, file) {
+  const img = new Image();
+  img.onload = () => {
+    const canvas = document.createElement('canvas');
+    canvas.width = width;
+    canvas.height = height;
+    const ctx = canvas.getContext('2d');
+    ctx.imageSmoothingEnabled = false;
+    ctx.drawImage(img, 0, 0, width, height);
+    canvas.toBlob((b) => b && save(b, file), 'image/png');
+  };
+  img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+}
 
 // --- NFC tag size calculator ------------------------------------------------
 function tagSize(root, t) {
@@ -311,10 +354,13 @@ function decoder(root, t) {
   if (fromHash) { input.value = fromHash[1].replace(/(..)(?!$)/g, '$1 ').toUpperCase(); run(); }
 }
 
-// --- QR codes: shared by the contact and the Wi-Fi generator ------------------
+// --- QR codes: shared by the QR code, contact and Wi-Fi generators ---------------
 /**
  * Wire a QR panel: `build(fields)` returns { text, name, label } or null, and
- * the panel shows the code, its size and the SVG / PNG downloads.
+ * the panel shows the code, its size and the SVG / PNG downloads. A build can
+ * also set `level` (error correction, default M), `fg` and `bg` (safe #RRGGBB
+ * colours), `note` (a sentence before the size), `warn` (one after it) and
+ * `denseKey` (the advice for a dense code).
  */
 async function qrPanel(root, t, build, emptyKey) {
   const [{ byteLength, qrSvg }, { default: qrcode }] = await Promise.all([
@@ -336,38 +382,111 @@ async function qrPanel(root, t, build, emptyKey) {
       return;
     }
     name = made.name;
-    const q = qrcode(0, 'M');
-    q.addData(made.text);
-    q.make();
+    const q = qrcode(0, made.level || 'M');
+    try {
+      q.addData(made.text);
+      q.make();
+    } catch {
+      // More than the largest QR code holds at this error correction level.
+      out.innerHTML = '';
+      info.textContent = t('qr.tooLong');
+      actions.hidden = true;
+      return;
+    }
     const count = q.getModuleCount();
-    svg = qrSvg((r, c) => q.isDark(r, c), count, { label: made.label });
-    out.innerHTML = svg; // built from escaped values only (qrSvg escapes the label)
-    info.textContent = t('qr.size', { b: number(byteLength(made.text)), m: number(count) }) + (count > 57 ? ' ' + t('qr.dense') : '');
+    svg = qrSvg((r, c) => q.isDark(r, c), count, { label: made.label, fg: made.fg, bg: made.bg });
+    out.innerHTML = svg; // built from escaped values only (qrSvg escapes the label; fg and bg are #RRGGBB)
+    out.style.background = made.bg || '';
+    info.textContent = [
+      made.note,
+      t('qr.size', { b: number(byteLength(made.text)), m: number(count) }),
+      count > 57 ? t(made.denseKey || 'qr.dense') : '',
+      made.warn,
+    ].filter(Boolean).join(' ').replace(/([。！？]) /g, '$1'); // no space after a full-width stop (ja, zh)
     actions.hidden = false;
   }
 
-  const fileName = (ext) => (name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'qr') + '-qr.' + ext;
-  const save = (blob, ext) => {
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = fileName(ext);
-    document.body.append(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-  };
-  root.querySelector('[data-qr-svg]').addEventListener('click', () => save(new Blob([svg], { type: 'image/svg+xml' }), 'svg'));
-  root.querySelector('[data-qr-png]').addEventListener('click', () => {
-    const img = new Image();
-    img.onload = () => {
-      const canvas = document.createElement('canvas');
-      canvas.width = canvas.height = 1200;
-      const ctx = canvas.getContext('2d');
-      ctx.imageSmoothingEnabled = false;
-      ctx.drawImage(img, 0, 0, 1200, 1200);
-      canvas.toBlob((b) => b && save(b, 'png'), 'image/png');
+  root.querySelector('[data-qr-svg]').addEventListener('click', () => save(new Blob([svg], { type: 'image/svg+xml' }), fileName(name, 'qr', 'svg')));
+  root.querySelector('[data-qr-png]').addEventListener('click', () => savePng(svg, 1200, 1200, fileName(name, 'qr', 'png')));
+  root.addEventListener('input', render);
+  root.addEventListener('change', render);
+  render();
+}
+
+// --- QR code generator ----------------------------------------------------------
+async function qrGenerator(root, t) {
+  const { qrContent, colourCheck, safeHex, LEVELS } = await import('./qr.mjs');
+  await qrPanel(root, t, (f) => {
+    const content = qrContent(f.content);
+    if (content.kind === 'empty') return null;
+    const fg = safeHex(f.fg, '#000000');
+    const bg = safeHex(f.bg, '#FFFFFF');
+    const colours = colourCheck(fg, bg);
+    let name = 'text';
+    if (content.kind === 'link') {
+      try { name = new URL(content.text).hostname.replace(/^www\./, ''); } catch { name = 'link'; }
+    }
+    return {
+      text: content.text,
+      name,
+      level: LEVELS.includes(f.level) ? f.level : 'M',
+      fg, bg,
+      label: t('qrgen.label', { text: content.text.length > 80 ? content.text.slice(0, 80) + '...' : content.text }),
+      note: content.kind === 'link' ? t('qrgen.link', { url: content.text }) : t('qrgen.text'),
+      denseKey: 'qrgen.dense',
+      warn: colours === 'ok' ? '' : t('qrgen.' + colours),
     };
-    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  }, 'qrgen.empty');
+}
+
+// --- Barcode generator ------------------------------------------------------------
+// Every type is drawn by the vendored bwip-js (900 KB), loaded only on this page.
+async function barcodeGenerator(root, t) {
+  const [{ toSVG }, { drawOptions, errorKind, labelSvg, svgSize, pngSize }] = await Promise.all([
+    import('./bwip-js.mjs'), import('./barcode.mjs'),
+  ]);
+  const out = root.querySelector('[data-bc-out]');
+  const info = root.querySelector('[data-bc-info]');
+  const actions = root.querySelector('[data-bc-actions]');
+  const format = root.querySelector('[data-k="format"]');
+  const value = root.querySelector('[data-k="value"]');
+  const showText = root.querySelector('[data-k="text"]');
+  let svg = '', name = 'barcode';
+
+  function render() {
+    const option = format.selectedOptions[0];
+    const kind = option.getAttribute('data-kind') || 'linear';
+    const example = option.getAttribute('data-example') || '';
+    const typeName = option.textContent.trim();
+    value.placeholder = example;
+    showText.disabled = kind !== 'linear';
+    const text = value.value.trim();
+    if (!text) {
+      out.innerHTML = '';
+      info.textContent = t('bc.empty', { example });
+      actions.hidden = true;
+      return;
+    }
+    try {
+      svg = labelSvg(toSVG(drawOptions({
+        bcid: format.value, text, kind, showText: showText.checked, extra: option.getAttribute('data-options'),
+      })), t('bc.label', { format: typeName, value: text }));
+    } catch (e) {
+      out.innerHTML = '';
+      info.textContent = t('bc.err.' + errorKind(e), { format: typeName, example });
+      actions.hidden = true;
+      return;
+    }
+    name = typeName + '-' + text;
+    out.innerHTML = svg; // bwip-js draws paths only; the label is escaped
+    info.textContent = t('bc.ok');
+    actions.hidden = false;
+  }
+
+  root.querySelector('[data-bc-svg]').addEventListener('click', () => save(new Blob([svg], { type: 'image/svg+xml' }), fileName(name, 'barcode', 'svg')));
+  root.querySelector('[data-bc-png]').addEventListener('click', () => {
+    const { width, height } = pngSize(svgSize(svg));
+    savePng(svg, width, height, fileName(name, 'barcode', 'png'));
   });
   root.addEventListener('input', render);
   root.addEventListener('change', render);
@@ -527,6 +646,10 @@ function init() {
   if (phone) phoneCheck(phone);
   const dec = document.getElementById('tool-ndef-decoder');
   if (dec) decoder(dec, t);
+  const qrGen = document.getElementById('tool-qr-code');
+  if (qrGen) qrGenerator(qrGen, t);
+  const barcode = document.getElementById('tool-barcode');
+  if (barcode) barcodeGenerator(barcode, t);
   const qr = document.getElementById('tool-bc-qr');
   if (qr) contactQr(qr, t);
   const wifi = document.getElementById('tool-wifi-qr');

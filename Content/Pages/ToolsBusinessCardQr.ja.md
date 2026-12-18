@@ -142,5 +142,5 @@ iPhoneでもAndroidでも、無料のデジタル名刺を作れます。QRコ�
 
 </section>
 
-<script type="application/json" id="tool-i18n">{"qr.empty": "姓か名のどちらかを入力してください。", "qr.size": "データは{b}バイト、{m} x {m}のQRコードです。", "qr.dense": "このコードは密度が高めです。幅3 cm（1.2インチ）以上で印刷するか、住所とメモを省いてください。", "qr.label": "{name}を連絡先に保存するQRコード"}</script>
+<script type="application/json" id="tool-i18n">{"qr.empty": "姓か名のどちらかを入力してください。", "qr.size": "データは{b}バイト、{m} x {m}のQRコードです。", "qr.dense": "このコードは密度が高めです。幅3 cm（1.2インチ）以上で印刷するか、住所とメモを省いてください。", "qr.label": "{name}を連絡先に保存するQRコード", "qr.tooLong": "1つのQRコードには入りきりません。短くするか、内容をWebページに載せて、そのリンクでコードを作ってください。"}</script>
 <script type="module" src="/tools/tools.mjs"></script>

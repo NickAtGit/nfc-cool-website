@@ -126,5 +126,5 @@ image: "/assets/images/og-landing-v2.webp"
 
 </section>
 
-<script type="application/json" id="tool-i18n">{ "wifi.empty": "请输入你的 Wi-Fi 网络名称。", "wifi.label": "加入 Wi-Fi 网络 {ssid} 的二维码", "qr.size": "{b} 字节数据，{m} x {m} 的二维码。", "qr.dense": "这个码很密。请至少印 3 厘米（1.2 英寸）宽。" }</script>
+<script type="application/json" id="tool-i18n">{ "wifi.empty": "请输入你的 Wi-Fi 网络名称。", "wifi.label": "加入 Wi-Fi 网络 {ssid} 的二维码", "qr.size": "{b} 字节数据，{m} x {m} 的二维码。", "qr.dense": "这个码很密。请至少印 3 厘米（1.2 英寸）宽。", "qr.tooLong": "内容太多，一个二维码放不下。请缩短它，或者把内容放到网页上，再为网页链接生成二维码。" }</script>
 <script type="module" src="/tools/tools.mjs"></script>

@@ -142,5 +142,5 @@ image: "/assets/images/og-landing-v2.webp"
 
 </section>
 
-<script type="application/json" id="tool-i18n">{"qr.empty": "أضف على الأقل الاسم الأول أو اسم العائلة.", "qr.size": "{b} بايت من البيانات، في رمز QR بحجم {m} × {m}.", "qr.dense": "هذا الرمز كثيف. اطبعه بعرض ٣ سم (١٫٢ بوصة) على الأقل، أو احذف العنوان والملاحظة.", "qr.label": "رمز QR يحفظ {name} كجهة اتصال"}</script>
+<script type="application/json" id="tool-i18n">{"qr.empty": "أضف على الأقل الاسم الأول أو اسم العائلة.", "qr.size": "{b} بايت من البيانات، في رمز QR بحجم {m} × {m}.", "qr.dense": "هذا الرمز كثيف. اطبعه بعرض ٣ سم (١٫٢ بوصة) على الأقل، أو احذف العنوان والملاحظة.", "qr.label": "رمز QR يحفظ {name} كجهة اتصال", "qr.tooLong": "هذا أكثر مما يتّسع له رمز QR واحد. اختصره، أو ضعه على صفحة ويب وأنشئ رمزًا لرابطها."}</script>
 <script type="module" src="/tools/tools.mjs"></script>

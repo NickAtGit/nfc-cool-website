@@ -1,7 +1,7 @@
 ---
 title: "Alat NFC dan alat kartu nama gratis"
 slug: "tools"
-description: "Alat gratis yang berjalan di browser Anda: baca dan tulis tag NFC, periksa apakah ponsel Anda punya NFC, temukan tag NFC yang tepat, dekode byte NDEF, buat kode QR Wi-Fi dan kontak, bandingkan biaya kartu nama, dan buat tanda tangan email. Tanpa daftar."
+description: "Alat gratis yang berjalan di browser Anda: baca dan tulis tag NFC, periksa apakah ponsel Anda punya NFC, temukan tag NFC yang tepat, dekode byte NDEF, buat kode QR, barcode, serta kode Wi-Fi dan kontak, bandingkan biaya kartu nama, dan buat tanda tangan email. Tanpa daftar."
 image: "/assets/images/og-landing-v2.webp"
 ---
 
@@ -64,6 +64,20 @@ Pekerjaan saya sehari-hari adalah membuat aplikasi NFC, dan inilah alat-alat kec
 ## Alat kode QR dan kartu nama
 
 <div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/id/tools/qr-code-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="4" height="4" rx="0.5"/><rect x="13" y="13" width="4" height="4" rx="0.5"/><path d="M13 7h4v3M7 13v4h3"/></svg></span>
+<h3>Generator kode QR</h3>
+<p>Ubah tautan atau teks apa pun menjadi kode QR dengan warna pilihan Anda. Tidak pernah kedaluwarsa dan tanpa akun. Unduh sebagai SVG atau PNG.</p>
+<span class="tool-index-go">Buat kode QR</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/id/tools/barcode-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v14M7 5v14M10 5v14M14 5v14M18 5v14M21 5v14"/></svg></span>
+<h3>Generator barcode</h3>
+<p>90 jenis, dari EAN-13, UPC-A, dan Code 128 hingga Data Matrix, PDF417, dan kode pos, dengan digit periksa yang ditambahkan otomatis. Unduh sebagai SVG atau PNG.</p>
+<span class="tool-index-go">Buat barcode</span>
+</a>
 
 <a class="page-card app-card tool-index-card" href="/id/tools/wifi-qr-code-generator/">
 <span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><path d="M12 19h.01"/></svg></span>

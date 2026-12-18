@@ -126,5 +126,5 @@ QRコードにはカメラが必要です。NFCタグならタッチするだけ
 
 </section>
 
-<script type="application/json" id="tool-i18n">{"wifi.empty": "Wi-Fiネットワークの名前を入力してください。", "wifi.label": "Wi-Fiネットワーク{ssid}に接続するQRコード", "qr.size": "データは{b}バイト、{m} x {m}のQRコードです。", "qr.dense": "このコードは密度が高めです。幅3 cm（1.2インチ）以上で印刷してください。"}</script>
+<script type="application/json" id="tool-i18n">{"wifi.empty": "Wi-Fiネットワークの名前を入力してください。", "wifi.label": "Wi-Fiネットワーク{ssid}に接続するQRコード", "qr.size": "データは{b}バイト、{m} x {m}のQRコードです。", "qr.dense": "このコードは密度が高めです。幅3 cm（1.2インチ）以上で印刷してください。", "qr.tooLong": "1つのQRコードには入りきりません。短くするか、内容をWebページに載せて、そのリンクでコードを作ってください。"}</script>
 <script type="module" src="/tools/tools.mjs"></script>

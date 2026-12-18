@@ -130,6 +130,7 @@ QR kod için kamera gerekir. NFC tag'e ise okutmak yeter: Android telefonlar tag
 "wifi.empty": "Wi-Fi ağının adını yaz.",
 "wifi.label": "{ssid} Wi-Fi ağına bağlayan QR kod",
 "qr.size": "{b} bayt veri, {m} x {m} QR kod.",
-"qr.dense": "Bu kod sık. En az 3 cm (1,2 inç) genişlikte bas ya da adresi ve notu çıkar."
+"qr.dense": "Bu kod sık. En az 3 cm (1,2 inç) genişlikte bas ya da adresi ve notu çıkar.",
+"qr.tooLong": "Bu, tek QR kod için fazla. Kısalt ya da bir web sayfasına koyup o sayfanın bağlantısı için kod oluştur."
 }</script>
 <script type="module" src="/tools/tools.mjs"></script>

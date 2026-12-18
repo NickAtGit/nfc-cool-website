@@ -142,5 +142,5 @@ Erstelle deine kostenlose digitale Visitenkarte auf iPhone oder Android. Teile s
 
 </section>
 
-<script type="application/json" id="tool-i18n">{"qr.empty":"Gib mindestens einen Vor- oder Nachnamen ein.","qr.size":"{b} Bytes Daten, ein QR-Code mit {m} x {m} Modulen.","qr.dense":"Dieser Code ist sehr dicht. Druck ihn mindestens 3 cm breit, oder lass die Adresse und die Notiz weg.","qr.label":"QR-Code, der {name} als Kontakt speichert"}</script>
+<script type="application/json" id="tool-i18n">{"qr.empty":"Gib mindestens einen Vor- oder Nachnamen ein.","qr.size":"{b} Bytes Daten, ein QR-Code mit {m} x {m} Modulen.","qr.dense":"Dieser Code ist sehr dicht. Druck ihn mindestens 3 cm breit, oder lass die Adresse und die Notiz weg.","qr.label":"QR-Code, der {name} als Kontakt speichert","qr.tooLong":"Das ist zu viel für einen QR-Code. Kürze den Text, oder stell ihn auf eine Webseite und erstelle einen Code für deren Link."}</script>
 <script type="module" src="/tools/tools.mjs"></script>

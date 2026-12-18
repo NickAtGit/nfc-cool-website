@@ -1,7 +1,7 @@
 ---
 title: "Free NFC Tools and Business Card Tools"
 slug: "tools"
-description: "Free tools that run in your browser: read and write NFC tags, check whether your phone has NFC, find the right NFC tag, decode NDEF bytes, make Wi-Fi and contact QR codes, compare business card costs and build an email signature. No sign-up."
+description: "Free tools that run in your browser: read and write NFC tags, check whether your phone has NFC, find the right NFC tag, decode NDEF bytes, make QR codes, barcodes, Wi-Fi and contact codes, compare business card costs and build an email signature. No sign-up."
 image: "/assets/images/og-landing-v2.webp"
 ---
 
@@ -64,6 +64,20 @@ I build NFC apps for a living, and these are the small tools I kept wishing exis
 ## QR Code and Business Card Tools
 
 <div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/tools/qr-code-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="4" height="4" rx="0.5"/><rect x="13" y="13" width="4" height="4" rx="0.5"/><path d="M13 7h4v3M7 13v4h3"/></svg></span>
+<h3>QR Code Generator</h3>
+<p>Turn any link or text into a QR code in your colours. It never expires and needs no account. Download it as SVG or PNG.</p>
+<span class="tool-index-go">Make a QR code</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/tools/barcode-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v14M7 5v14M10 5v14M14 5v14M18 5v14M21 5v14"/></svg></span>
+<h3>Barcode Generator</h3>
+<p>90 types, from EAN-13, UPC-A and Code 128 to Data Matrix, PDF417 and postal codes, with check digits added for you. Download it as SVG or PNG.</p>
+<span class="tool-index-go">Make a barcode</span>
+</a>
 
 <a class="page-card app-card tool-index-card" href="/tools/wifi-qr-code-generator/">
 <span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><path d="M12 19h.01"/></svg></span>

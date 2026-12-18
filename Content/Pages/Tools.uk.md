@@ -1,7 +1,7 @@
 ---
 title: "Безкоштовні інструменти для NFC і візитівок"
 slug: "tools"
-description: "Безкоштовні інструменти, які працюють у браузері: зчитуй і записуй NFC-мітки, перевір, чи є NFC у телефоні, підбери потрібну мітку, розбери байти NDEF, зроби QR-код для Wi-Fi чи контакту, порівняй витрати на візитівки й склади підпис для e-mail. Без реєстрації."
+description: "Безкоштовні інструменти, які працюють у браузері: зчитуй і записуй NFC-мітки, перевір, чи є NFC у телефоні, підбери потрібну мітку, розбери байти NDEF, зроби QR-коди, штрихкоди й коди для Wi-Fi чи контактів, порівняй витрати на візитівки й склади підпис для e-mail. Без реєстрації."
 image: "/assets/images/og-landing-v2.webp"
 ---
 
@@ -64,6 +64,20 @@ image: "/assets/images/og-landing-v2.webp"
 ## Інструменти для QR-кодів і візитівок
 
 <div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/uk/tools/qr-code-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="4" height="4" rx="0.5"/><rect x="13" y="13" width="4" height="4" rx="0.5"/><path d="M13 7h4v3M7 13v4h3"/></svg></span>
+<h3>Генератор QR-кодів</h3>
+<p>Перетвори будь-яке посилання чи текст на QR-код у своїх кольорах. Він не перестане працювати, і обліковий запис не потрібен. Завантаж його у форматі SVG або PNG.</p>
+<span class="tool-index-go">Створити QR-код</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/uk/tools/barcode-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v14M7 5v14M10 5v14M14 5v14M18 5v14M21 5v14"/></svg></span>
+<h3>Генератор штрихкодів</h3>
+<p>90 типів, від EAN-13, UPC-A і Code 128 до Data Matrix, PDF417 і поштових кодів, а контрольна цифра додається сама. Завантаж штрихкод у форматі SVG або PNG.</p>
+<span class="tool-index-go">Зробити штрихкод</span>
+</a>
 
 <a class="page-card app-card tool-index-card" href="/uk/tools/wifi-qr-code-generator/">
 <span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><path d="M12 19h.01"/></svg></span>

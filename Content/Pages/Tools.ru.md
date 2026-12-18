@@ -1,7 +1,7 @@
 ---
 title: "Бесплатные инструменты для NFC и визиток"
 slug: "tools"
-description: "Бесплатные инструменты прямо в браузере: считай и запиши NFC-метку, проверь, есть ли в телефоне NFC, подбери метку, расшифруй байты NDEF, сделай QR-код для Wi-Fi и контакта, сравни расходы на визитки и собери подпись для e-mail. Без регистрации."
+description: "Бесплатные инструменты прямо в браузере: считай и запиши NFC-метку, проверь, есть ли в телефоне NFC, подбери метку, расшифруй байты NDEF, сделай QR-коды, штрихкоды и коды для Wi-Fi и контактов, сравни расходы на визитки и собери подпись для e-mail. Без регистрации."
 image: "/assets/images/og-landing-v2.webp"
 ---
 
@@ -64,6 +64,20 @@ image: "/assets/images/og-landing-v2.webp"
 ## Инструменты для QR-кодов и визиток
 
 <div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/ru/tools/qr-code-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="4" height="4" rx="0.5"/><rect x="13" y="13" width="4" height="4" rx="0.5"/><path d="M13 7h4v3M7 13v4h3"/></svg></span>
+<h3>Генератор QR-кодов</h3>
+<p>Преврати любую ссылку или текст в QR-код в своих цветах. Он не перестанет работать, и аккаунт не нужен. Скачай его в SVG или PNG.</p>
+<span class="tool-index-go">Создать QR-код</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/ru/tools/barcode-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v14M7 5v14M10 5v14M14 5v14M18 5v14M21 5v14"/></svg></span>
+<h3>Генератор штрихкодов</h3>
+<p>90 типов, от EAN-13, UPC-A и Code 128 до Data Matrix, PDF417 и почтовых кодов, а контрольная цифра добавляется сама. Скачай штрихкод в SVG или PNG.</p>
+<span class="tool-index-go">Сделать штрихкод</span>
+</a>
 
 <a class="page-card app-card tool-index-card" href="/ru/tools/wifi-qr-code-generator/">
 <span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><path d="M12 19h.01"/></svg></span>

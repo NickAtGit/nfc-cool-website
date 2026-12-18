@@ -142,5 +142,5 @@ Crea gratis il tuo biglietto da visita digitale su iPhone o Android. Condividilo
 
 </section>
 
-<script type="application/json" id="tool-i18n">{"qr.empty": "Aggiungi almeno un nome o un cognome.", "qr.size": "{b} byte di dati, un codice QR da {m} x {m}.", "qr.dense": "Questo codice è molto fitto. Stampalo largo almeno 3 cm, oppure togli l'indirizzo e la nota.", "qr.label": "Codice QR che salva {name} come contatto"}</script>
+<script type="application/json" id="tool-i18n">{"qr.empty": "Aggiungi almeno un nome o un cognome.", "qr.size": "{b} byte di dati, un codice QR da {m} x {m}.", "qr.dense": "Questo codice è molto fitto. Stampalo largo almeno 3 cm, oppure togli l'indirizzo e la nota.", "qr.label": "Codice QR che salva {name} come contatto", "qr.tooLong": "È troppo per un solo codice QR. Accorcia il testo, oppure mettilo su una pagina web e crea un codice per il suo link."}</script>
 <script type="module" src="/tools/tools.mjs"></script>
