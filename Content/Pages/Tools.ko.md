@@ -1,7 +1,7 @@
 ---
 title: "무료 NFC 도구와 명함 도구"
 slug: "tools"
-description: "브라우저에서 바로 쓰는 무료 도구예요. NFC 태그 읽기와 쓰기, 휴대폰 NFC 확인, 알맞은 NFC 태그 찾기, NDEF 바이트 해석, Wi-Fi와 연락처 QR 코드 만들기, 명함 비용 비교, 이메일 서명 만들기까지. 가입은 필요 없어요."
+description: "브라우저에서 바로 쓰는 무료 도구예요. NFC 태그 읽기와 쓰기, 휴대폰 NFC 확인, 알맞은 NFC 태그 찾기, NDEF 바이트 해석, QR 코드, 바코드, Wi-Fi와 연락처 코드 만들기, 명함 비용 비교, 이메일 서명 만들기까지. 가입은 필요 없어요."
 image: "/assets/images/og-landing-v2.webp"
 ---
 
@@ -64,6 +64,20 @@ image: "/assets/images/og-landing-v2.webp"
 ## QR 코드와 명함 도구
 
 <div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/ko/tools/qr-code-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="4" height="4" rx="0.5"/><rect x="13" y="13" width="4" height="4" rx="0.5"/><path d="M13 7h4v3M7 13v4h3"/></svg></span>
+<h3>QR 코드 생성기</h3>
+<p>어떤 링크나 텍스트든 원하는 색상의 QR 코드로 만드세요. 만료되지 않고 계정도 필요 없어요. SVG나 PNG로 받으세요.</p>
+<span class="tool-index-go">QR 코드 생성하기</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/ko/tools/barcode-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v14M7 5v14M10 5v14M14 5v14M18 5v14M21 5v14"/></svg></span>
+<h3>바코드 생성기</h3>
+<p>EAN-13, UPC-A, Code 128부터 Data Matrix, PDF417, 우편 바코드까지 90가지예요. 체크 디지트는 자동으로 붙고, SVG나 PNG로 받으면 돼요.</p>
+<span class="tool-index-go">바코드 만들기</span>
+</a>
 
 <a class="page-card app-card tool-index-card" href="/ko/tools/wifi-qr-code-generator/">
 <span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><path d="M12 19h.01"/></svg></span>

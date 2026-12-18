@@ -126,5 +126,5 @@ QR 코드는 카메라가 필요하지만, NFC 태그는 갖다 대기만 하면
 
 </section>
 
-<script type="application/json" id="tool-i18n">{"wifi.empty": "Wi-Fi 네트워크 이름을 입력하세요.", "wifi.label": "Wi-Fi 네트워크 {ssid}에 연결하는 QR 코드", "qr.size": "데이터 {b}바이트, {m} x {m} 크기의 QR 코드예요.", "qr.dense": "코드가 촘촘해요. 폭 3cm 이상으로 인쇄하거나 주소와 메모를 빼세요."}</script>
+<script type="application/json" id="tool-i18n">{"wifi.empty": "Wi-Fi 네트워크 이름을 입력하세요.", "wifi.label": "Wi-Fi 네트워크 {ssid}에 연결하는 QR 코드", "qr.size": "데이터 {b}바이트, {m} x {m} 크기의 QR 코드예요.", "qr.dense": "코드가 촘촘해요. 폭 3cm 이상으로 인쇄하거나 주소와 메모를 빼세요.", "qr.tooLong": "QR 코드 하나에 담기에는 너무 길어요. 내용을 줄이거나, 웹 페이지에 올리고 그 링크로 코드를 만드세요."}</script>
 <script type="module" src="/tools/tools.mjs"></script>

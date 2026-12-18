@@ -1,7 +1,7 @@
 ---
 title: "أدوات مجانية لـNFC ولبطاقات العمل"
 slug: "tools"
-description: "أدوات مجانية تعمل في متصفّحك: اقرأ وسوم NFC واكتب عليها، وتحقّق مما إذا كان هاتفك يدعم NFC، واعثر على وسم NFC المناسب، وفكّ ترميز بايتات NDEF، وأنشئ رموز QR لشبكة Wi-Fi ولجهات الاتصال، وقارن تكاليف بطاقات العمل، وأنشئ توقيعًا للبريد الإلكتروني. دون تسجيل."
+description: "أدوات مجانية تعمل في متصفّحك: اقرأ وسوم NFC واكتب عليها، وتحقّق مما إذا كان هاتفك يدعم NFC، واعثر على وسم NFC المناسب، وفكّ ترميز بايتات NDEF، وأنشئ رموز QR والباركود ورموزًا لشبكة Wi-Fi ولجهات الاتصال، وقارن تكاليف بطاقات العمل، وأنشئ توقيعًا للبريد الإلكتروني. دون تسجيل."
 image: "/assets/images/og-landing-v2.webp"
 ---
 
@@ -64,6 +64,20 @@ image: "/assets/images/og-landing-v2.webp"
 ## أدوات رموز QR وبطاقات العمل
 
 <div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/ar/tools/qr-code-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="4" height="4" rx="0.5"/><rect x="13" y="13" width="4" height="4" rx="0.5"/><path d="M13 7h4v3M7 13v4h3"/></svg></span>
+<h3>مولّد رمز QR</h3>
+<p>حوّل أي رابط أو نص إلى رمز QR بألوانك. لا تنتهي صلاحيته أبدًا ولا يحتاج إلى حساب. نزّله بصيغة SVG أو PNG.</p>
+<span class="tool-index-go">أنشئ رمز QR</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/ar/tools/barcode-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v14M7 5v14M10 5v14M14 5v14M18 5v14M21 5v14"/></svg></span>
+<h3>مولّد الباركود</h3>
+<p>٩٠ نوعًا، من EAN-13 وUPC-A وCode 128 إلى Data Matrix وPDF417 والرموز البريدية، مع إضافة خانة التحقق تلقائيًا. نزّله بصيغة SVG أو PNG.</p>
+<span class="tool-index-go">أنشئ باركود</span>
+</a>
 
 <a class="page-card app-card tool-index-card" href="/ar/tools/wifi-qr-code-generator/">
 <span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><path d="M12 19h.01"/></svg></span>

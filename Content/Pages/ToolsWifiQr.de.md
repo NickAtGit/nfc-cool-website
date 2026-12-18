@@ -126,5 +126,5 @@ Schreib dein WLAN auf einen NFC-Tag oder gestalte einen QR-Code mit deinem Logo 
 
 </section>
 
-<script type="application/json" id="tool-i18n">{"wifi.empty":"Gib den Namen deines WLAN-Netzwerks ein.","wifi.label":"QR-Code, mit dem man sich ins WLAN-Netzwerk {ssid} einwählt","qr.size":"{b} Bytes Daten, ein QR-Code mit {m} x {m} Modulen.","qr.dense":"Dieser Code ist sehr dicht. Druck ihn mindestens 3 cm breit, oder lass die Adresse und die Notiz weg."}</script>
+<script type="application/json" id="tool-i18n">{"wifi.empty":"Gib den Namen deines WLAN-Netzwerks ein.","wifi.label":"QR-Code, mit dem man sich ins WLAN-Netzwerk {ssid} einwählt","qr.size":"{b} Bytes Daten, ein QR-Code mit {m} x {m} Modulen.","qr.dense":"Dieser Code ist sehr dicht. Druck ihn mindestens 3 cm breit, oder lass die Adresse und die Notiz weg.","qr.tooLong":"Das ist zu viel für einen QR-Code. Kürze den Text, oder stell ihn auf eine Webseite und erstelle einen Code für deren Link."}</script>
 <script type="module" src="/tools/tools.mjs"></script>

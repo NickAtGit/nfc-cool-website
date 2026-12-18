@@ -1,7 +1,7 @@
 ---
 title: "免费 NFC 工具和名片工具"
 slug: "tools"
-description: "直接在浏览器里运行的免费工具：读写 NFC 标签、检查手机有没有 NFC、找到合适的 NFC 标签、解码 NDEF 字节、制作 Wi-Fi 和联系人二维码、比较名片成本，以及生成邮件签名。无需注册。"
+description: "直接在浏览器里运行的免费工具：读写 NFC 标签、检查手机有没有 NFC、找到合适的 NFC 标签、解码 NDEF 字节、制作二维码、条形码、Wi-Fi 码和联系人码、比较名片成本，以及生成邮件签名。无需注册。"
 image: "/assets/images/og-landing-v2.webp"
 ---
 
@@ -64,6 +64,20 @@ image: "/assets/images/og-landing-v2.webp"
 ## 二维码和名片工具
 
 <div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/zh/tools/qr-code-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="4" height="4" rx="0.5"/><rect x="13" y="13" width="4" height="4" rx="0.5"/><path d="M13 7h4v3M7 13v4h3"/></svg></span>
+<h3>二维码生成器</h3>
+<p>把任何链接或文字变成你喜欢的颜色的二维码。永不过期，无需账号。可下载为 SVG 或 PNG。</p>
+<span class="tool-index-go">生成二维码</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/zh/tools/barcode-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v14M7 5v14M10 5v14M14 5v14M18 5v14M21 5v14"/></svg></span>
+<h3>条形码生成器</h3>
+<p>90 种码制，从 EAN-13、UPC-A、Code 128 到 Data Matrix、PDF417 和邮政条码，校验位自动帮你加上。可下载为 SVG 或 PNG。</p>
+<span class="tool-index-go">生成条形码</span>
+</a>
 
 <a class="page-card app-card tool-index-card" href="/zh/tools/wifi-qr-code-generator/">
 <span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><path d="M12 19h.01"/></svg></span>

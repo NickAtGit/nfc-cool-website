@@ -146,6 +146,7 @@ Crea gratis tu tarjeta de visita digital en iPhone o Android. Compártela con un
 "qr.empty": "Añade al menos un nombre o un apellido.",
 "qr.size": "{b} bytes de datos, un código QR de {m} x {m}.",
 "qr.dense": "Este código es denso. Imprímelo con al menos 3 cm de ancho, o quita la dirección y la nota.",
-"qr.label": "Código QR que guarda a {name} como contacto"
+"qr.label": "Código QR que guarda a {name} como contacto",
+"qr.tooLong": "Es demasiado para un solo código QR. Acórtalo, o ponlo en una página web y crea un código para su enlace."
 }</script>
 <script type="module" src="/tools/tools.mjs"></script>

@@ -142,5 +142,5 @@ vCard 二维码里装的是你的信息本身，所以它永远无法更改。�
 
 </section>
 
-<script type="application/json" id="tool-i18n">{ "qr.empty": "请至少填写名字或姓氏。", "qr.size": "{b} 字节数据，{m} x {m} 的二维码。", "qr.dense": "这个码很密。请至少印 3 厘米（1.2 英寸）宽，或者去掉地址和备注。", "qr.label": "把 {name} 存为联系人的二维码" }</script>
+<script type="application/json" id="tool-i18n">{ "qr.empty": "请至少填写名字或姓氏。", "qr.size": "{b} 字节数据，{m} x {m} 的二维码。", "qr.dense": "这个码很密。请至少印 3 厘米（1.2 英寸）宽，或者去掉地址和备注。", "qr.label": "把 {name} 存为联系人的二维码", "qr.tooLong": "内容太多，一个二维码放不下。请缩短它，或者把内容放到网页上，再为网页链接生成二维码。" }</script>
 <script type="module" src="/tools/tools.mjs"></script>

@@ -126,5 +126,5 @@ L'app NFC.cool gratuite [écrit des réseaux Wi-Fi sur des tags NFC](/fr/feature
 
 </section>
 
-<script type="application/json" id="tool-i18n">{"wifi.empty": "Saisissez le nom de votre réseau Wi-Fi.", "wifi.label": "QR code qui connecte au réseau Wi-Fi {ssid}", "qr.size": "{b} octets de données, un QR code de {m} x {m}.", "qr.dense": "Ce code est dense. Imprimez-le sur au moins 3 cm de large, ou laissez de côté l'adresse et la note."}</script>
+<script type="application/json" id="tool-i18n">{"wifi.empty": "Saisissez le nom de votre réseau Wi-Fi.", "wifi.label": "QR code qui connecte au réseau Wi-Fi {ssid}", "qr.size": "{b} octets de données, un QR code de {m} x {m}.", "qr.dense": "Ce code est dense. Imprimez-le sur au moins 3 cm de large, ou laissez de côté l'adresse et la note.", "qr.tooLong": "C'est trop pour un seul QR code. Raccourcissez le texte, ou mettez-le sur une page web et créez un code pour son lien."}</script>
 <script type="module" src="/tools/tools.mjs"></script>

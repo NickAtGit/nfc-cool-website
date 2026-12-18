@@ -1,7 +1,7 @@
 ---
 title: "無料のNFCツールと名刺ツール"
 slug: "tools"
-description: "ブラウザで動く無料ツール集です。NFCタグの読み書き、スマホのNFC対応チェック、最適なNFCタグ選び、NDEFバイトのデコード、Wi-Fiや連絡先のQRコード作成、名刺コストの比較、メール署名の作成ができます。登録は不要です。"
+description: "ブラウザで動く無料ツール集です。NFCタグの読み書き、スマホのNFC対応チェック、最適なNFCタグ選び、NDEFバイトのデコード、QRコード、バーコード、Wi-Fiや連絡先のコード作成、名刺コストの比較、メール署名の作成ができます。登録は不要です。"
 image: "/assets/images/og-landing-v2.webp"
 ---
 
@@ -64,6 +64,20 @@ image: "/assets/images/og-landing-v2.webp"
 ## QRコードと名刺のツール
 
 <div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/ja/tools/qr-code-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="4" height="4" rx="0.5"/><rect x="13" y="13" width="4" height="4" rx="0.5"/><path d="M13 7h4v3M7 13v4h3"/></svg></span>
+<h3>QRコード作成ツール</h3>
+<p>どんなリンクやテキストも、好きな色のQRコードにできます。期限切れにならず、アカウントも不要です。SVGまたはPNGでダウンロードできます。</p>
+<span class="tool-index-go">QRコードを作る</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/ja/tools/barcode-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v14M7 5v14M10 5v14M14 5v14M18 5v14M21 5v14"/></svg></span>
+<h3>バーコード作成ツール</h3>
+<p>EAN-13、UPC-A、Code 128からData Matrix、PDF417、郵便バーコードまで90種類。チェックデジットは自動で付きます。SVGまたはPNGでダウンロードできます。</p>
+<span class="tool-index-go">バーコードを作る</span>
+</a>
 
 <a class="page-card app-card tool-index-card" href="/ja/tools/wifi-qr-code-generator/">
 <span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><path d="M12 19h.01"/></svg></span>

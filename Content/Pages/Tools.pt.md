@@ -1,7 +1,7 @@
 ---
 title: "Ferramentas NFC e de cartão de visita grátis"
 slug: "tools"
-description: "Ferramentas grátis que funcionam no navegador: ler e gravar tags NFC, saber se o seu telemóvel tem NFC, escolher a tag NFC certa, descodificar bytes NDEF, criar códigos QR de Wi-Fi e de contacto, comparar custos de cartões de visita e criar uma assinatura de e-mail. Sem registo."
+description: "Ferramentas grátis que funcionam no navegador: ler e gravar tags NFC, saber se o seu telemóvel tem NFC, escolher a tag NFC certa, descodificar bytes NDEF, criar códigos QR, códigos de barras e códigos de Wi-Fi e de contacto, comparar custos de cartões de visita e criar uma assinatura de e-mail. Sem registo."
 image: "/assets/images/og-landing-v2.webp"
 ---
 
@@ -64,6 +64,20 @@ Desenvolvo apps NFC profissionalmente, e estas são as pequenas ferramentas que 
 ## Ferramentas de código QR e de cartão de visita
 
 <div class="page-cards-grid apps-index-grid">
+
+<a class="page-card app-card tool-index-card" href="/pt/tools/qr-code-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="4" height="4" rx="0.5"/><rect x="13" y="13" width="4" height="4" rx="0.5"/><path d="M13 7h4v3M7 13v4h3"/></svg></span>
+<h3>Gerador de códigos QR</h3>
+<p>Transforme qualquer ligação ou texto num código QR nas suas cores. Nunca expira e não pede conta. Descarregue-o em SVG ou PNG.</p>
+<span class="tool-index-go">Criar um código QR</span>
+</a>
+
+<a class="page-card app-card tool-index-card" href="/pt/tools/barcode-generator/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v14M7 5v14M10 5v14M14 5v14M18 5v14M21 5v14"/></svg></span>
+<h3>Gerador de códigos de barras</h3>
+<p>90 tipos, do EAN-13, UPC-A e Code 128 ao Data Matrix, ao PDF417 e aos códigos postais, com o dígito de controlo acrescentado automaticamente. Descarregue-o em SVG ou PNG.</p>
+<span class="tool-index-go">Criar um código de barras</span>
+</a>
 
 <a class="page-card app-card tool-index-card" href="/pt/tools/wifi-qr-code-generator/">
 <span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><path d="M12 19h.01"/></svg></span>

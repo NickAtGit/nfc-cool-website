@@ -130,6 +130,7 @@ Graba tu Wi-Fi en una etiqueta NFC o diseña un código QR con tu logo y tus col
 "wifi.empty": "Escribe el nombre de tu red Wi-Fi.",
 "wifi.label": "Código QR que conecta a la red Wi-Fi {ssid}",
 "qr.size": "{b} bytes de datos, un código QR de {m} x {m}.",
-"qr.dense": "Este código es denso. Imprímelo con al menos 3 cm de ancho, o quita la dirección y la nota."
+"qr.dense": "Este código es denso. Imprímelo con al menos 3 cm de ancho, o quita la dirección y la nota.",
+"qr.tooLong": "Es demasiado para un solo código QR. Acórtalo, o ponlo en una página web y crea un código para su enlace."
 }</script>
 <script type="module" src="/tools/tools.mjs"></script>

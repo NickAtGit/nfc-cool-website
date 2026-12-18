@@ -126,5 +126,5 @@ Tulis Wi-Fi ke tag NFC, atau rancang kode QR dengan logo dan warna Anda, di apli
 
 </section>
 
-<script type="application/json" id="tool-i18n">{"wifi.empty": "Ketik nama jaringan Wi-Fi Anda.", "wifi.label": "Kode QR untuk tersambung ke jaringan Wi-Fi {ssid}", "qr.size": "{b} byte data, kode QR {m} x {m}.", "qr.dense": "Kode ini padat. Cetak dengan lebar minimal 3 cm (1,2 inci), atau hilangkan alamat dan catatan."}</script>
+<script type="application/json" id="tool-i18n">{"wifi.empty": "Ketik nama jaringan Wi-Fi Anda.", "wifi.label": "Kode QR untuk tersambung ke jaringan Wi-Fi {ssid}", "qr.size": "{b} byte data, kode QR {m} x {m}.", "qr.dense": "Kode ini padat. Cetak dengan lebar minimal 3 cm (1,2 inci), atau hilangkan alamat dan catatan.", "qr.tooLong": "Isinya terlalu banyak untuk satu kode QR. Persingkat, atau taruh di halaman web lalu buat kode untuk tautan halaman itu."}</script>
 <script type="module" src="/tools/tools.mjs"></script>

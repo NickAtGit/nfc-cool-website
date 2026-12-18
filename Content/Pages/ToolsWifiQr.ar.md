@@ -126,5 +126,5 @@ image: "/assets/images/og-landing-v2.webp"
 
 </section>
 
-<script type="application/json" id="tool-i18n">{"wifi.empty": "اكتب اسم شبكة Wi-Fi لديك.", "wifi.label": "رمز QR للانضمام إلى شبكة Wi-Fi {ssid}", "qr.size": "{b} بايت من البيانات، في رمز QR بحجم {m} × {m}.", "qr.dense": "هذا الرمز كثيف. اطبعه بعرض ٣ سم (١٫٢ بوصة) على الأقل."}</script>
+<script type="application/json" id="tool-i18n">{"wifi.empty": "اكتب اسم شبكة Wi-Fi لديك.", "wifi.label": "رمز QR للانضمام إلى شبكة Wi-Fi {ssid}", "qr.size": "{b} بايت من البيانات، في رمز QR بحجم {m} × {m}.", "qr.dense": "هذا الرمز كثيف. اطبعه بعرض ٣ سم (١٫٢ بوصة) على الأقل.", "qr.tooLong": "هذا أكثر مما يتّسع له رمز QR واحد. اختصره، أو ضعه على صفحة ويب وأنشئ رمزًا لرابطها."}</script>
 <script type="module" src="/tools/tools.mjs"></script>

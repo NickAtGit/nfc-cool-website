@@ -126,5 +126,5 @@ Scrivi il Wi-Fi su un tag NFC, oppure crea un codice QR con logo e colori person
 
 </section>
 
-<script type="application/json" id="tool-i18n">{"wifi.empty": "Inserisci il nome della tua rete Wi-Fi.", "wifi.label": "Codice QR per collegarsi alla rete Wi-Fi {ssid}", "qr.size": "{b} byte di dati, un codice QR da {m} x {m}.", "qr.dense": "Questo codice è molto fitto. Stampalo largo almeno 3 cm."}</script>
+<script type="application/json" id="tool-i18n">{"wifi.empty": "Inserisci il nome della tua rete Wi-Fi.", "wifi.label": "Codice QR per collegarsi alla rete Wi-Fi {ssid}", "qr.size": "{b} byte di dati, un codice QR da {m} x {m}.", "qr.dense": "Questo codice è molto fitto. Stampalo largo almeno 3 cm.", "qr.tooLong": "È troppo per un solo codice QR. Accorcia il testo, oppure mettilo su una pagina web e crea un codice per il suo link."}</script>
 <script type="module" src="/tools/tools.mjs"></script>

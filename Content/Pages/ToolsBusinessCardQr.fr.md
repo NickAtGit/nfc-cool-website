@@ -142,5 +142,5 @@ Créez gratuitement votre carte de visite numérique sur iPhone ou Android. Part
 
 </section>
 
-<script type="application/json" id="tool-i18n">{"qr.empty": "Ajoutez au moins un prénom ou un nom.", "qr.size": "{b} octets de données, un QR code de {m} x {m}.", "qr.dense": "Ce code est dense. Imprimez-le sur au moins 3 cm de large, ou laissez de côté l'adresse et la note.", "qr.label": "QR code qui enregistre {name} comme contact"}</script>
+<script type="application/json" id="tool-i18n">{"qr.empty": "Ajoutez au moins un prénom ou un nom.", "qr.size": "{b} octets de données, un QR code de {m} x {m}.", "qr.dense": "Ce code est dense. Imprimez-le sur au moins 3 cm de large, ou laissez de côté l'adresse et la note.", "qr.label": "QR code qui enregistre {name} comme contact", "qr.tooLong": "C'est trop pour un seul QR code. Raccourcissez le texte, ou mettez-le sur une page web et créez un code pour son lien."}</script>
 <script type="module" src="/tools/tools.mjs"></script>
