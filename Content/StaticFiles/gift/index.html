@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<!-- Opened by tapping an NFC tag: the gift is in the part of the address after #, which never reaches the server.
+     The head tag carries an attribute so the site's post-build processors (Smart App Banner, font preloads, robots,
+     analytics) leave this page alone, as on /fidget/. Nothing may stand in front of someone's present. -->
+<head data-standalone>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, follow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" id="theme-color" content="#1d3f8f">
+<title>A present for you</title>
+<meta property="og:title" content="A present for you">
+<meta property="og:description" content="Pull the bow to open it.">
+<link rel="icon" href="data:,">
+<link rel="modulepreload" href="./present.mjs">
+<link rel="modulepreload" href="./vendor/three.gift.min.mjs">
+<link rel="stylesheet" href="./gift.css">
+</head>
+<body data-stage="wrapped">
+<canvas id="stage" aria-hidden="true"></canvas>
+<svg id="flat" viewBox="0 0 240 230" aria-hidden="true">
+  <g class="box"><rect class="paper" x="35" y="96" width="170" height="122" rx="5"/><rect class="ribbon" x="106" y="96" width="28" height="122"/></g>
+  <g class="lid"><rect class="paper" x="27" y="72" width="186" height="34" rx="5"/><rect class="edge" x="27" y="98" width="186" height="8" rx="4"/><rect class="ribbon" x="106" y="72" width="28" height="34"/>
+    <path class="ribbon" d="M120 72C92 18 46 20 52 48c4 20 44 24 68 24Zm0 0c28-54 74-52 68-24-4 20-44 24-68 24Z"/><path class="fold" d="M120 72C98 40 70 34 69 47c0 14 30 22 51 25Zm0 0c22-32 50-38 51-25 0 14-30 22-51 25Z"/><rect class="ribbon" x="107" y="58" width="26" height="20" rx="7"/></g>
+</svg>
+<main>
+  <div id="hint"><h1 id="for" dir="auto"></h1><p id="pull"></p><button id="open" type="button"></button></div>
+  <p id="line" aria-live="polite"></p>
+  <article id="card" tabindex="-1" aria-labelledby="message">
+    <div id="words">
+      <p id="to" dir="auto"></p>
+      <p id="message" dir="auto"></p>
+      <p id="from" dir="auto"></p>
+    </div>
+    <a id="link" rel="noopener noreferrer nofollow" hidden></a>
+    <p id="domain" dir="ltr" hidden></p>
+  </article>
+  <div id="after"><button id="again" type="button"></button><a class="store"></a></div>
+  <div id="broken"><h1 id="broken-title"></h1><p id="broken-help"></p><a class="store"></a></div>
+</main>
+<noscript>This present needs JavaScript to open.</noscript>
+<script type="module" src="./gift.mjs"></script>
+</body>
+</html>

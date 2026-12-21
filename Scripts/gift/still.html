@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>Gift stills</title>
+<!-- Fixed positions of the present, for looking at it: ?theme=c&p=0.5&side=0 (mid pull) or ?theme=c&t=1.2 (opening),
+     &yaw= &zoom= to move the camera. Needs a browser that may read modules from disk. -->
+<style>html,body{margin:0;height:100%;overflow:hidden}canvas{position:fixed;inset:0;width:100%;height:100%}</style>
+<canvas></canvas>
+<script type="module">
+import { createPresent } from '../../Content/StaticFiles/gift/present.mjs';
+import { THEMES } from '../../Content/StaticFiles/gift/themes.mjs';
+const q = new URLSearchParams(location.search), code = q.get('theme') ?? 'c', theme = THEMES[code];
+document.body.style.background = `radial-gradient(90% 65% at 50% 52%, ${theme.glow}, ${theme.background})`;
+const present = createPresent(document.querySelector('canvas'));
+present.wrap(theme, q.get('to') ?? 'Anna');
+present.still({ pull: +(q.get('p') ?? 0), side: +(q.get('side') ?? 1), time: q.has('t') ? +q.get('t') : null, yaw: q.has('yaw') ? +q.get('yaw') : null, zoom: +(q.get('zoom') ?? 1) });
+</script>

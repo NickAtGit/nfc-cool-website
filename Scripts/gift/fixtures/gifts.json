@@ -1,0 +1,149 @@
+{
+  "valid": [
+    {
+      "name": "all fields",
+      "gift": {
+        "theme": "b",
+        "to": "Anna",
+        "from": "Tom",
+        "message": "Happy birthday! Dinner is on me.",
+        "link": "open.spotify.com/track/1?si=2"
+      },
+      "fragment": "1bQW5uYR9Ub20fSGFwcHkgYmlydGhkYXkhIERpbm5lciBpcyBvbiBtZS4fb3Blbi5zcG90aWZ5LmNvbS90cmFjay8xP3NpPTI"
+    },
+    {
+      "name": "message only",
+      "gift": {
+        "theme": "t",
+        "to": "",
+        "from": "",
+        "message": "Thank you",
+        "link": ""
+      },
+      "fragment": "1tHx9UaGFuayB5b3U"
+    },
+    {
+      "name": "no link",
+      "gift": {
+        "theme": "m",
+        "to": "Mum",
+        "from": "Lia",
+        "message": "Happy Mother's Day",
+        "link": ""
+      },
+      "fragment": "1mTXVtH0xpYR9IYXBweSBNb3RoZXIncyBEYXk"
+    },
+    {
+      "name": "link without names",
+      "gift": {
+        "theme": "v",
+        "to": "",
+        "from": "",
+        "message": "For you",
+        "link": "example.com/voucher"
+      },
+      "fragment": "1vHx9Gb3IgeW91H2V4YW1wbGUuY29tL3ZvdWNoZXI"
+    },
+    {
+      "name": "emoji",
+      "gift": {
+        "theme": "n",
+        "to": "Zoë",
+        "from": "Jo",
+        "message": "🎉👩‍👩‍👧 Yay",
+        "link": ""
+      },
+      "fragment": "1nWm_Dqx9Kbx_wn46J8J-RqeKAjfCfkanigI3wn5GnIFlheQ"
+    },
+    {
+      "name": "Arabic",
+      "gift": {
+        "theme": "e",
+        "to": "ليلى",
+        "from": "عمر",
+        "message": "عيد مبارك",
+        "link": ""
+      },
+      "fragment": "1e2YTZitmE2Ykf2LnZhdixH9i52YrYryDZhdio2KfYsdmD"
+    },
+    {
+      "name": "Japanese",
+      "gift": {
+        "theme": "b",
+        "to": "花子",
+        "from": "太郎",
+        "message": "誕生日おめでとう",
+        "link": ""
+      },
+      "fragment": "1b6Iqx5a2QH-WkqumDjh_oqpXnlJ_ml6XjgYrjgoHjgafjgajjgYY"
+    },
+    {
+      "name": "line breaks",
+      "gift": {
+        "theme": "h",
+        "to": "A",
+        "from": "B",
+        "message": "One\nTwo",
+        "link": ""
+      },
+      "fragment": "1hQR9CH09uZQpUd28"
+    },
+    {
+      "name": "- and _ in the data",
+      "gift": {
+        "theme": "c",
+        "to": "",
+        "from": "",
+        "message": ">>>???~~~ÿÿ",
+        "link": ""
+      },
+      "fragment": "1cHx8-Pj4_Pz9-fn7Dv8O_"
+    }
+  ],
+  "invalid": [
+    {
+      "name": "empty",
+      "fragment": ""
+    },
+    {
+      "name": "only a #",
+      "fragment": "#"
+    },
+    {
+      "name": "no data",
+      "fragment": "1b"
+    },
+    {
+      "name": "version 2",
+      "fragment": "2bHx9IaQ"
+    },
+    {
+      "name": "bad characters",
+      "fragment": "1b!!!!"
+    },
+    {
+      "name": "padding",
+      "fragment": "1bHx9IaQ=="
+    },
+    {
+      "name": "impossible length",
+      "fragment": "1bHx9Ia"
+    },
+    {
+      "name": "broken UTF-8",
+      "fragment": "1bHx___g"
+    },
+    {
+      "name": "no message",
+      "fragment": "1bQW5uYR9Ub20"
+    },
+    {
+      "name": "blank message",
+      "fragment": "1bHx8gIA"
+    },
+    {
+      "name": "five fields",
+      "fragment": "1bYR9iH2MfZB9l"
+    }
+  ]
+}
