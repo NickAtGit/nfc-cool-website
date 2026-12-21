@@ -11,7 +11,8 @@ export class CBORError extends Error {
 }
 
 const MAX_DEPTH = 8;
-const TEXT = new TextDecoder('utf-8', { fatal: true });
+// ignoreBOM: true keeps a leading U+FEFF in the text, as Swift does (the signer name is signed byte for byte).
+const TEXT = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true });
 
 class Reader {
   constructor(bytes) {

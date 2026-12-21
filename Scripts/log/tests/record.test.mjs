@@ -138,3 +138,41 @@ test('fuzz: hostile input only ever throws LogError', () => {
   assert.ok(cases > 3000, `ran ${cases} cases`);
   assert.ok(decoded > 0);
 });
+
+const b64 = (u8) => Buffer.from(u8).toString('base64url');
+const tagLink = (body, sig = 0xf6) => `https://nfc.cool/log/#${b64([0x83, 1, 0x40 + body.length, ...body, sig])}`;
+const codeOf = (url) => { try { parseLogURL(url); } catch (e) { return e.code; } return 'none'; };
+
+test('a leading BOM in text is kept (the signer name is signed byte for byte)', () => {
+  assert.equal(decodeCBOR(Uint8Array.from([0x64, 0xef, 0xbb, 0xbf, 0x41])), '\ufeffA');
+});
+
+test('flags are read uncapped; a reading unit above 255 is badCBOR', () => {
+  const body = (flags, extra = []) => [0x85, 1, ...flags, 0xa2, 1, 0x61, 0x41, 2, 1, ...extra, 0x80, 0xf6];
+  // flags 0x1000 (private bit clear, unknown bits set) decodes
+  assert.equal(parseLogURL(tagLink(body([0x19, 0x10, 0x00]))).record.private, false);
+  assert.equal(parseLogURL(tagLink(body([0x19, 0x10, 0x01]))).record.private, true);
+  const withUnit = (unit) => [0x85, 1, 0, 0xa3, 1, 0x61, 0x41, 2, 1, 7, ...unit, 0x80, 0xf6];
+  assert.equal(parseLogURL(tagLink(withUnit([9]))).record.item.readingUnit, 9);
+  assert.equal(codeOf(tagLink(withUnit([0x19, 0x01, 0x00]))), 'badCBOR');
+});
+
+test('a mistyped name plus a missing type is badCBOR, as in Swift', () => {
+  // item {1: 5} lacks a type and its name is not text
+  assert.equal(codeOf(tagLink([0x85, 1, 0, 0xa1, 1, 5, 0x80, 0xf6])), 'badCBOR');
+  // item {} : missing name
+  assert.equal(codeOf(tagLink([0x85, 1, 0, 0xa0, 0x80, 0xf6])), 'missingField');
+  // a bad entry is reported before a missing item field
+  assert.equal(codeOf(tagLink([0x85, 1, 0, 0xa0, 0x81, 0x80, 0xf6])), 'badCBOR');
+});
+
+test('path and fragment are percent-decoded like URLComponents', () => {
+  const frag = vectors[0].url.split('#')[1];
+  assert.equal(parseLogURL(`https://nfc.cool/%6Cog/#${frag}`).record.item.name, 'Ladder 3');
+  assert.equal(parseLogURL(`https://nfc.cool/log/#${frag.replace(/^g/, '%67')}`).record.item.name, 'Ladder 3');
+  assert.equal(codeOf('https://nfc.cool/%zz/#AAAA'), 'notATagLogURL');
+  assert.equal(codeOf('https://nfc.cool/log/#AB%4'), 'badBase64');
+  assert.equal(codeOf('https://nfc.cool/log/#%41%'), 'badBase64');
+  assert.equal(codeOf('https://nfc.cool/log/#%21%21%21'), 'badBase64');
+  assert.equal(codeOf('https://nfc.cool/log/#%E2%82'), 'notATagLogURL');
+});

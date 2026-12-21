@@ -61,18 +61,26 @@ const array = (v) => {
 };
 const optional = (map, key, read) => (map.has(key) ? read(map.get(key)) : null);
 
+// Fields are read in the order the Swift reference reads them, so a record with several defects gives
+// the same error code on both sides: a missing or mistyped name, then type, then the optional keys.
 function parseItem(v) {
   if (!(v instanceof Map)) throw bad();
-  if (!v.has(1) || !v.has(2)) throw new LogError('missingField');
+  const required = (key, read) => {
+    if (!v.has(key)) throw new LogError('missingField');
+    return read(v.get(key));
+  };
+  const name = required(1, text);
+  const type = required(2, (x) => uint(x, MAX_BYTE));
   return {
-    name: text(v.get(1)),
-    type: uint(v.get(2), MAX_BYTE),
+    name,
+    type,
     serial: optional(v, 3, text),
     company: optional(v, 4, text),
-    makeModel: optional(v, 6, text),
     intervalMonths: optional(v, 5, (x) => uint(x, MAX_BYTE)),
-    // An unknown unit (written by a newer app) is kept as its raw number; the page shows no unit for it.
-    readingUnit: optional(v, 7, (x) => uint(x, Number.MAX_SAFE_INTEGER)),
+    makeModel: optional(v, 6, text),
+    // An unknown unit (written by a newer app) is kept as its raw number (a byte, like the app's own);
+    // the page shows no unit for it.
+    readingUnit: optional(v, 7, (x) => uint(x, MAX_BYTE)),
   };
 }
 
@@ -114,14 +122,18 @@ function parseBody(bodyBytes, signature) {
   const templateNumber = uint(body[0], MAX_BYTE);
   if (templateNumber !== 1 && templateNumber !== 2) throw bad();
   const template = templateNumber === 1 ? 'inspection' : 'service';
-  const flags = uint(body[1]);
+  // Flags are read uncapped, like Swift (a value above 2^53 loses precision here and is badCBOR instead).
+  const flags = uint(body[1], Number.MAX_SAFE_INTEGER);
+  const entries = array(body[3]).map((e) => parseEntry(e, template));
+  const summary = parseSummary(body[4]);
+  const item = parseItem(body[2]); // last, as in the Swift reader
   return {
     template,
-    private: (flags & 1) !== 0,
-    fullPolicy: (flags & 2) !== 0 ? 'drop' : 'rollUp',
-    item: parseItem(body[2]),
-    entries: array(body[3]).map((e) => parseEntry(e, template)),
-    summary: parseSummary(body[4]),
+    private: (flags % 2) === 1,
+    fullPolicy: Math.floor(flags / 2) % 2 === 1 ? 'drop' : 'rollUp',
+    item,
+    entries,
+    summary,
     signature,
   };
 }
@@ -146,6 +158,18 @@ function parseTag(tagBytes) {
   return { bodyBytes, record: parseBody(bodyBytes, signature) };
 }
 
+// Swift's URLComponents hands back the path and fragment percent-decoded, so the link is read the same
+// way. One malformed escape (a % not followed by two hex digits) leaves the whole text as written, and
+// escapes that do not decode to UTF-8 give null (Swift has no fragment then).
+function percentDecode(s) {
+  if (!s.includes('%') || /%(?![0-9A-Fa-f]{2})/.test(s)) return s;
+  try {
+    return decodeURIComponent(s);
+  } catch {
+    return null;
+  }
+}
+
 function linkParts(href) {
   let url;
   try {
@@ -153,11 +177,11 @@ function linkParts(href) {
   } catch {
     throw new LogError('notATagLogURL');
   }
-  const path = url.pathname;
+  const path = percentDecode(url.pathname);
   if (url.protocol !== 'https:' || url.hostname.toLowerCase() !== 'nfc.cool') throw new LogError('notATagLogURL');
-  if (path !== '/log' && path !== '/log/') throw new LogError('notATagLogURL');
-  const fragment = url.hash.slice(1);
-  if (fragment === '') throw new LogError('notATagLogURL');
+  if (path === null || (path !== '/log' && path !== '/log/')) throw new LogError('notATagLogURL');
+  const fragment = percentDecode(url.hash.slice(1));
+  if (fragment === null || fragment === '') throw new LogError('notATagLogURL');
   // On an NTAG 424 DNA the query carries the SUN (picc_data, cmac). It is ignored apart from this flag.
   return { fragment, sun: url.searchParams.has('picc_data') };
 }
