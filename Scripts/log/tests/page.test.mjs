@@ -151,7 +151,7 @@ test('status: next check, due soon, overdue, out of service', async () => {
   assert.deepEqual(chip(at(due.getUTCFullYear(), due.getUTCMonth() + 1, due.getUTCDate() - 3)).slice(0, 2), ['warn', 'dueSoon']);
   const overdue = chip(at(due.getUTCFullYear(), due.getUTCMonth() + 2, 1));
   assert.deepEqual(overdue.slice(0, 2), ['bad', 'overdue']);
-  assert.match(overdue[2], /^Overdue since /);
+  assert.match(overdue[2], /^Overdue, was due /);
   const out = await page('inspection-rolled-up');
   assert.match(out, /data-status="outOfService">Out of service</);
 });
@@ -308,16 +308,16 @@ test('join page: the sentence and store links in every language, the incomplete 
   assert.equal(en.joinText, 'This is an access link for NFC.cool Tools. Open it on the iPhone where Tools is installed.');
   assert.equal(en.joinIncomplete, 'This access link is incomplete. Ask for a new one.');
   for (const lang of LANGUAGES) {
-    const full = joinHTML(lang, 'desktop', true);
+    const full = joinHTML(lang, true);
     assert.ok(full.includes(escapeHTML(STRINGS[lang].joinText)), lang);
     assert.ok(!full.includes('role="alert"'));
-    assert.ok(full.includes(`ct=web-log-${lang}`) && full.includes(`utm_campaign=web-log-${lang}`));
-    const empty = joinHTML(lang, 'desktop', false);
+    assert.ok(full.includes(`ct=web-log-${lang}`));
+    const empty = joinHTML(lang, false);
     assert.ok(empty.includes(escapeHTML(STRINGS[lang].joinIncomplete)) && empty.includes('role="alert"'), lang);
     assert.ok(!empty.includes(escapeHTML(STRINGS[lang].joinText)));
   }
-  const ios = joinHTML('en', 'ios', true);
-  assert.ok(ios.includes('apps.apple.com') && !ios.includes('android.nfc.cool'));
+  // The link is for the iPhone app: the App Store only, never Google Play.
+  assert.ok(joinHTML('en', true).includes('apps.apple.com') && !joinHTML('en', true).includes('android.nfc.cool'));
 });
 
 // ---- Routing and the built site ----
@@ -360,4 +360,27 @@ test('built site: both pages exist, are noindex, and stay out of sitemap.xml and
   for (const f of readdirSync(new URL('.', site)).filter((n) => /^sitemap.*\.xml$/.test(n))) {
     assert.ok(!/\/log\//.test(at(f)), `${f} lists /log/`);
   }
+});
+
+test('empty item fields (only invisible characters) are left out of the facts', () => {
+  const parsed = parseLogURL(vector('golden-inspection').url);
+  const blank = structuredClone(parsed);
+  blank.record.item.serial = '\u200B\u202E';
+  blank.record.item.company = '  ';
+  blank.record.item.makeModel = 'Acme';
+  const html = renderHTML({ parsed: blank }, null, NOW, 'en');
+  assert.ok(!html.includes('<dt>Serial</dt>') && !html.includes('<dt>Company</dt>'));
+  assert.ok(html.includes('<dt>Make and Model</dt>'));
+});
+
+test('Arabic dates and numbers use Eastern Arabic digits, others do not', async () => {
+  const ar = await page('inspection-rolled-up', 'ar');
+  assert.match(ar, /[\u0660-\u0669]/);
+  assert.ok(!/<time[^>]*>[^<]*[0-9]/.test(ar.replace(/datetime="[^"]*"/g, '')));
+  assert.ok(!/[\u0660-\u0669]/.test(await page('inspection-rolled-up', 'en')));
+});
+
+test('overdue says the due date, in every language', () => {
+  assert.equal(STRINGS.en.statusOverdue, 'Overdue, was due {date}');
+  for (const lang of LANGUAGES) assert.ok(!/since|seit|desde|depuis/.test(STRINGS[lang].statusOverdue) || lang === 'en', lang);
 });

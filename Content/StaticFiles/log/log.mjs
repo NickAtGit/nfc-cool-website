@@ -51,7 +51,8 @@ function fill(template, values = {}) {
 // ---- Numbers and dates ----
 
 function formatters(lang) {
-  const locale = INTL_LOCALE[lang] || 'en-US';
+  // Arabic: Eastern Arabic digits, like the rest of the site's Arabic pages.
+  const locale = lang === 'ar' ? 'ar-u-nu-arab' : INTL_LOCALE[lang] || 'en-US';
   const tryMake = (make) => {
     try {
       return make();
@@ -103,8 +104,12 @@ export function header(title) {
   );
 }
 
+export function appStoreButton(lang) {
+  return `<a class="store-link" href="${escapeHTML(APP_STORE + lang)}" rel="noopener">App Store</a>`;
+}
+
 export function storeButtons(lang, platform) {
-  const ios = `<a class="store-link" href="${escapeHTML(APP_STORE + lang)}" rel="noopener">App Store</a>`;
+  const ios = appStoreButton(lang);
   const android = `<a class="store-link" href="${escapeHTML(ANDROID + lang)}" rel="noopener">Google Play</a>`;
   return platform === 'ios' ? ios : platform === 'android' ? android : ios + android;
 }
@@ -166,9 +171,12 @@ function itemHTML(t, f, record, today) {
   const types = template === 'inspection' ? t.inspectionTypes : t.serviceTypes;
   const facts = [];
   const fact = (label, valueHTML) => facts.push(`<div><dt>${escapeHTML(label)}</dt><dd>${valueHTML}</dd></div>`);
-  if (item.serial !== null) fact(t.serial, tagText(item.serial));
-  if (item.company !== null) fact(t.company, tagText(item.company));
-  if (item.makeModel !== null) fact(t.makeModel, tagText(item.makeModel));
+  // A field that is empty once cleaned (only invisible characters) is left out, like the app's PDF does.
+  const text = (s) => (s !== null && cleanTagText(s) !== '' ? tagText(s) : null);
+  for (const [label, value] of [[t.serial, item.serial], [t.company, item.company], [t.makeModel, item.makeModel]]) {
+    const html = text(value);
+    if (html !== null) fact(label, html);
+  }
   if (item.intervalMonths !== null) fact(t.interval, escapeHTML(f.months(item.intervalMonths)));
   return (
     '<section class="log-item">' +
@@ -319,7 +327,8 @@ export async function render(root, href, now, lang) {
     // Saved while the trust line still says "Checking the signature", the PDF would keep that line:
     // print once the check has finished (and the page shows its answer).
     if (save) save.addEventListener('click', async () => {
-      await checked;
+      // Never let a stuck check hold the print back for long.
+      await Promise.race([checked, new Promise((resolve) => setTimeout(resolve, 3000))]);
       doc.defaultView.print();
     });
   };

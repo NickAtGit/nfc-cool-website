@@ -116,11 +116,6 @@ jobs:
       - name: Tools tests
         run: node --test Scripts/tools/tests/*.test.mjs
 
-      # The Tag Log viewer (/log/ and /log/join/): decoder vectors, signature check,
-      # the pages' head rules and that the fragment never leaves the browser.
-      - name: Tag Log tests
-        run: node --test "Scripts/log/tests/*.test.mjs"
-
       # Single authoritative build. The previous `|| swift run -c release`
       # fallback silently masked debug-build failures behind a second build.
       - name: Build site
@@ -138,6 +133,11 @@ jobs:
       # page is dated, and store links carry the page's own campaign id.
       - name: Alternatives pages tests
         run: node --test "Scripts/alternatives/tests/*.test.mjs"
+
+      # The Tag Log viewer (/log/ and /log/join/): decoder vectors, signature check,
+      # the pages' head rules (on the built pages too, so after the build) and that the fragment never leaves the browser.
+      - name: Tag Log tests
+        run: node --test "Scripts/log/tests/*.test.mjs"
 
       # Compares the built pages with the fingerprints the live site published on
       # its last deploy, and adds the new fingerprints to _Site for the next one.
