@@ -1,0 +1,900 @@
+[
+  {
+    "expect" : {
+      "bodyHex" : "850100a501684c61646465722033020103664c2d30303432046441434d45050c82831909f2624e530084190a00624e53016a52756e67206c6f6f7365f6",
+      "entries" : [
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : null,
+          "outcome" : 0,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2560,
+          "note" : "Rung loose",
+          "outcome" : 1,
+          "reading" : null
+        }
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : "ACME",
+        "intervalMonths" : 12,
+        "makeModel" : null,
+        "name" : "Ladder 3",
+        "readingUnit" : null,
+        "serial" : "L-0042",
+        "type" : 1
+      },
+      "private" : false,
+      "signature" : "open",
+      "summary" : null,
+      "template" : "inspection"
+    },
+    "name" : "golden-inspection",
+    "url" : "https://nfc.cool/log/#gwFYPYUBAKUBaExhZGRlciAzAgEDZkwtMDA0MgRkQUNNRQUMgoMZCfJiTlMAhBkKAGJOUwFqUnVuZyBsb29zZfb2"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850203a6016443756265020203665743553132330506066e43756265204b6174686d616e6475070082841909c46942696b652053686f70001904d2851909f2624e5302f665436861696e841907d019096003820201",
+      "entries" : [
+        {
+          "by" : "Bike Shop",
+          "day" : 2500,
+          "note" : null,
+          "outcome" : 0,
+          "reading" : 1234
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Chain",
+          "outcome" : 2,
+          "reading" : null
+        }
+      ],
+      "fullPolicy" : "drop",
+      "item" : {
+        "company" : null,
+        "intervalMonths" : 6,
+        "makeModel" : "Cube Kathmandu",
+        "name" : "Cube",
+        "readingUnit" : 0,
+        "serial" : "WCU123",
+        "type" : 2
+      },
+      "private" : true,
+      "signature" : "invalid",
+      "signerName" : "ACME",
+      "summary" : {
+        "count" : 3,
+        "from" : 2000,
+        "outcomeCounts" : [
+          2,
+          1
+        ],
+        "to" : 2400
+      },
+      "template" : "service"
+    },
+    "name" : "golden-service-fake-signature",
+    "url" : "https://nfc.cool/log/#gwFYVYUCA6YBZEN1YmUCAgNmV0NVMTIzBQYGbkN1YmUgS2F0aG1hbmR1BwCChBkJxGlCaWtlIFNob3AAGQTShRkJ8mJOUwL2ZUNoYWluhBkH0BkJYAOCAgGDZEFDTUVYIQIREREREREREREREREREREREREREREREREREREREREREVhAIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIg"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850100a5016f457874696e6775697368657220413102030366534e2d30303104675361666520436f050c82831909f2624e530084190a28624142016d5365616c207265706c61636564f6",
+      "entries" : [
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : null,
+          "outcome" : 0,
+          "reading" : null
+        },
+        {
+          "by" : "AB",
+          "day" : 2600,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        }
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : "Safe Co",
+        "intervalMonths" : 12,
+        "makeModel" : null,
+        "name" : "Extinguisher A1",
+        "readingUnit" : null,
+        "serial" : "SN-001",
+        "type" : 3
+      },
+      "private" : false,
+      "signature" : "open",
+      "summary" : null,
+      "template" : "inspection"
+    },
+    "name" : "inspection-public",
+    "url" : "https://nfc.cool/log/#gwFYSoUBAKUBb0V4dGluZ3Vpc2hlciBBMQIDA2ZTTi0wMDEEZ1NhZmUgQ28FDIKDGQnyYk5TAIQZCihiQUIBbVNlYWwgcmVwbGFjZWT29g"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850201a4016442696b650201066643616e796f6e070081841909f2624d65001904b0f6",
+      "entries" : [
+        {
+          "by" : "Me",
+          "day" : 2546,
+          "note" : null,
+          "outcome" : 0,
+          "reading" : 1200
+        }
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : null,
+        "intervalMonths" : null,
+        "makeModel" : "Canyon",
+        "name" : "Bike",
+        "readingUnit" : 0,
+        "serial" : null,
+        "type" : 1
+      },
+      "private" : true,
+      "signature" : "unsigned",
+      "summary" : null,
+      "template" : "service"
+    },
+    "name" : "service-private-unsigned-213",
+    "url" : "https://nfc.cool/log/#gwFYI4UCAaQBZEJpa2UCAQZmQ2FueW9uBwCBhBkJ8mJNZQAZBLD29g"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850201a6016442696b650201036557423132330506066c43616e796f6e20477261696c070083841907d06453686f70001904b0851908346453686f7001f67827e38381e382a7e383bce383b3e4baa4e68f9be381a8e38396e383ace383bce382ade8aabfe695b4851909f2624d65021a00011170704b657474652067657765636873656c74f6",
+      "entries" : [
+        {
+          "by" : "Shop",
+          "day" : 2000,
+          "note" : null,
+          "outcome" : 0,
+          "reading" : 1200
+        },
+        {
+          "by" : "Shop",
+          "day" : 2100,
+          "note" : "チェーン交換とブレーキ調整",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "Me",
+          "day" : 2546,
+          "note" : "Kette gewechselt",
+          "outcome" : 2,
+          "reading" : 70000
+        }
+      ],
+      "fingerprint" : "DBDB-99C6-4B3D-511F",
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : null,
+        "intervalMonths" : 6,
+        "makeModel" : "Canyon Grail",
+        "name" : "Bike",
+        "readingUnit" : 0,
+        "serial" : "WB123",
+        "type" : 1
+      },
+      "private" : true,
+      "signature" : "valid",
+      "signerName" : "Nico",
+      "summary" : null,
+      "template" : "service"
+    },
+    "name" : "service-private-signed-216-japanese",
+    "url" : "https://nfc.cool/log/#gwFYhoUCAaYBZEJpa2UCAQNlV0IxMjMFBgZsQ2FueW9uIEdyYWlsBwCDhBkH0GRTaG9wABkEsIUZCDRkU2hvcAH2eCfjg4Hjgqfjg7zjg7PkuqTmj5vjgajjg5bjg6zjg7zjgq3oqr_mlbSFGQnyYk1lAhoAARFwcEtldHRlIGdld2VjaHNlbHT2g2ROaWNvWCECb_A7lJJBzh2t1DUZ5pYOCoW0GmmgXDKBA6orzhWUyhZYQDFPJnOwLh8X8ALxp3zilBQzrLOn3tqzVYqb28fQzPbdc5X8XBy5g60p4scn58Scor1vnanzVWeMSQAXYQBdosQ"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850103a5016f457874696e6775697368657220413102030366534e2d30303104675361666520436f050c82831909f2624e530084190a28624142016d5365616c207365706c61636564f6",
+      "entries" : [
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : null,
+          "outcome" : 0,
+          "reading" : null
+        },
+        {
+          "by" : "AB",
+          "day" : 2600,
+          "note" : "Seal seplaced",
+          "outcome" : 1,
+          "reading" : null
+        }
+      ],
+      "fullPolicy" : "drop",
+      "item" : {
+        "company" : "Safe Co",
+        "intervalMonths" : 12,
+        "makeModel" : null,
+        "name" : "Extinguisher A1",
+        "readingUnit" : null,
+        "serial" : "SN-001",
+        "type" : 3
+      },
+      "private" : true,
+      "signature" : "invalid",
+      "signerName" : "Safe Co",
+      "summary" : null,
+      "template" : "inspection"
+    },
+    "name" : "inspection-signed-tampered",
+    "url" : "https://nfc.cool/log/#gwFYSoUBA6UBb0V4dGluZ3Vpc2hlciBBMQIDA2ZTTi0wMDEEZ1NhZmUgQ28FDIKDGQnyYk5TAIQZCihiQUIBbVNlYWwgc2VwbGFjZWT2g2dTYWZlIENvWCECb_A7lJJBzh2t1DUZ5pYOCoW0GmmgXDKBA6orzhWUyhZYQHs_NW80Oi7Tsd9qOMKcm2zu5lYOZi0KRiiNllE3iLANnrPidicSxDkXdmV6tkrjgdDnpjSLV6cVv5rY-A9Pgy0"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850100a5016f457874696e6775697368657220413102030366534e2d30303104675361666520436f050c81841909f2624e53026c5072657373757265206c6f778419076c1909c4182883181e0802",
+      "entries" : [
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Pressure low",
+          "outcome" : 2,
+          "reading" : null
+        }
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : "Safe Co",
+        "intervalMonths" : 12,
+        "makeModel" : null,
+        "name" : "Extinguisher A1",
+        "readingUnit" : null,
+        "serial" : "SN-001",
+        "type" : 3
+      },
+      "private" : false,
+      "signature" : "open",
+      "summary" : {
+        "count" : 40,
+        "from" : 1900,
+        "outcomeCounts" : [
+          30,
+          8,
+          2
+        ],
+        "to" : 2500
+      },
+      "template" : "inspection"
+    },
+    "name" : "inspection-rolled-up",
+    "url" : "https://nfc.cool/log/#gwFYToUBAKUBb0V4dGluZ3Vpc2hlciBBMQIDA2ZTTi0wMDEEZ1NhZmUgQ28FDIGEGQnyYk5TAmxQcmVzc3VyZSBsb3eEGQdsGQnEGCiDGB4IAvY"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850202a6016442696b650201036557423132330506066c43616e796f6e20477261696c070083841907d06453686f70001904b0851908346453686f7001f66a4272616b652070616473851909f2624d65021a00011170704b657474652067657765636873656c74f6",
+      "entries" : [
+        {
+          "by" : "Shop",
+          "day" : 2000,
+          "note" : null,
+          "outcome" : 0,
+          "reading" : 1200
+        },
+        {
+          "by" : "Shop",
+          "day" : 2100,
+          "note" : "Brake pads",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "Me",
+          "day" : 2546,
+          "note" : "Kette gewechselt",
+          "outcome" : 2,
+          "reading" : 70000
+        }
+      ],
+      "fullPolicy" : "drop",
+      "item" : {
+        "company" : null,
+        "intervalMonths" : 6,
+        "makeModel" : "Canyon Grail",
+        "name" : "Bike",
+        "readingUnit" : 0,
+        "serial" : "WB123",
+        "type" : 1
+      },
+      "private" : false,
+      "signature" : "open",
+      "summary" : null,
+      "template" : "service"
+    },
+    "name" : "service-dropped",
+    "url" : "https://nfc.cool/log/#gwFYaIUCAqYBZEJpa2UCAQNlV0IxMjMFBgZsQ2FueW9uIEdyYWlsBwCDhBkH0GRTaG9wABkEsIUZCDRkU2hvcAH2akJyYWtlIHBhZHOFGQnyYk1lAhoAARFwcEtldHRlIGdld2VjaHNlbHT29g"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850200a3016356616e0202070081841909f2624d65001a00015f90f6",
+      "entries" : [
+        {
+          "by" : "Me",
+          "day" : 2546,
+          "note" : null,
+          "outcome" : 0,
+          "reading" : 90000
+        }
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : null,
+        "intervalMonths" : null,
+        "makeModel" : null,
+        "name" : "Van",
+        "readingUnit" : 0,
+        "serial" : null,
+        "type" : 2
+      },
+      "private" : false,
+      "signature" : "open",
+      "summary" : null,
+      "template" : "service"
+    },
+    "name" : "ntag424-sun-query",
+    "url" : "https://nfc.cool/log/?picc_data=EF963FF7828658A599F3041510671E88&cmac=94EED9EE65337086#gwFYHIUCAKMBY1ZhbgICBwCBhBkJ8mJNZQAaAAFfkPb2"
+  },
+  {
+    "expect" : {
+      "error" : "notATagLogURL"
+    },
+    "name" : "foreign-nfc-cool-root",
+    "url" : "https://nfc.cool/"
+  },
+  {
+    "expect" : {
+      "error" : "notATagLogURL"
+    },
+    "name" : "foreign-other-host",
+    "url" : "https://example.com/log/#AAAA"
+  },
+  {
+    "expect" : {
+      "error" : "notATagLogURL"
+    },
+    "name" : "foreign-no-fragment",
+    "url" : "https://nfc.cool/log/"
+  },
+  {
+    "expect" : {
+      "error" : "badBase64"
+    },
+    "name" : "bad-base64-characters",
+    "url" : "https://nfc.cool/log/#!!!"
+  },
+  {
+    "expect" : {
+      "error" : "badBase64"
+    },
+    "name" : "bad-base64-length",
+    "url" : "https://nfc.cool/log/#A"
+  },
+  {
+    "expect" : {
+      "error" : "unsupportedVersion"
+    },
+    "name" : "unsupported-version",
+    "url" : "https://nfc.cool/log/#gwJA9g"
+  },
+  {
+    "expect" : {
+      "error" : "badCBOR"
+    },
+    "name" : "bad-cbor-random",
+    "url" : "https://nfc.cool/log/#_xN3AKs"
+  },
+  {
+    "expect" : {
+      "error" : "badCBOR"
+    },
+    "name" : "bad-cbor-truncated",
+    "url" : "https://nfc.cool/log/#gwFYPYUBAKUBaExhZGRlciAzAgEDZkwtMDA0MgRkQUNNRQUMgoMZCfJiTlMAhBkKAGJOUwFqUnVuZyA"
+  },
+  {
+    "expect" : {
+      "error" : "badCBOR"
+    },
+    "name" : "bad-cbor-trailing-bytes",
+    "url" : "https://nfc.cool/log/#gwFYPYUBAKUBaExhZGRlciAzAgEDZkwtMDA0MgRkQUNNRQUMgoMZCfJiTlMAhBkKAGJOUwFqUnVuZyBsb29zZfb2AA"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850100a5016f457874696e6775697368657220413102030366534e2d30303104675361666520436f050c981b841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564841909f2624e53016d5365616c207265706c61636564f6",
+      "entries" : [
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : "Seal replaced",
+          "outcome" : 1,
+          "reading" : null
+        }
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : "Safe Co",
+        "intervalMonths" : 12,
+        "makeModel" : null,
+        "name" : "Extinguisher A1",
+        "readingUnit" : null,
+        "serial" : "SN-001",
+        "type" : 3
+      },
+      "private" : false,
+      "signature" : "open",
+      "summary" : null,
+      "template" : "inspection"
+    },
+    "name" : "capacity-216-exactly-full",
+    "url" : "https://nfc.cool/log/#gwFZAn-FAQClAW9FeHRpbmd1aXNoZXIgQTECAwNmU04tMDAxBGdTYWZlIENvBQyYG4QZCfJiTlMBbVNlYWwgcmVwbGFjZWSEGQnyYk5TAW1TZWFsIHJlcGxhY2VkhBkJ8mJOUwFtU2VhbCByZXBsYWNlZIQZCfJiTlMBbVNlYWwgcmVwbGFjZWSEGQnyYk5TAW1TZWFsIHJlcGxhY2VkhBkJ8mJOUwFtU2VhbCByZXBsYWNlZIQZCfJiTlMBbVNlYWwgcmVwbGFjZWSEGQnyYk5TAW1TZWFsIHJlcGxhY2VkhBkJ8mJOUwFtU2VhbCByZXBsYWNlZIQZCfJiTlMBbVNlYWwgcmVwbGFjZWSEGQnyYk5TAW1TZWFsIHJlcGxhY2VkhBkJ8mJOUwFtU2VhbCByZXBsYWNlZIQZCfJiTlMBbVNlYWwgcmVwbGFjZWSEGQnyYk5TAW1TZWFsIHJlcGxhY2VkhBkJ8mJOUwFtU2VhbCByZXBsYWNlZIQZCfJiTlMBbVNlYWwgcmVwbGFjZWSEGQnyYk5TAW1TZWFsIHJlcGxhY2VkhBkJ8mJOUwFtU2VhbCByZXBsYWNlZIQZCfJiTlMBbVNlYWwgcmVwbGFjZWSEGQnyYk5TAW1TZWFsIHJlcGxhY2VkhBkJ8mJOUwFtU2VhbCByZXBsYWNlZIQZCfJiTlMBbVNlYWwgcmVwbGFjZWSEGQnyYk5TAW1TZWFsIHJlcGxhY2VkhBkJ8mJOUwFtU2VhbCByZXBsYWNlZIQZCfJiTlMBbVNlYWwgcmVwbGFjZWSEGQnyYk5TAW1TZWFsIHJlcGxhY2VkhBkJ8mJOUwFtU2VhbCByZXBsYWNlZPb2"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850100a501684c61646465722033020103664c2d30303432046441434d45050c82831909f2624e530084190a00624e53016a52756e67206c6f6f7365f6",
+      "entries" : [
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : null,
+          "outcome" : 0,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2560,
+          "note" : "Rung loose",
+          "outcome" : 1,
+          "reading" : null
+        }
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : "ACME",
+        "intervalMonths" : 12,
+        "makeModel" : null,
+        "name" : "Ladder 3",
+        "readingUnit" : null,
+        "serial" : "L-0042",
+        "type" : 1
+      },
+      "private" : false,
+      "signature" : "open",
+      "summary" : null,
+      "template" : "inspection"
+    },
+    "name" : "host-uppercase",
+    "url" : "https://NFC.COOL/log/#gwFYPYUBAKUBaExhZGRlciAzAgEDZkwtMDA0MgRkQUNNRQUMgoMZCfJiTlMAhBkKAGJOUwFqUnVuZyBsb29zZfb2"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850100a501684c61646465722033020103664c2d30303432046441434d45050c82831909f2624e530084190a00624e53016a52756e67206c6f6f7365f6",
+      "entries" : [
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : null,
+          "outcome" : 0,
+          "reading" : null
+        },
+        {
+          "by" : "NS",
+          "day" : 2560,
+          "note" : "Rung loose",
+          "outcome" : 1,
+          "reading" : null
+        }
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : "ACME",
+        "intervalMonths" : 12,
+        "makeModel" : null,
+        "name" : "Ladder 3",
+        "readingUnit" : null,
+        "serial" : "L-0042",
+        "type" : 1
+      },
+      "private" : false,
+      "signature" : "open",
+      "summary" : null,
+      "template" : "inspection"
+    },
+    "name" : "path-without-trailing-slash",
+    "url" : "https://nfc.cool/log#gwFYPYUBAKUBaExhZGRlciAzAgEDZkwtMDA0MgRkQUNNRQUMgoMZCfJiTlMAhBkKAGJOUwFqUnVuZyBsb29zZfb2"
+  },
+  {
+    "expect" : {
+      "error" : "badCBOR"
+    },
+    "name" : "bad-cbor-duplicate-map-key",
+    "url" : "https://nfc.cool/log/#gwFXhQEAowFmTGFkZGVyAWVPdGhlcgIBgPb2"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850100a301664c6164646572020118637366726f6d2061206e657765722077726974657280f6",
+      "entries" : [
+
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : null,
+        "intervalMonths" : null,
+        "makeModel" : null,
+        "name" : "Ladder",
+        "readingUnit" : null,
+        "serial" : null,
+        "type" : 1
+      },
+      "private" : false,
+      "signature" : "open",
+      "summary" : null,
+      "template" : "inspection"
+    },
+    "name" : "unknown-item-key-ignored",
+    "url" : "https://nfc.cool/log/#gwFYJoUBAKMBZkxhZGRlcgIBGGNzZnJvbSBhIG5ld2VyIHdyaXRlcoD29g"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850105a201664c6164646572020180f6",
+      "entries" : [
+
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : null,
+        "intervalMonths" : null,
+        "makeModel" : null,
+        "name" : "Ladder",
+        "readingUnit" : null,
+        "serial" : null,
+        "type" : 1
+      },
+      "private" : true,
+      "signature" : "unsigned",
+      "summary" : null,
+      "template" : "inspection"
+    },
+    "name" : "unknown-flag-bit-ignored",
+    "url" : "https://nfc.cool/log/#gwFQhQEFogFmTGFkZGVyAgGA9vY"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "85180100a201664c6164646572020181831a000009f2624e5300f6",
+      "entries" : [
+        {
+          "by" : "NS",
+          "day" : 2546,
+          "note" : null,
+          "outcome" : 0,
+          "reading" : null
+        }
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : null,
+        "intervalMonths" : null,
+        "makeModel" : null,
+        "name" : "Ladder",
+        "readingUnit" : null,
+        "serial" : null,
+        "type" : 1
+      },
+      "private" : false,
+      "signature" : "open",
+      "summary" : null,
+      "template" : "inspection"
+    },
+    "name" : "non-minimal-heads-accepted",
+    "url" : "https://nfc.cool/log/#gwFYG4UYAQCiAWZMYWRkZXICAYGDGgAACfJiTlMA9vY"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850100a2020101664c616464657280f6",
+      "entries" : [
+
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : null,
+        "intervalMonths" : null,
+        "makeModel" : null,
+        "name" : "Ladder",
+        "readingUnit" : null,
+        "serial" : null,
+        "type" : 1
+      },
+      "private" : false,
+      "signature" : "open",
+      "summary" : null,
+      "template" : "inspection"
+    },
+    "name" : "unsorted-map-keys-accepted",
+    "url" : "https://nfc.cool/log/#gwFQhQEAogIBAWZMYWRkZXKA9vY"
+  },
+  {
+    "expect" : {
+      "error" : "missingField"
+    },
+    "name" : "missing-field-item-name",
+    "url" : "https://nfc.cool/log/#gwFIhQEAoQIBgPb2"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850200a3016356616e0202070981841909f2624d65001a00015f90f6",
+      "entries" : [
+        {
+          "by" : "Me",
+          "day" : 2546,
+          "note" : null,
+          "outcome" : 0,
+          "reading" : 90000
+        }
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : null,
+        "intervalMonths" : null,
+        "makeModel" : null,
+        "name" : "Van",
+        "readingUnit" : 9,
+        "serial" : null,
+        "type" : 2
+      },
+      "private" : false,
+      "signature" : "open",
+      "summary" : null,
+      "template" : "service"
+    },
+    "name" : "unknown-reading-unit-kept",
+    "url" : "https://nfc.cool/log/#gwFYHIUCAKMBY1ZhbgICBwmBhBkJ8mJNZQAaAAFfkPb2"
+  },
+  {
+    "expect" : {
+      "error" : "unsupportedVersion"
+    },
+    "name" : "unsupported-version-2-four-elements",
+    "url" : "https://nfc.cool/log/#hAJA9gA"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850101a201664c6164646572020180f6",
+      "entries" : [
+
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : null,
+        "intervalMonths" : null,
+        "makeModel" : null,
+        "name" : "Ladder",
+        "readingUnit" : null,
+        "serial" : null,
+        "type" : 1
+      },
+      "private" : true,
+      "signature" : "invalid",
+      "signerName" : "NNNNNNNNNNNNNNNNNNNNNNNNN",
+      "summary" : null,
+      "template" : "inspection"
+    },
+    "name" : "signer-name-25-bytes-invalid",
+    "url" : "https://nfc.cool/log/#gwFQhQEBogFmTGFkZGVyAgGA9oN4GU5OTk5OTk5OTk5OTk5OTk5OTk5OTk5OTk5YIQJv8DuUkkHOHa3UNRnmlg4KhbQaaaBcMoEDqivOFZTKFlhAIgo_UI3aFiDYkrTYzG6_fcqAoQ1S3pEW9C-74WFKYQYMwyQBj-b0k50i3eAeTEMwelFBupbY_gRbigWpNuJerw"
+  },
+  {
+    "expect" : {
+      "bodyHex" : "850100a201664c6164646572020180f6",
+      "entries" : [
+
+      ],
+      "fullPolicy" : "rollUp",
+      "item" : {
+        "company" : null,
+        "intervalMonths" : null,
+        "makeModel" : null,
+        "name" : "Ladder",
+        "readingUnit" : null,
+        "serial" : null,
+        "type" : 1
+      },
+      "private" : false,
+      "signature" : "open",
+      "summary" : null,
+      "template" : "inspection"
+    },
+    "name" : "public-record-with-valid-signature-open",
+    "url" : "https://nfc.cool/log/#gwFQhQEAogFmTGFkZGVyAgGA9oNnU2FmZSBDb1ghAm_wO5SSQc4drdQ1GeaWDgqFtBppoFwygQOqK84VlMoWWEBXP38jnj3qye6r1xBE4jb2G7ZRFO7OdSfBUjJ2540rB7c9_JpEmhGn44Lq53qWCA-tEcnQvApEzqg74EU5lzK2"
+  }
+]
