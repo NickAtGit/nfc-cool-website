@@ -1,0 +1,252 @@
+// The viewer page: its head (standalone, noindex, the Smart App Banner), what it may load or send,
+// and what renderHTML draws for the engine's vectors: trust line, status, entries, error state, and
+// tag text that cannot inject markup or reorder a line.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { parseLogURL, dateToDay } from '../../../Content/StaticFiles/log/record.mjs';
+import { verifyRecord } from '../../../Content/StaticFiles/log/verify.mjs';
+import { renderHTML, pageTitle, cleanTagText, escapeHTML } from '../../../Content/StaticFiles/log/log.mjs';
+import { STRINGS, LANGUAGES } from '../../../Content/StaticFiles/log/strings.mjs';
+
+const dir = new URL('../../../Content/StaticFiles/log/', import.meta.url);
+const read = (name) => readFileSync(new URL(name, dir), 'utf8');
+const vectors = JSON.parse(readFileSync(new URL('./vectors.json', import.meta.url), 'utf8'));
+const vector = (name) => vectors.find((v) => v.name === name);
+const en = STRINGS.en;
+// A fixed "now": 2027-03-01 noon, local time.
+const NOW = new Date(2027, 2, 1, 12, 0);
+
+const section = (html, cls) => {
+  const start = html.indexOf(`<section class="${cls}`);
+  assert.ok(start >= 0, `has section ${cls}`);
+  return html.slice(start, html.indexOf('</section>', start));
+};
+
+async function page(name, lang = 'en', platform = 'desktop') {
+  const parsed = parseLogURL(vector(name).url);
+  return renderHTML({ parsed }, await verifyRecord(parsed), NOW, lang, platform);
+}
+
+// ---- The static page ----
+
+test('index.html: standalone head, noindex, the Smart App Banner by hand', () => {
+  const html = read('index.html');
+  assert.ok(html.includes('<head data-standalone>'));
+  assert.ok(!/<head>/i.test(html), 'no bare head tag (the site processors would inject into it)');
+  assert.match(html, /<meta name="robots" content="noindex, nofollow">/);
+  assert.match(html, /<meta name="apple-itunes-app" content="app-id=1249686798">/);
+  assert.match(html, /<main id="log"/);
+});
+
+test('nothing under /log/ sends anything anywhere', () => {
+  const files = readdirSync(dir).filter((f) => /\.(m?js|html|css)$/.test(f));
+  assert.ok(files.includes('log.mjs') && files.includes('index.html'));
+  let hashReads = 0;
+  for (const file of files) {
+    const text = read(file);
+    for (const banned of ['fetch(', 'XMLHttpRequest', 'sendBeacon', 'WebSocket', 'EventSource', 'document.cookie', 'localStorage']) {
+      assert.ok(!text.includes(banned), `${file} contains ${banned}`);
+    }
+    const reads = (text.match(/location\.hash/g) || []).length;
+    if (file !== 'log.mjs') assert.equal(reads, 0, `${file} reads location.hash`);
+    hashReads += reads;
+    // Only the page's own files and the two store links: no third-party script, font or image.
+    for (const url of text.match(/https?:\/\/[^\s'"`)<>]+/g) || []) {
+      assert.match(url, /^https:\/\/(nfc\.cool\/|apps\.apple\.com\/app\/apple-store\/id1249686798|android\.nfc\.cool)/, `${file}: ${url}`);
+    }
+  }
+  assert.ok(hashReads <= 1, 'location.hash is read at most once, in log.mjs');
+  // The one dynamic import is the verifier.
+  const imports = read('log.mjs').match(/import\(([^)]*)\)/g);
+  assert.deepEqual(imports, ["import('./verify.mjs')"]);
+});
+
+// ---- Trust line ----
+
+test('valid: the signer name and the fingerprint in the trust line, and the muted note', async () => {
+  const html = await page('service-private-signed-216-japanese');
+  const trust = section(html, 'log-trust');
+  assert.ok(trust.includes('trust-valid'));
+  assert.ok(trust.includes('Signed by <bdi>Nico</bdi>, key <span class="fingerprint" dir="ltr">DBDB-99C6-4B3D-511F</span>'));
+  assert.ok(trust.includes(en.signedNote));
+  assert.ok(!trust.includes(en.sun), 'no SUN on a 216');
+});
+
+test('valid in Japanese: the signer and key in the Japanese line, the note in Japanese', async () => {
+  const html = await page('service-private-signed-216-japanese', 'ja');
+  const trust = section(html, 'log-trust');
+  assert.ok(trust.includes('署名：<bdi>Nico</bdi>、鍵<span class="fingerprint" dir="ltr">DBDB-99C6-4B3D-511F</span>'));
+  assert.ok(html.includes('チェーン交換とブレーキ調整'));
+  assert.ok(html.includes('整備履歴'));
+});
+
+test('invalid: the red sentence, never the signer name', async () => {
+  for (const name of ['inspection-signed-tampered', 'golden-service-fake-signature', 'signer-name-25-bytes-invalid']) {
+    const html = await page(name);
+    const trust = section(html, 'log-trust');
+    assert.ok(trust.includes('trust-invalid'), name);
+    assert.ok(trust.includes(escapeHTML(en.invalid)), name);
+    assert.ok(!trust.includes(en.signedNote), name);
+    const signer = parseLogURL(vector(name).url).record.signature.signerName;
+    assert.ok(!trust.includes(signer), `${name}: the signer is not named in the trust line`);
+  }
+});
+
+test('open, unsigned, unavailable, checking', async () => {
+  assert.ok(section(await page('golden-inspection'), 'log-trust').includes(en.open));
+  assert.ok(section(await page('public-record-with-valid-signature-open'), 'log-trust').includes(en.open));
+  assert.ok(section(await page('service-private-unsigned-213'), 'log-trust').includes(en.unsigned));
+  const parsed = parseLogURL(vector('service-private-signed-216-japanese').url);
+  const unavailable = renderHTML({ parsed }, { state: 'unavailable' }, NOW, 'en');
+  assert.ok(section(unavailable, 'log-trust').includes(en.unavailable));
+  assert.ok(!unavailable.includes('Signed by'));
+  const checking = renderHTML({ parsed }, null, NOW, 'en');
+  assert.ok(section(checking, 'log-trust').includes(en.checking));
+  assert.ok(!checking.includes('Signed by'));
+});
+
+test('424 with SUN: "Original chip: check it in NFC.cool Tools"', async () => {
+  const html = await page('ntag424-sun-query');
+  assert.ok(section(html, 'log-trust').includes(en.sun));
+  assert.ok(html.includes('90,000 km'));
+});
+
+// ---- Status, entries, summary ----
+
+test('status: next check, due soon, overdue, out of service', async () => {
+  // golden-inspection: last entry day 2560 (2027-01-03... ) plus 12 months.
+  const parsed = parseLogURL(vector('golden-inspection').url);
+  const due = new Date(Date.UTC(2020, 0, 1 + 2560));
+  due.setUTCFullYear(due.getUTCFullYear() + 1);
+  const at = (y, m, d) => new Date(y, m - 1, d, 9, 0);
+  const chip = (now) => {
+    const html = renderHTML({ parsed }, { state: 'open' }, now, 'en');
+    return html.match(/<p class="chip chip-status tone-(\w+)" data-status="(\w+)">([^<]*)<\/p>/).slice(1);
+  };
+  const [tone, state, text] = chip(at(due.getUTCFullYear() - 1, 6, 1));
+  assert.deepEqual([tone, state], ['good', 'ok']);
+  assert.match(text, /^OK, next check \w{3} \d{1,2}, \d{4}$/);
+  assert.deepEqual(chip(at(due.getUTCFullYear(), due.getUTCMonth() + 1, due.getUTCDate() - 3)).slice(0, 2), ['warn', 'dueSoon']);
+  const overdue = chip(at(due.getUTCFullYear(), due.getUTCMonth() + 2, 1));
+  assert.deepEqual(overdue.slice(0, 2), ['bad', 'overdue']);
+  assert.match(overdue[2], /^Overdue since /);
+  const out = await page('inspection-rolled-up');
+  assert.match(out, /data-status="outOfService">Out of service</);
+});
+
+test('entries newest first, outcome names from the app, reading with its unit', async () => {
+  const html = await page('service-private-signed-216-japanese');
+  const items = [...html.matchAll(/<li class="entry">([\s\S]*?)<\/li>/g)].map((m) => m[1]);
+  assert.equal(items.length, 3);
+  assert.ok(items[0].includes('Part Fitted') && items[0].includes('70,000 km') && items[0].includes('Kette gewechselt'));
+  assert.ok(items[1].includes('Repair') && items[1].includes('チェーン'));
+  assert.ok(items[2].includes('>Service<') && items[2].includes('1,200 km'));
+  assert.ok(items[0].includes('By <bdi>Me</bdi>'));
+  assert.ok(html.includes('<p class="item-type">Bike</p>'));
+});
+
+test('an unknown reading unit shows the number without a unit', async () => {
+  const html = await page('unknown-reading-unit-kept');
+  assert.ok(html.includes('Reading: 90,000<'));
+  assert.ok(!html.includes('90,000 km'));
+});
+
+test('an unknown item type or outcome (a newer app) is "Other"', () => {
+  const parsed = parseLogURL(vector('golden-inspection').url);
+  parsed.record.item.type = 200;
+  parsed.record.entries[1].outcome = 9;
+  const html = renderHTML({ parsed }, { state: 'open' }, NOW, 'en');
+  assert.ok(html.includes('<p class="item-type">Other</p>'));
+  assert.ok(html.includes('tone-neutral">Other</span>'));
+});
+
+test('the rolled-up summary: range, count and outcome counts', async () => {
+  const html = await page('inspection-rolled-up');
+  assert.match(html, /<p class="summary">Earlier entries, <time datetime="2025-03-15">Mar 2025<\/time> to <time datetime="2026-11-05">Nov 2026<\/time>: 40 <span class="summary-counts">\(Pass: 30, Repair Needed: 8, Fail, Out of Service: 2\)<\/span><\/p>/);
+});
+
+// ---- Actions, error state ----
+
+test('Save as PDF and the store links with this language as campaign', async () => {
+  const html = await page('golden-inspection', 'de');
+  assert.ok(html.includes('data-action="print">Als PDF sichern</button>'));
+  assert.ok(html.includes('https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&amp;mt=8&amp;ct=web-log-de'));
+  assert.ok(html.includes('https://android.nfc.cool?utm_campaign=web-log-de'));
+  const ios = await page('golden-inspection', 'en', 'ios');
+  assert.ok(ios.includes('apps.apple.com') && !ios.includes('android.nfc.cool'));
+  const android = await page('golden-inspection', 'en', 'android');
+  assert.ok(!android.includes('apps.apple.com') && android.includes('android.nfc.cool'));
+});
+
+test('a broken, empty or missing fragment: the error state with the app links, in every language', () => {
+  const broken = [
+    'https://nfc.cool/log/', 'https://nfc.cool/log/#', 'https://nfc.cool/log/#!!!',
+    vector('bad-cbor-truncated').url, vector('unsupported-version').url, vector('missing-field-item-name').url,
+  ];
+  for (const href of broken) {
+    let input;
+    try {
+      input = { parsed: parseLogURL(href) };
+    } catch (e) {
+      input = { error: e.code };
+    }
+    assert.ok(input.error, href);
+    for (const lang of LANGUAGES) {
+      const html = renderHTML(input, null, NOW, lang);
+      assert.ok(html.includes(escapeHTML(STRINGS[lang].errorTitle)), `${lang} ${href}`);
+      assert.ok(html.includes('role="alert"'));
+      assert.ok(html.includes(`ct=web-log-${lang}`) && html.includes(`utm_campaign=web-log-${lang}`));
+      assert.ok(!html.includes('data-action="print"'), 'nothing to save');
+    }
+  }
+  assert.equal(pageTitle({ error: 'badCBOR' }, 'en'), 'Tag Log');
+});
+
+test('every vector renders in every language without throwing, and no link carries the record', async () => {
+  for (const v of vectors.filter((x) => !x.expect.error)) {
+    const parsed = parseLogURL(v.url);
+    const verification = await verifyRecord(parsed);
+    const fragment = v.url.split('#')[1];
+    for (const lang of LANGUAGES) {
+      const html = renderHTML({ parsed }, verification, NOW, lang);
+      assert.ok(!html.includes(fragment.slice(0, 12)), `${v.name} ${lang}: the fragment is not in the page`);
+      assert.ok(html.includes(escapeHTML(STRINGS[lang].foot)), `${v.name} ${lang}: foot sentence`);
+      assert.ok(!/[—–]/.test(html), `${v.name} ${lang}: no dash`);
+    }
+  }
+});
+
+// ---- Tag text ----
+
+test('tag text is escaped, cleaned of bidi and control characters, and isolated', () => {
+  const parsed = parseLogURL(vector('golden-inspection').url);
+  parsed.record.item.name = '<img src=x onerror=alert(1)>\u202Eevil';
+  parsed.record.item.serial = 'A\u2066B\u0000C';
+  parsed.record.entries[1].by = '"quoted" & <b>';
+  parsed.record.entries[1].note = 'line one\nline two\u200F \u200Dkept';
+  const signed = { state: 'valid', signerName: 'Mallory\u202E\u2067cba', fingerprint: 'ABCD-EF01-2345-6789' };
+  const html = renderHTML({ parsed }, signed, NOW, 'en');
+  assert.ok(!html.includes('<img src=x'), 'no markup from the tag');
+  assert.ok(html.includes('&lt;img src=x onerror=alert(1)&gt;evil'));
+  assert.ok(!/[\u202A-\u202E\u2066-\u2069\u200E\u200F\u0000]/.test(html), 'no bidi or control character survives');
+  assert.ok(html.includes('<bdi>ABC</bdi>'));
+  assert.ok(html.includes('By <bdi>&quot;quoted&quot; &amp; &lt;b&gt;</bdi>'));
+  assert.ok(html.includes('<p class="entry-note" dir="auto">line one line two \u200Dkept</p>'), 'ZWJ kept, line break a space');
+  assert.ok(html.includes('<h2 class="item-name" dir="auto">'));
+  // The U+202E signer name cannot turn the trust line around: it is cleaned and sits in its own bdi.
+  assert.ok(section(html, 'log-trust').includes('Signed by <bdi>Mallorycba</bdi>, key <span class="fingerprint" dir="ltr">ABCD-EF01-2345-6789</span>'));
+  assert.equal(pageTitle({ parsed }, 'en'), '<img src=x onerror=alert(1)>evil · Inspection Log');
+  assert.equal(cleanTagText('\u202Ea\u2069b\u200Cc'), 'ab\u200Cc');
+});
+
+test('dates: the Gregorian calendar in the locale, the stored UTC day whatever the time zone', () => {
+  const parsed = parseLogURL(vector('golden-inspection').url);
+  const html = renderHTML({ parsed }, { state: 'open' }, NOW, 'ja');
+  // Day 2560 is 2027-01-04 (2020-01-01 plus 2560 days).
+  assert.equal(dateToDay(new Date(Date.UTC(2027, 0, 4))), 2560);
+  assert.ok(html.includes('<time datetime="2027-01-04">2027年1月4日</time>'));
+  const ar = renderHTML({ parsed }, { state: 'open' }, NOW, 'ar');
+  assert.ok(ar.includes('<time datetime="2027-01-04">'));
+  assert.ok(!ar.includes('هـ'), 'not the Islamic calendar');
+});
