@@ -130,7 +130,7 @@ h1, h2, p, dl, dd, ol { margin: 0; }
 .trust-invalid { border-color: var(--red); background: var(--red-bg); }
 .trust-invalid .trust-main { color: var(--red); }
 .trust-valid .trust-main bdi { font-weight: 700; }
-.fingerprint { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; white-space: nowrap; unicode-bidi: isolate; }
+.fingerprint { font-family: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Roboto Mono', 'DejaVu Sans Mono', 'Liberation Mono', monospace; font-size: 0.92em; white-space: nowrap; unicode-bidi: isolate; }
 
 .log-entries { padding-top: 24px; }
 .log-entries h2 { font-size: 18px; font-weight: 700; padding-bottom: 6px; border-bottom: 1px solid var(--hairline); }
@@ -175,7 +175,9 @@ h1, h2, p, dl, dd, ol { margin: 0; }
   .save-pdf { width: auto; justify-self: start; }
 }
 
-@page { size: A4; margin: 18mm; }
+/* No page margin: the watermark on the root then covers the whole sheet, as in the app. The 18 mm
+   margin is the content's own padding, repeated on every printed page (box-decoration-break). */
+@page { size: A4; margin: 0; }
 
 @media print {
   :root {
@@ -184,23 +186,16 @@ h1, h2, p, dl, dd, ol { margin: 0; }
     --green-bg: transparent; --amber-bg: transparent; --red-bg: transparent; --neutral-bg: transparent;
     color-scheme: light;
   }
-  /* The page is white on html; body stays transparent so the watermark below shows through. */
-  html { background: #FFFFFF; }
-  body { background: transparent; }
-  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 11pt; }
-  /* The logo tiled at -30 degrees, faint, on every page: a fixed element repeats on each printed page. */
-  body::before {
-    content: '';
-    position: fixed;
-    inset: -50%;
-    z-index: -1;
-    background: url('/log/logo-black.webp') repeat;
-    background-size: 96px auto;
-    opacity: 0.04;
-    transform: rotate(-30deg);
-    pointer-events: none;
+  /* The app's watermark, baked into one upright tile (watermark.svg: the mark 26 pt high, the -30
+     degree lattice, 4%), repeated on the root so it covers the whole sheet, margins included. */
+  html {
+    background: #FFFFFF url('/log/watermark.svg') repeat;
+    background-size: 190.994pt 330.811pt;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
-  .log { max-width: none; padding: 0; }
+  body { background: transparent; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 11pt; }
+  .log { max-width: none; padding: 18mm; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
   .log-actions, .screen-only { display: none !important; }
   .print-only { display: block; }
   .logo-on-light { display: inline !important; }

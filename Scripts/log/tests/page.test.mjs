@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { parseLogURL, dateToDay } from '../../../Content/StaticFiles/log/record.mjs';
 import { verifyRecord } from '../../../Content/StaticFiles/log/verify.mjs';
-import { renderHTML, pageTitle, cleanTagText, escapeHTML } from '../../../Content/StaticFiles/log/log.mjs';
+import { renderHTML, pageTitle, cleanTagText, escapeHTML, verification } from '../../../Content/StaticFiles/log/log.mjs';
 import { STRINGS, LANGUAGES } from '../../../Content/StaticFiles/log/strings.mjs';
 
 const dir = new URL('../../../Content/StaticFiles/log/', import.meta.url);
@@ -104,6 +104,26 @@ test('open, unsigned, unavailable, checking', async () => {
   const checking = renderHTML({ parsed }, null, NOW, 'en');
   assert.ok(section(checking, 'log-trust').includes(en.checking));
   assert.ok(!checking.includes('Signed by'));
+});
+
+test('a verifier that cannot load (no BigInt, old WebView): "could not be checked", never valid', async () => {
+  const parsed = parseLogURL(vector('service-private-signed-216-japanese').url);
+  assert.equal((await verification(parsed)).state, 'valid', 'the real loader verifies');
+  const failures = [
+    () => Promise.reject(new SyntaxError('Invalid or unexpected token')),
+    () => { throw new TypeError('import is not a function'); },
+    async () => ({ verifyRecord: () => { throw new Error('no WebCrypto'); } }),
+    async () => ({}),
+  ];
+  for (const load of failures) {
+    const result = await verification(parsed, load);
+    assert.deepEqual(result, { state: 'unavailable' });
+    const html = renderHTML({ parsed }, result, NOW, 'en');
+    const trust = section(html, 'log-trust');
+    assert.ok(trust.includes(en.unavailable));
+    assert.ok(!trust.includes('Signed by') && !trust.includes('Nico'), 'never shown as signed');
+    assert.ok(html.includes('Kette gewechselt'), 'the record still renders');
+  }
 });
 
 test('424 with SUN: "Original chip: check it in NFC.cool Tools"', async () => {

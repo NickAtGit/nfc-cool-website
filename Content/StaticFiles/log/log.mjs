@@ -91,7 +91,7 @@ function formatters(lang) {
 
 // ---- The page ----
 
-function header(t, title) {
+function header(title) {
   return (
     '<header class="log-head">' +
     '<a class="log-brand" href="https://nfc.cool/">' +
@@ -123,7 +123,7 @@ function footer(t, f, now) {
 
 function errorHTML(t, f, now, lang, platform) {
   return (
-    header(t, t.pageTitle) +
+    header(t.pageTitle) +
     '<section class="log-error" role="alert">' +
     `<h2>${escapeHTML(t.errorTitle)}</h2>` +
     `<p>${escapeHTML(t.errorHelp)}</p>` +
@@ -249,7 +249,7 @@ export function renderHTML(input, verification, now, lang, platform = 'desktop')
   const { record, sun } = input.parsed;
   const title = record.template === 'inspection' ? t.inspection : t.service;
   return (
-    header(t, title) +
+    header(title) +
     itemHTML(t, f, record, todayDay(now)) +
     trustHTML(t, verification, sun) +
     entriesHTML(t, f, record) +
@@ -280,9 +280,10 @@ function detectPlatform(nav) {
 // verify.mjs uses BigInt literals (1n), a SyntaxError at parse time in browsers without BigInt (old
 // Android WebViews). A static import would stop this module from loading at all; a dynamic one fails
 // on its own, the record still shows, and the signature line says it could not be checked.
-async function verification(parsed) {
+// The loader is a parameter so a test can make it fail the way an old WebView does.
+export async function verification(parsed, load = () => import('./verify.mjs')) {
   try {
-    const { verifyRecord } = await import('./verify.mjs');
+    const { verifyRecord } = await load();
     return await verifyRecord(parsed);
   } catch {
     return { state: 'unavailable' };
@@ -312,12 +313,19 @@ export async function render(root, href, now, lang) {
       doc.title = pageTitle(input, lang);
     }
     const save = root.querySelector('[data-action="print"]');
-    if (save) save.addEventListener('click', () => doc.defaultView.print());
+    // Saved while the trust line still says "Checking the signature", the PDF would keep that line:
+    // print once the check has finished (and the page shows its answer).
+    if (save) save.addEventListener('click', async () => {
+      await checked;
+      doc.defaultView.print();
+    });
   };
+  let checked = Promise.resolve();
+  if (input.parsed) checked = verification(input.parsed).then((result) => {
+    if (run === generation) paint(result);
+  });
   paint(null);
-  if (!input.parsed) return;
-  const result = await verification(input.parsed);
-  if (run === generation) paint(result);
+  await checked;
 }
 
 if (typeof document !== 'undefined' && document.getElementById('log')) {
