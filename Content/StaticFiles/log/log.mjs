@@ -91,7 +91,7 @@ function formatters(lang) {
 
 // ---- The page ----
 
-function header(title) {
+export function header(title) {
   return (
     '<header class="log-head">' +
     '<a class="log-brand" href="https://nfc.cool/">' +
@@ -103,11 +103,14 @@ function header(title) {
   );
 }
 
-function storeLinks(t, lang, platform) {
+export function storeButtons(lang, platform) {
   const ios = `<a class="store-link" href="${escapeHTML(APP_STORE + lang)}" rel="noopener">App Store</a>`;
   const android = `<a class="store-link" href="${escapeHTML(ANDROID + lang)}" rel="noopener">Google Play</a>`;
-  const links = platform === 'ios' ? ios : platform === 'android' ? android : ios + android;
-  return `<div class="log-get"><p>${escapeHTML(t.addEntry)}</p><div class="store-links">${links}</div></div>`;
+  return platform === 'ios' ? ios : platform === 'android' ? android : ios + android;
+}
+
+function storeLinks(t, lang, platform) {
+  return `<div class="log-get"><p>${escapeHTML(t.addEntry)}</p><div class="store-links">${storeButtons(lang, platform)}</div></div>`;
 }
 
 function footer(t, f, now) {
@@ -270,7 +273,7 @@ export function pageTitle(input, lang) {
   return `${name} · ${record.template === 'inspection' ? t.inspection : t.service}`;
 }
 
-function detectPlatform(nav) {
+export function detectPlatform(nav) {
   const ua = (nav && nav.userAgent) || '';
   if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && nav.maxTouchPoints > 1)) return 'ios';
   if (/Android/.test(ua)) return 'android';

@@ -3,10 +3,11 @@
 // tag text that cannot inject markup or reorder a line.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { parseLogURL, dateToDay } from '../../../Content/StaticFiles/log/record.mjs';
 import { verifyRecord } from '../../../Content/StaticFiles/log/verify.mjs';
 import { renderHTML, pageTitle, cleanTagText, escapeHTML, verification } from '../../../Content/StaticFiles/log/log.mjs';
+import { joinHTML } from '../../../Content/StaticFiles/log/join/join.mjs';
 import { STRINGS, LANGUAGES } from '../../../Content/StaticFiles/log/strings.mjs';
 
 const dir = new URL('../../../Content/StaticFiles/log/', import.meta.url);
@@ -269,4 +270,94 @@ test('dates: the Gregorian calendar in the locale, the stored UTC day whatever t
   const ar = renderHTML({ parsed }, { state: 'open' }, NOW, 'ar');
   assert.ok(ar.includes('<time datetime="2027-01-04">'));
   assert.ok(!ar.includes('هـ'), 'not the Islamic calendar');
+});
+
+// ---- The access-link page (/log/join/) ----
+
+const joinDir = new URL('join/', dir);
+const readJoin = (name) => readFileSync(new URL(name, joinDir), 'utf8');
+
+test('join page: standalone head, noindex, no referrer, the Smart App Banner by hand', () => {
+  const html = readJoin('index.html');
+  assert.ok(html.includes('<head data-standalone>'));
+  assert.ok(!/<head>/i.test(html), 'no bare head tag');
+  assert.match(html, /<meta name="robots" content="noindex, nofollow">/);
+  assert.match(html, /<meta name="referrer" content="no-referrer">/);
+  assert.match(html, /<meta name="apple-itunes-app" content="app-id=1249686798">/);
+  assert.match(html, /<main id="join"/);
+});
+
+test('join page script: location.hash only for a length check, and nothing is sent', () => {
+  for (const name of ['join.mjs', 'index.html']) {
+    const text = readJoin(name);
+    const reads = text.match(/location\.hash[^\n]*/g) || [];
+    if (name === 'index.html') assert.equal(reads.length, 0);
+    else {
+      assert.deepEqual(reads, ['location.hash.length > 1;'], 'the one use of the fragment is its length');
+      assert.ok(!/\.hash\b/.test(text.replace('location.hash.length > 1;', '')), 'no other use of a hash');
+    }
+    for (const banned of ['fetch(', 'XMLHttpRequest', 'sendBeacon', 'WebSocket', 'EventSource', 'document.cookie', 'localStorage', 'location.href', 'location.search', 'atob(', 'decodeURI']) {
+      assert.ok(!text.includes(banned), `${name} contains ${banned}`);
+    }
+    for (const url of text.match(/https?:\/\/[^\s'"`)<>]+/g) || []) assert.fail(`${name} names ${url}`);
+  }
+  assert.ok(!/import\(/.test(readJoin('join.mjs')), 'no dynamic import');
+});
+
+test('join page: the sentence and store links in every language, the incomplete state with no fragment', () => {
+  assert.equal(en.joinText, 'This is an access link for NFC.cool Tools. Open it on the iPhone where Tools is installed.');
+  assert.equal(en.joinIncomplete, 'This access link is incomplete. Ask for a new one.');
+  for (const lang of LANGUAGES) {
+    const full = joinHTML(lang, 'desktop', true);
+    assert.ok(full.includes(escapeHTML(STRINGS[lang].joinText)), lang);
+    assert.ok(!full.includes('role="alert"'));
+    assert.ok(full.includes(`ct=web-log-${lang}`) && full.includes(`utm_campaign=web-log-${lang}`));
+    const empty = joinHTML(lang, 'desktop', false);
+    assert.ok(empty.includes(escapeHTML(STRINGS[lang].joinIncomplete)) && empty.includes('role="alert"'), lang);
+    assert.ok(!empty.includes(escapeHTML(STRINGS[lang].joinText)));
+  }
+  const ios = joinHTML('en', 'ios', true);
+  assert.ok(ios.includes('apps.apple.com') && !ios.includes('android.nfc.cool'));
+});
+
+// ---- Routing and the built site ----
+
+test('the app association routes /log/ and /log/join/ to the Tools app and excludes neither', () => {
+  const aasa = JSON.parse(readFileSync(new URL('../../../Content/StaticFiles/.well-known/apple-app-site-association', import.meta.url), 'utf8'));
+  const tools = aasa.applinks.details.find((d) => d.appID === 'FMXL9R3NPC.de.nicolo-stanciu.nfcing');
+  assert.ok(tools, 'the Tools app has an entry');
+  // iOS takes the first matching path; a NOT rule excludes, the first match wins.
+  const glob = (pattern) => new RegExp('^' + pattern.replace(/[.+^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\?/g, '.') + '$');
+  for (const path of ['/log', '/log/', '/log/join', '/log/join/']) {
+    let result = null;
+    for (const rule of tools.paths) {
+      const exclude = rule.startsWith('NOT ');
+      if (glob(exclude ? rule.slice(4) : rule).test(path)) { result = !exclude; break; }
+    }
+    assert.equal(result, true, `${path} must open in NFC.cool Tools`);
+  }
+  for (const other of aasa.applinks.details.filter((d) => d !== tools)) {
+    assert.ok(!other.paths.some((p) => /log/.test(p)), `${other.appID} must not claim /log`);
+  }
+});
+
+const site = new URL('../../../_Site/', import.meta.url);
+const built = existsSync(site);
+
+test('built site: both pages exist, are noindex, and stay out of sitemap.xml and llms.txt', { skip: built ? false : '_Site/ is missing (run `swift run Site build` first)' }, () => {
+  const at = (p) => readFileSync(new URL(p, site), 'utf8');
+  for (const page of ['log/index.html', 'log/join/index.html']) {
+    const html = at(page);
+    assert.ok(html.includes('<head data-standalone>'), page);
+    assert.ok(html.includes('noindex, nofollow'), page);
+    assert.equal((html.match(/name="apple-itunes-app"/g) || []).length, 1, `${page}: one Smart App Banner`);
+    assert.ok(!/rel="canonical"|hreflang|<link rel="alternate"/.test(html), `${page}: no canonical or alternates`);
+  }
+  for (const file of ['sitemap.xml', 'llms.txt']) {
+    if (!existsSync(new URL(file, site))) continue;
+    assert.ok(!/\/log\//.test(at(file)), `${file} lists /log/`);
+  }
+  for (const f of readdirSync(new URL('.', site)).filter((n) => /^sitemap.*\.xml$/.test(n))) {
+    assert.ok(!/\/log\//.test(at(f)), `${f} lists /log/`);
+  }
 });

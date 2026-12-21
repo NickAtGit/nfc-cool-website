@@ -58,6 +58,8 @@ export const STRINGS = {
     privacy: 'The record is read from the link on this device. Nothing is uploaded.',
     foot: 'Made with NFC.cool. This is a record kept on the item, not an official certificate.',
     savedOn: 'Saved on {date} from nfc.cool/log',
+    joinText: 'This is an access link for NFC.cool Tools. Open it on the iPhone where Tools is installed.',
+    joinIncomplete: 'This access link is incomplete. Ask for a new one.',
   },
   de: {
     pageTitle: 'Tag-Protokoll',
@@ -101,6 +103,8 @@ export const STRINGS = {
     privacy: 'Das Protokoll wird auf diesem Gerät aus dem Link gelesen. Nichts wird hochgeladen.',
     foot: 'Erstellt mit NFC.cool. Dieses Protokoll wird am Gegenstand geführt und ist kein amtliches Zertifikat.',
     savedOn: 'Gespeichert am {date} von nfc.cool/log',
+    joinText: 'Das ist ein Zugangslink für NFC.cool Tools. Öffne ihn auf dem iPhone, auf dem Tools installiert ist.',
+    joinIncomplete: 'Dieser Zugangslink ist unvollständig. Frag nach einem neuen.',
   },
   ja: {
     pageTitle: 'タグログ',
@@ -144,6 +148,8 @@ export const STRINGS = {
     privacy: '記録はこの端末上でリンクから読み取られます。何もアップロードされません。',
     foot: 'NFC.coolで作成。これは品物に保管された記録であり、公式の証明書ではありません。',
     savedOn: '{date}にnfc.cool/logから保存',
+    joinText: 'これはNFC.cool Tools用のアクセスリンクです。ToolsがインストールされているiPhoneで開いてください。',
+    joinIncomplete: 'このアクセスリンクは不完全です。新しいリンクを依頼してください。',
   },
   pt: {
     pageTitle: 'Registo da tag',
@@ -187,6 +193,8 @@ export const STRINGS = {
     privacy: 'O registo é lido a partir da ligação, neste dispositivo. Nada é enviado.',
     foot: 'Feito com o NFC.cool. Este é um registo guardado no objeto, não um certificado oficial.',
     savedOn: 'Guardado a {date} a partir de nfc.cool/log',
+    joinText: 'Este é um link de acesso para o NFC.cool Tools. Abre-o no iPhone onde o Tools está instalado.',
+    joinIncomplete: 'Este link de acesso está incompleto. Pede um novo.',
   },
   zh: {
     pageTitle: '标签日志',
@@ -230,6 +238,8 @@ export const STRINGS = {
     privacy: '记录在此设备上从链接中读取，不会上传任何内容。',
     foot: '由 NFC.cool 制作。这是保存在物品上的记录，并非官方证书。',
     savedOn: '于 {date} 从 nfc.cool/log 保存',
+    joinText: '这是 NFC.cool Tools 的访问链接。请在已安装 Tools 的 iPhone 上打开。',
+    joinIncomplete: '此访问链接不完整。请重新索取一个。',
   },
   id: {
     pageTitle: 'Log tag',
@@ -273,6 +283,8 @@ export const STRINGS = {
     privacy: 'Catatan dibaca dari tautan di perangkat ini. Tidak ada yang diunggah.',
     foot: 'Dibuat dengan NFC.cool. Ini catatan yang disimpan pada barangnya, bukan sertifikat resmi.',
     savedOn: 'Disimpan pada {date} dari nfc.cool/log',
+    joinText: 'Ini adalah tautan akses untuk NFC.cool Tools. Buka di iPhone tempat Tools terpasang.',
+    joinIncomplete: 'Tautan akses ini tidak lengkap. Minta tautan yang baru.',
   },
   es: {
     pageTitle: 'Registro de la etiqueta',
@@ -316,6 +328,8 @@ export const STRINGS = {
     privacy: 'El registro se lee del enlace en este dispositivo. No se sube nada.',
     foot: 'Hecho con NFC.cool. Es un registro guardado en el objeto, no un certificado oficial.',
     savedOn: 'Guardado el {date} desde nfc.cool/log',
+    joinText: 'Este es un enlace de acceso para NFC.cool Tools. Ábrelo en el iPhone donde esté instalado Tools.',
+    joinIncomplete: 'Este enlace de acceso está incompleto. Pide uno nuevo.',
   },
   fr: {
     pageTitle: 'Journal du tag',
@@ -359,6 +373,8 @@ export const STRINGS = {
     privacy: "Le registre est lu à partir du lien, sur cet appareil. Rien n'est envoyé.",
     foot: "Créé avec NFC.cool. Ce registre est conservé sur l'objet, ce n'est pas un certificat officiel.",
     savedOn: 'Enregistré le {date} depuis nfc.cool/log',
+    joinText: 'Ceci est un lien d’accès pour NFC.cool Tools. Ouvrez-le sur l’iPhone où Tools est installé.',
+    joinIncomplete: 'Ce lien d’accès est incomplet. Demandez-en un nouveau.',
   },
   ar: {
     pageTitle: 'سجل الوسم',
@@ -402,6 +418,8 @@ export const STRINGS = {
     privacy: 'يُقرأ السجل من الرابط على هذا الجهاز. لا يُرفع أي شيء.',
     foot: 'صُنع باستخدام NFC.cool. هذا سجل محفوظ على الغرض نفسه، وليس شهادة رسمية.',
     savedOn: 'حُفظ في {date} من nfc.cool/log',
+    joinText: 'هذا رابط وصول لتطبيق NFC.cool Tools. افتحه على جهاز iPhone المثبّت عليه Tools.',
+    joinIncomplete: 'رابط الوصول هذا غير مكتمل. اطلب رابطًا جديدًا.',
   },
   it: {
     pageTitle: 'Registro del tag',
@@ -445,6 +463,8 @@ export const STRINGS = {
     privacy: 'Il registro viene letto dal link, su questo dispositivo. Non viene caricato nulla.',
     foot: "Fatto con NFC.cool. È un registro conservato sull'oggetto, non un certificato ufficiale.",
     savedOn: 'Salvato il {date} da nfc.cool/log',
+    joinText: 'Questo è un link di accesso per NFC.cool Tools. Aprilo sull’iPhone su cui è installato Tools.',
+    joinIncomplete: 'Questo link di accesso è incompleto. Chiedine uno nuovo.',
   },
   tr: {
     pageTitle: 'Tag kaydı',
@@ -488,6 +508,8 @@ export const STRINGS = {
     privacy: 'Kayıt bu cihazda bağlantıdan okunur. Hiçbir şey yüklenmez.',
     foot: 'NFC.cool ile yapıldı. Bu kayıt eşyanın üzerinde tutulur, resmi bir sertifika değildir.',
     savedOn: '{date} tarihinde nfc.cool/log üzerinden kaydedildi',
+    joinText: "Bu, NFC.cool Tools için bir erişim bağlantısı. Tools'un yüklü olduğu iPhone'da aç.",
+    joinIncomplete: 'Bu erişim bağlantısı eksik. Yenisini iste.',
   },
   ru: {
     pageTitle: 'Журнал метки',
@@ -531,6 +553,8 @@ export const STRINGS = {
     privacy: 'Журнал считывается из ссылки на этом устройстве. Никуда ничего не отправляется.',
     foot: 'Сделано в NFC.cool. Журнал хранится на самом предмете и не заменяет официальный сертификат.',
     savedOn: 'Сохранено {date} с nfc.cool/log',
+    joinText: 'Ссылка доступа для NFC.cool Tools. Открой её на iPhone, где установлен Tools.',
+    joinIncomplete: 'Эта ссылка доступа неполная. Попроси новую.',
   },
   uk: {
     pageTitle: 'Журнал мітки',
@@ -574,6 +598,8 @@ export const STRINGS = {
     privacy: 'Журнал зчитується з посилання на цьому пристрої. Нічого не надсилається.',
     foot: 'Зроблено в NFC.cool. Журнал зберігається на самому предметі й не замінює офіційний сертифікат.',
     savedOn: 'Збережено {date} з nfc.cool/log',
+    joinText: 'Посилання доступу для NFC.cool Tools. Відкрий його на iPhone, де встановлено Tools.',
+    joinIncomplete: 'Це посилання доступу неповне. Попроси нове.',
   },
   ko: {
     pageTitle: '태그 로그',
@@ -617,6 +643,8 @@ export const STRINGS = {
     privacy: '기록은 이 기기에서 링크를 읽어 보여 줘요. 아무것도 업로드하지 않아요.',
     foot: 'NFC.cool로 만들었어요. 물품에 보관된 기록이며 공식 인증서가 아니에요.',
     savedOn: '{date}에 nfc.cool/log에서 저장',
+    joinText: 'NFC.cool Tools용 접근 링크예요. Tools가 설치된 iPhone에서 열어 주세요.',
+    joinIncomplete: '이 접근 링크는 불완전해요. 새 링크를 요청해 주세요.',
   },
 };
 

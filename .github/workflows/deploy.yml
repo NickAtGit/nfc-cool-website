@@ -116,6 +116,11 @@ jobs:
       - name: Tools tests
         run: node --test Scripts/tools/tests/*.test.mjs
 
+      # The Tag Log viewer (/log/ and /log/join/): decoder vectors, signature check,
+      # the pages' head rules and that the fragment never leaves the browser.
+      - name: Tag Log tests
+        run: node --test "Scripts/log/tests/*.test.mjs"
+
       # Single authoritative build. The previous `|| swift run -c release`
       # fallback silently masked debug-build failures behind a second build.
       - name: Build site
