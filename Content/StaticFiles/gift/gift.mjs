@@ -36,15 +36,9 @@ $('again').textContent = t.again;
 $('broken-title').textContent = t.broken;
 $('broken-help').textContent = t.brokenHelp;
 
-/** iPhone and iPad to the App Store, where the app makes gifts itself; everyone else to the gift maker on this site. */
-function storeLink() {
-  const agent = navigator.userAgent;
-  if (/iphone|ipad|ipod/i.test(agent) || (/macintosh/i.test(agent) && navigator.maxTouchPoints > 1)) {
-    return `https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=gift-${lang}&mt=8`;
-  }
-  return `${lang === 'en' ? '' : `/${lang}`}/tools/nfc-gift-maker/`;
-}
-for (const a of document.querySelectorAll('.store')) { branded(a, t.make); a.href = storeLink(); }
+// To the gift maker on this site, on iPhones too: the released app cannot make gifts yet.
+const maker = `${lang === 'en' ? '' : `/${lang}`}/tools/nfc-gift-maker/`;
+for (const a of document.querySelectorAll('.store')) { branded(a, t.make); a.href = maker; }
 
 /** The theme's own wrapping paper, for the frame of the card. */
 function paperImage() {
