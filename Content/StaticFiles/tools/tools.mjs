@@ -1,9 +1,9 @@
 /* The free tools under /tools/: the NFC tag size calculator, the "Does my
    phone have NFC?" check, the NDEF decoder, the business card QR code
    generator, the Wi-Fi QR code generator, the paper vs digital business card
-   cost calculator and the email signature generator. One module for all three; each
+   cost calculator, the email signature generator and the NFC gift maker. One module for all; each
    wires itself up only when its element is on the page. The arithmetic lives
-   in ndef.mjs, bizcard.mjs, wifi.mjs and costs.mjs (tested in Scripts/tools/tests); the
+   in ndef.mjs, bizcard.mjs, wifi.mjs, costs.mjs and gift.mjs (tested in Scripts/tools/tests); the
    business card tools load bizcard.mjs and the vendored qrcode.mjs only on
    their own pages.
 
@@ -71,6 +71,13 @@ const DEFAULTS = {
   'sig.copied': 'Copied. Paste it into your mail app\'s signature settings.',
   'sig.copiedHtml': 'HTML copied.',
   'sig.copyFailed': 'Your browser blocked copying. Select the preview and copy it by hand.',
+  'gift.empty': 'Write a message to get your link.',
+  'gift.fits': 'Fits on {tags}.',
+  'gift.tooLong': 'Too long for a tag. Shorten the message or the link.',
+  'gift.insecure': 'Gifts only open secure links. Use an address that starts with https.',
+  'gift.invalid': 'This link doesn\'t look right. Check the address.',
+  'gift.copyFailed': 'Your browser blocked copying. Select the link and copy it by hand.',
+  'gift.qr': 'QR code that opens this gift on your phone',
 };
 
 function strings() {
@@ -519,6 +526,83 @@ async function emailSignature(root, t) {
   render();
 }
 
+// --- NFC gift maker -------------------------------------------------------------
+async function giftMaker(root, t) {
+  const [{ comingUp, GIFT_PAGE, makeGift }, { decodeGift }, { qrSvg }, { default: qrcode }] = await Promise.all([
+    import('./gift.mjs'), import('../gift/codec.mjs'), import('./bizcard.mjs'), import('./qrcode.mjs'),
+  ]);
+  const at = (name) => root.querySelector(`[data-gift-${name}]`);
+  const field = (name) => root.querySelector(`[data-k="${name}"]`);
+  const list = at('themes'), radio = (code) => list.querySelector(`[value="${code}"]`);
+  const write = document.getElementById('gift-write'), handoff = write.querySelector('[data-gift-handoff]');
+  const agent = navigator.userAgent;
+  const phone = /android/i.test(agent) ? 'android'
+    : /iphone|ipad|ipod/i.test(agent) || (/macintosh/i.test(agent) && navigator.maxTouchPoints > 1) ? 'ios' : '';
+  if (phone) write.dataset.phone = phone; // shows only this phone's store
+
+  // A gift in the address came from a computer: carry on with it. Otherwise start with the next festivity.
+  const brought = decodeGift(location.hash.slice(1));
+  const region = /-([A-Z]{2})\b/.exec(navigator.language)?.[1];
+  list.prepend(...comingUp(new Date(), region).map((code) => radio(code).closest('label')));
+  if (brought) {
+    for (const name of ['to', 'from', 'message', 'link']) field(name).value = brought[name];
+    radio(brought.theme).checked = true;
+  } else {
+    const [soon] = comingUp(new Date(), region, 21);
+    if (soon && !field('message').value) radio(soon).checked = true;
+  }
+
+  function render() {
+    const theme = list.querySelector(':checked').value;
+    const { state, url, tags } = makeGift({
+      theme, to: field('to').value, from: field('from').value, message: field('message').value, link: field('link').value,
+    });
+    const ready = state === 'ready', picture = at('picture');
+    picture.removeAttribute('srcset');
+    picture.src = `/assets/images/Tools/Gift/${theme}-v1.webp`;
+    at('info').textContent = ready
+      ? t('gift.fits', { tags: new Intl.ListFormat(document.documentElement.lang || 'en').format(tags) }) : t('gift.' + state);
+    at('info').classList.toggle('is-wrong', !ready && state !== 'empty');
+    field('link').setAttribute('aria-invalid', String(state === 'insecure' || state === 'invalid'));
+    at('ready').hidden = at('preview').hidden = !ready;
+    at('copy').disabled = !ready;
+    at('url').value = url;
+    at('status').textContent = '';
+    if (ready) at('preview').setAttribute('href', new URL(url).pathname + new URL(url).hash);
+    if (!handoff) return; // commented out in the pages for now
+    handoff.hidden = !ready || !!phone;
+    if (handoff.hidden) return;
+    const q = qrcode(0, 'L');
+    q.addData(location.origin + location.pathname + url.slice(GIFT_PAGE.length - 1));
+    q.make();
+    // built from escaped values only (qrSvg escapes the label)
+    write.querySelector('[data-gift-qr]').innerHTML = qrSvg((r, c) => q.isDark(r, c), q.getModuleCount(), { label: t('gift.qr') });
+  }
+
+  at('copy').addEventListener('click', async () => {
+    const link = at('url');
+    try {
+      await navigator.clipboard.writeText(link.value);
+    } catch {
+      // No clipboard on plain http and in some in-app browsers: copy the selected field instead.
+      link.focus({ preventScroll: true });
+      link.setSelectionRange(0, link.value.length);
+      if (!document.execCommand?.('copy')) {
+        at('status').textContent = t('gift.copyFailed');
+        return;
+      }
+      link.blur();
+    }
+    at('status').textContent = '';
+    // On to the app: the next step shows that it worked.
+    const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+    write.scrollIntoView({ block: 'start', behavior });
+  });
+  at('url').addEventListener('focus', () => at('url').select());
+  root.addEventListener('input', render);
+  render();
+}
+
 function init() {
   const t = strings();
   const size = document.getElementById('tool-tag-size');
@@ -535,6 +619,8 @@ function init() {
   if (cost) costCalculator(cost, t);
   const sig = document.getElementById('tool-email-signature');
   if (sig) emailSignature(sig, t);
+  const gift = document.getElementById('tool-gift');
+  if (gift) giftMaker(gift, t);
 }
 
 init();

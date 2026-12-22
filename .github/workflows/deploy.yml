@@ -116,6 +116,10 @@ jobs:
       - name: Tools tests
         run: node --test Scripts/tools/tests/*.test.mjs
 
+      # The link on written gift tags must never change meaning, and the page must open for everyone.
+      - name: Gift page tests
+        run: node --test Scripts/gift/tests/*.test.mjs
+
       # Single authoritative build. The previous `|| swift run -c release`
       # fallback silently masked debug-build failures behind a second build.
       - name: Build site

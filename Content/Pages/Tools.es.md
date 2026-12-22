@@ -34,6 +34,13 @@ Me gano la vida haciendo apps NFC, y estas son las pequeñas herramientas que si
 <span class="tool-index-go">Leer una etiqueta</span>
 </a>
 
+<a class="page-card app-card tool-index-card" href="/es/tools/nfc-gift-maker/">
+<span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13M12 8C10.5 3.5 5.5 3 5.5 5.7 5.5 7.5 8 8 12 8Zm0 0c1.5-4.5 6.5-5 6.5-2.3C18.5 7.5 16 8 12 8Z"/></svg></span>
+<h3>Creador de regalos NFC</h3>
+<p>Envuelve un mensaje en un regalo 3D y consigue el enlace para una etiqueta NFC. Quien la toque lo desenvuelve.</p>
+<span class="tool-index-go">Crear un regalo</span>
+</a>
+
 <a class="page-card app-card tool-index-card" href="/es/tools/nfc-tag-size-calculator/">
 <span class="nfc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h2M14 11h2M8 15h2M14 15h2"/></svg></span>
 <h3>Calculadora de tamaño de etiquetas NFC</h3>

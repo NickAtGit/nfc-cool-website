@@ -1,0 +1,106 @@
+@font-face { font-family: "Titillium Web"; font-weight: 400; font-display: swap; src: url("/assets/theme/fonts/TitilliumWeb-400.woff2") format("woff2"); }
+@font-face { font-family: "Titillium Web"; font-weight: 600; font-display: swap; src: url("/assets/theme/fonts/TitilliumWeb-600.woff2") format("woff2"); }
+@font-face { font-family: "Caveat"; font-weight: 400; font-display: swap; src: url("/assets/theme/fonts/Caveat-400.woff2") format("woff2"); }
+
+/* --banner: on iPhone, a bar above the page ("Open in the NFC.cool app", shown while the phone still has an old list of
+   app links) pushes the page 57px down without making it shorter, so its bottom edge ends up under Safari's buttons. */
+:root { --banner: 0px; --background: #1d3f8f; --glow: #3f74d6; --ribbon: #2f6fe4; --paper: #f5f7fb; --ink: #fff6e3; --words: #33211c; }
+@supports (-webkit-touch-callout: none) { :root { --banner: 60px; } }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none; }
+body {
+  background: var(--background) radial-gradient(90% 65% at 50% 48%, var(--glow), var(--background));
+  color: var(--ink); font: 400 18px/1.45 "Titillium Web", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
+}
+[lang="ko"] { word-break: keep-all; }
+[hidden] { display: none !important; }
+p, h1 { margin: 0; }
+
+#stage { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; opacity: 0; transition: opacity .5s; -webkit-user-select: none; user-select: none; }
+.ready #stage { opacity: 1; }
+#flat { position: fixed; left: 50%; top: 45%; width: min(66vw, 300px, 42vh); transform: translate(-50%, -50%); display: none; overflow: visible; cursor: pointer; }
+#flat .paper { fill: var(--paper); } #flat .ribbon { fill: var(--ribbon); }
+#flat .edge { fill: rgb(0 0 0 / .1); } #flat .fold { fill: rgb(0 0 0 / .22); }
+#flat .lid { transition: transform .7s cubic-bezier(.3, 1.3, .5, 1), opacity .5s .3s; transform-origin: 200px 90px; }
+.flat #flat { display: block; } .flat #stage { display: none; }
+
+button, a.store, #link { font: inherit; font-weight: 600; min-height: 48px; padding: 11px 22px; border: 0; border-radius: 24px; cursor: pointer; text-decoration: none; display: inline-block; touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+#card:focus { outline: none; }
+
+#hint, #line, #card, #after, #broken { position: fixed; opacity: 0; visibility: hidden; transition: opacity .4s, transform .6s cubic-bezier(.2, .9, .3, 1), visibility 0s .4s; }
+[data-stage="wrapped"] #hint, [data-stage="line"] #line, [data-stage="card"] #card, [data-stage="again"] #card,
+[data-stage="again"] #after, [data-stage="broken"] #broken { opacity: 1; visibility: visible; transition-delay: 0s; }
+
+#hint { left: 20px; right: 20px; bottom: calc(18px + var(--banner) + env(safe-area-inset-bottom)); text-align: center; pointer-events: none; }
+#hint h1 { font-size: 19px; font-weight: 400; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+#pull { font-size: 29px; font-weight: 600; line-height: 1.2; }
+#hint button { pointer-events: auto; background: none; color: inherit; font-weight: 400; text-decoration: underline; text-underline-offset: 4px; }
+.flat #pull { display: none; }
+.flat #hint button { background: var(--ink); color: var(--words); text-decoration: none; font-weight: 600; margin-top: 12px; }
+
+#line { left: 24px; right: 24px; top: 15%; text-align: center; font-size: 31px; font-weight: 600; line-height: 1.2; text-wrap: balance; transform: translateY(16px); }
+[data-stage="line"] #line { transform: none; }
+
+/* The same as in Theme/css/theme.css: NFC is part of the text, only .cool is in the script. */
+.brand-name { white-space: nowrap; direction: ltr; unicode-bidi: isolate; }
+.brand-tail {
+  display: inline-block; margin-left: -.05em; margin-right: .15em; transform: translate(.06em, -.02em);
+  font: 400 .78em/.6 Caveat, "Brush Script MT", cursive; color: #ffc700; text-shadow: 0 1px 1px rgb(0 0 0 / .4);
+}
+
+/* A card cut from the same materials as the present: its paper as the frame, its lining as the sheet, the message by
+   hand. The link is the ribbon tied across it. */
+#card {
+  left: 50%; top: calc(45% - var(--banner) / 2); width: min(350px, calc(100% - 52px)); min-height: min(400px, 60% - var(--banner)); max-height: min(64% - var(--banner), 580px);
+  display: flex; flex-direction: column; padding: 16px; border-radius: 6px;
+  background: var(--print) 50% 100% / 152px; box-shadow: 0 1px 0 rgb(255 255 255 / .3) inset, 0 28px 60px rgb(0 0 0 / .42);
+  color: var(--background); transform: translate(-50%, -20%) scale(.6);
+}
+/* Without a ribbon, one whole row of the paper shows under the sheet. */
+#card:has(#link[hidden]) { padding-bottom: 76px; }
+[data-stage="card"] #card, [data-stage="again"] #card { transform: translate(-50%, -50%); }
+#words {
+  flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; padding: 22px 24px 20px; border-radius: 3px;
+  background: var(--inside); box-shadow: 0 1px 5px rgb(0 0 0 / .3); overscroll-behavior: contain;
+  font-family: Caveat, "Titillium Web", system-ui, sans-serif; font-size: 27px; line-height: 1.2;
+}
+#to:empty, #from:empty { display: none; }
+#to, #from { overflow-wrap: anywhere; }
+#from { text-align: end; }
+#message { margin: auto 0; padding: 14px 0; line-height: 1.12; white-space: pre-line; overflow-wrap: anywhere; text-wrap: pretty; }
+[data-length="short"] #message { font-size: 46px; } [data-length="medium"] #message { font-size: 35px; } [data-length="long"] #message { font-size: 28px; }
+/* These scripts have no Caveat and are drawn larger and heavier by the system. */
+:is([lang="ar"], [lang="ja"], [lang="zh"], [lang="ko"]) #words { font-size: 21px; line-height: 1.5; }
+:is([lang="ar"], [lang="ja"], [lang="zh"], [lang="ko"]) #message { line-height: 1.45; }
+:is([lang="ar"], [lang="ja"], [lang="zh"], [lang="ko"]) [data-length="short"] #message { font-size: 33px; }
+:is([lang="ar"], [lang="ja"], [lang="zh"], [lang="ko"]) [data-length="medium"] #message { font-size: 26px; }
+:is([lang="ar"], [lang="ja"], [lang="zh"], [lang="ko"]) [data-length="long"] #message { font-size: 22px; }
+
+#link {
+  position: relative; z-index: 0; flex: none; margin: 14px -30px 0; padding: 14px 34px; min-height: 56px; border-radius: 0;
+  color: var(--band-words); font-size: 20px; line-height: 28px; text-align: center; filter: drop-shadow(0 5px 6px rgb(0 0 0 / .32));
+}
+#link::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; clip-path: polygon(0 0, 100% 0, calc(100% - 13px) 50%, 100% 100%, 0 100%, 13px 50%);
+  background: linear-gradient(rgb(0 0 0 / .2) 0 2px, transparent 2px 4px, rgb(0 0 0 / .14) 4px 5px, transparent 5px calc(100% - 5px), rgb(0 0 0 / .14) calc(100% - 5px) calc(100% - 4px), transparent calc(100% - 4px) calc(100% - 2px), rgb(0 0 0 / .2) calc(100% - 2px)), var(--band);
+}
+#link:focus-visible { outline-color: var(--ink); }
+#domain { flex: none; align-self: center; margin-top: 10px; padding: 1px 12px; border-radius: 3px; background: var(--inside); font-size: 15px; overflow-wrap: anywhere; }
+
+#after { left: 16px; right: 16px; bottom: calc(16px + var(--banner) + env(safe-area-inset-bottom)); display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+#after button, a.store { background: rgb(0 0 0 / .62); color: var(--ink); font-size: 16px; }
+
+#broken { inset: 0; display: grid; place-content: center; justify-items: center; gap: 12px; text-align: center; padding: 28px; }
+#broken h1 { font-size: 30px; line-height: 1.2; text-wrap: balance; } #broken a { margin-top: 16px; }
+[data-stage="broken"] #stage, [data-stage="broken"] #flat { opacity: 0; pointer-events: none; }
+:is([data-stage="opening"], [data-stage="line"], [data-stage="card"], [data-stage="again"]) #flat .lid { transform: translate(30px, -90px) rotate(24deg); opacity: 0; }
+noscript { position: fixed; inset: auto 20px 40%; text-align: center; }
+
+@media (max-height: 460px) { #hint h1 { display: none; } #pull { font-size: 21px; } #card { width: min(560px, calc(100% - 60px)); min-height: 0; max-height: 76%; top: 42%; padding: 10px; } #card:has(#link[hidden]) { padding-bottom: 10px; } #words { padding: 10px 18px; } #line { font-size: 24px; top: 8%; } }
+@media (prefers-reduced-motion: reduce) {
+  #line, #card, #flat .lid { transition-property: opacity, visibility; }
+  #line { transform: none; } #card { transform: translate(-50%, -50%); }
+  :is([data-stage="opening"], [data-stage="line"], [data-stage="card"], [data-stage="again"]) #stage { opacity: 0; }
+}
