@@ -182,6 +182,31 @@ test('an unknown item type or outcome (a newer app) is "Other"', () => {
   assert.ok(html.includes('tone-neutral">Other</span>'));
 });
 
+// The codes are the engine's InspectionItemType and ServiceItemType: appended, never renumbered.
+test('item type codes match the engine, and the first code past each list is "Other"', () => {
+  assert.equal(en.inspectionTypes.length, 24);
+  assert.equal(en.serviceTypes.length, 25);
+  assert.equal(en.inspectionTypes[6], 'Fire Door');
+  assert.equal(en.inspectionTypes[16], 'Electrical Appliance');
+  assert.equal(en.inspectionTypes[23], 'Lifejacket');
+  assert.equal(en.serviceTypes[6], 'Car');
+  assert.equal(en.serviceTypes[15], 'Wallbox');
+  assert.equal(en.serviceTypes[24], 'Printer');
+  const parsed = parseLogURL(vector('golden-inspection').url);
+  const typeOf = (template, type, lang = 'en') => {
+    parsed.record.template = template;
+    parsed.record.item.type = type;
+    return renderHTML({ parsed }, { state: 'open' }, NOW, lang).match(/<p class="item-type">([^<]*)<\/p>/)[1];
+  };
+  for (const lang of Object.keys(STRINGS)) {
+    const t = STRINGS[lang];
+    assert.equal(typeOf('inspection', 23, lang), escapeHTML(t.inspectionTypes[23]), lang);
+    assert.equal(typeOf('inspection', 24, lang), escapeHTML(t.other), lang);
+    assert.equal(typeOf('service', 24, lang), escapeHTML(t.serviceTypes[24]), lang);
+    assert.equal(typeOf('service', 25, lang), escapeHTML(t.other), lang);
+  }
+});
+
 test('the rolled-up summary: range, count and outcome counts', async () => {
   const html = await page('inspection-rolled-up');
   assert.match(html, /<p class="summary">Earlier entries, <time datetime="2025-03-15">Mar 2025<\/time> to <time datetime="2026-11-05">Nov 2026<\/time>: 40 <span class="summary-counts">\(Pass: 30, Repair Needed: 8, Fail, Out of Service: 2\)<\/span><\/p>/);

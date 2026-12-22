@@ -20,8 +20,12 @@ export const STRINGS = {
     pageTitle: 'Tag Log',
     inspection: 'Inspection Log',
     service: 'Service History',
-    inspectionTypes: ['Other', 'Ladder', 'Harness', 'Sling', 'Extinguisher', 'Scaffold'],
-    serviceTypes: ['Other', 'Bike', 'E-Bike', 'Boiler', 'Heat Pump', 'Instrument'],
+    inspectionTypes: [
+      'Other', 'Ladder', 'Harness', 'Sling', 'Extinguisher', 'Scaffold', 'Fire Door', 'Emergency Light', 'First Aid Kit', 'Defibrillator', 'Eyewash Station', 'Hoist', 'Forklift', 'Crane', 'Lifting Chain', 'Pallet Racking', 'Electrical Appliance', 'Power Tool', 'Extension Lead', 'Machine', 'Climbing Rope', 'Helmet', 'Playground Equipment', 'Lifejacket',
+    ],
+    serviceTypes: [
+      'Other', 'Bike', 'E-Bike', 'Boiler', 'Heat Pump', 'Instrument', 'Car', 'Motorcycle', 'E-Scooter', 'Boat', 'Wheelchair', 'Air Conditioner', 'Water Heater', 'Solar Inverter', 'Home Battery', 'Wallbox', 'Lawn Mower', 'Chainsaw', 'Generator', 'Power Tool', 'Washing Machine', 'Dishwasher', 'Coffee Machine', 'Computer', 'Printer',
+    ],
     inspectionOutcomes: ['Pass', 'Repair Needed', 'Fail, Out of Service'],
     serviceOutcomes: ['Service', 'Repair', 'Part Fitted'],
     other: 'Other',
@@ -65,8 +69,12 @@ export const STRINGS = {
     pageTitle: 'Tag-Protokoll',
     inspection: 'Prüfprotokoll',
     service: 'Wartungshistorie',
-    inspectionTypes: ['Sonstiges', 'Leiter', 'Auffanggurt', 'Anschlagmittel', 'Feuerlöscher', 'Gerüst'],
-    serviceTypes: ['Sonstiges', 'Fahrrad', 'E-Bike', 'Heizkessel', 'Wärmepumpe', 'Instrument'],
+    inspectionTypes: [
+      'Sonstiges', 'Leiter', 'Auffanggurt', 'Anschlagmittel', 'Feuerlöscher', 'Gerüst', 'Brandschutztür', 'Notleuchte', 'Verbandkasten', 'Defibrillator', 'Augendusche', 'Hebezeug', 'Gabelstapler', 'Kran', 'Anschlagkette', 'Palettenregal', 'Elektrogerät', 'Elektrowerkzeug', 'Verlängerungskabel', 'Maschine', 'Kletterseil', 'Helm', 'Spielplatzgerät', 'Rettungsweste',
+    ],
+    serviceTypes: [
+      'Sonstiges', 'Fahrrad', 'E-Bike', 'Heizkessel', 'Wärmepumpe', 'Instrument', 'Auto', 'Motorrad', 'E-Scooter', 'Boot', 'Rollstuhl', 'Klimaanlage', 'Warmwasserbereiter', 'Wechselrichter', 'Stromspeicher', 'Wallbox', 'Rasenmäher', 'Kettensäge', 'Stromerzeuger', 'Elektrowerkzeug', 'Waschmaschine', 'Geschirrspüler', 'Kaffeemaschine', 'Computer', 'Drucker',
+    ],
     inspectionOutcomes: ['Bestanden', 'Reparatur nötig', 'Nicht bestanden, außer Betrieb'],
     serviceOutcomes: ['Wartung', 'Reparatur', 'Teil eingebaut'],
     other: 'Sonstiges',
@@ -110,8 +118,12 @@ export const STRINGS = {
     pageTitle: 'タグログ',
     inspection: '点検記録',
     service: '整備履歴',
-    inspectionTypes: ['その他', 'はしご', 'ハーネス', 'スリング', '消火器', '足場'],
-    serviceTypes: ['その他', '自転車', '電動アシスト自転車', 'ボイラー', 'ヒートポンプ', '楽器'],
+    inspectionTypes: [
+      'その他', 'はしご', 'ハーネス', 'スリング', '消火器', '足場', '防火扉', '非常灯', '救急箱', 'AED', '洗眼器', 'ホイスト', 'フォークリフト', 'クレーン', '吊りチェーン', 'パレットラック', '電気機器', '電動工具', '延長コード', '機械', 'クライミングロープ', 'ヘルメット', '遊具', 'ライフジャケット',
+    ],
+    serviceTypes: [
+      'その他', '自転車', '電動アシスト自転車', 'ボイラー', 'ヒートポンプ', '楽器', '自動車', 'オートバイ', '電動キックボード', 'ボート', '車いす', 'エアコン', '給湯器', 'パワーコンディショナ', '家庭用蓄電池', 'EV充電器', '芝刈り機', 'チェーンソー', '発電機', '電動工具', '洗濯機', '食器洗い機', 'コーヒーマシン', 'パソコン', 'プリンター',
+    ],
     inspectionOutcomes: ['合格', '要修理', '不合格・使用停止'],
     serviceOutcomes: ['整備', '修理', '部品交換'],
     other: 'その他',
@@ -155,8 +167,12 @@ export const STRINGS = {
     pageTitle: 'Registo da tag',
     inspection: 'Registo de inspeção',
     service: 'Histórico de manutenção',
-    inspectionTypes: ['Outro', 'Escada', 'Arnês', 'Linga', 'Extintor', 'Andaime'],
-    serviceTypes: ['Outro', 'Bicicleta', 'Bicicleta elétrica', 'Caldeira', 'Bomba de calor', 'Instrumento'],
+    inspectionTypes: [
+      'Outro', 'Escada', 'Arnês', 'Linga', 'Extintor', 'Andaime', 'Porta corta-fogo', 'Iluminação de emergência', 'Caixa de primeiros socorros', 'Desfibrilhador', 'Lava-olhos', 'Talha', 'Empilhador', 'Grua', 'Corrente de elevação', 'Estante porta-paletes', 'Equipamento elétrico', 'Ferramenta elétrica', 'Extensão elétrica', 'Máquina', 'Corda de escalada', 'Capacete', 'Equipamento de parque infantil', 'Colete salva-vidas',
+    ],
+    serviceTypes: [
+      'Outro', 'Bicicleta', 'Bicicleta elétrica', 'Caldeira', 'Bomba de calor', 'Instrumento', 'Carro', 'Mota', 'Trotinete elétrica', 'Barco', 'Cadeira de rodas', 'Ar condicionado', 'Esquentador', 'Inversor solar', 'Bateria doméstica', 'Posto de carregamento', 'Corta-relva', 'Motosserra', 'Gerador', 'Ferramenta elétrica', 'Máquina de lavar roupa', 'Máquina de lavar loiça', 'Máquina de café', 'Computador', 'Impressora',
+    ],
     inspectionOutcomes: ['Aprovado', 'Precisa de reparação', 'Reprovado, fora de serviço'],
     serviceOutcomes: ['Manutenção', 'Reparação', 'Peça instalada'],
     other: 'Outro',
@@ -200,8 +216,12 @@ export const STRINGS = {
     pageTitle: '标签日志',
     inspection: '检查记录',
     service: '保养记录',
-    inspectionTypes: ['其他', '梯子', '安全带', '吊带', '灭火器', '脚手架'],
-    serviceTypes: ['其他', '自行车', '电动自行车', '锅炉', '热泵', '乐器'],
+    inspectionTypes: [
+      '其他', '梯子', '安全带', '吊带', '灭火器', '脚手架', '防火门', '应急灯', '急救箱', '除颤器', '洗眼器', '起重葫芦', '叉车', '起重机', '起重链条', '托盘货架', '电器', '电动工具', '插线板', '机器', '攀岩绳', '头盔', '游乐设施', '救生衣',
+    ],
+    serviceTypes: [
+      '其他', '自行车', '电动自行车', '锅炉', '热泵', '乐器', '汽车', '摩托车', '电动滑板车', '船', '轮椅', '空调', '热水器', '光伏逆变器', '家用储能电池', '家用充电桩', '割草机', '链锯', '发电机', '电动工具', '洗衣机', '洗碗机', '咖啡机', '电脑', '打印机',
+    ],
     inspectionOutcomes: ['合格', '需要维修', '不合格，停用'],
     serviceOutcomes: ['保养', '维修', '更换零件'],
     other: '其他',
@@ -245,8 +265,12 @@ export const STRINGS = {
     pageTitle: 'Log tag',
     inspection: 'Log inspeksi',
     service: 'Riwayat servis',
-    inspectionTypes: ['Lainnya', 'Tangga', 'Harnes', 'Sling', 'Pemadam api', 'Perancah'],
-    serviceTypes: ['Lainnya', 'Sepeda', 'Sepeda listrik', 'Boiler', 'Pompa kalor', 'Alat musik'],
+    inspectionTypes: [
+      'Lainnya', 'Tangga', 'Harnes', 'Sling', 'Pemadam api', 'Perancah', 'Pintu tahan api', 'Lampu darurat', 'Kotak P3K', 'Defibrilator', 'Stasiun pencuci mata', 'Hoist', 'Forklift', 'Crane', 'Rantai angkat', 'Rak palet', 'Peralatan listrik', 'Perkakas listrik', 'Kabel ekstensi', 'Mesin', 'Tali panjat', 'Helm', 'Peralatan taman bermain', 'Jaket pelampung',
+    ],
+    serviceTypes: [
+      'Lainnya', 'Sepeda', 'Sepeda listrik', 'Boiler', 'Pompa kalor', 'Alat musik', 'Mobil', 'Sepeda motor', 'Skuter listrik', 'Perahu', 'Kursi roda', 'AC', 'Pemanas air', 'Inverter surya', 'Baterai rumah', 'Pengisi daya mobil listrik', 'Mesin pemotong rumput', 'Gergaji mesin', 'Genset', 'Perkakas listrik', 'Mesin cuci', 'Mesin pencuci piring', 'Mesin kopi', 'Komputer', 'Printer',
+    ],
     inspectionOutcomes: ['Lulus', 'Perlu perbaikan', 'Gagal, tidak boleh dipakai'],
     serviceOutcomes: ['Servis', 'Perbaikan', 'Suku cadang dipasang'],
     other: 'Lainnya',
@@ -290,8 +314,12 @@ export const STRINGS = {
     pageTitle: 'Registro de la etiqueta',
     inspection: 'Registro de inspecciones',
     service: 'Historial de mantenimiento',
-    inspectionTypes: ['Otro', 'Escalera', 'Arnés', 'Eslinga', 'Extintor', 'Andamio'],
-    serviceTypes: ['Otro', 'Bicicleta', 'Bicicleta eléctrica', 'Caldera', 'Bomba de calor', 'Instrumento'],
+    inspectionTypes: [
+      'Otro', 'Escalera', 'Arnés', 'Eslinga', 'Extintor', 'Andamio', 'Puerta cortafuegos', 'Luz de emergencia', 'Botiquín', 'Desfibrilador', 'Lavaojos', 'Polipasto', 'Carretilla elevadora', 'Grúa', 'Cadena de elevación', 'Estantería de palés', 'Aparato eléctrico', 'Herramienta eléctrica', 'Alargador', 'Máquina', 'Cuerda de escalada', 'Casco', 'Juego infantil', 'Chaleco salvavidas',
+    ],
+    serviceTypes: [
+      'Otro', 'Bicicleta', 'Bicicleta eléctrica', 'Caldera', 'Bomba de calor', 'Instrumento', 'Coche', 'Moto', 'Patinete eléctrico', 'Barco', 'Silla de ruedas', 'Aire acondicionado', 'Calentador de agua', 'Inversor solar', 'Batería doméstica', 'Cargador de pared', 'Cortacésped', 'Motosierra', 'Generador', 'Herramienta eléctrica', 'Lavadora', 'Lavavajillas', 'Cafetera', 'Ordenador', 'Impresora',
+    ],
     inspectionOutcomes: ['Apto', 'Necesita reparación', 'No apto, fuera de servicio'],
     serviceOutcomes: ['Mantenimiento', 'Reparación', 'Pieza montada'],
     other: 'Otro',
@@ -335,8 +363,12 @@ export const STRINGS = {
     pageTitle: 'Journal du tag',
     inspection: 'Registre de contrôle',
     service: "Historique d'entretien",
-    inspectionTypes: ['Autre', 'Échelle', 'Harnais', 'Élingue', 'Extincteur', 'Échafaudage'],
-    serviceTypes: ['Autre', 'Vélo', 'Vélo électrique', 'Chaudière', 'Pompe à chaleur', 'Instrument'],
+    inspectionTypes: [
+      'Autre', 'Échelle', 'Harnais', 'Élingue', 'Extincteur', 'Échafaudage', 'Porte coupe-feu', 'Éclairage de secours', 'Trousse de secours', 'Défibrillateur', 'Douche oculaire', 'Palan', 'Chariot élévateur', 'Grue', 'Chaîne de levage', 'Rayonnage à palettes', 'Appareil électrique', 'Outil électrique', 'Rallonge', 'Machine', "Corde d'escalade", 'Casque', "Équipement d'aire de jeux", 'Gilet de sauvetage',
+    ],
+    serviceTypes: [
+      'Autre', 'Vélo', 'Vélo électrique', 'Chaudière', 'Pompe à chaleur', 'Instrument', 'Voiture', 'Moto', 'Trottinette électrique', 'Bateau', 'Fauteuil roulant', 'Climatiseur', 'Chauffe-eau', 'Onduleur solaire', 'Batterie domestique', 'Borne de recharge', 'Tondeuse', 'Tronçonneuse', 'Groupe électrogène', 'Outil électrique', 'Lave-linge', 'Lave-vaisselle', 'Machine à café', 'Ordinateur', 'Imprimante',
+    ],
     inspectionOutcomes: ['Conforme', 'Réparation nécessaire', 'Non conforme, hors service'],
     serviceOutcomes: ['Entretien', 'Réparation', 'Pièce posée'],
     other: 'Autre',
@@ -380,8 +412,12 @@ export const STRINGS = {
     pageTitle: 'سجل الوسم',
     inspection: 'سجل الفحص',
     service: 'سجل الصيانة',
-    inspectionTypes: ['أخرى', 'سلّم', 'حزام أمان للحماية من السقوط', 'حمّالة رفع', 'طفاية حريق', 'سقالة'],
-    serviceTypes: ['أخرى', 'دراجة', 'دراجة كهربائية', 'غلاية', 'مضخة حرارية', 'آلة موسيقية'],
+    inspectionTypes: [
+      'أخرى', 'سلّم', 'حزام أمان للحماية من السقوط', 'حمّالة رفع', 'طفاية حريق', 'سقالة', 'باب مقاوم للحريق', 'إضاءة طوارئ', 'حقيبة إسعافات أولية', 'جهاز إزالة الرجفان', 'محطة غسيل العيون', 'ونش رفع', 'رافعة شوكية', 'رافعة', 'سلسلة رفع', 'رفوف تخزين المنصات', 'جهاز كهربائي', 'أداة كهربائية', 'سلك تمديد كهربائي', 'آلة', 'حبل تسلق', 'خوذة', 'ألعاب ملعب الأطفال', 'سترة نجاة',
+    ],
+    serviceTypes: [
+      'أخرى', 'دراجة', 'دراجة كهربائية', 'غلاية', 'مضخة حرارية', 'آلة موسيقية', 'سيارة', 'دراجة نارية', 'سكوتر كهربائي', 'قارب', 'كرسي متحرك', 'مكيف هواء', 'سخان مياه', 'عاكس طاقة شمسية', 'بطارية منزلية', 'شاحن منزلي للسيارات الكهربائية', 'جزازة عشب', 'منشار سلسلي', 'مولّد كهربائي', 'أداة كهربائية', 'غسالة ملابس', 'غسالة صحون', 'ماكينة قهوة', 'حاسوب', 'طابعة',
+    ],
     inspectionOutcomes: ['مطابق', 'يحتاج إلى إصلاح', 'غير مطابق، خارج الخدمة'],
     serviceOutcomes: ['صيانة', 'إصلاح', 'تركيب قطعة'],
     other: 'أخرى',
@@ -425,8 +461,12 @@ export const STRINGS = {
     pageTitle: 'Registro del tag',
     inspection: 'Registro ispezioni',
     service: 'Storico manutenzione',
-    inspectionTypes: ['Altro', 'Scala', 'Imbracatura', 'Braca', 'Estintore', 'Ponteggio'],
-    serviceTypes: ['Altro', 'Bici', 'E-bike', 'Caldaia', 'Pompa di calore', 'Strumento'],
+    inspectionTypes: [
+      'Altro', 'Scala', 'Imbracatura', 'Braca', 'Estintore', 'Ponteggio', 'Porta tagliafuoco', 'Luce di emergenza', 'Cassetta di pronto soccorso', 'Defibrillatore', 'Lavaocchi', 'Paranco', 'Carrello elevatore', 'Gru', 'Catena di sollevamento', 'Scaffalatura porta pallet', 'Apparecchio elettrico', 'Elettroutensile', 'Prolunga', 'Macchina', 'Corda da arrampicata', 'Casco', 'Gioco per parchi giochi', 'Giubbotto salvagente',
+    ],
+    serviceTypes: [
+      'Altro', 'Bici', 'E-bike', 'Caldaia', 'Pompa di calore', 'Strumento', 'Auto', 'Moto', 'Monopattino elettrico', 'Barca', 'Sedia a rotelle', 'Condizionatore', 'Scaldabagno', 'Inverter fotovoltaico', 'Batteria di accumulo', 'Wallbox', 'Tagliaerba', 'Motosega', 'Generatore', 'Elettroutensile', 'Lavatrice', 'Lavastoviglie', 'Macchina del caffè', 'Computer', 'Stampante',
+    ],
     inspectionOutcomes: ['Superata', 'Riparazione necessaria', 'Non superata, fuori servizio'],
     serviceOutcomes: ['Manutenzione', 'Riparazione', 'Ricambio montato'],
     other: 'Altro',
@@ -470,8 +510,12 @@ export const STRINGS = {
     pageTitle: 'Tag kaydı',
     inspection: 'Denetim kaydı',
     service: 'Bakım geçmişi',
-    inspectionTypes: ['Diğer', 'Merdiven', 'Paraşüt tipi emniyet kemeri', 'Sapan', 'Yangın söndürücü', 'İskele'],
-    serviceTypes: ['Diğer', 'Bisiklet', 'Elektrikli bisiklet', 'Kombi', 'Isı pompası', 'Müzik aleti'],
+    inspectionTypes: [
+      'Diğer', 'Merdiven', 'Paraşüt tipi emniyet kemeri', 'Sapan', 'Yangın söndürücü', 'İskele', 'Yangın kapısı', 'Acil durum aydınlatması', 'İlk yardım çantası', 'Defibrilatör', 'Göz duşu', 'Caraskal', 'Forklift', 'Vinç', 'Kaldırma zinciri', 'Palet rafı', 'Elektrikli cihaz', 'Elektrikli el aleti', 'Uzatma kablosu', 'Makine', 'Tırmanış ipi', 'Kask', 'Oyun parkı ekipmanı', 'Can yeleği',
+    ],
+    serviceTypes: [
+      'Diğer', 'Bisiklet', 'Elektrikli bisiklet', 'Kombi', 'Isı pompası', 'Müzik aleti', 'Otomobil', 'Motosiklet', 'Elektrikli scooter', 'Tekne', 'Tekerlekli sandalye', 'Klima', 'Şofben', 'Güneş invertörü', 'Ev tipi batarya', 'Ev tipi şarj istasyonu', 'Çim biçme makinesi', 'Motorlu testere', 'Jeneratör', 'Elektrikli el aleti', 'Çamaşır makinesi', 'Bulaşık makinesi', 'Kahve makinesi', 'Bilgisayar', 'Yazıcı',
+    ],
     inspectionOutcomes: ['Geçti', 'Onarım gerekli', 'Kaldı, kullanım dışı'],
     serviceOutcomes: ['Bakım', 'Onarım', 'Parça takıldı'],
     other: 'Diğer',
@@ -515,8 +559,12 @@ export const STRINGS = {
     pageTitle: 'Журнал метки',
     inspection: 'Журнал проверок',
     service: 'История обслуживания',
-    inspectionTypes: ['Другое', 'Лестница', 'Страховочная привязь', 'Строп', 'Огнетушитель', 'Леса'],
-    serviceTypes: ['Другое', 'Велосипед', 'Электровелосипед', 'Котёл', 'Тепловой насос', 'Музыкальный инструмент'],
+    inspectionTypes: [
+      'Другое', 'Лестница', 'Страховочная привязь', 'Строп', 'Огнетушитель', 'Леса', 'Противопожарная дверь', 'Аварийный светильник', 'Аптечка', 'Дефибриллятор', 'Фонтанчик для промывания глаз', 'Таль', 'Вилочный погрузчик', 'Кран', 'Грузоподъёмная цепь', 'Паллетный стеллаж', 'Электроприбор', 'Электроинструмент', 'Удлинитель', 'Станок', 'Альпинистская верёвка', 'Каска', 'Детское игровое оборудование', 'Спасательный жилет',
+    ],
+    serviceTypes: [
+      'Другое', 'Велосипед', 'Электровелосипед', 'Котёл', 'Тепловой насос', 'Музыкальный инструмент', 'Автомобиль', 'Мотоцикл', 'Электросамокат', 'Лодка', 'Инвалидная коляска', 'Кондиционер', 'Водонагреватель', 'Солнечный инвертор', 'Домашний аккумулятор', 'Домашняя зарядная станция', 'Газонокосилка', 'Цепная пила', 'Генератор', 'Электроинструмент', 'Стиральная машина', 'Посудомоечная машина', 'Кофемашина', 'Компьютер', 'Принтер',
+    ],
     inspectionOutcomes: ['Пройдено', 'Нужен ремонт', 'Не пройдено, выведено из эксплуатации'],
     serviceOutcomes: ['Обслуживание', 'Ремонт', 'Установлена деталь'],
     other: 'Другое',
@@ -560,8 +608,12 @@ export const STRINGS = {
     pageTitle: 'Журнал мітки',
     inspection: 'Журнал перевірок',
     service: 'Історія обслуговування',
-    inspectionTypes: ['Інше', 'Драбина', "Страхувальна обв'язка", 'Строп', 'Вогнегасник', 'Риштування'],
-    serviceTypes: ['Інше', 'Велосипед', 'Електровелосипед', 'Котел', 'Тепловий насос', 'Музичний інструмент'],
+    inspectionTypes: [
+      'Інше', 'Драбина', "Страхувальна обв'язка", 'Строп', 'Вогнегасник', 'Риштування', 'Протипожежні двері', 'Аварійний світильник', 'Аптечка', 'Дефібрилятор', 'Фонтанчик для промивання очей', 'Таль', 'Вилковий навантажувач', 'Кран', 'Вантажопідйомний ланцюг', 'Палетний стелаж', 'Електроприлад', 'Електроінструмент', 'Подовжувач', 'Верстат', 'Альпіністська мотузка', 'Каска', 'Обладнання дитячого майданчика', 'Рятувальний жилет',
+    ],
+    serviceTypes: [
+      'Інше', 'Велосипед', 'Електровелосипед', 'Котел', 'Тепловий насос', 'Музичний інструмент', 'Автомобіль', 'Мотоцикл', 'Електросамокат', 'Човен', 'Крісло колісне', 'Кондиціонер', 'Водонагрівач', 'Сонячний інвертор', 'Домашній акумулятор', 'Домашня зарядна станція', 'Газонокосарка', 'Ланцюгова пила', 'Генератор', 'Електроінструмент', 'Пральна машина', 'Посудомийна машина', 'Кавомашина', "Комп'ютер", 'Принтер',
+    ],
     inspectionOutcomes: ['Пройдено', 'Потрібен ремонт', 'Не пройдено, виведено з експлуатації'],
     serviceOutcomes: ['Обслуговування', 'Ремонт', 'Встановлено деталь'],
     other: 'Інше',
@@ -605,8 +657,12 @@ export const STRINGS = {
     pageTitle: '태그 로그',
     inspection: '점검 기록',
     service: '정비 이력',
-    inspectionTypes: ['기타', '사다리', '안전대', '슬링', '소화기', '비계'],
-    serviceTypes: ['기타', '자전거', '전기자전거', '보일러', '히트 펌프', '악기'],
+    inspectionTypes: [
+      '기타', '사다리', '안전대', '슬링', '소화기', '비계', '방화문', '비상등', '구급상자', '자동심장충격기', '긴급 세안기', '호이스트', '지게차', '크레인', '인양 체인', '팔레트 랙', '전기 제품', '전동 공구', '연장선', '기계', '등반 로프', '헬멧', '놀이 시설', '구명조끼',
+    ],
+    serviceTypes: [
+      '기타', '자전거', '전기자전거', '보일러', '히트 펌프', '악기', '자동차', '오토바이', '전동 킥보드', '보트', '휠체어', '에어컨', '온수기', '태양광 인버터', '가정용 배터리', '가정용 전기차 충전기', '잔디깎이', '체인톱', '발전기', '전동 공구', '세탁기', '식기세척기', '커피 머신', '컴퓨터', '프린터',
+    ],
     inspectionOutcomes: ['합격', '수리 필요', '불합격, 사용 중지'],
     serviceOutcomes: ['정비', '수리', '부품 교체'],
     other: '기타',
