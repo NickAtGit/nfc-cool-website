@@ -59,6 +59,9 @@ Known places that cut to two letters or list languages:
 - `SiteStrings.language(of:)`, used on built pages
 - `DesignRefinementProcessor.swift` and `PromoPillProcessor.swift`: `^/[a-z]{2}/` path prefixes
 - `prices.mjs` `NUMBER_STYLES`/`styleFor` and `formatPrice`'s lookup, `prices.json` `formats`
+- `PriceToken.swift` and `partners/partners.mjs` (two places), which cut the locale to its first part
+- SiteKit's built-in interface strings, looked up by exact code with English as the fallback: find any
+  that reach a built `/pt-br/` page and supply Brazilian ones from this repo, not by editing SiteKit
 - `gift/strings.mjs` `stringsFor`; `log/strings.mjs` `LANGUAGES`, tag table, `pickLocale`: both
   standalone pages get Brazilian strings. Two tests currently pin `pt-BR` to `pt`; they change to `pt-br`
 - `LocaleRegionProcessor.swift` and `LocaleNumber.swift`: new rows
@@ -80,7 +83,10 @@ The list is a starting point: the builder greps again, and checks the built `/pt
 - **Core terms:** celular, tela, arquivo, compartilhar, usuário, contato, equipe, aplicativo/app,
   configurações, baixar, salvar, cadastro, cômodo (room), tag NFC. For an NFC tap: `aproximar`;
   `tocar` is for buttons.
-- **Screen names** come from the apps' own `pt-BR` strings in their `.xcstrings` catalogs.
+- **Screen names:** when telling the reader what to tap, quote the app's exact `pt-BR` label from its
+  `.xcstrings` catalog. Everywhere else the terms above win, because the app's catalog is inconsistent
+  (`etiqueta`/`tag`, `Scanner de sala`/`Digitalizar Quarto`/`Cômodo`). The room scanner is
+  `Scanner de Cômodos`. The iPhone's Settings app is `Ajustes`, Android's is `Configurações`.
 - **Fixed rules carried over:** "backup and restore", never "clone", for Amiibo; the pricing sentinels
   `limited` and `soon` stay English; feature tables mirror the English ones; no pricing added to posts.
 - **Quotes from reviews** are translated as the other locales do.
