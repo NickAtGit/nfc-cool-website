@@ -574,6 +574,8 @@ export function createPresent(canvas) {
     S.end.copy(end);
     grab = { ...common, kind: 'bow', end, from, off: end.clone().sub(from) };
   });
+  // Where the page around a demo can scroll, a finger on the bow pulls it instead. Comes right after pointerdown.
+  canvas.addEventListener('touchstart', (e) => { if (grab?.kind === 'bow') e.preventDefault(); }, { passive: false });
   canvas.addEventListener('pointermove', (e) => {
     if (!grab || e.pointerId !== grab.id) return;
     grab.moved = Math.max(grab.moved, Math.hypot(e.clientX - grab.x, e.clientY - grab.y));

@@ -227,6 +227,11 @@ Grave um URL que aciona um Atalho do iOS para:
 - Mostrar o tempo de deslocação
 - Acionar o cenário "ausente" da casa inteligente
 
+### Tags para oferecer
+
+**Um presente numa tag**
+Crie no navegador um presente 3D embrulhado e grave a ligação numa tag dentro de um cartão. Foi assim que [ofereci bilhetes quando não havia nada para embrulhar](/pt/blog/nfc-gift/).
+
 ### Tags de Negócio
 
 **Tag do Crachá de Conferência**

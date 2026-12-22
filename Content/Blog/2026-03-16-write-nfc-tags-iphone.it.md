@@ -227,6 +227,11 @@ Scrivi un indirizzo che fa partire un comando rapido di iOS per:
 - Mostrare i tempi di percorrenza
 - Attivare lo scenario "fuori casa" della domotica
 
+### Tag da regalare
+
+**Un regalo su un tag**
+Crea nel browser un regalo 3D incartato e scrivi il link su un tag dentro un biglietto d'auguri. È così che ho [regalato dei biglietti quando non c'era niente da incartare](/it/blog/nfc-gift/).
+
 ### Tag per il lavoro
 
 **Tag sul badge di una conferenza**

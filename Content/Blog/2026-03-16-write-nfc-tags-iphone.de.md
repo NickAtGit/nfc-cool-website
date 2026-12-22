@@ -227,6 +227,11 @@ Schreib eine URL, die einen iOS-Kurzbefehl auslöst, der:
 - Fahrzeit zur Arbeit anzeigen
 - „Abwesend“-Szene im Smart Home auslösen
 
+### Tags zum Verschenken
+
+**Ein Geschenk auf dem Tag**
+Mach im Browser ein verpacktes 3D-Geschenk und schreib den Link auf einen Tag in einer Karte. So habe ich [Tickets verschenkt, obwohl es nichts zum Einpacken gab](/de/blog/nfc-gift/).
+
 ### Tags fürs Business
 
 **Konferenz-Badge**

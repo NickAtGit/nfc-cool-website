@@ -227,6 +227,11 @@ Write a URL that triggers an iOS Shortcut to:
 - Show commute time
 - Trigger smart home "away" scene
 
+### Gift Tags
+
+**A Present on a Tag**
+Make a wrapped 3D present in the browser and write its link to a tag inside a card. I did that to [give tickets as a gift when there was nothing to wrap](/blog/nfc-gift/).
+
 ### Business Tags
 
 **Conference Badge Tag**
