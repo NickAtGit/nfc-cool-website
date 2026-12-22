@@ -580,13 +580,20 @@ async function giftMaker(root, t) {
   }
 
   at('copy').addEventListener('click', async () => {
+    const link = at('url');
     try {
-      await navigator.clipboard.writeText(at('url').value);
+      await navigator.clipboard.writeText(link.value);
     } catch {
-      at('status').textContent = t('gift.copyFailed');
-      at('url').select();
-      return;
+      // No clipboard on plain http and in some in-app browsers: copy the selected field instead.
+      link.focus({ preventScroll: true });
+      link.setSelectionRange(0, link.value.length);
+      if (!document.execCommand?.('copy')) {
+        at('status').textContent = t('gift.copyFailed');
+        return;
+      }
+      link.blur();
     }
+    at('status').textContent = '';
     // On to the app: the next step shows that it worked.
     const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
     write.scrollIntoView({ block: 'start', behavior });
