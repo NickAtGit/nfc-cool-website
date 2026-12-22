@@ -2,7 +2,10 @@
 @font-face { font-family: "Titillium Web"; font-weight: 600; font-display: swap; src: url("/assets/theme/fonts/TitilliumWeb-600.woff2") format("woff2"); }
 @font-face { font-family: "Caveat"; font-weight: 400; font-display: swap; src: url("/assets/theme/fonts/Caveat-400.woff2") format("woff2"); }
 
-:root { --background: #1d3f8f; --glow: #3f74d6; --ribbon: #2f6fe4; --paper: #f5f7fb; --ink: #fff6e3; --words: #33211c; }
+/* --banner: on iPhone, a bar above the page ("Open in the NFC.cool app", shown while the phone still has an old list of
+   app links) pushes the page 57px down without making it shorter, so its bottom edge ends up under Safari's buttons. */
+:root { --banner: 0px; --background: #1d3f8f; --glow: #3f74d6; --ribbon: #2f6fe4; --paper: #f5f7fb; --ink: #fff6e3; --words: #33211c; }
+@supports (-webkit-touch-callout: none) { :root { --banner: 60px; } }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none; }
 body {
@@ -30,7 +33,7 @@ button, a.store, #link { font: inherit; font-weight: 600; min-height: 48px; padd
 [data-stage="wrapped"] #hint, [data-stage="line"] #line, [data-stage="card"] #card, [data-stage="again"] #card,
 [data-stage="again"] #after, [data-stage="broken"] #broken { opacity: 1; visibility: visible; transition-delay: 0s; }
 
-#hint { left: 20px; right: 20px; bottom: calc(18px + env(safe-area-inset-bottom)); text-align: center; pointer-events: none; }
+#hint { left: 20px; right: 20px; bottom: calc(18px + var(--banner) + env(safe-area-inset-bottom)); text-align: center; pointer-events: none; }
 #hint h1 { font-size: 19px; font-weight: 400; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 #pull { font-size: 29px; font-weight: 600; line-height: 1.2; }
 #hint button { pointer-events: auto; background: none; color: inherit; font-weight: 400; text-decoration: underline; text-underline-offset: 4px; }
@@ -50,7 +53,7 @@ button, a.store, #link { font: inherit; font-weight: 600; min-height: 48px; padd
 /* A card cut from the same materials as the present: its paper as the frame, its lining as the sheet, the message by
    hand. The link is the ribbon tied across it. */
 #card {
-  left: 50%; top: 45%; width: min(350px, calc(100% - 52px)); min-height: min(400px, 62%); max-height: min(70%, 580px);
+  left: 50%; top: calc(45% - var(--banner) / 2); width: min(350px, calc(100% - 52px)); min-height: min(400px, 60% - var(--banner)); max-height: min(64% - var(--banner), 580px);
   display: flex; flex-direction: column; padding: 16px; border-radius: 6px;
   background: var(--print) 50% 100% / 152px; box-shadow: 0 1px 0 rgb(255 255 255 / .3) inset, 0 28px 60px rgb(0 0 0 / .42);
   color: var(--background); transform: translate(-50%, -20%) scale(.6);
@@ -86,7 +89,7 @@ button, a.store, #link { font: inherit; font-weight: 600; min-height: 48px; padd
 #link:focus-visible { outline-color: var(--ink); }
 #domain { flex: none; align-self: center; margin-top: 10px; padding: 1px 12px; border-radius: 3px; background: var(--inside); font-size: 15px; overflow-wrap: anywhere; }
 
-#after { left: 16px; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+#after { left: 16px; right: 16px; bottom: calc(16px + var(--banner) + env(safe-area-inset-bottom)); display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
 #after button, a.store { background: rgb(0 0 0 / .62); color: var(--ink); font-size: 16px; }
 
 #broken { inset: 0; display: grid; place-content: center; justify-items: center; gap: 12px; text-align: center; padding: 28px; }

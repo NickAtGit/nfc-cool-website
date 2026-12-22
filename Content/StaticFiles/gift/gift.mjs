@@ -36,18 +36,15 @@ $('again').textContent = t.again;
 $('broken-title').textContent = t.broken;
 $('broken-help').textContent = t.brokenHelp;
 
-/** iPhone and iPad to the App Store, Android to Google Play, everyone else to the site. Android cannot make gifts yet. */
+/** iPhone and iPad to the App Store, where the app makes gifts itself; everyone else to the gift maker on this site. */
 function storeLink() {
-  const agent = navigator.userAgent, campaign = `gift-${lang}`;
-  if (/android/i.test(agent)) {
-    return [t.discover, `https://play.google.com/store/apps/details?id=cool.nfc&referrer=${encodeURIComponent(`utm_source=nfc.cool&utm_medium=gift&utm_campaign=${campaign}`)}`];
-  }
+  const agent = navigator.userAgent;
   if (/iphone|ipad|ipod/i.test(agent) || (/macintosh/i.test(agent) && navigator.maxTouchPoints > 1)) {
-    return [t.make, `https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=${campaign}&mt=8`];
+    return `https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=gift-${lang}&mt=8`;
   }
-  return [t.make, lang === 'en' ? 'https://nfc.cool/' : `https://nfc.cool/${lang}/`];
+  return `${lang === 'en' ? '' : `/${lang}`}/tools/nfc-gift-maker/`;
 }
-for (const a of document.querySelectorAll('.store')) { const [text, href] = storeLink(); branded(a, text); a.href = href; }
+for (const a of document.querySelectorAll('.store')) { branded(a, t.make); a.href = storeLink(); }
 
 /** The theme's own wrapping paper, for the frame of the card. */
 function paperImage() {

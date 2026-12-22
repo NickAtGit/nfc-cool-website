@@ -74,3 +74,11 @@ test('a tapped gift opens in the browser, also on phones that have the app', () 
   const { paths } = applinks.details.find((d) => d.appID.endsWith('.nfcing'));
   for (const path of ['NOT /gift', 'NOT /gift/*']) assert.ok(paths.indexOf(path) > -1 && paths.indexOf(path) < paths.indexOf('/*'), path);
 });
+
+test('a shared gift link shows a present, and never loses the gift', () => {
+  const html = read(`${gift}index.html`);
+  const image = /property="og:image" content="https:\/\/nfc\.cool\/assets\/([^"]+)"/.exec(html);
+  assert.ok(image, 'og:image is an absolute address');
+  assert.ok(read(`Content/Assets/${image[1]}`).length > 10000);
+  assert.doesNotMatch(html, /property="og:url"|rel="canonical"/);
+});

@@ -4,7 +4,7 @@
     "details": [
       { "appID": "FMXL9R3NPC.cool.nfc.holdem", "paths": ["NOT /holdem/privacy-policy", "NOT /holdem/privacy-policy/*", "NOT /holdem/terms-of-service", "NOT /holdem/terms-of-service/*", "/holdem", "/holdem/*"] },
       { "appID": "FMXL9R3NPC.io.stanc.DigitalBusinessCardApp", "paths": ["/business-card/pages", "/business-card/pages/*"] },
-      { "appID": "FMXL9R3NPC.de.nicolo-stanciu.nfcing", "paths": ["NOT /fidget", "NOT /fidget/*", "NOT /gift", "NOT /gift/*", "NOT /holdem", "NOT /holdem/*", "NOT /business-card/pages", "NOT /business-card/pages/*", "/*"] }
+      { "appID": "FMXL9R3NPC.de.nicolo-stanciu.nfcing", "paths": ["NOT /fidget", "NOT /fidget/*", "NOT /gift", "NOT /gift/*", "NOT /tools/nfc-gift-maker*", "NOT /*/tools/nfc-gift-maker*", "NOT /holdem", "NOT /holdem/*", "NOT /business-card/pages", "NOT /business-card/pages/*", "/*"] }
     ]
   },
   "appclips": {
