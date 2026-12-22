@@ -70,6 +70,15 @@ test('as a demo in a post it lets the post scroll, speaks its language and opens
   }
 });
 
+test('the handwriting font comes with the page, Cyrillic apart', () => {
+  const css = read(`${gift}gift.css`);
+  for (const file of ['latin', 'cyrillic']) {
+    assert.match(css, new RegExp(`url\\("\\./fonts/Caveat-${file}\\.woff2"\\)`));
+    assert.ok(statSync(new URL(`${gift}fonts/Caveat-${file}.woff2`, root)).size < 70_000, file);
+  }
+  assert.doesNotMatch(css, /theme\/fonts\/Caveat/, "the site's Caveat has no accented letters");
+});
+
 test('the download stays small', () => {
   const bytes = ['index.html', 'gift.css', 'gift.mjs', 'present.mjs', 'ribbon.mjs', 'themes.mjs', 'strings.mjs', 'codec.mjs', 'nfc-cool-logo-black.webp', 'vendor/three.gift.min.mjs']
     .reduce((sum, file) => sum + statSync(new URL(gift + file, root)).size, 0);

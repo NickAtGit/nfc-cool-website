@@ -107,14 +107,19 @@ document.addEventListener('pointerdown', () => {
   if (present && !calm.matches) present.skipLine();
   else { timers.forEach(clearTimeout); reveal('card'); timers = [setTimeout(() => reveal('again'), 800)]; }
 });
-addEventListener('hashchange', show); // another tag tapped while the page is open
+addEventListener('hashchange', () => handwriting().then(show)); // another tag tapped while the page is open
 
 function flat() { present?.stop(); present = null; document.body.classList.add('flat'); }
+
+/** The letters of the name: it is drawn on the tag once, so its font has to be there first. */
+function handwriting() {
+  return document.fonts.load('400 40px Caveat', `NFC ${decodeGift(location.hash)?.to ?? ''}`).catch(() => {});
+}
 
 async function load() {
   const canvas = $('stage');
   const { createPresent } = await import('./present.mjs');
-  await document.fonts.load('400 40px Caveat').catch(() => {}); // the name on the tag is drawn once
+  await handwriting();
   const made = createPresent(canvas);
   made.on('open', opened);
   made.on('time', (s) => {

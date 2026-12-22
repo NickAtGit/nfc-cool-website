@@ -1,6 +1,8 @@
 @font-face { font-family: "Titillium Web"; font-weight: 400; font-display: swap; src: url("/assets/theme/fonts/TitilliumWeb-400.woff2") format("woff2"); }
 @font-face { font-family: "Titillium Web"; font-weight: 600; font-display: swap; src: url("/assets/theme/fonts/TitilliumWeb-600.woff2") format("woff2"); }
-@font-face { font-family: "Caveat"; font-weight: 400; font-display: swap; src: url("/assets/theme/fonts/Caveat-400.woff2") format("woff2"); }
+/* The site's own Caveat only has the letters of the wordmark. People write in every language, so here it has them all. */
+@font-face { font-family: "Caveat"; font-weight: 400; font-display: swap; src: url("./fonts/Caveat-latin.woff2") format("woff2"); unicode-range: U+0-3FF, U+1E00-2115, U+2117-FFFF; }
+@font-face { font-family: "Caveat"; font-weight: 400; font-display: swap; src: url("./fonts/Caveat-cyrillic.woff2") format("woff2"); unicode-range: U+400-52F, U+2116; }
 
 /* --banner: on iPhone, a bar above the page ("Open in the NFC.cool app", shown while the phone still has an old list of
    app links) pushes the page 57px down without making it shorter, so its bottom edge ends up under Safari's buttons. */
