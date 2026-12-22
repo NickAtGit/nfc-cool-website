@@ -1,0 +1,249 @@
+/* ============================================================
+   Tag Log viewer - /log/ (Content/Pages/Log{.<lang>}.md) and the access
+   link /log/join/. A free-tool page: the blue hero, the cards pulled up
+   into it (.tool-card from tools.css), the app CTA band (nfc-reader.css).
+   Drawn by Content/StaticFiles/log/log.mjs into #log.log-cards:
+
+     1. the summary card: the item's state, big, with its icon, then the
+        item's facts as small tiles;
+     2. the signature, one slim line with a shield;
+     3. the entries card: a timeline, a dot in each outcome's colour;
+     4. Save as PDF, and the privacy line.
+
+   Then the print sheet, the passport look of the app's PDF.
+   ============================================================ */
+
+/* The status colours: the design system's success, warning and danger
+   (@nfccool/design, brands/nfccool.css), in both themes. */
+:root {
+   --log-good-fg: #0A6E4A;
+   --log-good-bg: rgba(5, 150, 105, 0.12);
+   --log-good-border: rgba(5, 150, 105, 0.45);
+   --log-warn-fg: #8A5A0C;
+   --log-warn-bg: rgba(212, 130, 12, 0.14);
+   --log-warn-border: rgba(212, 130, 12, 0.45);
+   --log-bad-fg: #B3202A;
+   --log-bad-bg: rgba(207, 34, 46, 0.10);
+   --log-bad-border: rgba(207, 34, 46, 0.45);
+   --log-neutral-dot: #ADB5BD;
+}
+[data-theme="dark"] {
+   --log-good-fg: #3FB950;
+   --log-good-bg: rgba(63, 185, 80, 0.15);
+   --log-good-border: rgba(63, 185, 80, 0.45);
+   --log-warn-fg: #FFB454;
+   --log-warn-bg: rgba(255, 180, 84, 0.15);
+   --log-warn-border: rgba(255, 180, 84, 0.45);
+   --log-bad-fg: #FF7B72;
+   --log-bad-bg: rgba(255, 123, 114, 0.15);
+   --log-bad-border: rgba(255, 123, 114, 0.45);
+   --log-neutral-dot: #6E7681;
+}
+
+/* The hero's title is the item's name from the tag: long words wrap. */
+.log-hero h1 { overflow-wrap: anywhere; }
+.log-join .landing-store-buttons { justify-content: center; margin-top: 1.5rem; }
+
+/* ---- The column of cards, pulled up into the hero like a tool's card ---- */
+.page-section.tool-stage > .log-cards {
+   position: relative;
+   max-width: 46rem;
+   margin: clamp(-3.5rem, -5vw, -2rem) auto 0;
+   display: grid;
+   gap: 1rem;
+   overflow-wrap: anywhere;
+}
+/* On a phone the cards keep the site's gutter instead of running to the screen's edges. */
+@media (max-width: 767px) {
+   .page-section.tool-stage > .log-cards { margin-left: 1rem; margin-right: 1rem; }
+}
+html[lang^="ko"] .log-cards { word-break: keep-all; }
+.log-cards > .tool-card { max-width: none; margin: 0; }
+.page-section .log-cards p { margin: 0; max-width: none; }
+
+/* ---- 1. The item's state and its facts ---- */
+.log-status {
+   display: flex;
+   align-items: center;
+   gap: 0.875rem;
+   padding: 1rem 1.125rem;
+   border: 1px solid var(--color-border);
+   border-radius: var(--radius-md);
+   background: var(--color-bg-alt);
+   color: var(--color-text);
+}
+.log-status-icon { flex: none; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--color-bg-card); }
+.log-status-icon svg { width: 1.5rem; height: 1.5rem; }
+.page-section .log-cards .log-status-text {
+   font-family: var(--font-heading);
+   font-size: clamp(1.125rem, 2.4vw, 1.3125rem);
+   font-weight: 600;
+   line-height: 1.3;
+   color: inherit;
+}
+.log-status-text strong { font-weight: 700; white-space: nowrap; }
+.log-status.tone-good { background: var(--log-good-bg); border-color: var(--log-good-border); color: var(--log-good-fg); }
+.log-status.tone-warn { background: var(--log-warn-bg); border-color: var(--log-warn-border); color: var(--log-warn-fg); }
+.log-status.tone-bad { background: var(--log-bad-bg); border-color: var(--log-bad-border); color: var(--log-bad-fg); }
+
+.log-facts {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
+   gap: 1rem 1.25rem;
+   margin: 1.25rem 0 0;
+}
+.log-fact dt {
+   font-size: 0.75rem;
+   font-weight: 600;
+   letter-spacing: 0.06em;
+   text-transform: uppercase;
+   color: var(--color-text-muted);
+}
+.log-fact dd { margin: 0.15rem 0 0; font-family: var(--font-heading); font-size: 1.0625rem; font-weight: 700; color: var(--color-text); }
+
+/* ---- 2. The signature ---- */
+.log-trust {
+   display: flex;
+   align-items: flex-start;
+   gap: 0.75rem;
+   /* The cards' own side padding, so the shield lines up with everything above and below it. */
+   padding: 0.875rem clamp(1.25rem, 3vw, 2rem);
+   border: 1px solid var(--color-border);
+   border-radius: var(--radius-lg);
+   background: var(--color-bg-card);
+   font-size: 0.9375rem;
+}
+.log-trust-icon { flex: none; color: var(--color-text-muted); line-height: 0; }
+.log-trust-icon svg { width: 1.375rem; height: 1.375rem; }
+.page-section .log-cards .log-trust p + p { margin-top: 0.2rem; }
+.page-section .log-cards .trust-main { font-weight: 600; color: var(--color-text); }
+.page-section .log-cards .trust-note, .page-section .log-cards .trust-sun { font-size: 0.875rem; color: var(--color-text-secondary); }
+.page-section .log-cards .trust-checking .trust-main { font-weight: 400; color: var(--color-text-secondary); }
+.trust-valid .log-trust-icon { color: var(--log-good-fg); }
+.trust-invalid { background: var(--log-bad-bg); border-color: var(--log-bad-border); }
+.trust-invalid .log-trust-icon, .page-section .log-cards .trust-invalid .trust-main { color: var(--log-bad-fg); }
+.fingerprint { font-family: var(--font-mono); font-size: 0.92em; white-space: nowrap; unicode-bidi: isolate; }
+
+/* ---- 3. The entries: a timeline ---- */
+.page-section .log-cards .log-section-title {
+   margin: 0 0 1rem;
+   font-family: var(--font-heading);
+   font-size: 1.25rem;
+   font-weight: 700;
+   color: var(--color-text);
+}
+.page-section .log-cards .entries { list-style: none; margin: 0; padding: 0; }
+.log-cards .entry {
+   position: relative;
+   padding-bottom: 1.25rem;
+   padding-inline-start: 1.75rem;
+}
+/* The line down the timeline, from dot to dot, and the dot in the outcome's colour. */
+.log-cards .entry::before {
+   content: "";
+   position: absolute;
+   inset-inline-start: 0.4375rem;
+   top: 1rem;
+   bottom: 0;
+   width: 2px;
+   background: var(--color-border);
+}
+.log-cards .entry:last-child { padding-bottom: 0; }
+.log-cards .entry:last-child::before { display: none; }
+.log-cards .entry::after {
+   content: "";
+   position: absolute;
+   inset-inline-start: 0;
+   top: 0.3rem;
+   width: 1rem;
+   height: 1rem;
+   border-radius: 50%;
+   background: var(--log-neutral-dot);
+   box-shadow: 0 0 0 3px var(--color-bg-card);
+}
+.log-cards .entry.tone-good::after { background: var(--log-good-fg); }
+.log-cards .entry.tone-warn::after { background: var(--log-warn-fg); }
+.log-cards .entry.tone-bad::after { background: var(--log-bad-fg); }
+.entry-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 0.75rem; }
+.entry-head time { font-family: var(--font-heading); font-size: 1.0625rem; font-weight: 700; color: var(--color-text); }
+.page-section .log-cards .entry-note { margin-top: 0.35rem; font-size: 1rem; line-height: 1.5; color: var(--color-text); }
+.page-section .log-cards .entry-meta {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 0.15rem 1rem;
+   margin-top: 0.35rem;
+   font-size: 0.8125rem;
+   color: var(--color-text-muted);
+}
+/* Every outcome is a chip in its tone: pass green, repair amber, fail red, a service grey. */
+.log-outcome {
+   padding: 0.15rem 0.6rem;
+   border: 1px solid var(--color-border);
+   border-radius: 999px;
+   background: var(--color-bg-alt);
+   font-size: 0.8125rem;
+   font-weight: 700;
+   white-space: nowrap;
+   color: var(--color-text-secondary);
+}
+.log-outcome.tone-good { background: var(--log-good-bg); border-color: var(--log-good-border); color: var(--log-good-fg); }
+.log-outcome.tone-warn { background: var(--log-warn-bg); border-color: var(--log-warn-border); color: var(--log-warn-fg); }
+.log-outcome.tone-bad { background: var(--log-bad-bg); border-color: var(--log-bad-border); color: var(--log-bad-fg); }
+.page-section .log-cards .summary,
+.page-section .log-cards .log-empty { font-size: 0.875rem; color: var(--color-text-muted); }
+.page-section .log-cards .summary { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--color-border-light); }
+
+/* ---- 4. The action and the privacy line ---- */
+.log-actions { display: flex; justify-content: center; margin-top: 0.5rem; }
+.page-section .log-cards .log-foot { text-align: center; }
+.page-section .log-cards .log-foot p { font-size: 0.8125rem; color: var(--color-text-muted); }
+.print-only { display: none; }
+
+/* ---- A link that cannot be read: the tools' verdict, one centred block ---- */
+.log-cards .log-error { padding: 1rem 0 0.5rem; text-align: center; }
+.page-section .log-cards .log-error .tool-verdict-title { max-width: 28rem; margin: 0 auto 0.5rem; text-align: center; }
+.page-section .log-cards .log-error p { max-width: 28rem; margin: 0 auto; }
+
+/* ---- Paper ----
+   No page margin: the watermark on the root then covers the whole sheet, as in the app. The 18 mm
+   margin is the column's own padding, repeated on every printed page (box-decoration-break).
+   log.mjs switches the page to the light theme before printing and back after. Only the cards
+   print: they carry their own head (the logo, the log's name, the item) for paper. */
+@page { size: A4; margin: 0; }
+
+@media print {
+   html:has(.log-cards) {
+      background: #FFFFFF url('/log/watermark.svg') repeat;
+      background-size: 190.994pt 330.811pt;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+   }
+   body:has(.log-cards) { background: transparent; font-size: 11pt; }
+   body:has(.log-cards) .sk-site-header,
+   body:has(.log-cards) .sk-site-footer,
+   body:has(.log-cards) .page-hero,
+   body:has(.log-cards) .screen-only,
+   .log-actions { display: none !important; }
+   body:has(.log-cards) .page-section.tool-stage { padding: 0; background: transparent; }
+   .page-section.tool-stage > .log-cards {
+      max-width: none;
+      margin: 0;
+      padding: 18mm;
+      gap: 0.75rem;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+   }
+   .log-cards > .tool-card { box-shadow: none; background: transparent; border-color: var(--color-border); }
+   .log-cards .print-only { display: block; }
+   .log-print-head { padding-bottom: 0.75rem; border-bottom: 1px solid var(--color-border); }
+   .log-print-head img { display: block; height: 26px; width: auto; margin-bottom: 0.75rem; }
+   .page-section .log-cards .log-print-kind { font-size: 0.875rem; font-weight: 600; color: var(--color-text-muted); }
+   .page-section .log-cards .log-print-name { font-family: var(--font-heading); font-size: 1.75rem; font-weight: 700; line-height: 1.2; color: var(--color-text); }
+   .page-section .log-cards .log-print-type { color: var(--color-text-muted); }
+   /* Ink and hairlines: no tinted fills on paper. */
+   .log-status, .log-trust, .log-outcome, .log-status-icon { background: transparent !important; }
+   .log-status, .log-outcome { border-color: currentColor; }
+   .log-cards .entry::after { box-shadow: none; }
+   .log-cards .entry { break-inside: avoid; }
+   .log-foot { break-inside: avoid; }
+}

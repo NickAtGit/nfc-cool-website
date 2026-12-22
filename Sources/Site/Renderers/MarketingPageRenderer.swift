@@ -20,7 +20,12 @@ import SiteKit
 /// rules.
 struct MarketingPageRenderer: Renderer {
    /// Pages that render normally but stay out of search and the sitemap.
-   static let unlistedSlugs: Set<String> = ["websummit26", "business-card/pages", "terms/partners"]
+   static let unlistedSlugs: Set<String> = ["websummit26", "business-card/pages", "terms/partners", "log", "log/join"]
+
+   /// The Tag Log viewer (`/log/`) and its access link (`/log/join/`): a record or a key in the
+   /// address, so no newsletter under them and no referrer on the way out (a 424 link carries its
+   /// SUN in the query).
+   static let tagLogSlugs: Set<String> = ["log", "log/join"]
 
    func render(context: BuildContext) throws -> [OutputFile] {
       let helper = OutputFileRenderer(context: context)
@@ -212,13 +217,16 @@ struct MarketingPageRenderer: Renderer {
       if Self.unlistedSlugs.contains(page.slug) {
          head += "<meta name=\"robots\" content=\"noindex, follow\"/>"
       }
+      if Self.tagLogSlugs.contains(page.slug) {
+         head += "<meta name=\"referrer\" content=\"no-referrer\"/>"
+      }
 
       // Marketing pages author their own .page-hero / .page-section structure
       // in markdown. Just drop the rendered body inside <main> - no auto h1,
       // no sk-article-body wrapper. The newsletter signup closes every page
       // except the legal ones, which stay focused with no signup CTA.
       let legalSlugs: Set<String> = ["terms", "privacy", "impressum", "terms/business-card", "terms/business-card/dpa", "terms/partners", "privacy/business-card", "privacy/lost-pet-tag", "1st-Class-Privacy-Policy"]
-      let newsletter = legalSlugs.contains(page.slug) ? "" : newsletterHTML
+      let newsletter = legalSlugs.contains(page.slug) || Self.tagLogSlugs.contains(page.slug) ? "" : newsletterHTML
       // Resolve any `{{PRICING_TABLE:<name>}}` tokens the markdown authored
       // (e.g. the business-card plan comparison) into generated table HTML,
       // and any badge token (`{{TEAM_BUTTON}}`, `{{PARTNER_BUTTON}}`, `{{DEMO_BUTTON}}`) into its badge.

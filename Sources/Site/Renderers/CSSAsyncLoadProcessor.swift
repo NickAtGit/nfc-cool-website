@@ -29,7 +29,7 @@ struct CSSAsyncLoadProcessor: OutputProcessor {
    /// `nfc-reader.css` styles one page (`/online-nfc-reader/`) and `rtl.css` only
    /// applies under `[dir=rtl]` (the `/ar/` tree), yet both ship on every page.
    /// Async-loading them takes ~13.7 KB of render-blocking CSS off the other ~727.
-   private let nonCriticalBasenames = ["newsletter", "marketing", "social", "faq", "blog", "features", "nfc-reader", "tools", "rtl"]
+   private let nonCriticalBasenames = ["newsletter", "marketing", "social", "faq", "blog", "features", "nfc-reader", "tools", "log", "rtl"]
 
    /// Stylesheets that are non-critical *in general* but critical on the pages
    /// they actually target, keyed by the path prefix where they must stay
@@ -43,8 +43,10 @@ struct CSSAsyncLoadProcessor: OutputProcessor {
    /// the security page reuses its icon cards.
    private let criticalUnderPath: [String: [String]] = [
       "rtl": ["/ar/"],
-      "nfc-reader": ["/online-nfc-reader/", "/tools/", "/business-card/security/"],
-      "tools": ["/tools/"],
+      "nfc-reader": ["/online-nfc-reader/", "/tools/", "/business-card/security/", "/log/"],
+      "tools": ["/tools/", "/log/"],
+      // The Tag Log viewer is drawn with the tools' card and its own sheet.
+      "log": ["/log/"],
    ]
 
    func process(outputDirectory: URL, projectDirectory: URL, themeConfig: ThemeConfig?) throws {

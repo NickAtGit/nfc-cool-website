@@ -44,6 +44,8 @@ struct PromoPillProcessor: OutputProcessor {
          let pagePath = String(url.deletingLastPathComponent().standardizedFileURL.path.dropFirst(root.count)) + "/"
          let unprefixed = pagePath.replacingOccurrences(of: #"^/[a-z]{2}/"#, with: "/", options: .regularExpression)
          if unprefixed == promo.path { continue }
+         // The Tag Log viewer's hero is the item on the tag, not a place for a promotion.
+         if unprefixed.hasPrefix("/log/") { continue }
 
          guard let html = try? String(contentsOf: url, encoding: .utf8),
                let main = html.range(of: "<main"),
