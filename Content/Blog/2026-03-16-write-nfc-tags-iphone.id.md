@@ -227,6 +227,11 @@ Tulis URL yang memicu iOS Shortcut untuk:
 - Tampilkan waktu perjalanan
 - Picu adegan "pergi" rumah pintar
 
+### Tag hadiah
+
+**Hadiah di dalam tag**
+Buat hadiah 3D yang terbungkus di browser, lalu tulis tautannya ke tag di dalam sebuah kartu. Begitulah saya [memberi hadiah tiket saat tidak ada yang bisa dibungkus](/id/blog/nfc-gift/).
+
 ### Tag bisnis
 
 **Tag lencana konferensi**

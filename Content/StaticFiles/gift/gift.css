@@ -98,6 +98,19 @@ button, a.store, #link { font: inherit; font-weight: 600; min-height: 48px; padd
 :is([data-stage="opening"], [data-stage="line"], [data-stage="card"], [data-stage="again"]) #flat .lid { transform: translate(30px, -90px) rotate(24deg); opacity: 0; }
 noscript { position: fixed; inset: auto 20px 40%; text-align: center; }
 
+/* A demo inside a blog post: the post still scrolls under the finger, and already links to the gift maker. */
+.embedded { --banner: 0px; }
+.embedded, .embedded body, .embedded #words { overscroll-behavior: auto; }
+.embedded #stage { touch-action: pan-y pinch-zoom; }
+.embedded #after .store { display: none; }
+/* The frame is shorter than a phone, so the card takes more of it and writes a little smaller. */
+.embedded #card { top: 44%; max-height: 80%; }
+.embedded #words { padding: 14px 20px 12px; font-size: 24px; }
+.embedded [data-length="medium"] #message { font-size: 30px; }
+.embedded:is([lang="ar"], [lang="ja"], [lang="zh"], [lang="ko"]) #words { font-size: 18px; }
+.embedded:is([lang="ar"], [lang="ja"], [lang="zh"], [lang="ko"]) [data-length="short"] #message { font-size: 26px; }
+.embedded:is([lang="ar"], [lang="ja"], [lang="zh"], [lang="ko"]) [data-length="medium"] #message { font-size: 22px; }
+
 @media (max-height: 460px) { #hint h1 { display: none; } #pull { font-size: 21px; } #card { width: min(560px, calc(100% - 60px)); min-height: 0; max-height: 76%; top: 42%; padding: 10px; } #card:has(#link[hidden]) { padding-bottom: 10px; } #words { padding: 10px 18px; } #line { font-size: 24px; top: 8%; } }
 @media (prefers-reduced-motion: reduce) {
   #line, #card, #flat .lid { transition-property: opacity, visibility; }

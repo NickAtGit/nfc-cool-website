@@ -227,6 +227,11 @@ Voici les projets sur lesquels je reviens sans cesse - prêts à réaliser, et c
 - Afficher le temps de trajet
 - Déclencher la scène « absent » de la maison connectée
 
+### Tags à offrir
+
+**Un cadeau sur un tag**
+Créez dans le navigateur un cadeau 3D bien emballé et écrivez son lien sur un tag glissé dans une carte. C'est comme ça que j'ai [offert des places alors qu'il n'y avait rien à emballer](/fr/blog/nfc-gift/).
+
 ### Tags professionnels
 
 **Tag pour badge de conférence**

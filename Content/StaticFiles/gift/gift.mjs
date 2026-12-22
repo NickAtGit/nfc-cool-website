@@ -10,7 +10,10 @@ const LINE = 2.3, CARD = 4.4, AGAIN = 5.2, REST = 6.9;
 const PATIENCE = 6000;
 
 const $ = (id) => document.getElementById(id);
-const { lang, dir, t } = stringsFor(navigator.languages);
+// Inside a blog post the present is a demo, in the language of the post (?lang=).
+const embedded = window.self !== window.top;
+const asked = new URLSearchParams(location.search).get('lang');
+const { lang, dir, t } = stringsFor([...(asked ? [asked] : []), ...navigator.languages]);
 const named = (text, name) => text.replace('{name}', () => name);
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -28,6 +31,8 @@ let present = null, timers = [], theme = THEMES.n;
 
 document.documentElement.lang = lang;
 document.documentElement.dir = dir;
+document.documentElement.classList.toggle('embedded', embedded);
+if (embedded) $('link').target = '_blank'; // never inside the frame
 $('pull').textContent = t.pull;
 $('open').textContent = t.open;
 branded($('line'), t.brought);

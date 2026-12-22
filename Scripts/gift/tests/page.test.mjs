@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, statSync } from 'node:fs';
-import { THEME_CODES } from '../../../Content/StaticFiles/gift/codec.mjs';
+import { decodeGift, safeLink, THEME_CODES } from '../../../Content/StaticFiles/gift/codec.mjs';
 import { STRINGS, stringsFor } from '../../../Content/StaticFiles/gift/strings.mjs';
 import { INK, contrast, ribbonButton, THEMES } from '../../../Content/StaticFiles/gift/themes.mjs';
 
@@ -54,6 +54,19 @@ test('nothing stands between a person and their present', () => {
   assert.doesNotMatch(html, /(?:src|href)="https?:/, 'loads something from another host');
   for (const file of ['gift.mjs', 'present.mjs', 'codec.mjs']) {
     assert.doesNotMatch(read(gift + file), /innerHTML|insertAdjacentHTML|document\.write|fetch\(|sendBeacon|console\./, file);
+  }
+});
+
+test('as a demo in a post it lets the post scroll, speaks its language and opens links outside the frame', () => {
+  assert.match(read(`${gift}gift.css`), /\.embedded #stage \{ touch-action: pan-y/);
+  assert.match(read(`${gift}gift.mjs`), /if \(embedded\) \$\('link'\)\.target = '_blank'/);
+  for (const lang of Object.keys(STRINGS)) {
+    const post = read(`Content/Blog/2026-12-22-nfc-gift${lang === 'en' ? '' : `.${lang}`}.md`);
+    const [, asked, written] = post.match(/src="\/gift\/\?lang=(\w+)#([^"]+)"/);
+    assert.equal(asked, lang);
+    const demo = decodeGift(written);
+    assert.equal(demo.from, 'NFC.cool', lang);
+    assert.equal(safeLink(demo.link).href, `https://nfc.cool${lang === 'en' ? '' : `/${lang}`}/tools/nfc-gift-maker/`);
   }
 });
 

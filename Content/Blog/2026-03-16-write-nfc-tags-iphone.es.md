@@ -227,6 +227,11 @@ Graba una URL que active un Atajo de iOS para:
 - Mostrar el tiempo de trayecto
 - Activar la escena "ausente" del hogar inteligente
 
+### Etiquetas para regalar
+
+**Un regalo en una etiqueta**
+Crea en el navegador un regalo 3D envuelto y graba su enlace en una etiqueta dentro de una tarjeta. Así [regalé unas entradas cuando no había nada que envolver](/es/blog/nfc-gift/).
+
 ### Etiquetas de trabajo
 
 **Etiqueta para el distintivo de conferencia**

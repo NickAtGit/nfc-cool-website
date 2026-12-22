@@ -227,6 +227,11 @@ Dönüp durduğum projeler bunlar; kurmaya hazır ve her biri birkaç dakika sü
 - Yol süresini göster
 - Akıllı evde "dışarıda" sahnesini tetikle
 
+### Hediye tag'leri
+
+**Tag'in içinde bir hediye**
+Tarayıcıda paketlenmiş bir 3D hediye hazırla ve bağlantısını bir kartın içindeki tag'e yaz. Ben de [paketlenecek bir şey yokken bileti böyle hediye ettim](/tr/blog/nfc-gift/).
+
 ### İş tag'leri
 
 **Konferans yakalığı tag'i**
