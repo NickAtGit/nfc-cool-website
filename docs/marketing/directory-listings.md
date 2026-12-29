@@ -183,16 +183,9 @@ hello@hackceleration.com.
 
 ## blog.nfc.cool (not a listing, but old links depend on it)
 
-**Action:** add a redirect at lima-city, where the subdomain's DNS is. On December 28, 2026 it answered
-404 over http and had an invalid certificate over https, so every old link to it was lost.
+**Done on December 29, 2026.** At lima-city, under Webseiten, `blog.nfc.cool` is a permanent (301)
+forward to `https://nfc.cool/$1`. The `$1` keeps the path, so old post links open the same post on
+nfc.cool. lima-city issued the Let's Encrypt certificate by itself.
 
-1. Issue a valid certificate for `blog.nfc.cool` (Let's Encrypt).
-2. Redirect every path permanently (301) to the same path on `https://nfc.cool`. If the web space
-   runs Apache, this `.htaccess` in the subdomain's folder does it:
-
-   ```apache
-   RewriteEngine On
-   RewriteRule ^(.*)$ https://nfc.cool/$1 [R=301,L]
-   ```
-3. Test it: `curl -I https://blog.nfc.cool/blog/write-nfc-tags-iphone/` should show `301` and the
-   matching nfc.cool address.
+To test it: `curl -I https://blog.nfc.cool/blog/write-nfc-tags-iphone/` should show `301` and the
+matching nfc.cool address.

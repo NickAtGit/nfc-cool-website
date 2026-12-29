@@ -25,7 +25,7 @@ Strategy: keep NFC the clear core of the blog (QR/barcode/document/3D/business-c
 ## Hosting & integrations
 
 - [x] **Deploy target: GitHub Pages.** Newsletter posts cross-origin to the shared Mailjet Cloudflare Worker (`https://mailjet.02mining-hollers.workers.dev/`, same one the iOS apps use) - no Pages Function needed in this repo.
-- [ ] **blog.nfc.cool subdomain** - DNS-level redirect or CNAME at the host level so `blog.nfc.cool/blog/{slug}` lands on the new site. The path-level entries in `redirects.yaml` only fire on visits to the main domain.
+- [x] **blog.nfc.cool subdomain** - done 2026-12-29: a permanent (301) forward at lima-city sends every path to the same path on `https://nfc.cool` (target `https://nfc.cool/$1`).
 
 ## Brand assets
 
