@@ -9,7 +9,8 @@ metaTitle: "Comment configurer votre carte de visite numérique NFC.cool"
 metaDescription: "Configuration pas à pas de la carte de visite numérique NFC.cool - créez votre profil, écrivez-le sur un tag NFC, puis partagez. Et pourquoi une URL modifiable vaut mieux qu'une vCard figée."
 ogTitle: "Configurer la carte de visite numérique NFC.cool"
 ogDescription: "Un guide pour créer, personnaliser et partager votre carte de visite numérique NFC.cool."
-image: "/assets/images/Blog/business-card-service.webp"
+image: "/assets/images/Blog/covers/business-card-service.webp"
+imageAlt: "Une carte NFC.cool bleue sur un socle à côté d'un iPhone affichant une carte de visite numérique sombre"
 ---
 Une carte de visite en papier est un objet figé. À la minute où votre intitulé de poste change, où votre numéro de téléphone change, ou bien où vous changez d'agence, chaque carte dans le portefeuille de quelqu'un devient une information erronée à votre sujet.
 

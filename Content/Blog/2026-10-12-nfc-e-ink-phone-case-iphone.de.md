@@ -4,8 +4,8 @@ title: "Ich habe meine E-Ink-Handyhülle gehackt, damit mein iPhone darauf schre
 date: "2026-10-12"
 tags: ["announcements", "iphone", "nfc-tags"]
 summary: "Ich besitze eine dieser NFC-Handyhüllen mit E-Ink-Display ohne Akku, und die mitgelieferte App hat mir nicht gefallen. Also habe ich herausgefunden, wie die Hülle kommuniziert. NFC.cool Tools 7.2.0 bringt jetzt Fotos, QR-Codes, deinen nächsten Termin, die Termine des Tages und deine Erinnerungen auf Hüllen, zu denen die App DeerPhoneCase, KAZAVA, Novixand oder TYOHINN gehört. Seit Version 7.3.0 klappt das auch mit den größeren Hüllen, zu denen die App AI Cast Assistant gehört."
-image: "/assets/images/Blog/nfc-e-ink-phone-case-iphone.webp"
-imageAlt: "Ein iPhone in einer schwarzen Hülle mit E-Ink-Display auf der Rückseite, das eine rot-gelbe Sonne über schwarzen Hügeln zeigt, daneben ein zweites iPhone, das dasselbe Bild per NFC überträgt"
+image: "/assets/images/Blog/covers/nfc-e-ink-phone-case-iphone.webp"
+imageAlt: "Eine orangefarbene iPhone-Hülle mit einem Sonnenuntergang auf dem E-Ink-Display, daneben ein iPhone mit demselben Bild in der App"
 author: "Nicolo Stanciu"
 metaTitle: "E-Ink-Handyhülle mit NFC am iPhone: Fotos, Kalender, QR-Codes"
 metaDescription: "Bring Fotos, QR-Codes, Termine und Erinnerungen vom iPhone auf eine NFC-Handyhülle mit E-Ink-Display ohne Akku. Für Hüllen mit DeerPhoneCase, KAZAVA und AI Cast Assistant."

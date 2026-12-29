@@ -4,8 +4,8 @@ title: "Las etiquetas NFC explicadas: una guía completa para principiantes"
 date: 2026-02-23
 tags: ["nfc-tags", "guides", "automation"]
 summary: "Las etiquetas NFC son pequeños chips sin batería que pueden activar acciones en tu móvil con un solo toque. Aquí tienes todo lo que necesitas saber - qué son, cómo funcionan, qué tipos comprar y más de 15 formas prácticas de usarlas."
-image: "/assets/images/Blog/nfc-tags-beginners-guide.webp"
-imageAlt: "Móvil y varias etiquetas NFC con iconos de flujo de trabajo para principiantes"
+image: "/assets/images/Blog/covers/nfc-tags-beginners-guide.webp"
+imageAlt: "Un iPhone con la app NFC.cool abierta junto a una pegatina NFC azul, un llavero verde y una etiqueta NFC blanca"
 metaTitle: "Las etiquetas NFC explicadas: guía completa para principiantes (2026)"
 metaDescription: "Aprende qué son las etiquetas NFC, cómo funcionan, los diferentes tipos (NTAG213, 215, 216) y más de 15 usos prácticos - desde la automatización del hogar inteligente hasta las tarjetas de visita digitales."
 ogTitle: "Las etiquetas NFC explicadas: una guía completa para principiantes"

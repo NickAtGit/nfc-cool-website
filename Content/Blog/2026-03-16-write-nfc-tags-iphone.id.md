@@ -5,8 +5,8 @@ date: 2026-03-16
 lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "iPhone Anda bisa lebih dari sekadar membaca tag NFC - iPhone juga bisa menulisnya. Berikut panduan langkah demi langkah untuk memprogram tag NFC dengan iPhone Anda, mulai dari memilih tag yang tepat hingga menulis URL, kredensial Wi-Fi, kartu kontak, dan otomatisasi."
-image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
-imageAlt: "iPhone menulis data ke tag NFC kosong dengan ikon kemajuan dan centang"
+image: "/assets/images/Blog/covers/write-nfc-tags-iphone.webp"
+imageAlt: "iPhone dengan daftar isi yang bisa ditulis ke tag, di samping kartu NFC putih polos dan tumpukan tag bundar"
 metaTitle: "Cara menulis tag NFC dengan iPhone Anda: panduan langkah demi langkah (2026)"
 metaDescription: "Pelajari cara menulis tag NFC dengan iPhone Anda. Instruksi langkah demi langkah untuk memprogram URL, Wi-Fi, kontak, dan otomatisasi menggunakan NFC.cool Tools dan iOS Shortcuts."
 ogTitle: "Cara menulis tag NFC dengan iPhone Anda"

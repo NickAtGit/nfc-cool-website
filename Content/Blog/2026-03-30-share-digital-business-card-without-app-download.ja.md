@@ -5,8 +5,8 @@ date: 2026-03-30
 lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "デジタル名刺は、受け取る側にとってもスムーズに機能するべきです。ダウンロード不要、煩わしさゼロ。App Clipとインスタントウェブプロフィールがそれを実現する仕組みを解説します。"
-image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
-imageAlt: "アプリのダウンロードなしでデジタル名刺を共有する2台のスマートフォン"
+image: "/assets/images/Blog/covers/share-digital-business-card-without-app-download.webp"
+imageAlt: "2台のiPhone。1台は黄色いTry Meバッジ付きのQRコード、もう1台はそこから開くデジタル名刺を表示"
 metaTitle: "アプリをダウンロードさせずにデジタル名刺を共有する方法"
 metaDescription: "連絡先を見るためだけにアプリをインストールしたい人はいません。NFC.cool Business Cardが、iOSのApp ClipとAndroidのインスタントウェブプロフィールで実現する、ダウンロード不要で受け取れるスムーズな受け手体験をご紹介します。"
 ogTitle: "アプリ不要のデジタル名刺共有"

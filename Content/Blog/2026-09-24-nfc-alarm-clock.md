@@ -4,8 +4,8 @@ title: "NFC Alarm Clock for iPhone and Android: Scan Your Tags to Stop the Alarm
 date: "2026-09-24"
 tags: ["iphone", "android", "nfc-tags"]
 summary: "Late nights of coding kept losing to my snooze button, so I built NFC Alarm into NFC.cool Tools: an alarm for iPhone and Android that only goes quiet once you've walked a trail of NFC tags around your home. Here's how it works, and how I got around the Stop button Apple puts on every alarm."
-image: "/assets/images/Blog/nfc-alarm-clock.webp"
-imageAlt: "An iPhone showing an alarm scan ring at 2 of 3 next to a coffee machine with an NFC sticker, with a dotted trail of NFC tags leading back past a hallway shelf to the bed"
+image: "/assets/images/Blog/covers/nfc-alarm-clock.webp"
+imageAlt: "An iPhone with a wake-up alarm waiting for the next NFC tag, beside a coffee machine with an NFC tag on its side"
 author: "Nicolo Stanciu"
 metaTitle: "NFC Alarm Clock for iPhone and Android: Scan Tags to Stop It"
 metaDescription: "An alarm for iPhone and Android that only stops once you scan your NFC tags in order. How I built NFC Alarm with AlarmKit, and how it gets around the Lock Screen Stop button."

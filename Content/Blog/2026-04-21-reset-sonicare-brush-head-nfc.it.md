@@ -4,8 +4,8 @@ title: "Come controllare e azzerare il contatore della testina Philips Sonicare 
 date: 2026-04-21
 tags: ["nfc-tags", "guides", "automation"]
 summary: "Il tuo spazzolino Sonicare ha un chip NFC dentro ogni testina che conta alla rovescia fino al ricambio successivo. Ecco cosa registra davvero, e come controllare il consumo o azzerare il contatore con NFC.cool Tools."
-image: "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp"
-imageAlt: "Il tag NFC di una testina per spazzolino elettrico azzerato con un telefono"
+image: "/assets/images/Blog/covers/reset-sonicare-brush-head-nfc.webp"
+imageAlt: "Uno spazzolino elettrico e la sua testina accanto a un iPhone che mostra l'usura e un pulsante per azzerarla"
 metaTitle: "Controllare e azzerare il contatore Sonicare con NFC (2026)"
 metaDescription: "La testina del tuo Sonicare ha un chip NFC che conta quanto ti lavi i denti. Scopri quanta vita le resta e azzera il contatore con NFC.cool Tools."
 ogTitle: "Come controllare e azzerare il contatore della testina Sonicare"

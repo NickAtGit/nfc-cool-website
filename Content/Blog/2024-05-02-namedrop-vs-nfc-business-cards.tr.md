@@ -6,8 +6,8 @@ tags: ["business-cards", "iphone", "networking"]
 summary: "NameDrop çok şık ama yalnızca iOS'ta çalışıyor. Ciddi tanışmalarda NFC kartvizitler neden hâlâ önde."
 metaDescription: "NameDrop çok şık ama yalnızca iPhone'dan iPhone'a çalışıyor. Ciddi tanışmalarda NFC kartvizitler neden hâlâ kazanıyor: Android'e, web'e ve herkese ulaşıyorlar."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/namedrop.webp"
-imageAlt: "NFC kartvizitin yanında kişi bilgisi alışverişi yapan iki iPhone"
+image: "/assets/images/Blog/covers/namedrop-vs-nfc-business-cards.webp"
+imageAlt: "Farklı dijital kartvizitler gösteren yan yana iki iPhone ve aralarında beyaz NFC tag"
 ---
 
 NameDrop iOS 17 ile gelince birkaç kişi bana aynı şeyi sordu: bu, NFC kartvizitin sonu mu? Dijital kartvizit uygulaması yazan biri olduğuma göre bana sorulması yerindeydi ve rahatsız da olmadım, çünkü NameDrop gerçekten hoş bir şey.

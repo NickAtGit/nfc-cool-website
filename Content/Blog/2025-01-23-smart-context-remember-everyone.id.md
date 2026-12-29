@@ -9,7 +9,8 @@ metaTitle: "Smart Context: Peningkatan memori untuk kartu nama digital"
 metaDescription: "Kartu nama digital memecahkan masalah kertas, tapi bukan masalah melupakan orang. Tab Networking di NFC.cool Business Card menyimpan di mana, kapan, dan mengapa bersama setiap kontak."
 ogTitle: "Saya tidak bisa mengingat siapa pun yang saya temui. Jadi saya membangun ini ke dalam aplikasi kartu nama."
 ogDescription: "Mengapa kartu nama digital membutuhkan lebih dari sekadar informasi kontak - dan lapisan Smart Context yang memperbaikinya."
-image: "/assets/images/Blog/smart-context-remember-everyone.webp"
+image: "/assets/images/Blog/covers/smart-context-remember-everyone.webp"
+imageAlt: "iPhone dengan daftar kontak baru beserta acara tempat bertemu, di samping kartu nama kertas dan cangkir kuning"
 ---
 Setelah bertahun-tahun membangun perangkat lunak kartu nama digital, ada satu masalah yang terus mengganggu saya: kami telah memecahkan separuh yang salah.
 

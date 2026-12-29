@@ -4,8 +4,8 @@ title: "SNSアプリの鍵は、ガレージに置いたNFCタグだけにしま
 date: "2026-12-06"
 tags: ["iphone", "nfc-tags", "announcements"]
 summary: "NFC.cool Toolsの「NFCアプリブロッカー」は、選んだアプリをAppleのスクリーンタイムのブロック画面でロックし、NFCタグをスキャンしたときだけ解除します。私のタグはガレージにあります。その仕組みと、iPhoneでの設定方法を紹介します。"
-image: "/assets/images/Blog/nfc-app-blocker-iphone.webp"
-imageAlt: "ロックされたSNSアプリのブロック画面を表示したiPhoneと、ガレージの棚に置かれたNFCタグ"
+image: "/assets/images/Blog/covers/nfc-app-blocker-iphone.webp"
+imageAlt: "真ちゅうの南京錠とNFCタグ、SNSがロック中であることを示すiPhone"
 author: "Nicolo Stanciu"
 metaTitle: "iPhoneのNFCアプリブロッカー：手持ちのNFCタグでアプリをロック"
 metaDescription: "SNSなど気が散るアプリを、NFCタグをスキャンするまでiPhoneでロック。どんなタグでも使えて、設定は1分。どのアプリを選んだかをNFC.coolが知ることはありません。"

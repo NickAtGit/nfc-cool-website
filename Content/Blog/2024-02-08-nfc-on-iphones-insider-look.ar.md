@@ -8,7 +8,8 @@ metaTitle: "كيف يعمل NFC على iPhone: نظرة من الداخل"
 metaDescription: "شرح عملي لـNFC على iPhone - كيف يعمل البروتوكول، والـSecure Element في Apple Pay، وقراءة الوسوم عبر Core NFC، ولماذا يُعدّ المدى القصير ميزةً أمنية."
 ogTitle: "NFC على iPhone: نظرة من الداخل"
 ogDescription: "كيف يعمل NFC فعلًا على iPhone - البروتوكول، والـSecure Element، وقراءة الوسوم عبر Core NFC، وتاريخ iOS."
-image: "/assets/images/Blog/nfc-on-iphones-insider-look.webp"
+image: "/assets/images/Blog/covers/nfc-on-iphones-insider-look.webp"
+imageAlt: "iPhone مفتوح يظهر فيه ملف NFC مضيء عند الحافة العلوية، بجانب iPhone يعرض جهة اتصال مقروءة من وسم"
 ---
 الكثير من التقنيات التي نستخدمها كل يوم تختفي في الخلفية. تلمس لتدفع، لتفتح القفل، لتمسح، لتشارك - ودون أن تفكّر أبدًا في البروتوكول الكامن تحتها. إن NFC واحدة من تلك القطع الهادئة في البنية التحتية، وبعد سنوات من بناء NFC.cool، وهو تطبيق لقراءة وكتابة وسوم NFC، قضيتُ داخل تلك البنية وقتًا أطول مما سيقضيه معظم الناس على الإطلاق. إليك كيف يعمل الأمر فعلًا على جهاز iPhone لديك، بالطريقة التي أشرحها بها لصديق فضولي.
 

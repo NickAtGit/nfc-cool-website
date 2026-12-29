@@ -5,8 +5,8 @@ date: 2026-03-02
 lastModified: "2026-11-05"
 tags: ["business-cards", "networking"]
 summary: "Konferensi adalah tempat kartu nama kertas paling sering gagal. Berikut rencana langkah demi langkah untuk beralih sepenuhnya ke digital - sebelum, selama, dan setelah acara berikutnya - sehingga Anda tidak pernah lagi kelabakan mencari kartu nama."
-image: "/assets/images/Blog/replace-paper-business-cards-conference.webp"
-imageAlt: "Suasana networking di konferensi yang menggantikan kartu nama kertas dengan kartu nama digital NFC"
+image: "/assets/images/Blog/covers/replace-paper-business-cards-conference.webp"
+imageAlt: "Tanda pengenal konferensi dan kartu nama kertas di samping iPhone yang menampilkan kode QR dengan lencana kuning Try Me"
 metaTitle: "Cara menggantikan kartu nama kertas di konferensi berikutnya (2026)"
 metaDescription: "Panduan langkah demi langkah untuk meninggalkan kartu nama kertas di konferensi. Pelajari cara menyiapkan, berbagi, dan menindaklanjuti dengan kartu nama digital menggunakan NFC, kode QR, dan tautan yang dapat dibagikan."
 ogTitle: "Cara menggantikan kartu nama kertas di konferensi berikutnya"

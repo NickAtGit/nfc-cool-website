@@ -5,8 +5,8 @@ date: 2026-02-02
 lastModified: "2026-12-02"
 tags: ["business-cards", "networking", "privacy"]
 summary: "私はNFC.cool Business Cardを作っている本人で、この比較でも最初にそう断っています。Wave、Blinq、HiHello、Popl、Mobilo、V1CE、NFC.coolを、誰が買うのかという視点で整理しました。価格は2026年11月5日に確認したものです。"
-image: "/assets/images/Blog/best-digital-business-card-apps-2026.webp"
-imageAlt: "NFCカードのアクセントとともにデジタル名刺アプリを比較するスマートフォン"
+image: "/assets/images/Blog/covers/best-digital-business-card-apps-2026.webp"
+imageAlt: "デザインの異なるデジタル名刺をそれぞれ表示した、横並びの3台のスマートフォン"
 author: "Nicolo Stanciu"
 metaTitle: "2026年のおすすめデジタル名刺アプリ - 正直な比較"
 metaDescription: "Wave、Blinq、HiHello、Popl、Mobilo、V1CE、NFC.coolを、誰が買うのかという視点で比較しました。チーム料金は2026年11月5日に確認したものです。執筆はNFC.coolを作っている本人です。"

@@ -4,8 +4,8 @@ title: "NFC 태그 완벽 입문 가이드"
 date: 2026-02-23
 tags: ["nfc-tags", "guides", "automation"]
 summary: "NFC 태그는 전원 없이 작동하는 작은 칩으로, 휴대폰을 한 번 갖다 대면 원하는 동작을 실행해요. NFC 태그가 무엇인지, 어떻게 작동하는지, 어떤 종류를 사야 하는지, 그리고 바로 써먹을 활용법 15가지 이상을 모두 정리했어요."
-image: "/assets/images/Blog/nfc-tags-beginners-guide.webp"
-imageAlt: "휴대폰과 여러 NFC 태그, 초보자용 작업 흐름 아이콘"
+image: "/assets/images/Blog/covers/nfc-tags-beginners-guide.webp"
+imageAlt: "NFC.cool 앱을 연 iPhone과 파란색 NFC 스티커, 초록색 키링, 흰색 NFC 태그"
 metaTitle: "NFC 태그 완벽 입문 가이드(2026)"
 metaDescription: "NFC 태그의 원리와 종류(NTAG213, 215, 216), 스마트 홈 자동화부터 디지털 명함까지 활용법 15가지 이상을 알려 드려요."
 ogTitle: "NFC 태그 완벽 입문 가이드"

@@ -5,8 +5,8 @@ date: 2026-05-17
 lastModified: "2026-11-05"
 tags: ["business-cards", "industry", "guides"]
 summary: "بطاقات العمل الورقية تخذل كل مهنة، لكنها تخذل كل واحدة بطريقة مختلفة. دليل عملي لبطاقات العمل الرقمية لوكلاء العقارات ومهنيي الرعاية الصحية والاستشاريين - ماذا تشارك، وما الذي تبحث عنه، وكيف تختار تطبيقًا."
-image: "/assets/images/Blog/digital-business-cards-consultants-freelancers.webp"
-imageAlt: "مهني يشارك بطاقة عمل رقمية من هاتفه"
+image: "/assets/images/Blog/covers/digital-business-cards-by-profession.webp"
+imageAlt: "ثلاثة هواتف على طاولة خشبية تعرض بطاقات العمل الرقمية لمحامية وكهربائي وشركة أنشطة خارجية"
 author: "Nicolo Stanciu"
 metaTitle: "بطاقات العمل الرقمية بحسب المهنة: دليل ٢٠٢٦"
 metaDescription: "كيف يستخدم وكلاء العقارات والأطباء والاستشاريون بطاقات العمل الرقمية - نقاط الألم التي يخلقها الورق لكل مهنة، وماذا تضع على بطاقتك، وكيف تختار تطبيق بطاقة عمل NFC."

@@ -9,7 +9,8 @@ metaTitle: "Biglietto da visita digitale NFC.cool: come configurarlo"
 metaDescription: "Guida passo passo al biglietto da visita digitale NFC.cool: prepara il profilo, scrivilo su un tag NFC, condividilo. Un URL modificabile batte una vCard fissa."
 ogTitle: "Come si configura il biglietto da visita digitale NFC.cool"
 ogDescription: "Come creare, personalizzare e condividere il biglietto da visita digitale NFC.cool."
-image: "/assets/images/Blog/business-card-service.webp"
+image: "/assets/images/Blog/covers/business-card-service.webp"
+imageAlt: "Una carta NFC.cool blu su una base accanto a un iPhone con un biglietto da visita digitale scuro"
 ---
 Un biglietto da visita di carta è un oggetto congelato nel tempo. Nel momento in cui cambi ruolo, cambi numero di telefono o cambi agenzia, ogni biglietto rimasto nel portafoglio di qualcun altro diventa un'informazione sbagliata su di te.
 

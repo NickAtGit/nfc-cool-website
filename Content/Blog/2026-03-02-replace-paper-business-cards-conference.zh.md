@@ -5,8 +5,8 @@ date: 2026-03-02
 lastModified: "2026-11-05"
 tags: ["business-cards", "networking"]
 summary: "会议是纸质名片最容易失灵的场合。这里有一套循序渐进的方案，帮你在下一场活动之前、之中和之后全面转向数字化，让你再也不用手忙脚乱地找名片。"
-image: "/assets/images/Blog/replace-paper-business-cards-conference.webp"
-imageAlt: "会议社交场景，用数字 NFC 名片取代纸质名片"
+image: "/assets/images/Blog/covers/replace-paper-business-cards-conference.webp"
+imageAlt: "一张会议胸卡和一张纸质名片，旁边的 iPhone 显示着带黄色 Try Me 徽章的二维码"
 metaTitle: "如何在下一场会议上告别纸质名片（2026）"
 metaDescription: "一份按阶段展开的指南，教你在下一场会议上告别纸质名片：会前设置好电子名片和活动专属版本，会中用 NFC、二维码和链接分享，会后根据笔记和数据分析在 48 小时内跟进。文末还有快速上手清单和常见问题，让你再也不用手忙脚乱地找名片。"
 ogTitle: "如何在下一场会议上告别纸质名片"

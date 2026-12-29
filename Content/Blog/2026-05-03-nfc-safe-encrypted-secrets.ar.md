@@ -5,8 +5,8 @@ date: "2026-05-03"
 tags: ["nfc-tags", "privacy"]
 summary: "تشفير 256-bit AES على وسوم NFC مغلّفة بالإيبوكسي. النسخ الورقية تحترق. النسخ السحابية تتعطّل. أما وسوم NFC فلا."
 metaDescription: "يشفّر NFC Safe أسرارك - عبارات الاسترداد وكلمات المرور ورموز الاسترجاع - على وسم NFC بتشفير 256-bit AES. لا سحابة ولا حساب، فقط الوسم وعبارة المرور خاصتك."
-image: "/assets/images/Blog/nfc-safe-encrypted-secrets.webp"
-imageAlt: "هاتف وبطاقة NFC ودرع وقفل تمثّل أسرار NFC المشفّرة"
+image: "/assets/images/Blog/covers/nfc-safe-encrypted-secrets.webp"
+imageAlt: "خزنة فولاذية يستند إليها وسم NFC، بجانب iPhone يشفّر رسالة سرّية"
 author: "Nicolo Stanciu"
 ---
 

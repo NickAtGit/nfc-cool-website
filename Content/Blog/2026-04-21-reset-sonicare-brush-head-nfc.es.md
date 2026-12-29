@@ -4,8 +4,8 @@ title: "Cómo comprobar y restablecer el contador del cabezal de cepillo Philips
 date: 2026-04-21
 tags: ["nfc-tags", "guides", "automation"]
 summary: "Tu cepillo de dientes Sonicare tiene un chip NFC dentro de cada cabezal que cuenta hacia atrás hasta que compras uno de repuesto. Aquí te explico qué registra exactamente, y cómo comprobar tu uso o restablecer el contador con NFC.cool Tools."
-image: "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp"
-imageAlt: "Cabezal de cepillo de dientes eléctrico con etiqueta NFC siendo restablecido con un móvil"
+image: "/assets/images/Blog/covers/reset-sonicare-brush-head-nfc.webp"
+imageAlt: "Un cepillo de dientes eléctrico y su cabezal junto a un iPhone que muestra el desgaste y un botón para restablecerlo"
 metaTitle: "Comprobar y restablecer el contador del cabezal de cepillo Philips Sonicare con NFC (2026)"
 metaDescription: "Tu cabezal de cepillo Sonicare tiene un chip NFC que registra cuánto tiempo llevas cepillándote. Comprueba cuánta vida le queda y restablece el contador con NFC.cool Tools."
 ogTitle: "Cómo comprobar y restablecer el contador del cabezal Sonicare"

@@ -5,8 +5,8 @@ date: "2025-09-28"
 tags: ["nfc-tags", "automation", "iphone"]
 summary: "对收件箱里最常见问题之一的诚实回答：你 iPhone 的 NFC 没法和小区的 RFID 卡对话，而这是 Apple 有意为之。"
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/iphone-rfid-doors.webp"
-imageAlt: "一部 iPhone 面对只支持 RFID 的小区门禁读卡器"
+image: "/assets/images/Blog/covers/iphone-rfid-condo-doors.webp"
+imageAlt: "一扇公寓门和亮着红锁的墙面读卡器，旁边的 iPhone 显示着一张难过的脸"
 metaDescription: "为什么 iPhone 打不开小区的 RFID 门？这是我收件箱里最常见的问题之一。这篇用大白话讲清 NFC 与 RFID 的区别、小区门禁卡为什么和 iPhone 对不上频率、能不能把门禁卡克隆到 iPhone 上，以及你可以改做些什么。"
 ---
 

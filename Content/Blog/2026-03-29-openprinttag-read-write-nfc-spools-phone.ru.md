@@ -4,8 +4,8 @@ title: "OpenPrintTag: как читать и записывать умные к�
 date: 2026-03-29
 tags: ["nfc-tags", "automation"]
 summary: "OpenPrintTag задаёт открытый стандарт для умных катушек с филаментом. Разбираем, как он устроен, какие данные хранит и как читать и записывать метки OpenPrintTag одним телефоном."
-image: "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp"
-imageAlt: "Катушка для 3D-печати с NFC-меткой, которую считывает телефон"
+image: "/assets/images/Blog/covers/openprinttag-read-write-nfc-spools-phone.webp"
+imageAlt: "Катушка оранжевого филамента для 3D-печати с NFC-меткой, рядом iPhone с данными о материале"
 metaTitle: "OpenPrintTag: чтение и запись умных катушек для 3D-печати с телефона"
 metaDescription: "Как вести учёт катушек с филаментом через NFC и OpenPrintTag. Читай, записывай и отслеживай данные о материале с iPhone или Android, без закрытых приложений."
 ogTitle: "OpenPrintTag: умные катушки для 3D-печати на NFC"

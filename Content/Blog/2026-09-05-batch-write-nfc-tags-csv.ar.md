@@ -4,8 +4,8 @@ title: "كيف تكتب وسوم NFC دفعة واحدة من جدول بيان�
 date: 2026-09-05
 tags: ["guides", "nfc-tags", "iphone"]
 summary: "أوزّع رموز App Store الترويجية على وسوم NFC في المؤتمرات واللقاءات التقنية، وقد بلغت المئات حتى الآن. هكذا أكتبها، والطريقة تصلح لأي قائمة: أعدّها في جدول بيانات، وصدّرها بصيغة CSV، وانقل الملف إلى الهاتف، ودع NFC.cool Tools يكتب الوسوم واحدًا تلو الآخر."
-image: "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp"
-imageAlt: "iPhone يعرض ملف جدول بيانات على شاشته ويكتب صفوفه على صفّ من وسوم NFC"
+image: "/assets/images/Blog/covers/batch-write-nfc-tags-csv.webp"
+imageAlt: "تسعة وسوم NFC ملوّنة على درجات بيضاء بجانب iPhone جاهز للكتابة عليها كلها دفعة واحدة"
 author: "Nicolo Stanciu"
 metaTitle: "كتابة وسوم NFC دفعة واحدة من ملف CSV على iPhone وAndroid"
 metaDescription: "برمج مئات وسوم NFC من جدول بيانات واحد: أعدّ القائمة، وصدّرها بصيغة CSV، وانقلها إلى هاتفك، ودع NFC.cool Tools يكتب وسمًا تلو الآخر."

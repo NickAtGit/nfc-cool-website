@@ -8,7 +8,8 @@ metaTitle: "Digitalização 3D no iPhone com o NFC.cool Tools"
 metaDescription: "Como funciona o scanner 3D do NFC.cool Tools - fotogrametria, LiDAR e a API Object Capture da Apple. Exporte para .stl, .obj, .ply, .usdz para impressão 3D e RA."
 ogTitle: "Digitalização 3D no iPhone: o que a fotogrametria e o LiDAR conseguem fazer no seu bolso"
 ogDescription: "Como funciona o scanner 3D do NFC.cool Tools - fotogrametria, LiDAR e exportação para .stl, .obj, .usdz."
-image: "/assets/images/Blog/3d-scan-feature.webp"
+image: "/assets/images/Blog/covers/3d-scan-feature.webp"
+imageAlt: "Um rádio antigo numa base redonda ao lado de um iPhone que mostra a sua digitalização 3D concluída"
 ---
 Há alguns anos, digitalizar em 3D significava um scanner dedicado do tamanho de um micro-ondas, mais software que custava mais do que o hardware. Hoje, um iPhone com um sensor LiDAR e a API Object Capture da Apple consegue produzir um modelo 3D utilizável a partir de um punhado de fotografias.
 

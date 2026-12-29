@@ -4,8 +4,8 @@ title: "Как посмотреть и сбросить счётчик наса�
 date: 2026-04-21
 tags: ["nfc-tags", "guides", "automation"]
 summary: "В каждой насадке зубной щётки Sonicare стоит NFC-чип, который отсчитывает время до покупки новой. Разбираем, что он на самом деле считает и как посмотреть износ или сбросить счётчик через NFC.cool Tools."
-image: "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp"
-imageAlt: "Сброс NFC-метки в насадке электрической зубной щётки с телефона"
+image: "/assets/images/Blog/covers/reset-sonicare-brush-head-nfc.webp"
+imageAlt: "Электрическая зубная щётка и насадка рядом с iPhone, который показывает износ и кнопку сброса"
 metaTitle: "Как посмотреть и сбросить счётчик насадки Philips Sonicare через NFC (2026)"
 metaDescription: "В насадке Sonicare стоит NFC-чип, который считает, сколько ты чистил зубы. Посмотри остаток ресурса и сбрось счётчик через NFC.cool Tools."
 ogTitle: "Как посмотреть и сбросить счётчик насадки Sonicare"

@@ -4,8 +4,8 @@ title: "كيفية التحقق من عدّاد رأس فرشاة Philips Sonica
 date: 2026-04-21
 tags: ["nfc-tags", "guides", "automation"]
 summary: "فرشاة أسنان Sonicare لديك تحتوي على شريحة NFC داخل كل رأس فرشاة، تعدّ تنازليًا حتى تشتري رأسًا بديلًا. إليك ما تتتبّعه هذه الشريحة فعليًا، وكيف تتحقق من مقدار استخدامك أو تعيد ضبط العدّاد باستخدام NFC.cool Tools."
-image: "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp"
-imageAlt: "وسم NFC في رأس فرشاة أسنان كهربائية تجري إعادة ضبطه بواسطة هاتف"
+image: "/assets/images/Blog/covers/reset-sonicare-brush-head-nfc.webp"
+imageAlt: "فرشاة أسنان كهربائية ورأسها بجانب iPhone يعرض مدى الاستهلاك وزر إعادة الضبط"
 metaTitle: "التحقق من عدّاد رأس فرشاة Philips Sonicare وإعادة ضبطه باستخدام NFC (2026)"
 metaDescription: "رأس فرشاة Sonicare لديك يحتوي على شريحة NFC تتتبّع المدة التي قضيتها في تنظيف أسنانك. اطّلع على المدة المتبقية وأعد ضبط العدّاد باستخدام NFC.cool Tools."
 ogTitle: "كيفية التحقق من عدّاد رأس فرشاة Sonicare وإعادة ضبطه"

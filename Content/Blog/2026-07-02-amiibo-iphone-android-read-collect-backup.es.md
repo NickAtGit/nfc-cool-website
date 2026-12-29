@@ -4,8 +4,8 @@ title: "Leer, coleccionar y hacer copias de seguridad de Amiibo en iPhone y Andr
 date: "2026-07-02"
 tags: ["announcements", "iphone", "android"]
 summary: "Quiero que NFC.cool sea la mejor app de NFC en iPhone y Android, así que le he dado compatibilidad total con Amiibo: escanea una figura para ver sus datos, crea una colección personal y haz una copia de seguridad en un NTAG215 en blanco. Así funcionan de verdad los Amiibo por dentro - y por qué la app no incluye ninguna clave."
-image: "/assets/images/Blog/amiibo-iphone-android-read-collect-backup.webp"
-imageAlt: "Una figura coleccionable NFC imaginaria junto a un móvil que muestra una pantalla de colección privada"
+image: "/assets/images/Blog/covers/amiibo-iphone-android-read-collect-backup.webp"
+imageAlt: "Un iPhone con una colección privada de figuras junto a una figura de dinosaurio naranja sobre una base"
 author: "Nicolo Stanciu"
 metaTitle: "Amiibo en iPhone y Android: leer, coleccionar, copia de seguridad"
 metaDescription: "NFC.cool lee Amiibo en iPhone y Android, guarda una colección y hace copias de seguridad en etiquetas NTAG215 en blanco. Cómo funcionan los Amiibo por dentro y sus límites reales."

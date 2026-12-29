@@ -5,8 +5,8 @@ date: "2026-05-03"
 tags: ["nfc-tags", "privacy"]
 summary: "AES de 256 bits em tags NFC revestidas a epóxi. As cópias de segurança em papel ardem. As cópias na nuvem ficam offline. As tags NFC não."
 metaDescription: "A NFC Safe encripta os teus segredos - seed phrases, palavras-passe, códigos de recuperação - num NFC tag com AES de 256 bits. Sem nuvem nem conta: só a tag e a frase-passe."
-image: "/assets/images/Blog/nfc-safe-encrypted-secrets.webp"
-imageAlt: "Telemóvel, cartão NFC, escudo e cadeado a representar segredos NFC encriptados"
+image: "/assets/images/Blog/covers/nfc-safe-encrypted-secrets.webp"
+imageAlt: "Um cofre de aço com uma tag NFC encostada, ao lado de um iPhone a encriptar uma mensagem secreta"
 author: "Nicolo Stanciu"
 ---
 

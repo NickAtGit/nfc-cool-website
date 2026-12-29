@@ -4,8 +4,8 @@ title: "Passaporto digitale di prodotto dell'UE: cosa devi sapere nel 2026"
 date: 2026-02-09
 tags: ["nfc-tags", "automation"]
 summary: "Il passaporto digitale di prodotto dell'UE è realtà: le batterie sono già coperte, tessile ed elettronica seguono a ruota. Ecco cosa significa il DPP per le imprese e per chi compra, e perché l'NFC è al centro di tutto."
-image: "/assets/images/Blog/eu-digital-product-passport-2026.webp"
-imageAlt: "Confezione di un prodotto scansionata con il telefono per il passaporto digitale di prodotto con tag NFC"
+image: "/assets/images/Blog/covers/eu-digital-product-passport-2026.webp"
+imageAlt: "Una giacca di lana blu con un cartellino NFC accanto a un iPhone che ne mostra il passaporto digitale di prodotto"
 metaTitle: "Passaporto digitale di prodotto UE 2026: cos'è e chi riguarda"
 metaDescription: "Tutto sul passaporto digitale di prodotto (DPP) dell'UE nel 2026: scadenze obbligatorie, dati richiesti, accesso via NFC e QR e come preparare l'azienda."
 ogTitle: "Passaporto digitale di prodotto dell'UE: cosa devi sapere nel 2026"

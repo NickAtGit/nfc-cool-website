@@ -5,8 +5,8 @@ date: 2026-03-09
 lastModified: "2026-11-05"
 tags: ["business-cards", "privacy"]
 summary: "Votre carte de visite numérique contient votre nom, votre e-mail, votre numéro de téléphone et bien plus - pourtant, la plupart des gens ne se demandent jamais où vont réellement ces données. Voici pourquoi la confidentialité devrait être votre critère numéro 1."
-image: "/assets/images/Blog/why-privacy-matters-digital-business-card.webp"
-imageAlt: "Carte de visite numérique protégée par des contrôles de confidentialité, un bouclier et des motifs NFC"
+image: "/assets/images/Blog/covers/why-privacy-matters-digital-business-card.webp"
+imageAlt: "Un iPhone avec les réglages de confidentialité d'une carte de visite numérique à côté d'un cadenas en laiton"
 metaTitle: "Pourquoi la confidentialité compte pour votre carte de visite numérique (guide 2026)"
 metaDescription: "Les cartes de visite numériques manipulent vos données professionnelles les plus personnelles. Découvrez les risques de confidentialité à surveiller, les questions à poser et comment protéger vos contacts."
 ogTitle: "Pourquoi la confidentialité compte pour votre carte de visite numérique"

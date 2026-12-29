@@ -5,8 +5,8 @@ date: 2026-03-09
 lastModified: "2026-11-05"
 tags: ["business-cards", "privacy"]
 summary: "あなたのデジタル名刺には名前、メールアドレス、電話番号などが含まれています - しかし、そのデータが実際にどこに行くのか考えたことがない人がほとんどです。プライバシーを最優先にすべき理由を解説します。"
-image: "/assets/images/Blog/why-privacy-matters-digital-business-card.webp"
-imageAlt: "プライバシー設定、盾、NFCモチーフで保護されたデジタル名刺"
+image: "/assets/images/Blog/covers/why-privacy-matters-digital-business-card.webp"
+imageAlt: "デジタル名刺のプライバシー設定を開いたiPhoneと、真ちゅうの南京錠"
 metaTitle: "デジタル名刺にプライバシーが重要な理由（2026年ガイド）"
 metaDescription: "デジタル名刺は、あなたの最も個人的な仕事のデータを扱います。名前やメールアドレス、電話番号が実際にどこへ行くのか、注意すべきプライバシーリスク、登録前に確認すべきポイント、連絡先を守る方法を順を追って解説します。"
 ogTitle: "デジタル名刺にプライバシーが重要な理由"

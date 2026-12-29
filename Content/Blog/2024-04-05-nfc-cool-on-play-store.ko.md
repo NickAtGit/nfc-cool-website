@@ -8,7 +8,8 @@ metaTitle: "NFC.cool Tools, Google Play 출시"
 metaDescription: "NFC.cool Tools가 Google Play에 나왔어요. Android에서도 iPhone처럼 URL, vCard, Wi-Fi, 텍스트, 사용자 지정 MIME 레코드를 NFC 태그에 읽고 써요."
 ogTitle: "NFC.cool, 이제 Play 스토어에서 만나요"
 ogDescription: "NFC.cool Tools가 Google Play에 나왔어요. 이제 Android에서도 NFC 태그를 읽고 써요."
-image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
+image: "/assets/images/Blog/covers/nfc-cool-on-play-store.webp"
+imageAlt: "NFC.cool 앱을 연 Android 휴대폰과 파란색 NFC.cool 카드, NFC 태그 2개"
 ---
 > **2026년 8월 업데이트:** 이제 [NFC.cool Business Card](/ko/business-card/)는 Android에서도 전용 앱으로 나와 있어요. [Google Play에서 받으세요](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-ko). NFC.cool Tools 안에서 만든 기존 명함은 그대로 작동하고, 새 명함은 전용 앱에서 만들어요. QR 코드와 바코드 스캐너는 그 뒤로 Android에도 나왔어요. 그래서 아래 기능 중 지금도 iOS에서만 되는 건 3D 스캐너, 룸 스캐너, 문서 스캐너뿐이에요.
 

@@ -8,7 +8,8 @@ metaTitle: "مسح المستندات مع NFC.cool Tools - دليل عملي"
 metaDescription: "كيفية مسح المستندات مع NFC.cool Tools - الالتقاط، والمعالجة اللاحقة، وتشغيل OCR، والتصدير كملفات PDF قابلة للبحث. مع نصائح حول الإضاءة واكتشاف الزوايا."
 ogTitle: "مسح المستندات من جيبك مع NFC.cool Tools"
 ogDescription: "كيفية مسح المستندات، وتشغيل OCR، وتصدير ملفات PDF قابلة للبحث مع NFC.cool Tools."
-image: "/assets/images/Blog/document-scanning-guide.webp"
+image: "/assets/images/Blog/covers/document-scanning-guide.webp"
+imageAlt: "مستند موقّع على طاولة خشبية وبجانبه iPhone يتعرّف على حواف الصفحة"
 ---
 يمتلك iPhone الحديث من قوة الكاميرا والمعالجة ما يجعل «مسح مستند» لم يعد ميزة طابعة - بل صار لمسة واحدة. ماسح المستندات في NFC.cool Tools مبني على إطار عمل Vision من Apple، ما يعني أنك تحصل على التقاط سريع، واكتشاف تلقائي للحواف، وOCR يعمل بالكامل على الجهاز.
 

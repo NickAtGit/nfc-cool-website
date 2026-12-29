@@ -8,7 +8,8 @@ metaTitle: "NFC.cool Tools ora è disponibile su Google Play"
 metaDescription: "NFC.cool Tools è su Google Play. Leggi e scrivi tag NFC su Android: URL, vCard, Wi-Fi, testo semplice e record MIME personalizzati, proprio come su iPhone."
 ogTitle: "NFC.cool ora è sul Play Store"
 ogDescription: "NFC.cool Tools è su Google Play: scansione NFC e scrittura dei tag su Android."
-image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
+image: "/assets/images/Blog/covers/nfc-cool-on-play-store.webp"
+imageAlt: "Un telefono Android con l'app NFC.cool aperta accanto a una carta NFC.cool blu e a due tag NFC"
 ---
 > **Aggiornamento, agosto 2026:** [NFC.cool Business Card](/it/business-card/) ora è un'app dedicata anche su Android - [scaricala da Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-it). I biglietti già creati dentro NFC.cool Tools continuano a funzionare, i nuovi nascono nell'app dedicata. Da allora anche il lettore di codici QR e di codici a barre è arrivato su Android, quindi delle funzioni descritte qui sotto restano solo su iOS la scansione degli oggetti 3D, degli ambienti e dei documenti.
 

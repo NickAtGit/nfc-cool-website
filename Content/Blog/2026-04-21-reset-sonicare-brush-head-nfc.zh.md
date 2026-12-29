@@ -4,8 +4,8 @@ title: "如何用 NFC 查看并重置你的 Philips Sonicare 刷头计数器"
 date: 2026-04-21
 tags: ["nfc-tags", "guides", "automation"]
 summary: "你的 Sonicare 电动牙刷在每个刷头里都有一枚 NFC 芯片，倒计时催你购买替换头。本文讲讲它实际记录了些什么，以及如何用 NFC.cool Tools 查看你的用量或重置计数器。"
-image: "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp"
-imageAlt: "用手机重置电动牙刷刷头的 NFC 标签"
+image: "/assets/images/Blog/covers/reset-sonicare-brush-head-nfc.webp"
+imageAlt: "一支电动牙刷和刷头，旁边的 iPhone 显示着磨损程度和重置按钮"
 metaTitle: "用 NFC 查看并重置 Philips Sonicare 刷头计数器（2026）"
 metaDescription: "你的 Sonicare 刷头里有一枚 NFC 芯片，记录你刷牙刷了多久，并在它认定三个月到期时提醒你更换。这篇讲讲芯片上实际有些什么、密码是怎么运作的，以及如何用 NFC.cool Tools 看看还剩多少寿命，并重置计数器。"
 ogTitle: "如何查看并重置你的 Sonicare 刷头计数器"

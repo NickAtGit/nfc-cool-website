@@ -5,8 +5,8 @@ date: 2026-05-17
 lastModified: "2026-11-05"
 tags: ["business-cards", "industry", "guides"]
 summary: "Il biglietto di carta delude tutte le professioni, ma ognuna a modo suo. Una guida pratica ai biglietti da visita digitali per agenti immobiliari, operatori sanitari e consulenti: cosa metterci, cosa cercare e come scegliere l'app."
-image: "/assets/images/Blog/digital-business-cards-consultants-freelancers.webp"
-imageAlt: "Un professionista condivide un biglietto da visita digitale dal telefono"
+image: "/assets/images/Blog/covers/digital-business-cards-by-profession.webp"
+imageAlt: "Tre telefoni su un tavolo di legno con i biglietti da visita digitali di un'avvocata, un elettricista e un'azienda outdoor"
 author: "Nicolo Stanciu"
 metaTitle: "Biglietti da visita digitali per professione: guida 2026"
 metaDescription: "Come agenti immobiliari, medici e consulenti usano i biglietti da visita digitali: i limiti della carta, cosa scrivere sul biglietto e come scegliere l'app."

@@ -4,8 +4,8 @@ title: "So beschreibst du NFC-Tags stapelweise aus einer Tabelle"
 date: 2026-09-05
 tags: ["guides", "nfc-tags", "iphone"]
 summary: "Auf Konferenzen und Meetups verteile ich App-Store-Promo-Codes auf NFC-Tags, inzwischen Hunderte davon. So schreibe ich sie, und der Weg funktioniert für jede Liste: in einer Tabelle anlegen, als CSV exportieren, die Datei aufs Handy bringen und NFC.cool Tools einen Tag nach dem anderen beschreiben lassen."
-image: "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp"
-imageAlt: "iPhone mit einer Tabellendatei auf dem Bildschirm, das Zeilen aus einer Tabelle auf eine Reihe von NFC-Tags schreibt"
+image: "/assets/images/Blog/covers/batch-write-nfc-tags-csv.webp"
+imageAlt: "Neun bunte NFC-Tags auf weißen Stufen, daneben ein iPhone, das sie alle in einem Durchgang beschreibt"
 author: "Nicolo Stanciu"
 metaTitle: "NFC-Tags aus einer CSV-Datei stapelweise beschreiben"
 metaDescription: "Hunderte NFC-Tags aus einer Tabelle programmieren: Liste bauen, als CSV exportieren, aufs Handy bringen, und NFC.cool Tools schreibt einen Tag nach dem anderen."

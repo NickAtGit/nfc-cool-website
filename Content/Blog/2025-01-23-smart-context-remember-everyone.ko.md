@@ -9,7 +9,8 @@ metaTitle: "스마트 컨텍스트: 디지털 명함에 더한 기억력"
 metaDescription: "디지털 명함은 종이 문제를 풀었지만 잊어버리는 문제는 못 풀었어요. NFC.cool Business Card의 네트워킹 탭은 연락처마다 언제, 어디서, 왜를 남겨요."
 ogTitle: "만난 사람을 하나도 기억 못 해서, 명함 앱에 이 기능을 넣었어요"
 ogDescription: "디지털 명함에 연락처 정보 말고 무엇이 더 필요했는지, 그리고 그 빈자리를 채운 스마트 컨텍스트 이야기예요."
-image: "/assets/images/Blog/smart-context-remember-everyone.webp"
+image: "/assets/images/Blog/covers/smart-context-remember-everyone.webp"
+imageAlt: "새 연락처와 만난 행사를 목록으로 보여 주는 iPhone과 종이 명함, 노란색 머그잔"
 ---
 디지털 명함 소프트웨어를 몇 년 동안 만들면서 계속 마음에 걸리는 문제가 하나 있었어요. 문제의 엉뚱한 절반만 풀었다는 거예요.
 

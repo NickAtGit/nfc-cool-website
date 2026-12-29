@@ -4,8 +4,8 @@ title: "用 iPhone 查询交通卡和 IC 卡余额：Suica、八达通、T-money
 date: "2026-11-22"
 tags: ["guides", "iphone", "privacy"]
 summary: "把 Suica、八达通或 T-money 这样的 IC 卡、交通卡或电子钱包卡贴到 iPhone 上，NFC.cool 就会显示它的余额和近期行程。这里列出它能读的每一种卡，讲讲银行卡会透露什么，以及任何人能从你的卡里读到什么。"
-image: "/assets/images/Blog/check-transit-card-balance-iphone-v4.webp"
-imageAlt: "一部 iPhone 显示着一张交通卡的余额和图表，一张绿色 IC 卡贴在它上面，前面还摆着另外两张交通卡"
+image: "/assets/images/Blog/covers/check-transit-card-balance-iphone.webp"
+imageAlt: "一张绿色交通卡，旁边的 iPhone 显示着余额、图表和最近的行程"
 author: "Nicolo Stanciu"
 metaTitle: "用 iPhone 查询交通卡和 IC 卡余额：Suica 等"
 metaDescription: "在 iPhone 上查看 Suica、PASMO、八达通、T-money、Clipper、Opal 等 IC 卡和交通卡的余额与行程。NFC.cool 能读的卡全在这里。"

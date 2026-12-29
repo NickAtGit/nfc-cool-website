@@ -4,8 +4,8 @@ title: "NFC.cool kommt auf den Mac: Deine ganze Scan-Bibliothek auf jedem Bildsc
 date: 2026-05-02
 tags: ["announcements", "iphone", "qr-codes"]
 summary: "Die NFC.cool-App für iPhone und iPad läuft jetzt auch auf dem Mac. Alle gescannten NFC-Tags, QR-Codes, Barcodes, Dokumente, 3D-Modelle und Raumscans liegen per iCloud auf jedem Gerät bereit. Und die Mac-Kamera liest QR-Codes und Barcodes gleich mit."
-image: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
-imageAlt: "Mac und iPhone mit Ansichten der NFC.cool-App für NFC- und QR-Workflows"
+image: "/assets/images/Blog/covers/nfc-cool-comes-to-mac.webp"
+imageAlt: "Ein MacBook mit NFC.cool und angeschlossenem USB-NFC-Lesegerät, daneben ein iPhone mit denselben NFC-Nachrichten"
 metaTitle: "NFC.cool jetzt auf dem Mac - deine Scans auf jedem Gerät"
 metaDescription: "NFC.cool jetzt auf dem Mac: NFC-Tags, QR-Codes, Barcodes, Dokumente, 3D-Modelle und Raumscans per iCloud auf jedem Gerät. Die Mac-Kamera scannt QR- und Barcodes."
 ogTitle: "NFC.cool kommt auf den Mac"

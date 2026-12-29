@@ -4,8 +4,8 @@ title: "Como Verificar e Repor o Contador da Cabeça de Escova Philips Sonicare 
 date: 2026-04-21
 tags: ["nfc-tags", "guides", "automation"]
 summary: "A sua escova de dentes Sonicare tem um chip NFC dentro de cada cabeça de escova que faz a contagem decrescente até comprar uma substituição. Eis o que ele realmente regista, e como verificar a sua utilização ou repor o contador com o NFC.cool Tools."
-image: "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp"
-imageAlt: "Tag NFC de uma cabeça de escova de dentes elétrica a ser reposta com um telemóvel"
+image: "/assets/images/Blog/covers/reset-sonicare-brush-head-nfc.webp"
+imageAlt: "Uma escova de dentes elétrica e a sua cabeça ao lado de um iPhone que mostra o desgaste e um botão de reposição"
 metaTitle: "Verificar e Repor o Contador da Cabeça de Escova Philips Sonicare com NFC (2026)"
 metaDescription: "A sua cabeça de escova Sonicare tem um chip NFC que regista há quanto tempo escova os dentes. Veja quanta vida resta e reponha o contador com o NFC.cool Tools."
 ogTitle: "Como Verificar e Repor o Contador da Cabeça de Escova Sonicare"

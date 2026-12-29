@@ -8,7 +8,8 @@ metaTitle: "المسح ثلاثي الأبعاد على iPhone مع NFC.cool Too
 metaDescription: "كيف يعمل الماسح ثلاثي الأبعاد في NFC.cool Tools - القياس التصويري وLiDAR وواجهة Object Capture API من Apple. صدّر إلى .stl و.obj و.ply و.usdz للطباعة ثلاثية الأبعاد والواقع المعزّز."
 ogTitle: "المسح ثلاثي الأبعاد على iPhone: ما الذي يستطيعه القياس التصويري وLiDAR في جيبك"
 ogDescription: "كيف يعمل الماسح ثلاثي الأبعاد في NFC.cool Tools - القياس التصويري وLiDAR والتصدير إلى .stl و.obj و.usdz."
-image: "/assets/images/Blog/3d-scan-feature.webp"
+image: "/assets/images/Blog/covers/3d-scan-feature.webp"
+imageAlt: "راديو قديم على قاعدة دائرية بجانب iPhone يعرض مسحه ثلاثي الأبعاد المكتمل"
 ---
 قبل بضع سنوات، كان المسح ثلاثي الأبعاد يعني ماسحًا مخصصًا بحجم فرن الميكروويف، إضافةً إلى برنامج يكلّف أكثر من العتاد نفسه. أما اليوم فإن جهاز iPhone مزوّدًا بمستشعر LiDAR وواجهة Object Capture API من Apple قادر على إنتاج نموذج ثلاثي الأبعاد قابل للاستخدام من حفنة صور.
 

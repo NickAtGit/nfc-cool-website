@@ -5,8 +5,8 @@ date: 2026-02-16
 lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "Ketukan NFC atau pemindaian kode QR - mana cara berbagi informasi kontak yang lebih baik? Saya membandingkan kecepatan, kompatibilitas, biaya, dan kasus penggunaan nyata untuk membantu Anda memutuskan."
-image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
-imageAlt: "Perbandingan pemindaian kartu NFC dan kode QR dengan ponsel dan tanda centang"
+image: "/assets/images/Blog/covers/nfc-business-card-vs-qr-code.webp"
+imageAlt: "Kartu nama NFC hitam di samping iPhone yang menampilkan kode QR dengan lencana kuning Try Me"
 metaTitle: "Kartu nama NFC vs kode QR: mana yang lebih baik? (Perbandingan 2026)"
 metaDescription: "Kartu nama NFC vs kode QR - saya membandingkan kecepatan, kompatibilitas, biaya, dan performa nyata. Cari tahu metode berbagi mana yang unggul untuk networking di 2026."
 ogTitle: "Kartu nama NFC vs kode QR: mana yang lebih baik?"

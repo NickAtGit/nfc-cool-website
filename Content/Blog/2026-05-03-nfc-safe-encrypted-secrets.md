@@ -5,8 +5,8 @@ date: "2026-05-03"
 tags: ["nfc-tags", "privacy"]
 summary: "256-bit AES on epoxy-coated NFC tags. Paper backups burn. Cloud backups go down. NFC tags don't."
 metaDescription: "NFC Safe encrypts your secrets - seed phrases, passwords, recovery codes - onto an NFC tag with 256-bit AES. No cloud, no account, just the tag and your passphrase."
-image: "/assets/images/Blog/nfc-safe-encrypted-secrets.webp"
-imageAlt: "Phone, NFC card, shield, and lock representing encrypted NFC secrets"
+image: "/assets/images/Blog/covers/nfc-safe-encrypted-secrets.webp"
+imageAlt: "A steel safe with an NFC tag leaning against it, beside an iPhone encrypting a secret message"
 author: "Nicolo Stanciu"
 ---
 

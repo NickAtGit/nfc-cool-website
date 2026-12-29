@@ -4,8 +4,8 @@ title: "E-ink telefon kılıfımı kurcaladım, artık iPhone'um ona yazabiliyor
 date: "2026-10-12"
 tags: ["announcements", "iphone", "nfc-tags"]
 summary: "Pilsiz çalışan o NFC e-ink telefon kılıflarından birine sahibim ve yanında gelen uygulamayı sevmedim. Ben de kılıfın telefonla nasıl konuştuğunu tersine mühendislikle çözdüm: NFC.cool Tools 7.2.0 artık DeerPhoneCase, KAZAVA, Novixand ya da TYOHINN uygulamasıyla çalışan kılıfların ekranına fotoğraf, QR kod, sıradaki etkinlik, günün ajandası ve anımsatıcılar koyabiliyor. 7.3.0'dan beri AI Cast Assistant uygulamasını kullanan daha büyük kılıflara da çizebiliyor."
-image: "/assets/images/Blog/nfc-e-ink-phone-case-iphone.webp"
-imageAlt: "Arkasındaki e-ink ekranda siyah tepelerin üzerinde kırmızı ve sarı bir güneş görünen siyah kılıflı bir iPhone ve yanında aynı resmi NFC ile gönderen ikinci bir iPhone"
+image: "/assets/images/Blog/covers/nfc-e-ink-phone-case-iphone.webp"
+imageAlt: "E-ink ekranında gün batımı görünen turuncu iPhone kılıfı ve yanında aynı resmi uygulamada gösteren iPhone"
 author: "Nicolo Stanciu"
 metaTitle: "iPhone için NFC e-ink kılıf uygulaması: fotoğraf, takvim, QR"
 metaDescription: "Pilsiz NFC e-ink telefon kılıfına iPhone'dan fotoğraf, QR kod, ajanda ve anımsatıcı yaz. DeerPhoneCase, KAZAVA ve AI Cast Assistant kılıflarıyla çalışır."

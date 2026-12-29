@@ -4,8 +4,8 @@ title: "为什么 vCard NFC 标签在 iPhone 上不管用（以及什么才真�
 date: 2026-04-16
 tags: ["nfc-tags", "business-cards", "guides", "iphone"]
 summary: "你的 vCard NFC 名片在 Android 上能用、在 iPhone 上却不行？本文讲讲 iOS 为何会忽略 vCard 数据，以及在每一部手机上都管用的简单解决办法。"
-image: "/assets/images/Blog/vcard-nfc-iphone-not-working.webp"
-imageAlt: "iPhone 排查 vCard NFC 名片问题，并附修复步骤"
+image: "/assets/images/Blog/covers/vcard-nfc-iphone-not-working.webp"
+imageAlt: "一张蓝色 NFC 卡片和一枚白色 NFC 标签，旁边的 iPhone 显示着一张数字名片"
 metaTitle: "为什么 vCard NFC 标签在 iPhone 上不管用 | NFC.cool"
 metaDescription: "你的 vCard NFC 名片在 Android 上能用、在 iPhone 上却不行？本文讲讲 iOS 为何会忽略标签上的 vCard 数据，App 能做到什么、做不到什么，以及在每一部手机上都管用的简单解决办法：改用基于网址的 NFC 名片。"
 ogTitle: "为什么 vCard NFC 标签在 iPhone 上不管用"

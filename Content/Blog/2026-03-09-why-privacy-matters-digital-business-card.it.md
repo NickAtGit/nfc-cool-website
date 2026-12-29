@@ -5,8 +5,8 @@ date: 2026-03-09
 lastModified: "2026-11-05"
 tags: ["business-cards", "privacy"]
 summary: "Un biglietto da visita digitale contiene nome, email, numero di telefono e altro ancora, eppure quasi nessuno si chiede dove finiscano davvero quei dati. Ecco perché la privacy dovrebbe essere il primo criterio di scelta."
-image: "/assets/images/Blog/why-privacy-matters-digital-business-card.webp"
-imageAlt: "Biglietto da visita digitale protetto da controlli sulla privacy, con uno scudo e motivi NFC"
+image: "/assets/images/Blog/covers/why-privacy-matters-digital-business-card.webp"
+imageAlt: "Un iPhone con le impostazioni di privacy di un biglietto da visita digitale accanto a un lucchetto di ottone"
 metaTitle: "Biglietto da visita digitale e privacy: la guida 2026"
 metaDescription: "I biglietti da visita digitali maneggiano i dati professionali più personali. Quali rischi valutare, che domande fare e come proteggere i propri contatti."
 ogTitle: "Perché la privacy conta per il tuo biglietto da visita digitale"

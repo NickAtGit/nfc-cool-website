@@ -8,7 +8,8 @@ metaTitle: "NFC.cool Tools - متاح الآن على Google Play"
 metaDescription: "أصبح NFC.cool Tools على Google Play. اقرأ وسوم NFC واكتبها على Android: الروابط وبطاقات vCard وWi-Fi والنص العادي وسجلات MIME المخصّصة، كما تفعل على iPhone."
 ogTitle: "NFC.cool الآن على متجر Play"
 ogDescription: "أصبح NFC.cool Tools متاحًا على Google Play - مسح NFC وكتابة الوسوم على Android."
-image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
+image: "/assets/images/Blog/covers/nfc-cool-on-play-store.webp"
+imageAlt: "هاتف Android يعرض تطبيق NFC.cool بجانب بطاقة NFC.cool زرقاء ووسمَي NFC"
 ---
 > **تحديث، أغسطس ٢٠٢٦:** أصبح [NFC.cool Business Card](/ar/business-card/) تطبيقًا مخصّصًا على Android أيضًا - [احصل عليه من Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-ar). تظل البطاقات الموجودة داخل NFC.cool Tools تعمل كما هي، أما البطاقات الجديدة فتُنشأ في التطبيق المخصّص. ومنذ ذلك الحين وصل ماسح رموز QR والباركود إلى Android أيضًا، فمن بين الميزات أدناه لم يبقَ حصريًا لـiOS سوى ماسحات الأجسام ثلاثية الأبعاد والغرف والمستندات.
 

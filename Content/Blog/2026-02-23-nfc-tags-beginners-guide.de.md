@@ -4,8 +4,8 @@ title: "NFC-Tags erklärt: der komplette Einsteiger-Guide"
 date: 2026-02-23
 tags: ["nfc-tags", "guides", "automation"]
 summary: "NFC-Tags sind winzige Chips ohne Batterie, die mit einem einzigen Scan etwas auf deinem Handy auslösen. Hier steht alles, was du dazu wissen musst: was sie sind, wie sie funktionieren, welche du kaufen solltest und über 15 Anwendungen aus der Praxis."
-image: "/assets/images/Blog/nfc-tags-beginners-guide.webp"
-imageAlt: "Ein Smartphone neben mehreren NFC-Tags, dazu einfache Workflow-Symbole"
+image: "/assets/images/Blog/covers/nfc-tags-beginners-guide.webp"
+imageAlt: "Ein iPhone mit geöffneter NFC.cool App neben einem blauen NFC-Sticker, einem grünen Schlüsselanhänger und einem weißen NFC-Tag"
 metaTitle: "NFC-Tags erklärt: der komplette Einsteiger-Guide (2026)"
 metaDescription: "Was NFC-Tags sind, wie sie funktionieren, welche Typen es gibt (NTAG213, 215, 216) und über 15 Anwendungen - vom Smart Home bis zur digitalen Visitenkarte."
 ogTitle: "NFC-Tags erklärt: der komplette Einsteiger-Guide"

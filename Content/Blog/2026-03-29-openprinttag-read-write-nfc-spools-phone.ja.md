@@ -4,8 +4,8 @@ title: "OpenPrintTag：スマホで3Dプリンターのスマートスプール�
 date: 2026-03-29
 tags: ["nfc-tags", "automation"]
 summary: "OpenPrintTagは3Dプリンター用フィラメントスプールのオープン規格です。仕組み、保存できるデータ、スマートフォンでの読み書き方法を解説します。"
-image: "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp"
-imageAlt: "スマートフォンで読み取られるNFCタグ付き3Dプリント用スプール"
+image: "/assets/images/Blog/covers/openprinttag-read-write-nfc-spools-phone.webp"
+imageAlt: "NFCタグ付きのオレンジ色の3Dプリント用フィラメントと、その素材データを表示したiPhone"
 metaTitle: "OpenPrintTag：スマホで3Dプリンターのスマートスプールを読み書きする方法"
 metaDescription: "OpenPrintTagは3Dプリンター用フィラメントスプールのオープン規格です。その仕組み、保存できるデータ、iPhoneやAndroidでマテリアルデータを読み書きして追跡する方法を解説します。スプールの管理に専用アプリは要りません。"
 ogTitle: "OpenPrintTag：NFCで3Dプリンターのスマートスプール管理"

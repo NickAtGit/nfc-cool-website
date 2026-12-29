@@ -4,8 +4,8 @@ title: "He bloqueado mis redes sociales con una etiqueta NFC que está en el gar
 date: "2026-12-06"
 tags: ["iphone", "nfc-tags", "announcements"]
 summary: "El Bloqueador de apps NFC de NFC.cool Tools bloquea las apps que elijas con la pantalla de bloqueo de Tiempo de uso de Apple, y solo escanear tu etiqueta NFC las desbloquea. La mía está en el garaje. Te cuento cómo funciona y cómo configurarlo en tu iPhone."
-image: "/assets/images/Blog/nfc-app-blocker-iphone.webp"
-imageAlt: "Un iPhone con la pantalla de bloqueo de una app de redes sociales bloqueada, junto a una etiqueta NFC en una estantería del garaje"
+image: "/assets/images/Blog/covers/nfc-app-blocker-iphone.webp"
+imageAlt: "Un candado de latón y una etiqueta NFC junto a un iPhone que indica que las redes sociales están bloqueadas"
 author: "Nicolo Stanciu"
 metaTitle: "Bloqueador de apps NFC: bloquea apps del iPhone con una etiqueta"
 metaDescription: "Bloquea las redes sociales y otras apps que te distraen en el iPhone hasta que escanees una etiqueta NFC. Vale cualquier etiqueta, se configura en un minuto y NFC.cool nunca ve tus apps."

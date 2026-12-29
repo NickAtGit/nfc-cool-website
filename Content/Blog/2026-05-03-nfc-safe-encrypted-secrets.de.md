@@ -5,8 +5,8 @@ date: "2026-05-03"
 tags: ["nfc-tags", "privacy"]
 summary: "256-Bit-AES auf epoxidbeschichteten NFC-Tags. Papier verbrennt, Cloud-Backups fallen aus. NFC-Tags halten."
 metaDescription: "NFC Safe schreibt Seed Phrases, Passwörter und Recovery-Codes mit 256-Bit-AES verschlüsselt auf einen NFC-Tag. Keine Cloud, kein Konto: nur Tag und Passphrase."
-image: "/assets/images/Blog/nfc-safe-encrypted-secrets.webp"
-imageAlt: "Smartphone, NFC-Karte, Schutzschild und Vorhängeschloss als Sinnbild für verschlüsselte Daten auf einem NFC-Tag"
+image: "/assets/images/Blog/covers/nfc-safe-encrypted-secrets.webp"
+imageAlt: "Ein Stahltresor, an dem ein NFC-Tag lehnt, neben einem iPhone, das eine geheime Nachricht verschlüsselt"
 author: "Nicolo Stanciu"
 ---
 

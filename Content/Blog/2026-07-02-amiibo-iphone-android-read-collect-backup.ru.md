@@ -4,8 +4,8 @@ title: "Читай, коллекционируй и делай резервны�
 date: "2026-07-02"
 tags: ["announcements", "iphone", "android"]
 summary: "Я хочу, чтобы NFC.cool был лучшим NFC-приложением на iPhone и Android, поэтому сделал полную поддержку Amiibo: считай фигурку и посмотри её данные, собери свою коллекцию и сохрани резервную копию на чистую метку NTAG215. Разбираем, как Amiibo устроены изнутри и почему в приложении нет ключей."
-image: "/assets/images/Blog/amiibo-iphone-android-read-collect-backup.webp"
-imageAlt: "Вымышленная коллекционная фигурка с NFC рядом с телефоном, на экране которого личная коллекция"
+image: "/assets/images/Blog/covers/amiibo-iphone-android-read-collect-backup.webp"
+imageAlt: "iPhone с личной коллекцией фигурок рядом с оранжевой фигуркой динозавра на подставке"
 author: "Nicolo Stanciu"
 metaTitle: "Amiibo на iPhone и Android: чтение, коллекция, резервные копии"
 metaDescription: "NFC.cool читает Amiibo на iPhone и Android, ведёт коллекцию и сохраняет резервные копии на чистые метки NTAG215. Как Amiibo устроены изнутри и какие тут честные ограничения."

@@ -4,8 +4,8 @@ title: "NFC.cool Tools, 이제 ICODE 3, SLIX, ICODE DNA, NTAG 5를 완벽하게 
 date: "2026-10-04"
 tags: ["announcements", "nfc-tags", "iphone"]
 summary: "NFC.cool Tools 7.1.0이 NXP ICODE를 알아들어요. iPhone에서, 그리고 외장 리더기를 연결한 iPad와 Mac에서 ICODE 3, SLIX 계열, ICODE DNA, NTAG 5 태그를 읽고, 검증하고, 관리해요. Android도 곧 지원해요. 도서관과 매장에서 쓰는 이 칩으로 무엇을 할 수 있는지, 그리고 제 코드가 고장 났다고 착각할 뻔했던 iOS의 특이한 동작을 이야기할게요."
-image: "/assets/images/Blog/nxp-icode-3-slix-ntag-5.webp"
-imageAlt: "표지 안쪽에 RFID 라벨이 붙은 도서관 책과 NFC 태그 정보를 띄운 iPhone"
+image: "/assets/images/Blog/covers/nxp-icode-3-slix-ntag-5.webp"
+imageAlt: "표지 안쪽에 NFC 라벨이 붙은 도서관 책과 ICODE 3 칩의 세부 정보를 보여 주는 iPhone"
 author: "Nicolo Stanciu"
 metaTitle: "NXP ICODE 3과 SLIX 태그, NFC.cool로 읽고 관리하기"
 metaDescription: "NFC.cool로 NXP ICODE 3, SLIX, SLIX2, ICODE DNA, NTAG 5 태그의 비밀번호, 탭 카운터, 도난 방지, 개인정보 보호 모드를 관리하세요. Android도 곧 지원해요."

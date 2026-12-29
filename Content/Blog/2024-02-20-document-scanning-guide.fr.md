@@ -8,7 +8,8 @@ metaTitle: "La numérisation de documents avec NFC.cool Tools - guide pratique"
 metaDescription: "Comment numériser des documents avec NFC.cool Tools - capturer, post-traiter, lancer l'OCR et exporter en PDF interrogeables. Avec des conseils sur l'éclairage et la détection des coins."
 ogTitle: "La numérisation de documents à portée de poche avec NFC.cool Tools"
 ogDescription: "Comment numériser des documents, lancer l'OCR et exporter des PDF interrogeables avec NFC.cool Tools."
-image: "/assets/images/Blog/document-scanning-guide.webp"
+image: "/assets/images/Blog/covers/document-scanning-guide.webp"
+imageAlt: "Un document signé sur une table en bois, à côté d'un iPhone qui détecte les bords de la page"
 ---
 Un iPhone récent a assez d'appareil photo et de puissance de calcul pour que « numériser un document » ne soit plus une fonction d'imprimante - c'est un simple geste. Le scanner de documents de NFC.cool Tools repose sur le framework Vision d'Apple, ce qui vous donne une capture rapide, une détection automatique des bords, et un OCR qui tourne entièrement sur l'appareil.
 

@@ -8,7 +8,8 @@ metaTitle: "Pemindaian dokumen dengan NFC.cool Tools - panduan praktis"
 metaDescription: "Cara memindai dokumen dengan NFC.cool Tools - tangkap, pasca-proses, jalankan OCR, dan ekspor sebagai PDF yang dapat dicari. Dengan tips tentang pencahayaan dan deteksi sudut."
 ogTitle: "Pemindaian dokumen siap pakai dengan NFC.cool Tools"
 ogDescription: "Cara memindai dokumen, menjalankan OCR, dan mengekspor PDF yang dapat dicari dengan NFC.cool Tools."
-image: "/assets/images/Blog/document-scanning-guide.webp"
+image: "/assets/images/Blog/covers/document-scanning-guide.webp"
+imageAlt: "Dokumen bertanda tangan di meja kayu, sementara iPhone di sampingnya mendeteksi tepi halaman"
 ---
 iPhone modern memiliki kamera dan daya pemrosesan yang cukup sehingga "memindai dokumen" bukan lagi fitur printer - melainkan hanya satu ketukan. Pemindai dokumen NFC.cool Tools dibangun di atas framework Vision Apple, yang berarti Anda mendapatkan pengambilan yang cepat, deteksi tepi otomatis, dan OCR yang berjalan sepenuhnya di perangkat.
 

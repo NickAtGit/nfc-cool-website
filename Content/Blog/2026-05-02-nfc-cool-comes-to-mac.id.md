@@ -4,8 +4,8 @@ title: "NFC.cool hadir di Mac: Seluruh perpustakaan pemindaian Anda, di setiap l
 date: 2026-05-02
 tags: ["announcements", "iphone", "qr-codes"]
 summary: "Aplikasi NFC.cool untuk iOS dan iPadOS kini kompatibel dengan Mac. Telusuri tag NFC, kode QR, barcode, dokumen, model 3D, dan pemindaian ruangan yang sudah Anda pindai - semua tersinkronisasi melalui iCloud. Ditambah: gunakan kamera Mac Anda sebagai pemindai kode QR dan barcode."
-image: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
-imageAlt: "Mac dan iPhone menampilkan panel aplikasi NFC.cool untuk alur kerja NFC dan QR"
+image: "/assets/images/Blog/covers/nfc-cool-comes-to-mac.webp"
+imageAlt: "MacBook dengan NFC.cool terbuka dan pembaca NFC USB terpasang, di samping iPhone dengan pesan NFC yang sama"
 metaTitle: "NFC.cool kini berjalan di Mac - Perpustakaan NFC Anda di setiap perangkat"
 metaDescription: "Aplikasi NFC.cool kini kompatibel dengan Mac. Telusuri tag NFC, kode QR, barcode, dokumen, model 3D, dan pemindaian ruangan - semua tersinkronisasi melalui iCloud. Ditambah: gunakan kamera Mac Anda sebagai pemindai kode QR dan barcode."
 ogTitle: "NFC.cool hadir di Mac"

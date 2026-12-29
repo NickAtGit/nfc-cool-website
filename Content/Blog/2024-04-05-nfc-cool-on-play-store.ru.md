@@ -8,7 +8,8 @@ metaTitle: "NFC.cool Tools вышел в Google Play"
 metaDescription: "NFC.cool Tools в Google Play. Считывай и записывай NFC-метки на Android: ссылки, vCard, Wi-Fi, обычный текст и свои MIME-записи, как и на iPhone."
 ogTitle: "NFC.cool вышел в Play Store"
 ogDescription: "NFC.cool Tools доступен в Google Play: сканирование NFC и запись меток на Android."
-image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
+image: "/assets/images/Blog/covers/nfc-cool-on-play-store.webp"
+imageAlt: "Телефон на Android с открытым приложением NFC.cool рядом с синей картой NFC.cool и двумя NFC-метками"
 ---
 > **Дополнение, август 2026:** [NFC.cool Business Card](/ru/business-card/) теперь отдельное приложение и на Android, [его можно взять в Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-ru). Карточки, созданные внутри NFC.cool Tools, продолжают работать, а новые заводятся уже в отдельном приложении. Сканер QR-кодов и штрихкодов с тех пор добрался и до Android, так что из описанного ниже только на iOS остались 3D-сканер, сканер помещений и сканер документов.
 

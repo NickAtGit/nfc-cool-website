@@ -9,7 +9,8 @@ metaTitle: "Smart Context: das Gedächtnis für digitale Visitenkarten"
 metaDescription: "Digitale Visitenkarten ersetzen Papier, nicht das Vergessen. Der Networking-Tab in NFC.cool Business Card merkt sich bei jedem Kontakt: wo, wann und warum."
 ogTitle: "Ich vergesse jeden, den ich kennenlerne. Also habe ich das in die Visitenkarten-App eingebaut."
 ogDescription: "Warum digitale Visitenkarten mehr können müssen, als Kontaktdaten zu speichern - und wie der Smart-Context-Layer das löst."
-image: "/assets/images/Blog/smart-context-remember-everyone.webp"
+image: "/assets/images/Blog/covers/smart-context-remember-everyone.webp"
+imageAlt: "Ein iPhone mit neuen Kontakten und dem Event, auf dem man sich getroffen hat, neben einer Papier-Visitenkarte und einer gelben Tasse"
 ---
 Ich baue seit Jahren Software für digitale Visitenkarten, und ein Problem hat mich die ganze Zeit nicht losgelassen: Wir hatten die falsche Hälfte gelöst.
 

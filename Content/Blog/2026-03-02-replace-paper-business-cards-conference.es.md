@@ -5,8 +5,8 @@ date: 2026-03-02
 lastModified: "2026-11-05"
 tags: ["business-cards", "networking"]
 summary: "Las conferencias son donde las tarjetas de visita de papel fallan con más fuerza. Aquí tienes un plan paso a paso para pasarte completamente al digital - antes, durante y después de tu próximo evento - para no volver a quedarte sin tarjetas."
-image: "/assets/images/Blog/replace-paper-business-cards-conference.webp"
-imageAlt: "Escena de networking en una conferencia sustituyendo tarjetas de papel por tarjetas digitales NFC"
+image: "/assets/images/Blog/covers/replace-paper-business-cards-conference.webp"
+imageAlt: "Una acreditación de congreso y una tarjeta de visita de papel junto a un iPhone que muestra un código QR con una insignia amarilla Try Me"
 metaTitle: "Cómo sustituir las tarjetas de visita de papel en tu próxima conferencia (2026)"
 metaDescription: "Guía paso a paso para abandonar las tarjetas de visita de papel en las conferencias. Aprende a configurar, compartir y hacer seguimiento con tarjetas de visita digitales usando NFC, códigos QR y enlaces compartibles."
 ogTitle: "Cómo sustituir las tarjetas de visita de papel en tu próxima conferencia"

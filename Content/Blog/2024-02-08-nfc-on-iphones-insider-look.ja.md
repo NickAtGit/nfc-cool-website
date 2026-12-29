@@ -8,7 +8,8 @@ metaTitle: "iPhoneでNFCはどう動くのか：内部の仕組み"
 metaDescription: "iPhoneでNFCが実際どう動いているのかを実践的に解説します。プロトコルの仕組み、Apple PayのSecure Element、Core NFCのタグ読み取り、iOSの歴史、そして短距離通信が制限ではなくセキュリティ機能である理由までを取り上げます。"
 ogTitle: "iPhoneのNFCを深掘り：内部の仕組み"
 ogDescription: "iPhoneでNFCが実際どう動いているのか - プロトコル、Secure Element、Core NFC、iOSの歴史。"
-image: "/assets/images/Blog/nfc-on-iphones-insider-look.webp"
+image: "/assets/images/Blog/covers/nfc-on-iphones-insider-look.webp"
+imageAlt: "上端のNFCコイルが光る、内部が見えるiPhoneと、タグから読み取った連絡先を表示したiPhone"
 ---
 私たちが毎日使っているテクノロジーの多くは、背景に消えていきます。タップして支払い、解錠、スキャン、共有 - そしてその下のプロトコルについて考えることはありません。NFCはそういった静かなインフラのひとつです。私はNFCタグを読み書きするアプリであるNFC.coolを何年も作ってきたので、ほとんどの人が一生かけても触れないほどこの仕組みの内側で時間を過ごしてきました。iPhoneでNFCが実際にどう動いているのか、好奇心旺盛な友人に説明するつもりで見ていきましょう。
 

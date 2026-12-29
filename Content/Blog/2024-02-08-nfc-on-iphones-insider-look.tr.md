@@ -8,7 +8,8 @@ metaTitle: "iPhone'da NFC nasıl çalışıyor: içeriden bir bakış"
 metaDescription: "iPhone'da NFC'nin uygulamalı açıklaması: protokol nasıl çalışıyor, Apple Pay'in güvenli öğesi, Core NFC ile tag okuma ve kısa menzil neden bir güvenlik özelliği."
 ogTitle: "iPhone'da NFC'ye içeriden bakış"
 ogDescription: "NFC iPhone'da gerçekte nasıl çalışıyor: protokol, güvenli öğe, Core NFC ile tag okuma ve iOS geçmişi."
-image: "/assets/images/Blog/nfc-on-iphones-insider-look.webp"
+image: "/assets/images/Blog/covers/nfc-on-iphones-insider-look.webp"
+imageAlt: "Üst kenarında parlayan NFC bobini görünen açılmış iPhone ve yanında tag'den okunan kişiyi gösteren iPhone"
 ---
 Her gün kullandığımız teknolojinin çoğu arka plana karışıp kayboluyor. Okutup ödüyorsun, kilidi açıyorsun, tarıyorsun, paylaşıyorsun ve alttaki protokolü hiç düşünmüyorsun. NFC de bu sessiz tesisat parçalarından biri. NFC tag okuyup yazan bir uygulama olan NFC.cool'u yıllardır geliştirdiğim için o tesisatın içinde çoğu insanın geçireceğinden fazla vakit geçirdim. İşte iPhone'unda gerçekte nasıl çalıştığı, meraklı bir arkadaşa anlatır gibi.
 

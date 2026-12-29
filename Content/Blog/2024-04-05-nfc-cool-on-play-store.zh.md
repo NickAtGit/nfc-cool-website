@@ -8,7 +8,8 @@ metaTitle: "NFC.cool Tools：现已在 Google Play 上线"
 metaDescription: "NFC.cool Tools 已登陆 Google Play。现在你可以在 Android 上读取和写入 NFC 标签，URL、vCard、Wi-Fi、纯文本和自定义 MIME 记录都支持，用法和在 iPhone 上一样。这篇也讲讲哪些功能仍仅限 iOS。"
 ogTitle: "NFC.cool 现已登陆 Play Store"
 ogDescription: "NFC.cool Tools 已在 Google Play 上线：Android 上的 NFC 扫描与标签写入。"
-image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
+image: "/assets/images/Blog/covers/nfc-cool-on-play-store.webp"
+imageAlt: "一部打开 NFC.cool App 的 Android 手机，旁边是蓝色 NFC.cool 卡片和两枚 NFC 标签"
 ---
 > **2026 年 8 月更新：** [NFC.cool Business Card](/zh/business-card/) 现在在 Android 上也是一款独立 App - [在 Google Play 上获取](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-zh)。NFC.cool Tools 里已有的名片照常可用，新名片则在这款独立 App 中创建。此后二维码和条形码扫描器也来到了 Android，所以下文提到的功能中，仍仅限 iOS 的只剩 3D 扫描、房间扫描和文档扫描。
 

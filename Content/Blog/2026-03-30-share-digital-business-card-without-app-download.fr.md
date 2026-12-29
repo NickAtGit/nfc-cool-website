@@ -5,8 +5,8 @@ date: 2026-03-30
 lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "Votre carte de visite numérique devrait fonctionner instantanément pour la personne qui la reçoit, sans téléchargement, sans friction. Voici comment les App Clips et les profils web instantanés rendent cela possible."
-image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
-imageAlt: "Deux téléphones partageant une carte de visite numérique sans téléchargement d'app"
+image: "/assets/images/Blog/covers/share-digital-business-card-without-app-download.webp"
+imageAlt: "Deux iPhone : l'un affiche un QR code avec un badge jaune Try Me, l'autre la carte de visite numérique qu'il ouvre"
 metaTitle: "Partagez votre carte de visite numérique sans obliger qui que ce soit à télécharger une app"
 metaDescription: "Personne n'a envie d'installer une app juste pour voir vos coordonnées. Découvrez comment NFC.cool utilise les App Clips sur iOS et les profils web instantanés sur Android pour une expérience fluide côté destinataire."
 ogTitle: "Des cartes de visite numériques sans téléchargement d'app"

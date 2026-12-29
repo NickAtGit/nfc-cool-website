@@ -5,8 +5,8 @@ date: 2026-05-17
 lastModified: "2026-11-05"
 tags: ["business-cards", "industry", "guides"]
 summary: "종이 명함은 모든 직업에서 실패하지만, 실패하는 방식은 직업마다 달라요. 부동산 중개인, 의료인, 컨설턴트를 위한 실전 디지털 명함 가이드예요. 무엇을 공유하고, 무엇을 확인하고, 앱은 어떻게 고르는지 정리했어요."
-image: "/assets/images/Blog/digital-business-cards-consultants-freelancers.webp"
-imageAlt: "휴대폰으로 디지털 명함을 건네는 직장인"
+image: "/assets/images/Blog/covers/digital-business-cards-by-profession.webp"
+imageAlt: "나무 탁자 위에서 변호사, 전기 기사, 아웃도어 회사의 디지털 명함을 보여 주는 휴대폰 3대"
 author: "Nicolo Stanciu"
 metaTitle: "직업별 디지털 명함 가이드 (2026)"
 metaDescription: "부동산 중개인, 의사, 컨설턴트는 디지털 명함을 어떻게 쓸까요? 직업별로 종이 명함이 주는 불편, 명함에 넣을 정보, NFC 명함 앱 고르는 법을 알려 드려요."

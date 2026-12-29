@@ -4,8 +4,8 @@ title: "OpenPrintTag: як зчитувати й записувати розум
 date: 2026-03-29
 tags: ["nfc-tags", "automation"]
 summary: "OpenPrintTag задає відкритий стандарт для розумних котушок філаменту. Розповідаю, як він влаштований, які дані зберігає і як зчитувати та записувати NFC-мітки OpenPrintTag самим лише телефоном."
-image: "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp"
-imageAlt: "Котушка для 3D-друку з NFC-міткою, яку зчитує телефон"
+image: "/assets/images/Blog/covers/openprinttag-read-write-nfc-spools-phone.webp"
+imageAlt: "Котушка помаранчевого філаменту для 3D-друку з NFC-міткою, поруч iPhone з даними про матеріал"
 metaTitle: "OpenPrintTag: зчитуй і записуй розумні котушки для 3D-друку телефоном"
 metaDescription: "Як вести облік котушок філаменту через NFC за стандартом OpenPrintTag. Зчитуй, записуй і відстежуй дані про матеріал з iPhone або Android, без фірмових застосунків."
 ogTitle: "OpenPrintTag: розумні котушки для 3D-друку через NFC"

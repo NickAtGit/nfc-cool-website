@@ -4,8 +4,8 @@ title: "我破解了自己的墨水屏手机壳，现在用 iPhone 就能给它�
 date: "2026-10-12"
 tags: ["announcements", "iphone", "nfc-tags"]
 summary: "我有一个不用电池的 NFC 墨水屏手机壳，可随附的 App 实在不合我意。于是我把它的通信方式逆向了出来。现在，NFC.cool Tools 7.2.0 能把照片、QR 码、下一个日程、今日日程和提醒事项显示到使用 DeerPhoneCase、KAZAVA、Novixand 或 TYOHINN App 的手机壳上。从 7.3.0 起，它还能在使用 AI Cast Assistant 的更大号手机壳上作画。"
-image: "/assets/images/Blog/nfc-e-ink-phone-case-iphone.webp"
-imageAlt: "一台装着黑色手机壳的 iPhone，背面的墨水屏上是黑色山丘上方一轮红黄相间的太阳；旁边另一台 iPhone 正通过 NFC 发送同一张图片"
+image: "/assets/images/Blog/covers/nfc-e-ink-phone-case-iphone.webp"
+imageAlt: "一个橙色 iPhone 手机壳，墨水屏上是一幅日落，旁边的 iPhone 在 App 中显示着同一张图片"
 author: "Nicolo Stanciu"
 metaTitle: "iPhone 上的 NFC 墨水屏手机壳 App：照片、日历、QR 码"
 metaDescription: "用 iPhone 把照片、QR 码、日程和提醒事项显示到不用电池的 NFC 墨水屏手机壳上，支持 DeerPhoneCase、KAZAVA 和 AI Cast Assistant 手机壳。这篇也讲讲我是怎么摸清它的通信方式的，以及用之前要知道的几件事。"

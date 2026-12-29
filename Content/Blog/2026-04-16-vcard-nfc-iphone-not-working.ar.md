@@ -4,8 +4,8 @@ title: "لماذا لا تعمل وسوم vCard NFC على iPhone (وما الذ
 date: 2026-04-16
 tags: ["nfc-tags", "business-cards", "guides", "iphone"]
 summary: "بطاقة عملك من نوع vCard NFC تعمل على Android لكن ليس على iPhone؟ إليك لماذا يتجاهل iOS بيانات vCard - والحل البسيط الذي يعمل على كل هاتف."
-image: "/assets/images/Blog/vcard-nfc-iphone-not-working.webp"
-imageAlt: "iPhone يستكشف مشكلة بطاقة عمل vCard NFC مع خطوات الحل"
+image: "/assets/images/Blog/covers/vcard-nfc-iphone-not-working.webp"
+imageAlt: "بطاقة NFC زرقاء ووسم NFC أبيض بجانب iPhone يعرض بطاقة عمل رقمية"
 metaTitle: "لماذا لا تعمل وسوم vCard NFC على iPhone | NFC.cool"
 metaDescription: "بطاقة عملك من نوع vCard NFC تعمل على Android لكن ليس على iPhone؟ إليك لماذا يتجاهل iOS بيانات vCard على الوسم بهدوء - والحل البسيط الذي يعمل على كل هاتف."
 ogTitle: "لماذا لا تعمل وسوم vCard NFC على iPhone"

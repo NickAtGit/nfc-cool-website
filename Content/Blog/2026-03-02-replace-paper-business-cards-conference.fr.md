@@ -5,8 +5,8 @@ date: 2026-03-02
 lastModified: "2026-11-05"
 tags: ["business-cards", "networking"]
 summary: "Les conférences sont l'endroit où les cartes de visite papier échouent le plus fort. Voici un plan étape par étape pour passer entièrement au numérique - avant, pendant et après votre prochain événement - pour ne plus jamais fouiller à la recherche d'une carte."
-image: "/assets/images/Blog/replace-paper-business-cards-conference.webp"
-imageAlt: "Scène de réseautage en conférence remplaçant les cartes papier par des cartes numériques NFC"
+image: "/assets/images/Blog/covers/replace-paper-business-cards-conference.webp"
+imageAlt: "Un badge de conférence et une carte de visite en papier à côté d'un iPhone affichant un QR code avec un badge jaune Try Me"
 metaTitle: "Comment remplacer les cartes de visite papier à votre prochaine conférence (2026)"
 metaDescription: "Un guide étape par étape pour abandonner les cartes de visite papier en conférence. Apprenez à configurer, partager et relancer avec des cartes de visite numériques via NFC, QR codes et liens partageables."
 ogTitle: "Comment remplacer les cartes de visite papier à votre prochaine conférence"

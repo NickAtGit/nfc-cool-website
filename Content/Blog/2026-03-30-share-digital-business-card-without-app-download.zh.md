@@ -5,8 +5,8 @@ date: 2026-03-30
 lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "你的电子名片应该让接收方即刻就能用上，无需下载、毫无阻力。本文讲讲 App Clip 和即时网页档案是如何做到这一点的。"
-image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
-imageAlt: "两部手机正在分享电子名片，无需下载 App"
+image: "/assets/images/Blog/covers/share-digital-business-card-without-app-download.webp"
+imageAlt: "两部 iPhone：一部显示带黄色 Try Me 徽章的二维码，另一部显示扫码后打开的数字名片"
 metaTitle: "分享你的电子名片，无需让任何人下载 App"
 metaDescription: "没人愿意仅仅为了看一眼你的联系方式就装一个 App。来了解 NFC.cool 如何在 iOS 上用 App Clip、在 Android 上用即时网页档案，带来无缝的接收方体验：轻触或扫码后一键保存联系人，无需下载，也不用注册。"
 ogTitle: "无需下载 App 的电子名片"

@@ -5,8 +5,8 @@ date: 2026-02-16
 lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "لمسة NFC أم مسح رمز QR - أيهما الطريقة الأفضل لمشاركة معلومات التواصل الخاصة بك؟ أفصّل السرعة والتوافق والتكلفة وحالات الاستخدام الواقعية لأساعدك على اتخاذ القرار."
-image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
-imageAlt: "مقارنة بين بطاقة NFC ومسح رمز QR مع هواتف وعلامات صح"
+image: "/assets/images/Blog/covers/nfc-business-card-vs-qr-code.webp"
+imageAlt: "بطاقة عمل NFC سوداء بجانب iPhone يعرض رمز QR مع شارة صفراء مكتوب عليها Try Me"
 metaTitle: "بطاقة العمل NFC مقابل رمز QR: أيهما أفضل؟ (مقارنة ٢٠٢٦)"
 metaDescription: "بطاقة العمل NFC مقابل رمز QR - أقارن السرعة والتوافق والتكلفة والأداء الواقعي. اكتشف أي طريقة مشاركة تفوز في التواصل المهني عام ٢٠٢٦."
 ogTitle: "بطاقة العمل NFC مقابل رمز QR: أيهما أفضل؟"

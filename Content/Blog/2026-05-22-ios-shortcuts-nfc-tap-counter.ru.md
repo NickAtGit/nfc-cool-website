@@ -4,8 +4,8 @@ title: "Разбор данных счётчика касаний NFC в быс�
 date: "2026-05-22"
 tags: ["nfc-tags", "automation", "iphone"]
 summary: "Готовые быстрые команды iOS, которые разбирают ID метки и число сканирований из счётчика касаний: универсальный парсер и демонстрация с уведомлением, которая его использует."
-image: "/assets/images/Blog/ios-shortcuts-nfc-tap-counter.webp"
-imageAlt: "iPhone с уведомлением, где после касания NFC-наклейки показаны ID метки и число сканирований"
+image: "/assets/images/Blog/covers/ios-shortcuts-nfc-tap-counter.webp"
+imageAlt: "iPhone с настройками счётчика касаний NFC рядом с символом Быстрых команд и белой NFC-меткой"
 author: "Nicolo Stanciu"
 metaTitle: "Разбор данных счётчика касаний NFC в быстрых командах iOS"
 metaDescription: "Универсальная быстрая команда iOS, которая разбирает данные счётчика касаний NFC, то есть ID метки и число сканирований, плюс демонстрация с уведомлением. Готовые ссылки iCloud, без настройки."

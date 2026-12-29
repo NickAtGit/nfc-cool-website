@@ -5,8 +5,8 @@ date: 2026-03-02
 lastModified: "2026-11-05"
 tags: ["business-cards", "networking"]
 summary: "Alle conferenze i biglietti da visita di carta mostrano tutti i loro limiti. Ecco un piano passo passo per passare al digitale prima, durante e dopo il prossimo evento, e non ritrovarti mai più a frugare nelle tasche."
-image: "/assets/images/Blog/replace-paper-business-cards-conference.webp"
-imageAlt: "Scena di networking a una conferenza: i biglietti di carta lasciano il posto ai biglietti digitali NFC"
+image: "/assets/images/Blog/covers/replace-paper-business-cards-conference.webp"
+imageAlt: "Un badge da conferenza e un biglietto da visita di carta accanto a un iPhone che mostra un codice QR con un bollino giallo Try Me"
 metaTitle: "Sostituire i biglietti da visita di carta in conferenza (2026)"
 metaDescription: "Guida passo passo per abbandonare i biglietti di carta alle conferenze: come prepararli, condividerli via NFC, codice QR o link e ricontattare chi incontri."
 ogTitle: "Come sostituire i biglietti da visita di carta alla prossima conferenza"

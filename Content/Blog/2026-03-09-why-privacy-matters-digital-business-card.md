@@ -5,8 +5,8 @@ date: 2026-03-09
 lastModified: "2026-11-05"
 tags: ["business-cards", "privacy"]
 summary: "Your digital business card contains your name, email, phone number, and more - yet most people never think about where that data actually goes. Here's why privacy should be your #1 criterion."
-image: "/assets/images/Blog/why-privacy-matters-digital-business-card.webp"
-imageAlt: "Digital business card protected by privacy controls, shield, and NFC motifs"
+image: "/assets/images/Blog/covers/why-privacy-matters-digital-business-card.webp"
+imageAlt: "An iPhone with the privacy settings of a digital business card beside a brass padlock"
 metaTitle: "Why Privacy Matters for Your Digital Business Card (2026 Guide)"
 metaDescription: "Digital business cards handle your most personal professional data. Learn what privacy risks to watch for, what questions to ask, and how to protect your contacts."
 ogTitle: "Why Privacy Matters for Your Digital Business Card"

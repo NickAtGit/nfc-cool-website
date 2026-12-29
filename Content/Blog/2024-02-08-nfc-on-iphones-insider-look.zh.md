@@ -8,7 +8,8 @@ metaTitle: "NFC 在 iPhone 上如何运作：来自内行的视角"
 metaDescription: "务实地讲清楚 iPhone 上的 NFC：协议如何运作、Apple Pay 的安全元件、Core NFC 标签读取，以及为什么近距离是一项安全特性。这篇出自打造 NFC.cool 多年的经验，也回顾了 NFC 在 iPhone 上的历史和通用语言 NDEF。"
 ogTitle: "深入了解 iPhone 上的 NFC：来自内行的视角"
 ogDescription: "NFC 在 iPhone 上究竟如何运作：协议、安全元件、Core NFC 标签读取，以及 iOS 的发展历程。"
-image: "/assets/images/Blog/nfc-on-iphones-insider-look.webp"
+image: "/assets/images/Blog/covers/nfc-on-iphones-insider-look.webp"
+imageAlt: "一部拆开的 iPhone，顶部边缘的 NFC 线圈闪着光，旁边的 iPhone 显示着从标签读取的联系人"
 ---
 我们每天都在用的很多技术，其实都悄悄藏在了幕后。你轻触付款、解锁、扫描、分享，却从来不会去想底层那套协议。NFC 就是这样一段不起眼的管道，而在打造 NFC.cool 这款读写 NFC 标签的 App 多年之后，我钻进这套管道里的时间，比大多数人一辈子都要多。下面我就用对一位好奇的朋友讲解的方式，说说它在你的 iPhone 上到底是怎么运作的。
 

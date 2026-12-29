@@ -6,8 +6,8 @@ tags: ["nfc-tags", "guides", "iphone"]
 summary: "Tip 1'den Tip 5'e, kimlerin ürettiği ve NTAG serisinin (Tip 2) iPhone projeleri için neden en güvenli seçim olduğu."
 metaDescription: "NFC tag türleri anlatılıyor: Tip 1'den Tip 5'e, çipleri kimler üretiyor ve NTAG serisi (Tip 2) iPhone tag projeleri için neden en güvenli, en iyi desteklenen seçim."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/nfc-tag-types.webp"
-imageAlt: "Bir iPhone'un yanına dizilmiş NFC tag türleri"
+image: "/assets/images/Blog/covers/nfc-tag-types-for-iphones.webp"
+imageAlt: "Beyaz basamaklarda yedi tür NFC tag: kart, anahtarlık, yuvarlak çıkartmalar, bobini görünen tag ve bileklik"
 ---
 
 NFC tag'ler, telefonun gibi NFC destekli her cihazın okuyabildiği bilgileri saklayan küçük tümleşik devreler. Ama keşke biri bana daha erken söyleseydi dediğim şey şu: her NFC tag birbirinin aynısı değil. Farklı üreticilerden gelen, her birinin kendi tuhaflığı olan koca bir tür bahçesi var ve bu da iPhone'una doğru olanı seçmeyi şaşırtıcı biçimde zorlaştırıyor.

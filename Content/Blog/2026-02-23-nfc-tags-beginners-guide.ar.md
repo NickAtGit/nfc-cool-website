@@ -4,8 +4,8 @@ title: "شرح وسوم NFC: دليل شامل للمبتدئين"
 date: 2026-02-23
 tags: ["nfc-tags", "guides", "automation"]
 summary: "وسوم NFC رقائق صغيرة بلا طاقة يمكنها تشغيل إجراءات على هاتفك بلمسة واحدة. إليك كل ما تحتاج معرفته - ما هي، وكيف تعمل، وأي الأنواع تشتري، وأكثر من ١٥ طريقة عملية لاستخدامها."
-image: "/assets/images/Blog/nfc-tags-beginners-guide.webp"
-imageAlt: "هاتف وعدة وسوم NFC مع أيقونات سير عمل للمبتدئين"
+image: "/assets/images/Blog/covers/nfc-tags-beginners-guide.webp"
+imageAlt: "iPhone يعرض تطبيق NFC.cool بجانب ملصق NFC أزرق وميدالية مفاتيح خضراء ووسم NFC أبيض"
 metaTitle: "شرح وسوم NFC: دليل شامل للمبتدئين (٢٠٢٦)"
 metaDescription: "تعرّف على ماهية وسوم NFC، وكيف تعمل، وأنواعها المختلفة (NTAG213 و215 و216)، وأكثر من ١٥ استخداماً عملياً - من أتمتة المنزل الذكي إلى بطاقات العمل الرقمية."
 ogTitle: "شرح وسوم NFC: دليل شامل للمبتدئين"

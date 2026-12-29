@@ -5,8 +5,8 @@ date: 2026-03-30
 lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "디지털 명함은 받는 사람에게 다운로드도, 번거로움도 없이 바로 열려야 해요. App Clip과 즉시 열리는 웹 프로필이 이걸 어떻게 가능하게 하는지 알려 드려요."
-image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
-imageAlt: "앱 설치 없이 디지털 명함을 주고받는 휴대폰 두 대"
+image: "/assets/images/Blog/covers/share-digital-business-card-without-app-download.webp"
+imageAlt: "iPhone 2대: 하나는 노란색 Try Me 배지가 붙은 QR 코드를, 다른 하나는 그 코드로 열리는 디지털 명함을 보여 주는 모습"
 metaTitle: "아무에게도 앱 설치를 요구하지 않고 디지털 명함 공유하기"
 metaDescription: "연락처 하나 보려고 앱을 설치하고 싶은 사람은 없어요. NFC.cool은 iOS에서는 App Clip, Android에서는 웹 프로필로 받는 사람에게 바로 열려요."
 ogTitle: "앱 설치 없이 주고받는 디지털 명함"

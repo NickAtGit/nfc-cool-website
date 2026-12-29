@@ -4,8 +4,8 @@ title: "EUデジタル製品パスポート：2026年に知っておくべきこ
 date: 2026-02-09
 tags: ["nfc-tags", "automation"]
 summary: "EUデジタル製品パスポートが始まりました - バッテリーはすでに対象で、テキスタイルと電子機器が次に控えています。DPPがビジネス、消費者にとって何を意味し、NFCテクノロジーがなぜその中心にあるのかを解説します。"
-image: "/assets/images/Blog/eu-digital-product-passport-2026.webp"
-imageAlt: "NFCタグ付きデジタル製品パスポートのためにスマートフォンでスキャンされる製品パッケージ"
+image: "/assets/images/Blog/covers/eu-digital-product-passport-2026.webp"
+imageAlt: "NFCの下げ札が付いた青いウールジャケットと、そのデジタル製品パスポートを表示したiPhone"
 metaTitle: "EUデジタル製品パスポート2026 - DPPとは何か、誰が対象か、NFCの役割"
 metaDescription: "2026年のEUデジタル製品パスポート（DPP）について、知っておくべきことをまとめました。義務化のタイムライン、データ要件、NFCとQRコードによるアクセス、ビジネスの準備方法を解説します。対象はバッテリーから始まり、テキスタイルと電子機器が続きます。"
 ogTitle: "EUデジタル製品パスポート：2026年に知っておくべきこと"

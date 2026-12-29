@@ -5,8 +5,8 @@ date: 2026-03-30
 lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "Kartu nama digital Anda seharusnya langsung berfungsi bagi penerimanya, tanpa unduhan, tanpa hambatan. Begini cara App Clips dan profil web instan mewujudkan itu."
-image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
-imageAlt: "Dua ponsel berbagi kartu nama digital tanpa mengunduh aplikasi"
+image: "/assets/images/Blog/covers/share-digital-business-card-without-app-download.webp"
+imageAlt: "Dua iPhone: satu menampilkan kode QR dengan lencana kuning Try Me, satu lagi kartu nama digital yang dibukanya"
 metaTitle: "Bagikan kartu nama digital Anda tanpa meminta siapa pun mengunduh aplikasi"
 metaDescription: "Tidak ada yang ingin memasang aplikasi hanya untuk melihat informasi kontak Anda. Pelajari bagaimana NFC.cool menggunakan App Clips di iOS dan profil web instan di Android untuk pengalaman penerima yang mulus."
 ogTitle: "Kartu nama digital tanpa mengunduh aplikasi"

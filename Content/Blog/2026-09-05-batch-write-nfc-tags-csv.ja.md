@@ -4,8 +4,8 @@ title: "スプレッドシートからNFCタグを一括で書き込む方法"
 date: 2026-09-05
 tags: ["guides", "nfc-tags", "iphone"]
 summary: "私はカンファレンスやミートアップで、App Storeのプロモコードを入れたNFCタグを配っています。その数はもう何百枚にもなりました。ここではその書き込み方を紹介します。スプレッドシートでリストを作り、CSVに書き出し、ファイルをスマホに移して、あとはNFC.cool Toolsに一枚ずつ書き込ませるだけ。どんなリストにも使えるやり方です。"
-image: "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp"
-imageAlt: "画面にスプレッドシートのファイルを表示したiPhoneが、並んだNFCタグに行を一つずつ書き込んでいる様子"
+image: "/assets/images/Blog/covers/batch-write-nfc-tags-csv.webp"
+imageAlt: "白い段に並んだ9枚のカラフルなNFCタグと、まとめて書き込む準備ができたiPhone"
 author: "Nicolo Stanciu"
 metaTitle: "CSVファイルからNFCタグを一括書き込み：iPhoneとAndroid"
 metaDescription: "スプレッドシートで作ったリストをCSVに書き出し、スマホに移して、NFC.cool Toolsで一枚ずつ書き込む。私がカンファレンスで配るプロモコード入りのNFCタグを何百枚も用意している手順で、どんなリストにも使えるやり方です。"

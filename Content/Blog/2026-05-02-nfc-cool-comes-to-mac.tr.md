@@ -4,8 +4,8 @@ title: "NFC.cool Mac'e geliyor: tüm tarama kitaplığın her ekranda"
 date: 2026-05-02
 tags: ["announcements", "iphone", "qr-codes"]
 summary: "NFC.cool'un iOS ve iPadOS uygulaması artık Mac uyumlu. Okuttuğun NFC tag'leri, QR kodları, barkodları, belgeleri, 3B modelleri ve oda taramalarını gez, hepsi iCloud ile eşitleniyor. Üstüne: Mac kameranı QR ve barkod tarayıcı olarak kullan."
-image: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
-imageAlt: "NFC ve QR akışları için NFC.cool panellerini gösteren Mac ve iPhone"
+image: "/assets/images/Blog/covers/nfc-cool-comes-to-mac.webp"
+imageAlt: "NFC.cool açık, USB NFC okuyucu bağlı MacBook ve yanında aynı NFC mesajlarını gösteren iPhone"
 metaTitle: "NFC.cool artık Mac'te çalışıyor - NFC kitaplığın her cihazda"
 metaDescription: "NFC.cool uygulaması artık Mac uyumlu. Okuttuğun NFC tag'leri, QR kodları, barkodları, belgeleri, 3B modelleri ve oda taramalarını gez, hepsi iCloud ile eşitleniyor. Üstüne: Mac kameranı QR ve barkod tarayıcı olarak kullan."
 ogTitle: "NFC.cool Mac'e geliyor"

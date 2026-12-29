@@ -5,8 +5,8 @@ date: 2026-03-30
 lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "Il tuo biglietto da visita digitale deve funzionare subito per chi lo riceve, senza download e senza attriti. Ecco come ci riescono le App Clip e i profili web immediati."
-image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
-imageAlt: "Due telefoni che si scambiano un biglietto da visita digitale senza scaricare alcuna app"
+image: "/assets/images/Blog/covers/share-digital-business-card-without-app-download.webp"
+imageAlt: "Due iPhone: uno mostra un codice QR con un bollino giallo Try Me, l'altro il biglietto da visita digitale che si apre"
 metaTitle: "Condividi il biglietto da visita digitale senza app"
 metaDescription: "Nessuno vuole installare un'app solo per vedere i tuoi contatti. NFC.cool usa le App Clip su iOS e profili web istantanei su Android: nessun download."
 ogTitle: "Biglietti da visita digitali senza scaricare app"

@@ -4,8 +4,8 @@ title: "NFC.coolがMacに登場：すべてのスキャンライブラリを、�
 date: 2026-05-02
 tags: ["announcements", "iphone", "qr-codes"]
 summary: "NFC.coolのiOS・iPadOSアプリがMacに対応しました。スキャンしたNFCタグ、QRコード、バーコード、書類、3Dモデル、部屋スキャンをすべて閲覧 - iCloudで自動同期。さらにMacのカメラをQR・バーコードスキャナーとして使えます。"
-image: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
-imageAlt: "NFCとQRワークフローのNFC.coolアプリ画面を表示するMacとiPhone"
+image: "/assets/images/Blog/covers/nfc-cool-comes-to-mac.webp"
+imageAlt: "NFC.coolを開き、USB接続のNFCリーダーをつないだMacBookと、同じNFCメッセージを表示したiPhone"
 metaTitle: "NFC.coolがMacに対応 - あらゆるデバイスでNFCライブラリにアクセス"
 metaDescription: "NFC.coolアプリがMacに対応。スキャンしたNFCタグ、QRコード、バーコード、書類、3Dモデル、部屋スキャンをすべて閲覧 - iCloud自動同期。MacカメラでQR・バーコードスキャンも可能。"
 ogTitle: "NFC.coolがMacに登場"

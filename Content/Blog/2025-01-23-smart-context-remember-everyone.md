@@ -9,7 +9,8 @@ metaTitle: "Smart Context: The Memory Upgrade for Digital Business Cards"
 metaDescription: "Digital business cards solve paper. They don't solve forgetting people. NFC.cool Business Card's Networking tab keeps where, when and why with each contact."
 ogTitle: "I can't remember anyone I meet. So I built this into the business card app."
 ogDescription: "Why digital business cards needed more than contact info - and the Smart Context layer that fixes it."
-image: "/assets/images/Blog/smart-context-remember-everyone.webp"
+image: "/assets/images/Blog/covers/smart-context-remember-everyone.webp"
+imageAlt: "An iPhone listing new contacts with the event where each one was met, beside a paper business card and a yellow mug"
 ---
 After years of building digital business card software, there was one problem that kept bothering me: we'd solved the wrong half.
 

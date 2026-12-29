@@ -5,8 +5,8 @@ date: 2026-03-16
 lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "iPhone은 NFC 태그를 읽기만 하는 게 아니라 쓸 수도 있어요. 알맞은 태그 고르기부터 URL, Wi-Fi 정보, 연락처, 자동화를 태그에 쓰는 방법까지 단계별로 정리했어요."
-image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
-imageAlt: "진행 표시와 체크 아이콘과 함께 빈 NFC 태그에 데이터를 쓰는 iPhone"
+image: "/assets/images/Blog/covers/write-nfc-tags-iphone.webp"
+imageAlt: "태그에 쓸 수 있는 항목 목록을 보여 주는 iPhone과 빈 흰색 NFC 카드, 겹쳐 쌓은 둥근 태그"
 metaTitle: "iPhone으로 NFC 태그 쓰는 법: 단계별 가이드(2026)"
 metaDescription: "iPhone으로 NFC 태그 쓰는 법. NFC.cool Tools와 iOS 단축어로 URL, Wi-Fi, 연락처, 자동화를 태그에 담는 과정을 단계별로 알려 드려요."
 ogTitle: "iPhone으로 NFC 태그 쓰는 법"

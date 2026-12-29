@@ -5,8 +5,8 @@ date: 2026-02-16
 lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "Kontaktdaten per NFC oder per QR-Code teilen - was ist der bessere Weg? Ich vergleiche Geschwindigkeit, Kompatibilität, Kosten und den Alltag auf Events, damit du dich entscheiden kannst."
-image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
-imageAlt: "Vergleich von NFC-Visitenkarte und QR-Code-Scan, mit Smartphones und Häkchen"
+image: "/assets/images/Blog/covers/nfc-business-card-vs-qr-code.webp"
+imageAlt: "Eine schwarze NFC-Visitenkarte neben einem iPhone, das einen QR-Code mit gelber Try-Me-Plakette zeigt"
 metaTitle: "NFC-Visitenkarte oder QR-Code: Was ist besser? (2026)"
 metaDescription: "NFC-Visitenkarte oder QR-Code? Ich vergleiche Geschwindigkeit, Kompatibilität, Kosten und Praxis - und sage dir, womit du 2026 beim Netzwerken besser fährst."
 ogTitle: "NFC-Visitenkarte oder QR-Code: Was ist besser?"

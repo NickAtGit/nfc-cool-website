@@ -9,7 +9,8 @@ metaTitle: "Smart Context: la memoria dei biglietti da visita digitali"
 metaDescription: "I biglietti digitali risolvono la carta, non la memoria. La scheda Networking di NFC.cool Business Card conserva dove, quando e perché con ogni contatto."
 ogTitle: "Non mi ricordo le persone che incontro. Così ho messo questa funzione nell'app dei biglietti da visita."
 ogDescription: "Perché ai biglietti da visita digitali serviva qualcosa in più dei semplici recapiti, e il livello Smart Context che colma la lacuna."
-image: "/assets/images/Blog/smart-context-remember-everyone.webp"
+image: "/assets/images/Blog/covers/smart-context-remember-everyone.webp"
+imageAlt: "Un iPhone con i nuovi contatti e l'evento di ogni incontro, accanto a un biglietto da visita di carta e a una tazza gialla"
 ---
 Dopo anni passati a sviluppare software per biglietti da visita digitali, c'era un problema che continuava a darmi fastidio: avevamo risolto la metà sbagliata.
 

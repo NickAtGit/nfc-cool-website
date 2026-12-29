@@ -5,8 +5,8 @@ date: 2026-03-09
 lastModified: "2026-11-05"
 tags: ["business-cards", "privacy"]
 summary: "你的电子名片包含你的姓名、邮箱、电话号码等信息，但大多数人从未想过这些数据究竟去了哪里。这就是为什么隐私应当是你的头号考量。"
-image: "/assets/images/Blog/why-privacy-matters-digital-business-card.webp"
-imageAlt: "由隐私控制、盾牌和 NFC 元素守护的电子名片"
+image: "/assets/images/Blog/covers/why-privacy-matters-digital-business-card.webp"
+imageAlt: "一部打开数字名片隐私设置的 iPhone，旁边是一把黄铜挂锁"
 metaTitle: "为什么隐私对你的电子名片至关重要（2026 指南）"
 metaDescription: "电子名片处理着你最私人的职业数据，也牵涉到每一位查看名片的人。这篇讲清一次分享背后发生了什么、需要警惕哪些隐私风险、选平台前该问哪七个问题，以及 GDPR 对你意味着什么，最后还附上一份可以直接对照的隐私清单。"
 ogTitle: "为什么隐私对你的电子名片至关重要"

@@ -8,7 +8,8 @@ metaTitle: "個性あるQRコードをデザインする - NFC.cool QR Studio"
 metaDescription: "色、ロゴ、絵文字、形でQRコードを自分らしくカスタマイズする方法を紹介します。NFC.coolのQR Studioを使い、スキャンできる状態を保ったままブランドに合うコードを作るための実践ガイドです。守るべきコントラストのルールも解説します。"
 ogTitle: "個性あるQRコードをデザインする：スキャンを壊さないカスタマイズ"
 ogDescription: "色、ロゴ、絵文字でQRコードをカスタマイズしながらスキャン可能に。"
-image: "/assets/images/Blog/flair-qr-codes.webp"
+image: "/assets/images/Blog/covers/flair-qr-codes.webp"
+imageAlt: "イーゼルのキャンバスに描かれた青と金のQRコードと、QRコードのデザイン画面を開いたiPhone"
 ---
 QRコードは単純な白黒の四角である必要はありません。QR規格のエラー訂正には十分な余裕があり、色、ロゴ、小さな画像で装飾しても確実にスキャンできます。NFC.coolの**QR Studio**はこの発想で作られています。後付けに見えず、ブランドの一部のように見えるQRコードのデザイナーです。
 

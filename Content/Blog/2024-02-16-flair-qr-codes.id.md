@@ -8,7 +8,8 @@ metaTitle: "Mendesain kode QR dengan gaya - QR Studio NFC.cool"
 metaDescription: "Kustomisasi kode QR dengan warna, logo, emoji, dan bentuk tanpa merusak pemindaian - panduan praktis mendesain kode QR bermerek yang tetap terbaca setiap saat."
 ogTitle: "Mendesain kode QR dengan gaya: kustomisasi tanpa merusak pemindaian"
 ogDescription: "Kustomisasi kode QR dengan warna, logo, dan emoji - sekaligus menjaganya tetap bisa dipindai."
-image: "/assets/images/Blog/flair-qr-codes.webp"
+image: "/assets/images/Blog/covers/flair-qr-codes.webp"
+imageAlt: "Kode QR biru dan emas yang dilukis di kanvas pada penyangga lukisan, di samping iPhone dengan perancang kode QR"
 ---
 Kode QR tidak harus berupa kotak hitam putih yang polos. Koreksi kesalahan dalam spesifikasi QR cukup toleran sehingga Anda bisa menghiasi kode dengan warna, logo, dan gambar kecil, dan kode tersebut tetap akan dipindai dengan andal. **QR Studio** NFC.cool dibangun berdasarkan ide itu - sebuah perancang untuk kode QR yang terlihat seperti bagian dari merek Anda, bukan sekadar tambahan.
 

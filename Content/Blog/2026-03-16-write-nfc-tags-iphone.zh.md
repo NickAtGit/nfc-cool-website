@@ -5,8 +5,8 @@ date: 2026-03-16
 lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "你的 iPhone 能做的不止读取 NFC 标签，它还能写入。这是一份循序渐进的指南，教你用 iPhone 给 NFC 标签编程：从选对标签，到写入 URL、Wi-Fi 凭据、联系人名片和自动化操作。"
-image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
-imageAlt: "iPhone 正在向空白 NFC 标签写入数据，并带有进度和对勾图标"
+image: "/assets/images/Blog/covers/write-nfc-tags-iphone.webp"
+imageAlt: "一部 iPhone 列出可写入标签的内容，旁边是一张空白的白色 NFC 卡片和一叠圆形标签"
 metaTitle: "如何用 iPhone 写入 NFC 标签：分步指南（2026）"
 metaDescription: "学习如何用 iPhone 写入 NFC 标签。一份分步说明，教你用 NFC.cool Tools 和 iOS 快捷指令给 URL、Wi-Fi、联系人和自动化操作编程。还讲讲要准备什么、如何锁定标签、写入失败时怎么排查，以及几个实用的标签项目。"
 ogTitle: "如何用 iPhone 写入 NFC 标签"

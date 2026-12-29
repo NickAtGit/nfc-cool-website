@@ -6,8 +6,8 @@ tags: ["nfc-tags", "guides", "iphone"]
 summary: "Type 1부터 Type 5까지, 누가 만드는지, 그리고 iPhone 프로젝트에 NTAG 시리즈(Type 2)가 가장 무난한 이유를 정리했어요."
 metaDescription: "NFC 태그 Type 1~5의 차이와 칩 제조사, 그리고 iPhone에서 가장 무난하고 호환성 좋은 선택이 NTAG 시리즈(Type 2)인 이유."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/nfc-tag-types.webp"
-imageAlt: "iPhone 옆에 나란히 놓인 여러 종류의 NFC 태그"
+image: "/assets/images/Blog/covers/nfc-tag-types-for-iphones.webp"
+imageAlt: "흰색 계단에 놓인 NFC 태그 7종: 카드, 키링, 둥근 스티커, 코일이 보이는 태그, 손목 밴드"
 ---
 
 NFC 태그는 정보를 저장하는 작은 집적 회로예요. 휴대폰처럼 NFC를 지원하는 기기라면 무엇이든 그 정보를 읽을 수 있죠. 그런데 누가 좀 더 일찍 알려 줬으면 좋았겠다 싶은 게 있어요. NFC 태그라고 다 같은 게 아니에요. 제조사마다 온갖 종류가 있고 저마다 특이한 점이 있어서, iPhone에 맞는 태그를 고르는 게 생각보다 까다로워요.

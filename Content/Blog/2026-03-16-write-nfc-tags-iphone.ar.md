@@ -5,8 +5,8 @@ date: 2026-03-16
 lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "لا يقتصر دور iPhone على قراءة وسوم NFC - بل يمكنه كتابتها أيضًا. إليك دليلًا خطوة بخطوة لبرمجة وسوم NFC باستخدام iPhone، من اختيار الوسوم المناسبة إلى كتابة عناوين URL وبيانات اعتماد Wi-Fi وبطاقات جهات الاتصال والأتمتة."
-image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
-imageAlt: "iPhone يكتب البيانات على وسوم NFC فارغة مع أيقونات التقدم والتحقق"
+image: "/assets/images/Blog/covers/write-nfc-tags-iphone.webp"
+imageAlt: "iPhone يعرض قائمة بما يمكن كتابته على الوسم، بجانب بطاقة NFC بيضاء فارغة ومجموعة وسوم دائرية متراصّة"
 metaTitle: "كيفية كتابة وسوم NFC باستخدام iPhone: دليل خطوة بخطوة (٢٠٢٦)"
 metaDescription: "تعرّف على كيفية كتابة وسوم NFC باستخدام iPhone. تعليمات خطوة بخطوة لبرمجة عناوين URL وشبكات Wi-Fi وجهات الاتصال والأتمتة باستخدام NFC.cool Tools واختصارات iOS."
 ogTitle: "كيفية كتابة وسوم NFC باستخدام iPhone"

@@ -4,8 +4,8 @@ title: "Jam alarm NFC untuk iPhone dan Android: pindai tag Anda untuk mematikan 
 date: "2026-09-24"
 tags: ["iphone", "android", "nfc-tags"]
 summary: "Kebiasaan begadang untuk coding membuat saya terus kalah melawan tombol tunda, jadi saya membangun Alarm NFC di NFC.cool Tools: alarm untuk iPhone dan Android yang baru diam setelah Anda menyusuri rute tag NFC di sekeliling rumah. Begini cara kerjanya, dan cara saya mengakali tombol Hentikan yang dipasang Apple di setiap alarm."
-image: "/assets/images/Blog/nfc-alarm-clock.webp"
-imageAlt: "iPhone menampilkan lingkaran pemindaian alarm di angka 2 dari 3 di samping mesin kopi yang ditempeli stiker NFC, dengan jejak titik-titik tag NFC yang mengarah kembali melewati rak di lorong sampai ke kasur"
+image: "/assets/images/Blog/covers/nfc-alarm-clock.webp"
+imageAlt: "iPhone dengan alarm yang menunggu tag NFC berikutnya, di samping mesin kopi dengan tag NFC di sisinya"
 author: "Nicolo Stanciu"
 metaTitle: "Alarm NFC iPhone dan Android: pindai tag untuk mematikannya"
 metaDescription: "Alarm untuk iPhone dan Android yang baru berhenti setelah Anda memindai tag NFC secara berurutan. Cara saya membangun Alarm NFC dengan AlarmKit dan mengakali tombol Hentikan."

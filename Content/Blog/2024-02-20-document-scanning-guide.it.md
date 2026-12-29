@@ -8,7 +8,8 @@ metaTitle: "Scansione dei documenti con NFC.cool Tools: guida pratica"
 metaDescription: "Come scansionare i documenti con NFC.cool Tools: cattura, post-produzione, OCR ed esportazione in PDF consultabili, con consigli su luce e inquadratura."
 ogTitle: "Uno scanner di documenti sempre in tasca con NFC.cool Tools"
 ogDescription: "Come scansionare i documenti, usare l'OCR ed esportare PDF consultabili con NFC.cool Tools."
-image: "/assets/images/Blog/document-scanning-guide.webp"
+image: "/assets/images/Blog/covers/document-scanning-guide.webp"
+imageAlt: "Un documento firmato su un tavolo di legno, con accanto un iPhone che rileva i bordi della pagina"
 ---
 Un iPhone di oggi ha una fotocamera e una potenza di calcolo tali che "scansionare un documento" non è più una funzione della stampante: è questione di un tocco. Lo scanner di documenti di NFC.cool Tools poggia sul framework Vision di Apple: cattura rapida, rilevamento automatico dei bordi e OCR che gira interamente sul dispositivo.
 

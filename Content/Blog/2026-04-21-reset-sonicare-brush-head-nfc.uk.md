@@ -4,8 +4,8 @@ title: "Як перевірити й скинути лічильник наса�
 date: 2026-04-21
 tags: ["nfc-tags", "guides", "automation"]
 summary: "У кожній насадці зубної щітки Sonicare сидить NFC-чип, який відлічує час до покупки нової. Ось що він насправді рахує і як подивитися свою статистику чи скинути лічильник у NFC.cool Tools."
-image: "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp"
-imageAlt: "Скидання NFC-мітки в насадці електричної зубної щітки за допомогою телефона"
+image: "/assets/images/Blog/covers/reset-sonicare-brush-head-nfc.webp"
+imageAlt: "Електрична зубна щітка та насадка поруч з iPhone, який показує зношення і кнопку скидання"
 metaTitle: "Перевірка і скидання лічильника насадки Philips Sonicare через NFC (2026)"
 metaDescription: "У насадці Sonicare є NFC-чип, який рахує, скільки ти вже чистиш зуби. Подивись, скільки ресурсу лишилося, і скинь лічильник у NFC.cool Tools."
 ogTitle: "Як перевірити й скинути лічильник насадки Sonicare"

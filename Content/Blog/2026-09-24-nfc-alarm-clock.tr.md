@@ -4,8 +4,8 @@ title: "iPhone ve Android için NFC alarm saati: alarmı susturmak için tag'ler
 date: "2026-09-24"
 tags: ["iphone", "android", "nfc-tags"]
 summary: "Gece geç saatlere kadar kod yazınca sabahları hep erteleme düğmesi kazanıyordu, ben de NFC.cool Tools'a NFC Alarmı'nı ekledim: ancak evin içine dağıttığın NFC tag'leri sırayla okuttuğunda susan, iPhone ve Android için bir alarm. Nasıl çalıştığını ve Apple'ın her alarma koyduğu Durdur düğmesini nasıl aştığımı anlatıyorum."
-image: "/assets/images/Blog/nfc-alarm-clock.webp"
-imageAlt: "NFC etiketi yapıştırılmış bir kahve makinesinin yanında, alarm okutma halkasında 3 tag'den 2'sini gösteren bir iPhone; noktalı bir NFC tag izi koridordaki raftan geçip yatağa kadar uzanıyor"
+image: "/assets/images/Blog/covers/nfc-alarm-clock.webp"
+imageAlt: "Alarmı sıradaki NFC tag'i bekleyen iPhone ve yanında NFC tag yapıştırılmış kahve makinesi"
 author: "Nicolo Stanciu"
 metaTitle: "iPhone ve Android için NFC alarm saati: tag okutmadan susmaz"
 metaDescription: "NFC tag'lerini sırayla okutmadan susmayan, iPhone ve Android için bir alarm. NFC Alarmı'nı AlarmKit ile nasıl yaptım ve kilit ekranındaki Durdur düğmesini nasıl aştım?"

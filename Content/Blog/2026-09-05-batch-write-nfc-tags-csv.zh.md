@@ -4,8 +4,8 @@ title: "如何用电子表格批量写入 NFC 标签"
 date: 2026-09-05
 tags: ["guides", "nfc-tags", "iphone"]
 summary: "我在技术大会和线下聚会上会把 App Store 促销代码写进 NFC 标签送人，到现在已经写了几百枚。这篇讲的就是我的做法，而且任何清单都适用：先在电子表格里把它做好，导出成 CSV，把文件传到手机上，然后让 NFC.cool Tools 一枚接一枚地写。"
-image: "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp"
-imageAlt: "屏幕上显示着电子表格文件的 iPhone，正把表格里的一行行内容写入一排 NFC 标签"
+image: "/assets/images/Blog/covers/batch-write-nfc-tags-csv.webp"
+imageAlt: "白色台阶上的九枚彩色 NFC 标签，旁边的 iPhone 准备一次性批量写入"
 author: "Nicolo Stanciu"
 metaTitle: "在 iPhone 和 Android 上用 CSV 文件批量写入 NFC 标签"
 metaDescription: "用一张电子表格写几百枚 NFC 标签：先做好清单，导出 CSV，传到手机上，再让 NFC.cool Tools 一枚接一枚地写。促销代码、产品链接、序列号、Wi-Fi 密码都适用。还包括 Numbers、Excel 和 Google Sheets 的导出方法。"

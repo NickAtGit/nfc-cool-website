@@ -4,8 +4,8 @@ title: "OpenPrintTag: Smarte 3D-Druck-Spulen mit dem Handy lesen & beschreiben"
 date: 2026-03-29
 tags: ["nfc-tags", "automation"]
 summary: "OpenPrintTag ist der offene Standard für smarte Filament-Spulen. Wie der Standard funktioniert, welche Daten auf dem Tag landen und wie du OpenPrintTag-Tags nur mit dem Handy liest und beschreibst."
-image: "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp"
-imageAlt: "Eine 3D-Druck-Spule mit NFC-Tag wird mit dem Handy ausgelesen"
+image: "/assets/images/Blog/covers/openprinttag-read-write-nfc-spools-phone.webp"
+imageAlt: "Eine Spule mit orangefarbenem 3D-Druck-Filament und NFC-Tag, daneben ein iPhone mit den Materialdaten"
 metaTitle: "OpenPrintTag: 3D-Druck-Spulen per Handy lesen & beschreiben"
 metaDescription: "So verwaltest du Filament-Spulen mit OpenPrintTag und NFC: Materialdaten per iPhone oder Android lesen, schreiben und aktuell halten - ohne proprietäre App."
 ogTitle: "OpenPrintTag: Smarte 3D-Druck-Spulen mit NFC"

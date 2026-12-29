@@ -5,8 +5,8 @@ date: 2026-03-02
 lastModified: "2026-11-05"
 tags: ["business-cards", "networking"]
 summary: "Nirgendwo versagen Papier-Visitenkarten so gründlich wie auf Konferenzen. Hier ist mein Plan, wie du komplett auf digital umstellst - vor, während und nach dem Event - und nie wieder nach einer Karte kramst."
-image: "/assets/images/Blog/replace-paper-business-cards-conference.webp"
-imageAlt: "Networking auf einer Konferenz: digitale NFC-Visitenkarten statt Papierkarten"
+image: "/assets/images/Blog/covers/replace-paper-business-cards-conference.webp"
+imageAlt: "Ein Konferenzausweis und eine Papier-Visitenkarte neben einem iPhone, das einen QR-Code mit gelber Try-Me-Plakette zeigt"
 metaTitle: "Papier-Visitenkarten auf Konferenzen ersetzen (Guide 2026)"
 metaDescription: "Schritt für Schritt weg von der Papier-Visitenkarte auf Konferenzen: digitale Karte einrichten, per NFC, QR-Code oder Link teilen und danach sauber nachfassen."
 ogTitle: "Wie du Papier-Visitenkarten auf deiner nächsten Konferenz ersetzt"

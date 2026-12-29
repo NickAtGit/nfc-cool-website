@@ -6,8 +6,8 @@ tags: ["business-cards", "iphone", "networking"]
 summary: "NameDrop 很漂亮，但它仅限 iOS。为什么对于正经社交而言，NFC 电子名片依然是跨平台的赢家。"
 metaDescription: "NameDrop 很美，但只能在 iPhone 之间使用。一旦对方拿的是 Android 手机，那段漂亮的动画就没了用武之地。这就是 NFC 电子名片在正式社交场合依然更胜一筹的原因：轻触或扫码就能打开，不管对方用什么手机、有没有装 App。"
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/namedrop.webp"
-imageAlt: "两部 iPhone 在一张 NFC 电子名片旁交换联系信息"
+image: "/assets/images/Blog/covers/namedrop-vs-nfc-business-cards.webp"
+imageAlt: "两部 iPhone 并排显示不同的数字名片，中间是一枚白色 NFC 标签"
 ---
 
 NameDrop 随 iOS 17 登场时，有几个人问了我同一个问题：这会不会把 NFC 电子名片干掉？我做的是一款电子名片 App，所以把这个问题抛给我很合理，而我也并不介意，因为 NameDrop 确实可爱。

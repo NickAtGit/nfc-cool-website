@@ -4,8 +4,8 @@ title: "NFCタグ完全ガイド：初心者向けの基礎知識"
 date: 2026-02-23
 tags: ["nfc-tags", "guides", "automation"]
 summary: "NFCタグは電源不要の小さなチップで、スマホをかざすだけでさまざまなアクションを実行できます。NFCタグとは何か、仕組み、種類と選び方、15以上の実用的な使い方を解説します。"
-image: "/assets/images/Blog/nfc-tags-beginners-guide.webp"
-imageAlt: "初心者向けワークフローアイコンとスマートフォン、複数のNFCタグ"
+image: "/assets/images/Blog/covers/nfc-tags-beginners-guide.webp"
+imageAlt: "NFC.coolアプリを開いたiPhoneと、青いNFCステッカー、緑のキーホルダー、白いNFCタグ"
 metaTitle: "NFCタグ完全ガイド：初心者向けの基礎知識（2026年版）"
 metaDescription: "NFCタグとは何か、どんな仕組みで動くのか、NTAG213、215、216などの種類の違いと選び方をやさしく解説します。スマートホームからデジタル名刺まで、家庭でも仕事でも役立つ15以上の実用的な使い方も紹介します。"
 ogTitle: "NFCタグ完全ガイド：初心者向けの基礎知識"

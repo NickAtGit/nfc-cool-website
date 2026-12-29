@@ -8,7 +8,8 @@ metaTitle: "Cara kerja NFC di iPhone: pandangan dari dalam"
 metaDescription: "Penjelasan praktis tentang NFC di iPhone - cara protokol bekerja, elemen aman Apple Pay, pembacaan tag Core NFC, dan mengapa jangkauan pendek adalah fitur keamanan."
 ogTitle: "Menyelami NFC di iPhone: pandangan dari dalam"
 ogDescription: "Cara NFC sebenarnya bekerja di iPhone - protokol, elemen aman, pembacaan tag Core NFC, dan sejarah iOS."
-image: "/assets/images/Blog/nfc-on-iphones-insider-look.webp"
+image: "/assets/images/Blog/covers/nfc-on-iphones-insider-look.webp"
+imageAlt: "iPhone yang dibuka dengan kumparan NFC menyala di tepi atasnya, di samping iPhone yang menampilkan kontak hasil baca tag"
 ---
 Banyak teknologi yang kita gunakan setiap hari menghilang ke latar belakang. Anda mengetuk untuk membayar, membuka kunci, memindai, berbagi - dan tidak pernah memikirkan protokol di baliknya. NFC adalah salah satu bagian perpipaan yang senyap itu, dan setelah bertahun-tahun membangun NFC.cool, aplikasi untuk membaca dan menulis tag NFC, saya telah menghabiskan lebih banyak waktu di dalam perpipaan itu dari yang kebanyakan orang lakukan. Inilah cara sebenarnya bekerja di iPhone Anda, seperti yang saya jelaskan kepada teman yang penasaran.
 

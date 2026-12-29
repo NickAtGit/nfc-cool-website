@@ -9,7 +9,8 @@ metaTitle: "Akıllı Bağlam: dijital kartvizitler için hafıza yükseltmesi"
 metaDescription: "Dijital kartvizitler kağıt sorununu çözüyor. İnsanları unutma sorununu çözmüyor. NFC.cool Business Card'ın Networking sekmesi her kişinin yanında nerede, ne zaman ve niçin sorularının yanıtını tutuyor."
 ogTitle: "Tanıştığım kimseyi hatırlayamıyorum. Bu yüzden bunu kartvizit uygulamasına ekledim."
 ogDescription: "Dijital kartvizitler neden iletişim bilgisinden fazlasına ihtiyaç duyuyordu ve bunu düzelten Akıllı Bağlam katmanı."
-image: "/assets/images/Blog/smart-context-remember-everyone.webp"
+image: "/assets/images/Blog/covers/smart-context-remember-everyone.webp"
+imageAlt: "Yeni kişileri ve tanışılan etkinlikleri listeleyen iPhone, yanında kâğıt kartvizit ve sarı kupa"
 ---
 Yıllarca dijital kartvizit yazılımı geliştirdikten sonra beni rahatsız etmeyi sürdüren tek bir sorun kaldı: yanlış yarıyı çözmüştük.
 

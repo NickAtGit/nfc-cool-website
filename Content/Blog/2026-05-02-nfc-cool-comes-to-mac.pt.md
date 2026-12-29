@@ -4,8 +4,8 @@ title: "NFC.cool Chega ao Mac: Toda a Sua Biblioteca de Leituras, em Todos os Ec
 date: 2026-05-02
 tags: ["announcements", "iphone", "qr-codes"]
 summary: "A app NFC.cool para iOS e iPadOS é agora compatível com o Mac. Navegue pelas suas tags NFC, códigos QR, códigos de barras, documentos, modelos 3D e leituras de divisões - tudo sincronizado via iCloud. Além disso: use a câmara do seu Mac como leitor de códigos QR e de barras."
-image: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
-imageAlt: "Mac e iPhone a mostrar painéis da app NFC.cool para fluxos de trabalho NFC e QR"
+image: "/assets/images/Blog/covers/nfc-cool-comes-to-mac.webp"
+imageAlt: "Um MacBook com o NFC.cool aberto e um leitor NFC USB ligado, ao lado de um iPhone com as mesmas mensagens NFC"
 metaTitle: "NFC.cool Funciona Agora no Mac - A Sua Biblioteca NFC em Todos os Dispositivos"
 metaDescription: "A app NFC.cool é agora compatível com o Mac. Navegue pelas suas tags NFC, códigos QR, códigos de barras, documentos, modelos 3D e leituras de divisões - tudo sincronizado via iCloud. Além disso: use a câmara do seu Mac como leitor de códigos QR e de barras."
 ogTitle: "NFC.cool Chega ao Mac"

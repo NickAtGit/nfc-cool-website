@@ -8,7 +8,8 @@ metaTitle: "用 NFC.cool Tools 扫描文档：一份务实指南"
 metaDescription: "如何用 NFC.cool Tools 扫描文档：拍摄、后期处理、运行 OCR，并导出为可搜索的 PDF。这份务实指南附带关于光线和边角检测的技巧，也讲讲为什么扫描胜过直接拍照，而且 OCR 全程都在设备本地运行。"
 ogTitle: "随身可用的文档扫描，尽在 NFC.cool Tools"
 ogDescription: "用 NFC.cool Tools 扫描文档、运行 OCR，并导出可搜索的 PDF。"
-image: "/assets/images/Blog/document-scanning-guide.webp"
+image: "/assets/images/Blog/covers/document-scanning-guide.webp"
+imageAlt: "木桌上的一份已签名文件，旁边的 iPhone 正在识别页面边缘"
 ---
 现代 iPhone 的摄像头和处理性能已经足够强，“扫描一份文档”不再是打印机才有的功能，而是轻轻一触的事。NFC.cool Tools 的文档扫描功能基于 Apple 的 Vision 框架打造，这意味着你能获得快速的拍摄、自动的边缘检测，以及完全在设备本地运行的 OCR。
 

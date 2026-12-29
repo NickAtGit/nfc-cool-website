@@ -5,8 +5,8 @@ date: 2026-02-16
 lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "NFC tap or QR code scan - which is the better way to share your contact info? I break down speed, compatibility, cost, and real-world use cases to help you decide."
-image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
-imageAlt: "NFC card and QR code scanning comparison with phones and check marks"
+image: "/assets/images/Blog/covers/nfc-business-card-vs-qr-code.webp"
+imageAlt: "A black NFC business card beside an iPhone showing a QR code with a yellow Try Me badge"
 metaTitle: "NFC Business Card vs QR Code: Which Is Better? (2026 Comparison)"
 metaDescription: "NFC business card vs QR code - I compare speed, compatibility, cost, and real-world performance. Find out which sharing method wins for networking in 2026."
 ogTitle: "NFC Business Card vs QR Code: Which Is Better?"

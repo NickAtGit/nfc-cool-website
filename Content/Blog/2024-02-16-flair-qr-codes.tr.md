@@ -8,7 +8,8 @@ metaTitle: "Şık QR kodlar tasarlamak - NFC.cool QR Stüdyosu"
 metaDescription: "QR kodları renk, logo, emoji ve biçimlerle taramayı bozmadan özelleştir. Her seferinde okunan, markana uygun QR kodlar tasarlamak için uygulamalı rehber."
 ogTitle: "Şık QR kodlar tasarlamak: taramayı bozmadan özelleştirme"
 ogDescription: "QR kodları renk, logo ve emojiyle özelleştir, taranabilirliğini koru."
-image: "/assets/images/Blog/flair-qr-codes.webp"
+image: "/assets/images/Blog/covers/flair-qr-codes.webp"
+imageAlt: "Şövaledeki tuvale çizilmiş mavi ve altın rengi QR kod, yanında QR kod tasarımcısı açık iPhone"
 ---
 QR kodların düz siyah beyaz kareler olması gerekmiyor. QR belirtimindeki hata düzeltme öyle hoşgörülü ki kodu renkle, logoyla ve küçük görsellerle süsleyebilir, yine de güvenilir biçimde okutabilirsin. NFC.cool'un **QR Stüdyosu** tam bu fikrin üstüne kurulu: sonradan akla gelmiş gibi değil, markanın parçası gibi duran QR kodlar için bir tasarım aracı.
 

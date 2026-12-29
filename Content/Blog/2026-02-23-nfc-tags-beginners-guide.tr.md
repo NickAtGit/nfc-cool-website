@@ -4,8 +4,8 @@ title: "NFC tag nedir: sıfırdan başlayanlar için tam rehber"
 date: 2026-02-23
 tags: ["nfc-tags", "guides", "automation"]
 summary: "NFC tag'ler, tek okutmayla telefonunda eylem tetikleyebilen, pilsiz minik çipler. Bilmen gereken her şey burada: ne oldukları, nasıl çalıştıkları, hangi türü almalısın ve 15'ten fazla pratik kullanım."
-image: "/assets/images/Blog/nfc-tags-beginners-guide.webp"
-imageAlt: "Yeni başlayan akışı simgeleriyle birlikte telefon ve birkaç NFC tag"
+image: "/assets/images/Blog/covers/nfc-tags-beginners-guide.webp"
+imageAlt: "NFC.cool uygulaması açık iPhone, yanında mavi NFC çıkartması, yeşil anahtarlık ve beyaz NFC tag"
 metaTitle: "NFC tag nedir: sıfırdan başlayanlar için tam rehber (2026)"
 metaDescription: "NFC tag'lerin ne olduğunu, nasıl çalıştığını, türlerini (NTAG213, 215, 216) ve akıllı ev otomasyonundan dijital kartvizitlere 15'ten fazla pratik kullanımını öğren."
 ogTitle: "NFC tag nedir: sıfırdan başlayanlar için tam rehber"
