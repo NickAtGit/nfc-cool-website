@@ -48,8 +48,10 @@ export function byteLength(s) {
   return new TextEncoder().encode(s).length;
 }
 
-/** An SVG of a QR matrix: one path, crisp edges, a quiet zone of `margin` modules. */
-export function qrSvg(isDark, count, { margin = 4, fg = '#000000', bg = '#ffffff', label = 'QR code' } = {}) {
+/** An SVG of a QR matrix: one path, crisp edges, a quiet zone of `margin` modules.
+    `badge` is trusted SVG markup in a 24 by 24 box, drawn in a circle over the middle: it hides
+    about 6% of the code, so make the code with error correction H. */
+export function qrSvg(isDark, count, { margin = 4, fg = '#000000', bg = '#ffffff', label = 'QR code', badge = '' } = {}) {
   const size = count + margin * 2;
   let d = '';
   for (let r = 0; r < count; r++) {
@@ -61,8 +63,12 @@ export function qrSvg(isDark, count, { margin = 4, fg = '#000000', bg = '#ffffff
       d += `M${start + margin} ${r + margin}h${c - start}v1h-${c - start}z`;
     }
   }
+  const middle = size / 2, radius = count * 0.12; // the light ring around it is a sixth wider
+  const mark = badge && `<g shape-rendering="geometricPrecision"><circle cx="${middle}" cy="${middle}" r="${radius * 7 / 6}" fill="${bg}"/>`
+    + `<circle cx="${middle}" cy="${middle}" r="${radius}" fill="${fg}"/>`
+    + `<g transform="translate(${middle - radius} ${middle - radius}) scale(${radius / 12})" fill="none" stroke="${bg}">${badge}</g></g>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" shape-rendering="crispEdges" role="img" aria-label="${escapeHtml(label)}">`
-    + `<rect width="${size}" height="${size}" fill="${bg}"/><path fill="${fg}" d="${d}"/></svg>`;
+    + `<rect width="${size}" height="${size}" fill="${bg}"/><path fill="${fg}" d="${d}"/>${mark}</svg>`;
 }
 
 // --- Email signature ----------------------------------------------------------

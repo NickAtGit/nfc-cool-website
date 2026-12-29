@@ -120,6 +120,10 @@ jobs:
       - name: Gift page tests
         run: node --test Scripts/gift/tests/*.test.mjs
 
+      # The links on written Wi-Fi tags: same format as the iOS app, and the password never leaves the page.
+      - name: Wi-Fi page tests
+        run: node --test Scripts/wifi/tests/*.test.mjs
+
       # Single authoritative build. The previous `|| swift run -c release`
       # fallback silently masked debug-build failures behind a second build.
       - name: Build site

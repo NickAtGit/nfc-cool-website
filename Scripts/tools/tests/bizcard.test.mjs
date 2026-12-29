@@ -81,3 +81,10 @@ test('safeColor and escapeHtml', () => {
   assert.equal(safeColor('blue'), '#1A60CE');
   assert.equal(escapeHtml(`"'<>&`), '&quot;&#39;&lt;&gt;&amp;');
 });
+
+test('a QR badge sits in the middle, and only when asked for', () => {
+  assert.ok(!qrSvg(() => true, 25).includes('<circle'));
+  const svg = qrSvg(() => true, 25, { badge: '<path d="M1 1"/>' });
+  assert.equal(svg.match(/<circle cx="16.5" cy="16.5"/g).length, 2);
+  assert.ok(svg.includes('<path d="M1 1"/>'));
+});

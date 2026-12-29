@@ -101,12 +101,12 @@ test('the Pages page is built, unlisted and priced', { skip: !built }, () => {
   assert.ok(!html.includes('Page Ordering'), 'legacy plan name');
 });
 
-test('every page loads partner-visit.mjs once (a partner\'s ?p goes on to every page), standalone ones never', { skip: !built }, () => {
+test('every page loads partner-visit.mjs once (a partner\'s ?p goes on to every page), standalone ones and the Wi-Fi page never', { skip: !built }, () => {
   for (const path of htmlFiles()) {
     const html = readFileSync(path, 'utf8');
     if (!html.includes('</body>')) continue;
     const count = html.split('/partners/partner-visit.mjs').length - 1;
-    assert.equal(count, html.includes('<head data-standalone') ? 0 : 1, `${path} loads partner-visit.mjs ${count} times`);
+    assert.equal(count, html.includes('<head data-standalone') || /(^|\/)wifi\/index\.html$/.test(path) ? 0 : 1, `${path} loads partner-visit.mjs ${count} times`);
   }
 });
 

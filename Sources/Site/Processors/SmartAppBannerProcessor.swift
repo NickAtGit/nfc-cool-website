@@ -14,6 +14,8 @@ import SiteKit
 ///   skipped here because they already have one.
 /// - `/business-card/teams/` (any locale) gets no banner: its goal is a team
 ///   trial on the web, and an App Store banner would pull iPhone visitors away.
+/// - `/wifi/` (any locale) names the Tools app's App Clip too, which joins the
+///   network in the page's address without an install.
 /// - Every other page advertises the cross-platform NFC.cool Tools iOS app
 ///   (App Store id `1249686798`).
 ///
@@ -22,6 +24,7 @@ import SiteKit
 struct SmartAppBannerProcessor: OutputProcessor {
    private let toolsAppID = "1249686798"
    private let businessCardAppID = "6502926572"
+   private let wifiClipBundleID = "de.nicolo-stanciu.nfcing.Clip"
 
    func process(outputDirectory: URL, projectDirectory: URL, themeConfig: ThemeConfig?) throws {
       let fileManager = FileManager.default
@@ -31,7 +34,8 @@ struct SmartAppBannerProcessor: OutputProcessor {
          let relativePath = url.path.replacingOccurrences(of: outputDirectory.path, with: "")
          if self.isTeamsPage(relativePath: relativePath) { continue }
          let appID = self.isBusinessCardPage(relativePath: relativePath) ? self.businessCardAppID : self.toolsAppID
-         let tag = "<meta name=\"apple-itunes-app\" content=\"app-id=\(appID)\"/>"
+         let clip = relativePath.hasSuffix("/wifi/index.html") ? ", app-clip-bundle-id=\(self.wifiClipBundleID)" : ""
+         let tag = "<meta name=\"apple-itunes-app\" content=\"app-id=\(appID)\(clip)\"/>"
 
          guard var html = try? String(contentsOf: url, encoding: .utf8) else { continue }
          guard !html.contains("apple-itunes-app") else { continue }

@@ -43,8 +43,8 @@ struct CSSAsyncLoadProcessor: OutputProcessor {
    /// the security page reuses its icon cards.
    private let criticalUnderPath: [String: [String]] = [
       "rtl": ["/ar/"],
-      "nfc-reader": ["/online-nfc-reader/", "/tools/", "/business-card/security/", "/log/"],
-      "tools": ["/tools/", "/log/"],
+      "nfc-reader": ["/online-nfc-reader/", "/tools/", "/business-card/security/", "/log/", "/wifi/"],
+      "tools": ["/tools/", "/log/", "/wifi/"],
       // The Tag Log viewer is drawn with the tools' card and its own sheet.
       "log": ["/log/"],
    ]

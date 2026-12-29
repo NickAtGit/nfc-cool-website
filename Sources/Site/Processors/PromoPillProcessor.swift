@@ -46,6 +46,8 @@ struct PromoPillProcessor: OutputProcessor {
          if unprefixed == promo.path { continue }
          // The Tag Log viewer's hero is the item on the tag, not a place for a promotion.
          if unprefixed.hasPrefix("/log/") { continue }
+         // Someone with a Wi-Fi tag in hand wants the password, nothing else.
+         if unprefixed == "/wifi/" { continue }
 
          guard let html = try? String(contentsOf: url, encoding: .utf8),
                let main = html.range(of: "<main"),

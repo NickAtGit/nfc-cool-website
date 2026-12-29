@@ -1,0 +1,154 @@
+{
+  "valid": [
+    {
+      "name": "plain",
+      "network": {
+        "ssid": "CasaRossi",
+        "password": "limoncello",
+        "security": "wpa",
+        "hidden": false
+      },
+      "query": "s=CasaRossi&p=limoncello"
+    },
+    {
+      "name": "spaces and separators",
+      "network": {
+        "ssid": "Café & Bar #1",
+        "password": "a&b=c+d%20?/#;:,\"\\",
+        "security": "wpa",
+        "hidden": false
+      },
+      "query": "s=Caf%C3%A9%20%26%20Bar%20%231&p=a%26b%3Dc%2Bd%2520%3F%2F%23%3B%3A%2C%22%5C"
+    },
+    {
+      "name": "open",
+      "network": {
+        "ssid": "Free WiFi",
+        "password": "",
+        "security": "open",
+        "hidden": false
+      },
+      "query": "s=Free%20WiFi&t=open"
+    },
+    {
+      "name": "hidden",
+      "network": {
+        "ssid": "Back Office",
+        "password": "correct horse",
+        "security": "wpa",
+        "hidden": true
+      },
+      "query": "s=Back%20Office&p=correct%20horse&h=1"
+    },
+    {
+      "name": "open and hidden",
+      "network": {
+        "ssid": "Lobby",
+        "password": "",
+        "security": "open",
+        "hidden": true
+      },
+      "query": "s=Lobby&t=open&h=1"
+    },
+    {
+      "name": "wep",
+      "network": {
+        "ssid": "Old Router",
+        "password": "abcde",
+        "security": "wep",
+        "hidden": false
+      },
+      "query": "s=Old%20Router&p=abcde&t=wep"
+    },
+    {
+      "name": "emoji and Japanese",
+      "network": {
+        "ssid": "カフェ☕️",
+        "password": "ねこねこねこ",
+        "security": "wpa",
+        "hidden": false
+      },
+      "query": "s=%E3%82%AB%E3%83%95%E3%82%A7%E2%98%95%EF%B8%8F&p=%E3%81%AD%E3%81%93%E3%81%AD%E3%81%93%E3%81%AD%E3%81%93"
+    },
+    {
+      "name": "64 hex digits",
+      "network": {
+        "ssid": "Key",
+        "password": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "security": "wpa",
+        "hidden": false
+      },
+      "query": "s=Key&p=0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    {
+      "name": "longest name and password",
+      "network": {
+        "ssid": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+        "password": "ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "security": "wpa",
+        "hidden": false
+      },
+      "query": "s=nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn&p=ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp"
+    }
+  ],
+  "readable": [
+    {
+      "name": "a page language and no trailing slash",
+      "url": "https://nfc.cool/de/wifi?s=Home&p=password1",
+      "ssid": "Home",
+      "password": "password1",
+      "security": "wpa"
+    },
+    {
+      "name": "a plus is a plus",
+      "url": "https://nfc.cool/wifi/?s=Home&p=pass+word",
+      "ssid": "Home",
+      "password": "pass+word",
+      "security": "wpa"
+    },
+    {
+      "name": "no password and no type is open",
+      "url": "https://nfc.cool/wifi/?s=Lobby",
+      "ssid": "Lobby",
+      "password": "",
+      "security": "open"
+    },
+    {
+      "name": "unknown fields are ignored",
+      "url": "https://nfc.cool/wifi/?s=Home&p=password1&x=9",
+      "ssid": "Home",
+      "password": "password1",
+      "security": "wpa"
+    }
+  ],
+  "unreadable": [
+    {
+      "name": "a network after the #",
+      "url": "https://nfc.cool/wifi/#s=Home&p=password1"
+    },
+    {
+      "name": "nothing",
+      "url": "https://nfc.cool/wifi/"
+    },
+    {
+      "name": "no name",
+      "url": "https://nfc.cool/wifi/?p=password1"
+    },
+    {
+      "name": "empty name",
+      "url": "https://nfc.cool/wifi/?s=&p=password1"
+    },
+    {
+      "name": "short password",
+      "url": "https://nfc.cool/wifi/?s=Home&p=short"
+    },
+    {
+      "name": "name over 32 bytes",
+      "url": "https://nfc.cool/wifi/?s=nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn&p=password1"
+    },
+    {
+      "name": "broken escape",
+      "url": "https://nfc.cool/wifi/?s=%E0%A4&p=password1"
+    }
+  ]
+}
