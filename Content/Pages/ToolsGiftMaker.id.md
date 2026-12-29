@@ -56,10 +56,11 @@ Tulis pesan, pilih bungkusnya, dan dapatkan tautan yang terbuka sebagai hadiah 3
 <div class="gift-result">
 <p class="gift-info" data-gift-info aria-live="polite">Tulis pesan untuk mendapatkan tautan.</p>
 <div data-gift-ready hidden>
-<input type="text" readonly dir="ltr" class="nfc-reader-input" data-gift-url aria-label="Tautan hadiah Anda"/>
+<div class="tool-label">Tautan hadiah Anda</div>
+<div class="input-group"><span class="input-group-text" dir="ltr" data-gift-url></span>
+<button type="button" class="landing-cta-button" data-gift-copy aria-label="Salin tautan hadiah">Salin</button></div>
 </div>
 <div class="tool-actions">
-<button type="button" class="landing-cta-button" data-gift-copy disabled>Salin tautan hadiah</button>
 <a class="tool-link-button" data-gift-preview target="_blank" rel="noopener" hidden>Pratinjau</a>
 </div>
 <p class="tool-status" data-gift-status aria-live="polite"></p>

@@ -56,10 +56,11 @@ Schreib eine Nachricht, such dir eine Verpackung aus und erhalte einen Link, der
 <div class="gift-result">
 <p class="gift-info" data-gift-info aria-live="polite">Schreib eine Nachricht, um deinen Link zu erhalten.</p>
 <div data-gift-ready hidden>
-<input type="text" readonly dir="ltr" class="nfc-reader-input" data-gift-url aria-label="Dein Geschenk-Link"/>
+<div class="tool-label">Dein Geschenk-Link</div>
+<div class="input-group"><span class="input-group-text" dir="ltr" data-gift-url></span>
+<button type="button" class="landing-cta-button" data-gift-copy aria-label="Geschenk-Link kopieren">Kopieren</button></div>
 </div>
 <div class="tool-actions">
-<button type="button" class="landing-cta-button" data-gift-copy disabled>Geschenk-Link kopieren</button>
 <a class="tool-link-button" data-gift-preview target="_blank" rel="noopener" hidden>Vorschau</a>
 </div>
 <p class="tool-status" data-gift-status aria-live="polite"></p>

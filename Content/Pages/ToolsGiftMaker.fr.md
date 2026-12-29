@@ -56,10 +56,11 @@ image: "/assets/images/Tools/Gift/og-maker-v1.jpg"
 <div class="gift-result">
 <p class="gift-info" data-gift-info aria-live="polite">Écrivez un message pour obtenir votre lien.</p>
 <div data-gift-ready hidden>
-<input type="text" readonly dir="ltr" class="nfc-reader-input" data-gift-url aria-label="Le lien de votre cadeau"/>
+<div class="tool-label">Le lien de votre cadeau</div>
+<div class="input-group"><span class="input-group-text" dir="ltr" data-gift-url></span>
+<button type="button" class="landing-cta-button" data-gift-copy aria-label="Copier le lien du cadeau">Copier</button></div>
 </div>
 <div class="tool-actions">
-<button type="button" class="landing-cta-button" data-gift-copy disabled>Copier le lien du cadeau</button>
 <a class="tool-link-button" data-gift-preview target="_blank" rel="noopener" hidden>Aperçu</a>
 </div>
 <p class="tool-status" data-gift-status aria-live="polite"></p>

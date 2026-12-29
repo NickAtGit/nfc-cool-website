@@ -56,10 +56,11 @@ image: "/assets/images/Tools/Gift/og-maker-v1.jpg"
 <div class="gift-result">
 <p class="gift-info" data-gift-info aria-live="polite">Напиши повідомлення, щоб отримати посилання.</p>
 <div data-gift-ready hidden>
-<input type="text" readonly dir="ltr" class="nfc-reader-input" data-gift-url aria-label="Посилання на твій подарунок"/>
+<div class="tool-label">Посилання на твій подарунок</div>
+<div class="input-group"><span class="input-group-text" dir="ltr" data-gift-url></span>
+<button type="button" class="landing-cta-button" data-gift-copy aria-label="Скопіювати посилання на подарунок">Копіювати</button></div>
 </div>
 <div class="tool-actions">
-<button type="button" class="landing-cta-button" data-gift-copy disabled>Скопіювати посилання на подарунок</button>
 <a class="tool-link-button" data-gift-preview target="_blank" rel="noopener" hidden>Попередній перегляд</a>
 </div>
 <p class="tool-status" data-gift-status aria-live="polite"></p>

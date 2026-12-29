@@ -1,8 +1,8 @@
 /* ============================================================
    Newsletter signup - self-contained component used by NewsletterForm.swift.
    Drop on any page; depends only on theme tokens (--color-link*,
-   --color-bg*, --content-width, --container-padding) and the unified
-   .landing-cta-button rule.
+   --color-bg*, --content-width, --container-padding) and the shared
+   .input-group and .landing-cta-button rules.
    ============================================================ */
 .newsletter {
    padding: clamp(4rem, 8vw, 7rem) 0;
@@ -58,44 +58,10 @@
    margin: 0 auto 1.75rem;
    max-width: 480px;
 }
+/* The field and its button are the shared .input-group (landing.css). */
 .newsletter-form {
-   position: relative;
-   display: flex;
-   align-items: center;
    max-width: 460px;
    margin: 0 auto;
-   background: var(--color-bg);
-   border: 1px solid var(--color-border);
-   border-radius: var(--radius-pill);
-   padding: 5px;
-   transition: border-color var(--transition), box-shadow var(--transition);
-}
-.newsletter-form:focus-within {
-   border-color: var(--color-link-hover);
-   box-shadow: 0 0 0 4px var(--color-link-light);
-}
-.newsletter-form input[type="email"] {
-   font-family: inherit;
-   font-size: 0.9375rem;
-   line-height: 1.4;
-   padding: 0.625rem 1.125rem;
-   border: 0;
-   background: transparent;
-   color: var(--color-text);
-   flex: 1;
-   min-width: 0;
-}
-.newsletter-form input[type="email"]:focus { outline: none; }
-.newsletter-form input[type="email"]::placeholder {
-   color: var(--color-text-muted);
-}
-/* Submit button is the unified .landing-cta-button; newsletter-specific
-   layout only. It stays pill-shaped so it nests concentrically inside the
-   pill-shaped form field (a pill within a pill with even padding lines up). */
-.newsletter-form .landing-cta-button {
-   white-space: nowrap;
-   flex-shrink: 0;
-   border-radius: var(--radius-pill);
 }
 .newsletter-status {
    position: absolute;

@@ -56,10 +56,11 @@ Escribe un mensaje, elige un envoltorio y consigue un enlace que se abre como un
 <div class="gift-result">
 <p class="gift-info" data-gift-info aria-live="polite">Escribe un mensaje para obtener tu enlace.</p>
 <div data-gift-ready hidden>
-<input type="text" readonly dir="ltr" class="nfc-reader-input" data-gift-url aria-label="El enlace de tu regalo"/>
+<div class="tool-label">El enlace de tu regalo</div>
+<div class="input-group"><span class="input-group-text" dir="ltr" data-gift-url></span>
+<button type="button" class="landing-cta-button" data-gift-copy aria-label="Copiar el enlace del regalo">Copiar</button></div>
 </div>
 <div class="tool-actions">
-<button type="button" class="landing-cta-button" data-gift-copy disabled>Copiar el enlace del regalo</button>
 <a class="tool-link-button" data-gift-preview target="_blank" rel="noopener" hidden>Vista previa</a>
 </div>
 <p class="tool-status" data-gift-status aria-live="polite"></p>

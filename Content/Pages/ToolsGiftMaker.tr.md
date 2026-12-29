@@ -56,10 +56,11 @@ Bir mesaj yaz, bir paket seç ve 3D hediye olarak açılan bir bağlantı al. NF
 <div class="gift-result">
 <p class="gift-info" data-gift-info aria-live="polite">Bağlantını almak için bir mesaj yaz.</p>
 <div data-gift-ready hidden>
-<input type="text" readonly dir="ltr" class="nfc-reader-input" data-gift-url aria-label="Hediye bağlantın"/>
+<div class="tool-label">Hediye bağlantın</div>
+<div class="input-group"><span class="input-group-text" dir="ltr" data-gift-url></span>
+<button type="button" class="landing-cta-button" data-gift-copy aria-label="Hediye bağlantısını kopyala">Kopyala</button></div>
 </div>
 <div class="tool-actions">
-<button type="button" class="landing-cta-button" data-gift-copy disabled>Hediye bağlantısını kopyala</button>
 <a class="tool-link-button" data-gift-preview target="_blank" rel="noopener" hidden>Önizleme</a>
 </div>
 <p class="tool-status" data-gift-status aria-live="polite"></p>

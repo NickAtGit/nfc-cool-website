@@ -172,7 +172,7 @@ html[lang="ar"] .sk-lang-current {
 /* Custom <select> chevron moves to the leading (left) edge; the padding
    that reserved room for it moves with it. */
 [dir="rtl"] .nfc-reader-select {
-   padding: 0.7rem 0.85rem 0.7rem 2.5rem;
+   padding: 0.7rem 1.125rem 0.7rem 2.5rem;
    background-position: left 0.9rem center;
 }
 

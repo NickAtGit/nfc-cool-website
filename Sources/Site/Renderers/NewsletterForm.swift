@@ -36,7 +36,7 @@ enum NewsletterForm {
                <div class="newsletter-icon" aria-hidden="true">\(envelopeIcon)</div>
                <h2 class="newsletter-title">\(newsletter.title.htmlEscaped)</h2>
                \(subtitle)
-               <form class="newsletter-form"
+               <form class="newsletter-form input-group"
                      data-endpoint="\(endpoint)"
                      data-success="\(newsletter.successText.htmlEscaped)"
                      data-error="\(newsletter.errorText.htmlEscaped)"

@@ -866,12 +866,13 @@
    user-select: all;
 }
 .promo-code-copy {
+   position: relative;
    font: inherit;
    font-weight: 700;
    min-width: 5.5rem;
    padding: 0.625rem 1.125rem;
    border: 0;
-   border-radius: var(--radius-md, 10px);
+   border-radius: var(--radius-control);
    background: var(--color-accent);
    color: #161B22;
    cursor: pointer;

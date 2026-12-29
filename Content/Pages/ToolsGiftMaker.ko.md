@@ -56,10 +56,11 @@ image: "/assets/images/Tools/Gift/og-maker-v1.jpg"
 <div class="gift-result">
 <p class="gift-info" data-gift-info aria-live="polite">메시지를 쓰면 링크가 만들어져요.</p>
 <div data-gift-ready hidden>
-<input type="text" readonly dir="ltr" class="nfc-reader-input" data-gift-url aria-label="내 선물 링크"/>
+<div class="tool-label">내 선물 링크</div>
+<div class="input-group"><span class="input-group-text" dir="ltr" data-gift-url></span>
+<button type="button" class="landing-cta-button" data-gift-copy aria-label="선물 링크 복사">복사</button></div>
 </div>
 <div class="tool-actions">
-<button type="button" class="landing-cta-button" data-gift-copy disabled>선물 링크 복사</button>
 <a class="tool-link-button" data-gift-preview target="_blank" rel="noopener" hidden>미리보기</a>
 </div>
 <p class="tool-status" data-gift-status aria-live="polite"></p>

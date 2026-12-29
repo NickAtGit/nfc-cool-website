@@ -56,10 +56,11 @@ Write a message, pick a wrapping and get a link that opens as a 3D present. Put 
 <div class="gift-result">
 <p class="gift-info" data-gift-info aria-live="polite">Write a message to get your link.</p>
 <div data-gift-ready hidden>
-<input type="text" readonly dir="ltr" class="nfc-reader-input" data-gift-url aria-label="Your gift link"/>
+<div class="tool-label">Your gift link</div>
+<div class="input-group"><span class="input-group-text" dir="ltr" data-gift-url></span>
+<button type="button" class="landing-cta-button" data-gift-copy aria-label="Copy gift link">Copy</button></div>
 </div>
 <div class="tool-actions">
-<button type="button" class="landing-cta-button" data-gift-copy disabled>Copy gift link</button>
 <a class="tool-link-button" data-gift-preview target="_blank" rel="noopener" hidden>Preview</a>
 </div>
 <p class="tool-status" data-gift-status aria-live="polite"></p>

@@ -56,10 +56,11 @@ image: "/assets/images/Tools/Gift/og-maker-v1.jpg"
 <div class="gift-result">
 <p class="gift-info" data-gift-info aria-live="polite">写一段留言即可得到链接。</p>
 <div data-gift-ready hidden>
-<input type="text" readonly dir="ltr" class="nfc-reader-input" data-gift-url aria-label="你的礼物链接"/>
+<div class="tool-label">你的礼物链接</div>
+<div class="input-group"><span class="input-group-text" dir="ltr" data-gift-url></span>
+<button type="button" class="landing-cta-button" data-gift-copy aria-label="复制礼物链接">复制</button></div>
 </div>
 <div class="tool-actions">
-<button type="button" class="landing-cta-button" data-gift-copy disabled>复制礼物链接</button>
 <a class="tool-link-button" data-gift-preview target="_blank" rel="noopener" hidden>预览</a>
 </div>
 <p class="tool-status" data-gift-status aria-live="polite"></p>

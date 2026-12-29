@@ -571,12 +571,20 @@ document.addEventListener('DOMContentLoaded', function() {
    });
 });
 
+// A copy button that worked shows a checkmark for a moment (`.is-copied` in landing.css). Whoever
+// did the copying dispatches a bubbling `copied` event on the button.
+document.addEventListener('copied', function(event) {
+   const button = event.target;
+   clearTimeout(button.copiedTimer);
+   button.classList.add('is-copied');
+   button.copiedTimer = setTimeout(function() { button.classList.remove('is-copied'); }, 1800);
+});
+
 // Copy buttons for promo codes (`<button data-copy="CODE">`). Falls back to
 // selecting the code's text where the clipboard API is refused.
 document.addEventListener('DOMContentLoaded', function() {
    document.querySelectorAll('button[data-copy]').forEach(function(button) {
-      const label = button.textContent;
-      const copied = button.getAttribute('data-copied-label') || label;
+      const copied = button.getAttribute('data-copied-label');
       const selectCode = function() {
          const value = button.parentElement && button.parentElement.querySelector('.promo-code-value');
          if (!value) return;
@@ -588,8 +596,10 @@ document.addEventListener('DOMContentLoaded', function() {
       };
       button.addEventListener('click', function() {
          const done = function() {
-            button.textContent = copied;
-            setTimeout(function() { button.textContent = label; }, 1800);
+            button.dispatchEvent(new Event('copied', { bubbles: true }));
+            if (!copied) return;
+            button.setAttribute('aria-label', copied);
+            setTimeout(function() { button.removeAttribute('aria-label'); }, 1800);
          };
          if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(button.getAttribute('data-copy')).then(done, selectCode);

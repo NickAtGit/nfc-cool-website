@@ -497,6 +497,7 @@ async function emailSignature(root, t) {
     status.textContent = '';
   }
 
+  const copied = (button) => root.querySelector(button).dispatchEvent(new Event('copied', { bubbles: true })); // the checkmark, in theme.js
   async function copyRich() {
     try {
       await navigator.clipboard.write([new ClipboardItem({
@@ -504,6 +505,7 @@ async function emailSignature(root, t) {
         'text/plain': new Blob([text], { type: 'text/plain' }),
       })]);
       status.textContent = t('sig.copied');
+      copied('[data-sig-copy]');
     } catch {
       // Older browsers: copy the rendered preview through a selection.
       const range = document.createRange();
@@ -514,10 +516,11 @@ async function emailSignature(root, t) {
       const ok = document.execCommand && document.execCommand('copy');
       sel.removeAllRanges();
       status.textContent = ok ? t('sig.copied') : t('sig.copyFailed');
+      if (ok) copied('[data-sig-copy]');
     }
   }
   async function copyHtml() {
-    try { await navigator.clipboard.writeText(html); status.textContent = t('sig.copiedHtml'); }
+    try { await navigator.clipboard.writeText(html); status.textContent = t('sig.copiedHtml'); copied('[data-sig-copy-html]'); }
     catch { status.textContent = t('sig.copyFailed'); }
   }
   root.querySelector('[data-sig-copy]').addEventListener('click', copyRich);
@@ -565,8 +568,7 @@ async function giftMaker(root, t) {
     at('info').classList.toggle('is-wrong', !ready && state !== 'empty');
     field('link').setAttribute('aria-invalid', String(state === 'insecure' || state === 'invalid'));
     at('ready').hidden = at('preview').hidden = !ready;
-    at('copy').disabled = !ready;
-    at('url').value = url;
+    at('url').textContent = url;
     at('status').textContent = '';
     if (ready) at('preview').setAttribute('href', new URL(url).pathname + new URL(url).hash);
     if (!handoff) return; // commented out in the pages for now
@@ -582,23 +584,21 @@ async function giftMaker(root, t) {
   at('copy').addEventListener('click', async () => {
     const link = at('url');
     try {
-      await navigator.clipboard.writeText(link.value);
+      await navigator.clipboard.writeText(link.textContent);
     } catch {
-      // No clipboard on plain http and in some in-app browsers: copy the selected field instead.
-      link.focus({ preventScroll: true });
-      link.setSelectionRange(0, link.value.length);
+      // No clipboard on plain http and in some in-app browsers: copy the selected text instead.
+      getSelection().selectAllChildren(link);
       if (!document.execCommand?.('copy')) {
         at('status').textContent = t('gift.copyFailed');
         return;
       }
-      link.blur();
     }
     at('status').textContent = '';
+    at('copy').dispatchEvent(new Event('copied', { bubbles: true })); // the checkmark, in theme.js
     // On to the app: the next step shows that it worked.
     const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
     write.scrollIntoView({ block: 'start', behavior });
   });
-  at('url').addEventListener('focus', () => at('url').select());
   root.addEventListener('input', render);
   render();
 }
