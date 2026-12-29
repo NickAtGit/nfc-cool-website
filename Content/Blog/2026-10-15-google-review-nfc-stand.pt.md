@@ -2,6 +2,7 @@
 id: "google-review-nfc-stand-2026-10"
 title: "Como fazer o seu próprio expositor de avaliações Google com NFC"
 date: "2026-10-15"
+lastModified: "2026-12-28"
 tags: ["guides", "nfc-tags", "business-cards"]
 ctaApps: "tools, businessCard"
 summary: "Aqueles pequenos expositores de avaliações Google nos balcões dos cafés não passam de uma tag NFC e de um código QR que apontam para um link. Mostro-lhe como fazer o seu, e porque é que os expositores nas mesas do Piano Negro levam o cartão completo do bar na NFC.cool Business Card, e não só o link de avaliação."
@@ -13,6 +14,8 @@ metaDescription: "Um expositor de avaliações Google é só uma tag NFC e um c�
 ogTitle: "Faça o seu próprio expositor de avaliações Google"
 ogDescription: "Uma tag NFC, um código QR e um expositor de acrílico. Como pus a ementa, as redes sociais e o link de avaliação Google de um bar em cada mesa."
 ---
+
+**Em resumo:** Crie um link de avaliação do Google para o seu negócio, grave-o numa tag NFC comum com uma app como o NFC.cool Tools e junte um código QR com o mesmo link para quem não encosta o telemóvel. Não precisa de nenhum chip especial da Google.
 
 Nos últimos anos, vi-os aparecer por todo o lado: pequenos expositores de acrílico ao lado da caixa, nas mesas dos restaurantes, na receção do cabeleireiro. "Deixe a sua avaliação no Google", cinco estrelas, um código QR e, quase sempre, um pequeno símbolo NFC. Encosta-se o telemóvel e abre-se uma página de avaliação.
 

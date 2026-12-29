@@ -20,4 +20,4 @@ OpenPrintTag is an open initiative by Prusa Research aiming to unify smart-spool
 
 Available now on [iOS](https://apps.apple.com/app/apple-store/id1249686798?pt=106913804&ct=changelog-tools-openprinttag-en&mt=8) and the latest [Android](https://play.google.com/store/apps/details?id=cool.nfc&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dchangelog%26utm_campaign%3Dchangelog-tools-openprinttag-en) release. Free.
 
-[Read the full announcement on the blog →](/blog/openprinttag-support/)
+[Read the full announcement on the blog →](/blog/openprinttag-read-write-nfc-spools-phone/)

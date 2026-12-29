@@ -183,3 +183,7 @@ relatedReading:
     url: "/alternatives/nfc-tools/"
   - title: "デジタル名刺アプリ"
     url: "/business-card/"
+  - title: "iPhoneにおすすめのNFCアプリ"
+    url: "/blog/best-nfc-apps-iphone/"
+  - title: "名刺をNFCタグに入れる方法"
+    url: "/blog/business-card-on-nfc-tag/"

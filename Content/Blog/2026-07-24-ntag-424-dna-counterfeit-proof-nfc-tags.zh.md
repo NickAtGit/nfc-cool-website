@@ -2,6 +2,7 @@
 id: "ntag-424-dna-2026-07"
 title: "NTAG 424 DNA：能自证不是仿冒品的 NFC 标签"
 date: "2026-07-24"
+lastModified: "2026-12-28"
 tags: ["announcements", "nfc-tags", "industry"]
 summary: "我听说奢侈品牌用 NTAG 424 DNA 标签来证明产品是真品，于是我从 AliExpress 买了一批，想看看它们到底能做什么。结果发现它们就是加了一层加密的 NFC 轻触计数器，而 NFC.cool Tools 现在已经能在 iPhone 和 Android 上读取、验证并完整配置它们：每一把密钥、每个文件的权限，以及芯片自身的设置。"
 image: "/assets/images/Blog/ntag-424-dna-counterfeit-proof-nfc-tags.webp"
@@ -12,6 +13,8 @@ metaDescription: "我买了一批 NTAG 424 DNA 标签，想看看品牌是怎么
 ogTitle: "能自证不是仿冒品的 NFC 标签"
 ogDescription: "NTAG 424 DNA 标签如何揪出克隆品，以及 NFC.cool 如何在 iPhone 和 Android 上读取、验证和配置它们。"
 ---
+
+**简单来说**：要设置 NTAG 424 DNA 标签，先写入你的链接，再开启 SUN，让每次触碰都带有签名，最后把出厂密钥换成你自己的。这三步 NFC.cool Tools 在 iPhone 和 Android 上都能完成。
 
 前段时间，我总是不经意间读到同一个说法：奢侈品牌正在把 NFC 芯片放进自家产品里，这样你就能用手机轻触一只包或一双球鞋，确认它是真货、不是仿冒品。每篇文章都在说同一句漂亮话，却没有一篇说清楚*到底怎么做到的*。究竟是什么，能拦住造假者在仿制手袋的同时把芯片也一并复制过去呢？
 

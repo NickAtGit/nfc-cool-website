@@ -2,6 +2,7 @@
 id: "ntag-424-dna-2026-07"
 title: "NTAG 424 DNA : les tags NFC qui prouvent qu'ils ne sont pas des faux"
 date: "2026-07-24"
+lastModified: "2026-12-28"
 tags: ["announcements", "nfc-tags", "industry"]
 summary: "J'avais entendu dire que les marques de luxe utilisent des tags NTAG 424 DNA pour prouver qu'un produit est authentique, alors j'en ai commandé un lot sur AliExpress pour voir ce qu'ils font vraiment. Ils se sont révélés être le NFC Tap Counter avec une couche cryptographique greffée dessus, et NFC.cool Tools sait désormais les lire, les vérifier et les configurer entièrement sur iPhone et Android - chaque clé, les permissions de chaque fichier, et les réglages de la puce elle-même."
 image: "/assets/images/Blog/ntag-424-dna-counterfeit-proof-nfc-tags.webp"
@@ -12,6 +13,8 @@ metaDescription: "J'ai acheté des tags NTAG 424 DNA pour voir comment les marqu
 ogTitle: "Les tags NFC qui prouvent qu'ils ne sont pas des faux"
 ogDescription: "Comment les tags NTAG 424 DNA démasquent les clones, et comment NFC.cool les lit, les vérifie et les configure sur iPhone et Android."
 ---
+
+**En bref :** Pour programmer un tag NTAG 424 DNA, écrivez votre lien, activez SUN pour que chaque lecture soit signée, puis remplacez la clé d'usine par la vôtre. NFC.cool Tools fait les trois sur iPhone et Android.
 
 Il y a quelque temps, je tombais sans cesse sur la même affirmation au détour d'un article : les marques de luxe intègrent des puces NFC dans leurs produits pour que vous puissiez approcher votre téléphone d'un sac ou d'une paire de sneakers et savoir qu'il s'agit du vrai produit, pas d'une contrefaçon. Chaque article resservait la même formule clinquante et aucun ne disait *comment*. Qu'est-ce qui empêche réellement un contrefacteur de copier la puce en même temps que le sac à main ?
 

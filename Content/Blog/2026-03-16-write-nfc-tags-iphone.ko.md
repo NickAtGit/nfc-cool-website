@@ -2,6 +2,7 @@
 id: nfc-blog-010
 title: "iPhone으로 NFC 태그 쓰는 법"
 date: 2026-03-16
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "iPhone은 NFC 태그를 읽기만 하는 게 아니라 쓸 수도 있어요. 알맞은 태그 고르기부터 URL, Wi-Fi 정보, 연락처, 자동화를 태그에 쓰는 방법까지 단계별로 정리했어요."
 image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
@@ -11,6 +12,9 @@ metaDescription: "iPhone으로 NFC 태그 쓰는 법. NFC.cool Tools와 iOS 단�
 ogTitle: "iPhone으로 NFC 태그 쓰는 법"
 ogDescription: "URL, Wi-Fi, 연락처, 자동화까지 iPhone으로 NFC 태그를 쓰는 단계별 가이드. 특별한 장비는 필요 없어요."
 ---
+
+**짧게 말하면:** NFC.cool Tools 같은 NFC 앱을 열고 태그에 넣을 내용(링크, Wi-Fi, 연락처)을 고른 다음, 쓰기를 탭하고 iPhone 위쪽 끝을 빈 태그에 갖다 대세요. iOS만으로는 태그에 쓸 수 없어서 앱이 필요해요.
+
 iPhone이 NFC 태그를 *읽을* 수 있다는 건 대부분 알아요. 갖다 대서 결제하고, 교통카드를 찍고, 링크를 열죠. 그런데 제가 매번 설명해야 하는 건 iPhone이 NFC 태그에 *쓸* 수도 있다는 사실이에요. 빈 태그를 거의 무엇이든 실행하는 똑똑한 스위치로 바꿀 수 있거든요.
 
 저는 NFC 태그를 읽고 쓰는 앱 NFC.cool을 몇 년째 만들고 있는데, 그중에서도 쓰기는 정말 질리지 않는 부분이에요. 침대 옆 협탁에 두면 휴대폰을 무음으로 바꾸고 알람을 맞춰 주는 태그는 어때요? 책상 위에서 업무용 플레이리스트를 여는 태그, 현관에서 손님에게 Wi-Fi 비밀번호를 건네는 태그도 있어요. 전부 iPhone으로 만들 수 있고, 한 번 해 보면 왜 이제야 했나 싶을 거예요.

@@ -2,7 +2,7 @@
 id: nfc-blog-012
 title: "Deine digitale Visitenkarte teilen, ohne dass jemand eine App installieren muss"
 date: 2026-03-30
-lastModified: "2026-11-05"
+lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "Deine digitale Visitenkarte muss beim Gegenüber sofort funktionieren: kein Download, keine Hürde. So klappt das mit App Clips und einem Web-Profil, das direkt im Browser aufgeht."
 image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
@@ -12,6 +12,9 @@ metaDescription: "Niemand installiert eine App, nur um deine Kontaktdaten zu seh
 ogTitle: "Digitale Visitenkarten ohne App-Download"
 ogDescription: "Wie App Clips und Web-Profile dafür sorgen, dass jeder deine digitale Visitenkarte sofort empfangen kann: ohne Download, ohne Hürden, ohne Werbung."
 ---
+
+**Kurz gesagt:** Dein Gegenüber braucht keine App. Mit NFC.cool Business Card öffnet sich deine Karte auf dem iPhone als App Clip und auf Android im Browser, und von dort lässt sich dein Kontakt speichern.
+
 Du hältst deine NFC-Karte an das Handy deines Gegenübers, oder die Person scannt deinen QR-Code. Was in den nächsten Sekunden passiert, entscheidet darüber, ob sie deinen Kontakt wirklich speichert oder einfach weitergeht.
 
 Die beste digitale Visitenkarte der Welt bringt nichts, wenn die Person am anderen Ende damit nicht klarkommt. Trotzdem geht es in fast jeder Diskussion über digitale Visitenkarten nur um den, der sie weitergibt: Wie viele Felder kann ich anlegen? Wie gestalte ich meine Karte? An welches CRM lässt sie sich anbinden?

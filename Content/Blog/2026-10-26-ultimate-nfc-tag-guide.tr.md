@@ -2,6 +2,7 @@
 id: "ultimate-nfc-tag-guide-2026-09"
 title: "En kapsamlı NFC tag rehberi: her çip, ne işe yarar ve onu ne okur"
 date: "2026-10-26"
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides"]
 summary: "48 baytlık NTAG210'dan DESFire EV3'e kadar satın alabileceğin her NFC çipi, gerçek rakamlarıyla: bellek, koruma, dayanıklılık, iPhone'un ve Android telefonun onunla neler yapabildiği ve aslında hangi iş için üretildiği."
 image: "/assets/images/Blog/ultimate-nfc-tag-guide.webp"
@@ -12,6 +13,8 @@ metaDescription: "Bütün NFC çipleri tek yerde: NTAG, MIFARE, DESFire, ICODE, 
 ogTitle: "Her NFC çipi, tek rehberde"
 ogDescription: "Satın alabileceğin her NFC çipi için bellek, güvenlik, dayanıklılık, telefon desteği ve dürüst kullanım alanı. Teknik tablolar, karar tablosu ve tam katalog."
 ---
+
+**Kısaca:** Bağlantı için NTAG213 (144 bayt), Amiibo için NTAG215 (504 bayt), kişi kartı için ya da hiç düşünmek istemiyorsan NTAG216 (888 bayt) al. iPhone'lar ve Android telefonlar üçünü de okuyup yazabiliyor.
 
 Bir paket NFC tag'in ilanını açıyorsun. "NFC 213" yazıyor, ya da "NTAG215 uyumlu", ya da sadece "1K NFC kart, tüm telefonlarla çalışır". Tek bir şey öğrenmek istiyorsun: aklımdaki işi görür mü? İlan bunu söyleyemiyor, çünkü onu yazan kişi de bilmiyor.
 

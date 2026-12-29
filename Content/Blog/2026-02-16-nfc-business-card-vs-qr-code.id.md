@@ -2,7 +2,7 @@
 id: nfc-blog-003
 title: "Kartu nama NFC vs kode QR: mana yang lebih baik untuk networking?"
 date: 2026-02-16
-lastModified: "2026-11-05"
+lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "Ketukan NFC atau pemindaian kode QR - mana cara berbagi informasi kontak yang lebih baik? Saya membandingkan kecepatan, kompatibilitas, biaya, dan kasus penggunaan nyata untuk membantu Anda memutuskan."
 image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
@@ -12,11 +12,14 @@ metaDescription: "Kartu nama NFC vs kode QR - saya membandingkan kecepatan, komp
 ogTitle: "Kartu nama NFC vs kode QR: mana yang lebih baik?"
 ogDescription: "Kecepatan vs universalitas. Saya membandingkan kartu nama NFC dan kode QR di setiap metrik yang penting - dan menjelaskan mengapa jawaban terbaik mungkin adalah keduanya."
 ---
+
+**Singkatnya:** Pakai keduanya. NFC lebih cepat saat bertemu langsung, sedangkan kode QR bisa dibaca kamera ponsel apa pun dan dari jarak lebih jauh.
+
 Anda sedang di sebuah konferensi. Baru saja menyelesaikan percakapan yang menarik dan ingin bertukar informasi kontak. Apakah Anda mengeluarkan ponsel dan menampilkan kode QR? Atau mengetuk kartu NFC ke ponsel mereka?
 
 Pertanyaan ini sering muncul di dunia kartu nama digital - dan sebagian besar artikel yang menjawabnya ditulis oleh perusahaan yang menjual salah satunya. Saya akan mencoba lebih jujur dari itu.
 
-Jawaban singkat: **kedua teknologi ini unggul di hal yang berbeda.** Pertanyaan sesungguhnya adalah mana yang sesuai dengan gaya networking *Anda* - dan apakah Anda perlu memilih sama sekali.
+**Kedua teknologi ini unggul di hal yang berbeda.** Pertanyaan sesungguhnya adalah mana yang sesuai dengan gaya networking *Anda* - dan apakah Anda perlu memilih sama sekali.
 
 ---
 

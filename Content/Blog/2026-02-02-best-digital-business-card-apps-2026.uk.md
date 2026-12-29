@@ -2,7 +2,7 @@
 id: nfc-blog-002
 title: "Найкращі застосунки цифрових візитівок у 2026 році: чесне порівняння"
 date: 2026-02-02
-lastModified: "2026-11-05"
+lastModified: "2026-12-02"
 tags: ["business-cards", "networking", "privacy"]
 summary: "Я роблю NFC.cool Business Card і кажу про це одразу. Wave, Blinq, HiHello, Popl, Mobilo, V1CE і NFC.cool згруповані за тим, хто купує, а ціни перевірено 5 листопада 2026 року."
 image: "/assets/images/Blog/best-digital-business-card-apps-2026.webp"

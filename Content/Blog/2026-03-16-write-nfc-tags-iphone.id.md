@@ -2,6 +2,7 @@
 id: nfc-blog-010
 title: "Cara menulis tag NFC dengan iPhone Anda"
 date: 2026-03-16
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "iPhone Anda bisa lebih dari sekadar membaca tag NFC - iPhone juga bisa menulisnya. Berikut panduan langkah demi langkah untuk memprogram tag NFC dengan iPhone Anda, mulai dari memilih tag yang tepat hingga menulis URL, kredensial Wi-Fi, kartu kontak, dan otomatisasi."
 image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
@@ -11,6 +12,9 @@ metaDescription: "Pelajari cara menulis tag NFC dengan iPhone Anda. Instruksi la
 ogTitle: "Cara menulis tag NFC dengan iPhone Anda"
 ogDescription: "Panduan langkah demi langkah untuk menulis tag NFC dengan iPhone Anda - URL, Wi-Fi, kontak, dan otomatisasi. Tidak perlu peralatan khusus."
 ---
+
+**Singkatnya:** Buka aplikasi NFC seperti NFC.cool Tools, pilih isi tag (tautan, Wi-Fi, kontak), ketuk tombol tulis, lalu dekatkan tepi atas iPhone ke tag kosong. Anda butuh aplikasi karena iOS tidak bisa menulis tag sendiri.
+
 Kebanyakan orang tahu iPhone mereka bisa *membaca* tag NFC - ketuk untuk membayar, memindai kartu transit, membuka tautan. Namun hal yang terus harus saya yakinkan kepada orang-orang adalah bahwa iPhone Anda juga bisa *menulis* ke tag NFC, mengubah tag kosong menjadi pemicu cerdas untuk hampir semua hal.
 
 Saya telah menghabiskan bertahun-tahun membangun NFC.cool, sebuah aplikasi untuk membaca dan menulis tag NFC, dan menulis adalah bagian yang tidak pernah saya bosan. Ingin tag di meja samping tempat tidur yang membisukan ponsel Anda dan mengatur alarm? Tag di meja Anda yang membuka playlist kerja? Tag di depan pintu yang berbagi kata sandi Wi-Fi dengan tamu? iPhone Anda bisa memprogram semua ini, dan begitu Anda melakukannya sekali, Anda akan bertanya-tanya kenapa Anda menunggu.

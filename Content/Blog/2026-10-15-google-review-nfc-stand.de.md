@@ -2,6 +2,7 @@
 id: "google-review-nfc-stand-2026-10"
 title: "Google-Bewertungsaufsteller mit NFC selbst bauen"
 date: "2026-10-15"
+lastModified: "2026-12-28"
 tags: ["guides", "nfc-tags", "business-cards"]
 ctaApps: "tools, businessCard"
 summary: "Die kleinen Aufsteller für Google-Bewertungen auf Café-Theken sind nur ein NFC-Tag und ein QR-Code mit einem Link dahinter. Ich zeige dir, wie du dir selbst einen baust, und warum auf den Tischen im Piano Negro gleich die ganze NFC.cool Business Card der Bar steht und nicht nur der Bewertungslink."
@@ -13,6 +14,8 @@ metaDescription: "Ein Aufsteller für Google-Bewertungen ist nur ein NFC-Tag und
 ogTitle: "Bau dir deinen eigenen Google-Bewertungsaufsteller"
 ogDescription: "Ein NFC-Tag, ein QR-Code und ein Acrylaufsteller. So habe ich Speisekarte, Social Media und Google-Bewertungslink einer Bar auf jeden Tisch gebracht."
 ---
+
+**Kurz gesagt:** Erstelle einen Google-Bewertungslink für dein Geschäft, schreib ihn mit einer App wie NFC.cool Tools auf einen normalen NFC-Tag und ergänze einen QR-Code mit demselben Link für alle, die ihr Handy nicht daranhalten. Einen speziellen Chip von Google brauchst du nicht.
 
 In den letzten paar Jahren habe ich sie überall auftauchen sehen: kleine Acrylaufsteller neben der Kasse, auf Restauranttischen, am Empfang beim Friseur. „Bewerte uns auf Google“, fünf Sterne, ein QR-Code und meistens ein kleines NFC-Symbol. Hält man das Handy daran, öffnet sich eine Bewertungsseite.
 

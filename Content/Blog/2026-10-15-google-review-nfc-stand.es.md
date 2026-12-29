@@ -2,6 +2,7 @@
 id: "google-review-nfc-stand-2026-10"
 title: "Cómo montar tu propio expositor de reseñas de Google con NFC"
 date: "2026-10-15"
+lastModified: "2026-12-28"
 tags: ["guides", "nfc-tags", "business-cards"]
 ctaApps: "tools, businessCard"
 summary: "Esos pequeños expositores de reseñas de Google que ves en el mostrador de las cafeterías no son más que una etiqueta NFC y un código QR que apuntan a un enlace. Te enseño a montar el tuyo, y por qué los expositores de las mesas de Piano Negro llevan toda su tarjeta de NFC.cool Business Card y no solo el enlace para dejar una reseña."
@@ -13,6 +14,8 @@ metaDescription: "Un expositor de reseñas de Google no es más que una etiqueta
 ogTitle: "Monta tu propio expositor de reseñas de Google"
 ogDescription: "Una etiqueta NFC, un código QR y un expositor de metacrilato. Así puse la carta, las redes y el enlace de reseñas de Google de un bar en cada mesa."
 ---
+
+**En resumen:** Crea un enlace de reseñas de Google para tu negocio, grábalo en una etiqueta NFC normal con una app como NFC.cool Tools y añade un código QR con el mismo enlace para quien no acerque el móvil. No necesitas ningún chip especial de Google.
 
 En los últimos años he visto cómo aparecían por todas partes unos pequeños expositores de metacrilato: junto a la caja, en las mesas de los restaurantes, en el mostrador de la peluquería. "Déjanos una reseña en Google", cinco estrellas, un código QR y casi siempre un pequeño símbolo NFC. Acercas el móvil y se abre una página para dejar una reseña.
 

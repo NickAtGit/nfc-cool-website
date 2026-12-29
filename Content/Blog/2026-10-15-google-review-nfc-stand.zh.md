@@ -2,6 +2,7 @@
 id: "google-review-nfc-stand-2026-10"
 title: "如何用 NFC 自制 Google 评论立牌"
 date: "2026-10-15"
+lastModified: "2026-12-28"
 tags: ["guides", "nfc-tags", "business-cards"]
 ctaApps: "tools, businessCard"
 summary: "咖啡馆柜台上那些 Google 评论小立牌，说穿了就是一枚 NFC 标签加一个二维码，都指向同一个链接。我来教你自己做一个，也说说为什么 Piano Negro 桌上的立牌放的是整张 NFC.cool Business Card，而不只是一个评论链接。"
@@ -13,6 +14,8 @@ metaDescription: "Google 评论立牌其实就是一枚 NFC 标签加一个二�
 ogTitle: "自己动手做 Google 评论立牌"
 ogDescription: "一枚 NFC 标签、一个二维码、一个亚克力台卡。我是怎么把一家酒吧的菜单、社交账号和 Google 评论链接放到每张桌上的。"
 ---
+
+**简单来说**：为你的店铺创建一个 Google 评价链接，用 NFC.cool Tools 这样的 App 把它写进普通的 NFC 标签，再配上一个指向同一链接的二维码，给不碰标签的客人用。你不需要 Google 的专用芯片。
 
 这几年，我眼看着它们到处冒出来：收银台旁边、餐厅的桌上、理发店的前台，总摆着一个小小的亚克力立牌。上面写着“欢迎在 Google 上给我们写评论”，印着五颗星和一个二维码，通常还有个小小的 NFC 标志。把手机靠过去，评论页面就打开了。
 

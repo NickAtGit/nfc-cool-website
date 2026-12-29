@@ -2,7 +2,7 @@
 id: nfc-blog-002
 title: "Best Digital Business Card Apps in 2026: An Honest Comparison"
 date: 2026-02-02
-lastModified: "2026-11-05"
+lastModified: "2026-12-02"
 tags: ["business-cards", "networking", "privacy"]
 summary: "I build NFC.cool Business Card, and this comparison says so first. Wave, Blinq, HiHello, Popl, Mobilo, V1CE and NFC.cool, sorted by who's buying, with prices checked on November 5, 2026."
 image: "/assets/images/Blog/best-digital-business-card-apps-2026.webp"

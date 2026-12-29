@@ -2,7 +2,7 @@
 id: nfc-blog-003
 title: "NFC Business Card vs QR Code: Which Is Better for Networking?"
 date: 2026-02-16
-lastModified: "2026-11-05"
+lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "NFC tap or QR code scan - which is the better way to share your contact info? I break down speed, compatibility, cost, and real-world use cases to help you decide."
 image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
@@ -12,11 +12,14 @@ metaDescription: "NFC business card vs QR code - I compare speed, compatibility,
 ogTitle: "NFC Business Card vs QR Code: Which Is Better?"
 ogDescription: "Speed vs universality. I break down NFC and QR code business cards across every metric that matters - and explain why the best answer might be both."
 ---
+
+**In short:** Use both. An NFC tap is quicker in person, while a QR code works with any phone camera and from further away.
+
 You're at a conference. You just had a great conversation and want to exchange contact info. Do you pull out your phone and show a QR code? Or do you tap an NFC card against their phone?
 
 It's a question that comes up a lot in the digital business card world - and most articles answering it are written by companies that sell one or the other. I'll try to be more honest than that.
 
-The short answer: **both technologies are good at different things.** The real question is which one fits *your* networking style - and whether you even need to choose.
+**Both technologies are good at different things.** The real question is which one fits *your* networking style - and whether you even need to choose.
 
 ---
 

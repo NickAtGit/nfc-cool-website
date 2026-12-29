@@ -2,6 +2,7 @@
 id: nfc-blog-010
 title: "如何用 iPhone 写入 NFC 标签"
 date: 2026-03-16
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "你的 iPhone 能做的不止读取 NFC 标签，它还能写入。这是一份循序渐进的指南，教你用 iPhone 给 NFC 标签编程：从选对标签，到写入 URL、Wi-Fi 凭据、联系人名片和自动化操作。"
 image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
@@ -11,6 +12,9 @@ metaDescription: "学习如何用 iPhone 写入 NFC 标签。一份分步说明�
 ogTitle: "如何用 iPhone 写入 NFC 标签"
 ogDescription: "用 iPhone 写入 NFC 标签的分步指南：URL、Wi-Fi、联系人和自动化操作。无需任何特殊设备。"
 ---
+
+**简单来说**：打开 NFC.cool Tools 这样的 NFC App，选择要写入标签的内容（链接、Wi-Fi、联系人），轻点写入，再把 iPhone 顶部边缘靠近空白标签。iOS 本身不能写标签，所以需要一个 App。
+
 大多数人都知道自己的 iPhone 能*读取* NFC 标签：轻触支付、刷交通卡、打开一个链接。但我总得反复说服别人的一点是：你的 iPhone 同样能*写入* NFC 标签，把空白标签变成几乎适用于任何场景的智能触发器。
 
 我花了多年时间打造 NFC.cool，一款用于读取和写入 NFC 标签的 App，而写入正是我永远玩不腻的那部分。想要床头柜上有一张标签，让手机静音并设好闹钟？想要书桌上有一张标签，打开你的工作歌单？想要家门口有一张标签，把 Wi-Fi 密码分享给客人？你的 iPhone 全都能给它们编程，而且只要你做过一次，就会纳闷自己怎么没早点动手。

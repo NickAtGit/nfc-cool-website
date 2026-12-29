@@ -2,7 +2,7 @@
 id: nfc-blog-012
 title: "Bagikan kartu nama digital Anda tanpa meminta siapa pun mengunduh aplikasi"
 date: 2026-03-30
-lastModified: "2026-11-05"
+lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "Kartu nama digital Anda seharusnya langsung berfungsi bagi penerimanya, tanpa unduhan, tanpa hambatan. Begini cara App Clips dan profil web instan mewujudkan itu."
 image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
@@ -12,6 +12,9 @@ metaDescription: "Tidak ada yang ingin memasang aplikasi hanya untuk melihat inf
 ogTitle: "Kartu nama digital tanpa mengunduh aplikasi"
 ogDescription: "Bagaimana App Clips dan profil web memungkinkan siapa saja menerima kartu nama digital Anda secara instan, tanpa unduhan, tanpa hambatan, tanpa iklan."
 ---
+
+**Singkatnya:** Orang lain tidak perlu memasang aplikasi. Dengan NFC.cool Business Card, kartu Anda terbuka di App Clip pada iPhone dan di browser pada Android, dan kontak Anda bisa disimpan dari sana.
+
 Anda mengetukkan kartu NFC ke ponsel seseorang, atau mereka memindai kode QR Anda. Apa yang terjadi selanjutnya menentukan apakah mereka benar-benar menyimpan kontak Anda atau hanya pergi begitu saja.
 
 Kartu nama digital terbaik di dunia tidak berguna jika orang di ujung lainnya mengalami pengalaman yang buruk. Namun sebagian besar percakapan seputar kartu nama digital berfokus pada pengirim: berapa banyak kolom yang bisa saya tambahkan? Bagaimana cara mengkustomisasi kartu saya? CRM mana yang terintegrasi dengannya?

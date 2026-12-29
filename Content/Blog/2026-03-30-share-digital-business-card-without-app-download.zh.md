@@ -2,7 +2,7 @@
 id: nfc-blog-012
 title: "分享你的电子名片，无需让任何人下载 App"
 date: 2026-03-30
-lastModified: "2026-11-05"
+lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "你的电子名片应该让接收方即刻就能用上，无需下载、毫无阻力。本文讲讲 App Clip 和即时网页档案是如何做到这一点的。"
 image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
@@ -12,6 +12,9 @@ metaDescription: "没人愿意仅仅为了看一眼你的联系方式就装一�
 ogTitle: "无需下载 App 的电子名片"
 ogDescription: "App Clip 和网页档案如何让任何人都能即刻收到你的电子名片：无需下载、毫无阻力、没有广告。"
 ---
+
+**简单来说**：对方不需要安装 App。使用 NFC.cool Business Card，你的名片在 iPhone 上通过 App Clip（轻 App）打开，在 Android 上通过浏览器打开，对方可以直接在那里保存你的联系方式。
+
 你把 NFC 名片轻触到对方手机上，或者对方扫描你的二维码。接下来发生的事，决定了对方是真的把你存进了通讯录，还是转身就走。
 
 如果接收方的体验很糟糕，那么世界上最好的电子名片也毫无用处。然而，围绕电子名片的讨论大多聚焦在发送方：我能加多少个字段？怎么自定义我的名片？它能对接哪个 CRM？

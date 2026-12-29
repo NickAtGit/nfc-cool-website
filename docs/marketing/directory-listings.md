@@ -142,3 +142,57 @@ the vs pages and the roundups as of 2026-12-13; re-check prices before pasting.
    with `<site>` set to `producthunt`.
 5. Product Hunt's "Alternatives" pages fill in from topics and from people's mentions, so nothing
    else to submit there.
+
+## HubSpot Marketplace (ecosystem.hubspot.com/marketplace)
+
+**Action:** check the listing rules first, then submit. Popl, Wave, Tapni, Kado and HiHello are
+listed there; no NFC.cool listing was found on December 28, 2026.
+
+1. [CHECK] Read HubSpot's current app listing requirements in its developer documentation, above all
+   how the app has to connect to HubSpot and how many active installs it needs. Submit only if the
+   Teams connection meets them.
+2. Name: **NFC.cool Business Card**. Tagline: "Digital business cards for teams, connected to
+   HubSpot".
+3. Description: use the Business Card copy above. Before you submit, compare what it says about
+   HubSpot with what the connection does today.
+4. Links: https://nfc.cool/business-card/teams/ and the store links above, with `<site>` set to
+   `hubspot`.
+
+## Hackceleration's HubSpot Card Comparison
+
+**Action:** send one email. The page
+(https://hackceleration.com/labs/for/hubspot/digital-business-cards) invites missing tools to write to
+hello@hackceleration.com.
+
+> **Subject:** A digital business card for your HubSpot comparison
+>
+> Hi,
+>
+> I build NFC.cool Business Card, and I'd like to suggest it for your comparison of digital business
+> cards that work with HubSpot.
+>
+> Teams connects to HubSpot, starts at two seats and costs $50 per person a year. People share
+> their card by NFC tap, QR code or link, and the other person doesn't need an app.
+>
+> The details are here: https://nfc.cool/business-card/teams/
+>
+> If you'd like to try it, I'm happy to set up a team for you.
+>
+> Best,
+> Nico
+
+## blog.nfc.cool (not a listing, but old links depend on it)
+
+**Action:** add a redirect at lima-city, where the subdomain's DNS is. On December 28, 2026 it answered
+404 over http and had an invalid certificate over https, so every old link to it was lost.
+
+1. Issue a valid certificate for `blog.nfc.cool` (Let's Encrypt).
+2. Redirect every path permanently (301) to the same path on `https://nfc.cool`. If the web space
+   runs Apache, this `.htaccess` in the subdomain's folder does it:
+
+   ```apache
+   RewriteEngine On
+   RewriteRule ^(.*)$ https://nfc.cool/$1 [R=301,L]
+   ```
+3. Test it: `curl -I https://blog.nfc.cool/blog/write-nfc-tags-iphone/` should show `301` and the
+   matching nfc.cool address.

@@ -2,7 +2,7 @@
 id: nfc-blog-012
 title: "Dijital kartvizitini kimseye uygulama indirtmeden paylaş"
 date: 2026-03-30
-lastModified: "2026-11-05"
+lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "Dijital kartvizitin, onu alan kişi için anında çalışmalı: indirme yok, sürtünme yok. App Clip'lerin ve anında açılan web profillerinin bunu nasıl sağladığı burada."
 image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
@@ -12,6 +12,9 @@ metaDescription: "Kimse yalnızca iletişim bilgini görmek için uygulama kurma
 ogTitle: "Uygulama indirmeden dijital kartvizit"
 ogDescription: "App Clip'ler ve web profilleri, dijital kartvizitini herkesin anında almasını nasıl sağlıyor: indirme yok, sürtünme yok, reklam yok."
 ---
+
+**Kısaca:** Karşındaki kişinin uygulamaya ihtiyacı yok. NFC.cool Business Card ile kartın iPhone'da App Clip olarak, Android'de tarayıcıda açılıyor ve kişi bilgilerin oradan kaydedilebiliyor.
+
 NFC kartını birinin telefonuna okutuyorsun ya da QR kodunu tarıyor. Sonrasında olan şey, kişinin gerçekten seni kaydedip kaydetmeyeceğini belirliyor.
 
 Dünyanın en iyi dijital kartviziti, karşı taraftaki kişi kötü bir deneyim yaşıyorsa işe yaramaz. Yine de dijital kartvizitlerle ilgili konuşmaların çoğu gönderene odaklanıyor: kaç alan ekleyebilirim? Kartımı nasıl özelleştiririm? Hangi CRM ile bütünleşiyor?
