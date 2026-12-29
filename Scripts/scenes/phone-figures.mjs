@@ -108,7 +108,8 @@ function setUp(figure) {
     event.preventDefault();
   });
 
-  // Touch: swipe sideways or tap the phone to step; vertical moves stay the page's (pan-y).
+  // Touch: swipe sideways to step; vertical moves stay the page's (pan-y). A tap or a click on the
+  // phone enlarges it (sceneZoom in Theme/js/theme.js), so it doesn't step: swipes, steps and dots do.
   const swipe = createSwipe({ rtl });
   let touch = null;
   // While a sideways swipe is under way the phone follows the finger, with resistance that grows
@@ -143,14 +144,13 @@ function setUp(figure) {
     const gesture = swipe.classify({ dx: event.clientX - touch.x, dy: event.clientY - touch.y, ms: performance.now() - touch.t });
     touch = null;
     settle();
-    if (gesture === 'next' || gesture === 'tap') view.steps.next({ user: true });
+    if (gesture === 'next') view.steps.next({ user: true });
     else if (gesture === 'prev') view.steps.prev({ user: true });
   });
-  // A mouse click on the phone (without dragging it, see goLive) also moves on.
   device.addEventListener('click', event => {
     if (event.pointerType && event.pointerType !== 'mouse') return;
-    if (view.dragged) { view.dragged = false; return; }
-    view.steps.next({ user: true });
+    // A drag to turn the phone is not a click: it neither steps nor opens (or closes) the zoom.
+    if (view.dragged) { view.dragged = false; event.stopPropagation(); return; }
   });
 
   // A stage moves on by itself while most of it is in view, on screens with a real pointer only:

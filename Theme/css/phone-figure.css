@@ -39,6 +39,10 @@
 }
 .phone-figure-device.is-live { cursor: grab; }
 .phone-figure-device.is-dragging { cursor: grabbing; }
+/* The phone zooms when clicked (sceneZoom in Theme/js/theme.js); a drag still turns it. */
+.phone-figure[data-scene-zoom] { cursor: auto; }
+.phone-figure[data-scene-zoom] .phone-figure-device { cursor: zoom-in; }
+.phone-figure[data-scene-zoom] .phone-figure-device.is-dragging { cursor: grabbing; }
 /* A soft contact shadow on the floor under the phone. */
 .phone-figure-device::before {
    content: "";
@@ -264,6 +268,17 @@ button.phone-figure-step { cursor: pointer; }
    }
    .phone-figure[data-layout="float"] .phone-figure-device { --phone-width: 15rem; }
    .phone-figure[data-layout="float"] .phone-figure-step { font-size: 0.875rem; }
+   /* The device's box has empty room around the phone: the figure takes it back, so the phone starts
+      level with the text and its caption sits close under it. */
+   .phone-figure[data-layout="float"] .phone-figure-device { margin-block: -1.75rem -0.75rem; }
+   .phone-figure[data-layout="float"]:is([data-device="ipad"], [data-device="mac"]) .phone-figure-device { margin-bottom: 0; }
+   /* Right under a section's heading, the phone starts beside the heading instead of below it, so a
+      short section doesn't leave a hole under its text. The heading keeps clear of the phone. */
+   .blog-post-body h2 + .phone-figure[data-layout="float"] { margin-top: -3.25rem; }
+   .blog-post-body h2:has(+ .phone-figure[data-layout="float"]) { padding-inline-end: 17.25rem; }
+   .blog-post-body h2:has(+ .phone-figure[data-layout="float"][data-device="ipad"]) { padding-inline-end: 20.25rem; }
+   .blog-post-body h2:has(+ .phone-figure[data-layout="float"][data-device="mac"]) { padding-inline-end: 24.25rem; }
+   .blog-post-body h2:has(+ .phone-figure[data-layout="float"][data-side="start"]) { padding-inline: 17.25rem 0; }
 
    .phone-figure[data-layout="stage"] {
       --phone-width: 20rem;
