@@ -9,7 +9,8 @@ metaTitle: "智能情境：电子名片的记忆升级"
 metaDescription: "电子名片解决了纸张的问题，却解决不了记不住人的问题。NFC.cool Business Card 的 Networking 标签页把在哪里认识、何时认识、为什么联系都记在每位联系人旁边，让三周后的你还能想起当时聊过什么、答应过什么。"
 ogTitle: "我记不住遇见的任何人。所以我把这个功能做进了电子名片应用。"
 ogDescription: "为什么电子名片需要的不只是联系方式，以及解决这个问题的智能情境层。"
-image: "/assets/images/Blog/smart-context-remember-everyone.webp"
+image: "/assets/images/Blog/covers/smart-context-remember-everyone.webp"
+imageAlt: "一部 iPhone 列出新联系人和相识的活动，旁边是一张纸质名片和一个黄色马克杯"
 ---
 做了多年的电子名片软件之后，有一个问题一直困扰着我：我们解决的是错误的那一半。
 

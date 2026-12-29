@@ -8,7 +8,8 @@ metaTitle: "NFC.cool Tools - Kini tersedia di Google Play"
 metaDescription: "NFC.cool Tools hadir di Google Play. Baca dan tulis tag NFC di Android: URL, vCard, Wi-Fi, teks biasa, dan rekaman MIME kustom, seperti di iPhone."
 ogTitle: "NFC.cool kini hadir di Play Store"
 ogDescription: "NFC.cool Tools kini tersedia di Google Play - pemindaian NFC dan penulisan tag di Android."
-image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
+image: "/assets/images/Blog/covers/nfc-cool-on-play-store.webp"
+imageAlt: "Ponsel Android dengan aplikasi NFC.cool terbuka di samping kartu NFC.cool biru dan dua tag NFC"
 ---
 > **Pembaruan, Agustus 2026:** [NFC.cool Business Card](/id/business-card/) kini juga menjadi aplikasi tersendiri di Android - [dapatkan di Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-id). Kartu yang sudah ada di dalam NFC.cool Tools tetap berfungsi; kartu baru dibuat di aplikasi khusus tersebut. Sejak itu, pemindai kode QR dan barcode juga sudah hadir di Android, jadi dari fitur di bawah ini, hanya pemindai 3D, ruangan, dan dokumen yang masih khusus iOS.
 

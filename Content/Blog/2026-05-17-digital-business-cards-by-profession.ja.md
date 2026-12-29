@@ -5,8 +5,8 @@ date: 2026-05-17
 lastModified: "2026-11-05"
 tags: ["business-cards", "industry", "guides"]
 summary: "紙の名刺はどの職業でも力不足です。しかも、その理由は職業ごとに違います。不動産エージェント、医療従事者、コンサルタントに向けて、名刺に何を載せ、アプリの何を見極め、どう選ぶかを解説する実践的なガイドです。"
-image: "/assets/images/Blog/digital-business-cards-consultants-freelancers.webp"
-imageAlt: "スマートフォンからデジタル名刺を共有するビジネスパーソン"
+image: "/assets/images/Blog/covers/digital-business-cards-by-profession.webp"
+imageAlt: "弁護士、電気工事士、アウトドア会社のデジタル名刺を表示した、木のテーブルの上の3台のスマートフォン"
 author: "Nicolo Stanciu"
 metaTitle: "職業別デジタル名刺ガイド（2026年版）"
 metaDescription: "不動産エージェント、医師、コンサルタントは、デジタル名刺をどう使っているのか。紙の名刺が職業ごとに生む別々の悩み、名刺に載せるべき情報、アプリで見極めるべき点、NFC名刺アプリの選び方を実践的に解説するガイドです。"

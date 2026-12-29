@@ -8,7 +8,8 @@ metaTitle: "QRコードが運べるもの：URL以外の選択肢"
 metaDescription: "QRコードが運べるのはURLだけではありません。Wi-Fi認証情報、連絡先、カレンダーの予定、位置情報、プレーンテキストまで、エンコードできる内容をペイロードの種類ごとに紹介し、それぞれの実用的な使いどころを解説します。"
 ogTitle: "タップ、スキャン、その先へ：QRコードがURL以外に運べるもの"
 ogDescription: "QRコードはWi-Fi、連絡先、カレンダー、位置情報をエンコード可能 - URLだけではない。"
-image: "/assets/images/Blog/tap-scan-thrive.webp"
+image: "/assets/images/Blog/covers/tap-scan-thrive.webp"
+imageAlt: "カップの並ぶ棚があるカフェで、卓上のQRコードをスキャンしているiPhone"
 ---
 QRコードは単なるバイトの入れ物です。URLが圧倒的に最も一般的なペイロードですが、仕様はそれを気にしません - Wi-Fi認証情報、カレンダーイベント、地図のピン、連絡先カード、プレーンテキスト、アプリが解読可能な任意のカスタムペイロードをエンコードできます。
 

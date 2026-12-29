@@ -6,8 +6,8 @@ tags: ["business-cards", "iphone", "networking"]
 summary: "NameDrop sangat indah - tetapi hanya untuk iOS. Mengapa kartu nama NFC tetap menjadi pemenang lintas platform untuk networking yang serius."
 metaDescription: "NameDrop memang indah, tapi hanya bekerja antar-iPhone. Inilah alasan kartu NFC tetap unggul untuk networking serius - juga menjangkau Android, web, dan semua orang."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/namedrop.webp"
-imageAlt: "Dua iPhone bertukar informasi kontak di sebelah kartu nama NFC"
+image: "/assets/images/Blog/covers/namedrop-vs-nfc-business-cards.webp"
+imageAlt: "Dua iPhone berdampingan dengan kartu nama digital yang berbeda dan tag NFC putih di antaranya"
 ---
 
 Ketika NameDrop hadir di iOS 17, beberapa orang mengajukan pertanyaan yang sama kepada saya: apakah ini membunuh kartu nama NFC? Saya membangun aplikasi kartu nama digital, jadi itu adalah pertanyaan yang wajar untuk diajukan kepada saya - dan saya tidak keberatan, karena NameDrop memang benar-benar indah.

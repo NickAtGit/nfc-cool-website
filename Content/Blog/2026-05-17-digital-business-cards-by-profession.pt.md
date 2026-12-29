@@ -5,8 +5,8 @@ date: 2026-05-17
 lastModified: "2026-11-05"
 tags: ["business-cards", "industry", "guides"]
 summary: "Os cartões de visita em papel falham com todas as profissões, mas falham com cada uma de forma diferente. Um guia prático sobre cartões de visita digitais para agentes imobiliários, profissionais de saúde e consultores - o que partilhar, o que procurar e como escolher uma aplicação."
-image: "/assets/images/Blog/digital-business-cards-consultants-freelancers.webp"
-imageAlt: "Um profissional a partilhar um cartão de visita digital a partir de um telemóvel"
+image: "/assets/images/Blog/covers/digital-business-cards-by-profession.webp"
+imageAlt: "Três telemóveis numa mesa de madeira com os cartões de visita digitais de uma advogada, um eletricista e uma empresa de ar livre"
 author: "Nicolo Stanciu"
 metaTitle: "Cartões de visita digitais por profissão: guia 2026"
 metaDescription: "Como agentes imobiliários, médicos e consultores usam cartões de visita digitais - os problemas que o papel cria para cada profissão, o que pôr no seu cartão e como escolher uma aplicação de cartão de visita NFC."

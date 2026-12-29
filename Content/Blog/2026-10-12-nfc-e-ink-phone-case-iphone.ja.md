@@ -4,8 +4,8 @@ title: "電子ペーパーのスマホケースをハックして、iPhoneから
 date: "2026-10-12"
 tags: ["announcements", "iphone", "nfc-tags"]
 summary: "背面が電子ペーパーになっている、バッテリー不要のNFCスマホケースを持っているのですが、付属のアプリが気に入りませんでした。そこで通信の仕組みを解析し、NFC.cool Tools 7.2.0から、DeerPhoneCase、KAZAVA、Novixand、TYOHINNのアプリを使うケースに、写真やQRコード、次のイベント、今日の予定、リマインダーを表示できるようにしました。7.3.0からは、AI Cast Assistantを使う大きめのケースにも描画できます。"
-image: "/assets/images/Blog/nfc-e-ink-phone-case-iphone.webp"
-imageAlt: "背面の電子ペーパー画面に、黒い丘の上に浮かぶ赤と黄色の太陽を表示した黒いケース付きのiPhoneと、その横でNFCを使って同じ画像を送っているもう1台のiPhone"
+image: "/assets/images/Blog/covers/nfc-e-ink-phone-case-iphone.webp"
+imageAlt: "電子ペーパー画面に夕日を映したオレンジ色のiPhoneケースと、アプリで同じ画像を表示したiPhone"
 author: "Nicolo Stanciu"
 metaTitle: "iPhoneで使えるNFC電子ペーパースマホケースアプリ：写真・予定・QR"
 metaDescription: "バッテリー不要のNFC電子ペーパースマホケースに、iPhoneから写真やQRコード、今日の予定、リマインダーを表示。DeerPhoneCase、KAZAVA、AI Cast Assistantのケースに対応しています。"

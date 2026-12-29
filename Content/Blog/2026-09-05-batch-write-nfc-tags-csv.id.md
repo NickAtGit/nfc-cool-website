@@ -4,8 +4,8 @@ title: "Cara menulis banyak tag NFC sekaligus dari spreadsheet"
 date: 2026-09-05
 tags: ["guides", "nfc-tags", "iphone"]
 summary: "Saya membagikan kode promo App Store lewat tag NFC di konferensi dan meetup, sampai sekarang sudah ratusan. Begini cara saya menulisnya, dan caranya berlaku untuk daftar apa pun: susun di spreadsheet, ekspor ke CSV, pindahkan filenya ke ponsel, lalu biarkan NFC.cool Tools menulis tag satu demi satu."
-image: "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp"
-imageAlt: "iPhone menampilkan file spreadsheet di layar sambil menulis baris demi baris dari spreadsheet ke deretan tag NFC"
+image: "/assets/images/Blog/covers/batch-write-nfc-tags-csv.webp"
+imageAlt: "Sembilan tag NFC warna-warni di atas undakan putih di samping iPhone yang siap menulis semuanya sekaligus"
 author: "Nicolo Stanciu"
 metaTitle: "Tulis tag NFC massal dari file CSV di iPhone dan Android"
 metaDescription: "Program ratusan tag NFC dari satu spreadsheet: susun daftarnya, ekspor ke CSV, pindahkan ke ponsel, lalu biarkan NFC.cool Tools menulis tag demi tag."

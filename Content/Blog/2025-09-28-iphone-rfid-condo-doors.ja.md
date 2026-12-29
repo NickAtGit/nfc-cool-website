@@ -5,8 +5,8 @@ date: "2025-09-28"
 tags: ["nfc-tags", "automation", "iphone"]
 summary: "受信箱に最もよく届く質問のひとつへの正直な答え。iPhoneのNFCはあなたのマンションのRFIDカードと話せません。しかもAppleはそれを意図しています。"
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/iphone-rfid-doors.webp"
-imageAlt: "マンションのRFID専用ドアリーダーに向き合うiPhone"
+image: "/assets/images/Blog/covers/iphone-rfid-condo-doors.webp"
+imageAlt: "赤い鍵マークが点灯した壁のリーダーがあるマンションのドアと、悲しい顔を表示したiPhone"
 metaDescription: "「なぜiPhoneでマンションのドアが開かないの？」は、私の受信箱に最もよく届く質問のひとつです。iPhoneのNFCがマンションのRFIDカードと通信できない理由、NFCとRFIDの違い、Appleがそう設計している背景を正直に解説します。"
 ---
 

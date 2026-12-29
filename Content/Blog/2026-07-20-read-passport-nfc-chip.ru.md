@@ -4,8 +4,8 @@ title: "Считай NFC-чип своего загранпаспорта тел
 date: "2026-07-20"
 tags: ["announcements", "nfc-tags", "privacy"]
 summary: "Внутри загранпаспорта стоит NFC-чип, и телефон теперь умеет его читать. NFC.cool Tools считывает чип в паспорте, удостоверении личности или виде на жительство на iPhone и Android, показывает сохранённые фотографию и данные и проверяет, похож ли документ на настоящий."
-image: "/assets/images/Blog/read-passport-nfc-chip.webp"
-imageAlt: "Тёмно-синий паспорт с золотым символом NFC рядом с iPhone, на котором стоит галочка проверки"
+image: "/assets/images/Blog/covers/read-passport-nfc-chip.webp"
+imageAlt: "Красный паспорт рядом с iPhone, который показывает данные с чипа и пройденные проверки подлинности"
 author: "Nicolo Stanciu"
 metaTitle: "Считай NFC-чип своего загранпаспорта телефоном"
 metaDescription: "В загранпаспорте есть NFC-чип, и NFC.cool читает его на iPhone и Android. Посмотри фотографию и данные, записанные на чипе, и проверь, похож ли документ на настоящий."

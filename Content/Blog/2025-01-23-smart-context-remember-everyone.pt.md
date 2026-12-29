@@ -9,7 +9,8 @@ metaTitle: "Contexto Inteligente: a atualização de memória para cartões de v
 metaDescription: "Os cartões de visita digitais resolvem o papel. Não resolvem o esquecimento das pessoas. O separador Networking do NFC.cool Business Card guarda onde, quando e porquê com cada contacto."
 ogTitle: "Não consigo lembrar-me de ninguém que conheço. Por isso criei isto na app de cartões de visita."
 ogDescription: "Porque é que os cartões de visita digitais precisavam de mais do que dados de contacto - e a camada de Contexto Inteligente que resolve isso."
-image: "/assets/images/Blog/smart-context-remember-everyone.webp"
+image: "/assets/images/Blog/covers/smart-context-remember-everyone.webp"
+imageAlt: "Um iPhone com novos contactos e o evento onde cada um foi conhecido, ao lado de um cartão de visita em papel e de uma caneca amarela"
 ---
 Depois de anos a desenvolver software de cartões de visita digitais, havia um problema que não me largava: tínhamos resolvido a metade errada.
 

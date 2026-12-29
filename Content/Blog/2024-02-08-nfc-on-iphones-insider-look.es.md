@@ -8,7 +8,8 @@ metaTitle: "Cómo funciona NFC en el iPhone: la visión de quien lo conoce bien"
 metaDescription: "Una explicación práctica de NFC en el iPhone - cómo funciona el protocolo, el elemento seguro de Apple Pay, la lectura de etiquetas con Core NFC y por qué el corto alcance es una función de seguridad."
 ogTitle: "NFC en el iPhone por dentro: la visión de quien lo conoce bien"
 ogDescription: "Cómo funciona realmente NFC en el iPhone - protocolo, elemento seguro, lectura de etiquetas con Core NFC y la historia en iOS."
-image: "/assets/images/Blog/nfc-on-iphones-insider-look.webp"
+image: "/assets/images/Blog/covers/nfc-on-iphones-insider-look.webp"
+imageAlt: "Un iPhone abierto con una bobina NFC brillante en el borde superior, junto a un iPhone con un contacto leído de una etiqueta"
 ---
 Mucha de la tecnología que usamos cada día desaparece en el fondo. Haces un toque para pagar, desbloquear, escanear, compartir - y nunca piensas en el protocolo que hay debajo. NFC es una de esas piezas discretas de la fontanería, y después de años construyendo NFC.cool, una app para leer y escribir etiquetas NFC, he pasado más tiempo dentro de esa fontanería que la mayoría de la gente. Así es como funciona realmente en tu iPhone, tal y como se lo explicaría a un amigo curioso.
 

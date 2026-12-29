@@ -9,7 +9,8 @@ metaTitle: "Digitale Visitenkarte von NFC.cool einrichten - Anleitung"
 metaDescription: "Die NFC.cool Visitenkarte Schritt für Schritt einrichten: Profil anlegen, auf einen NFC-Tag schreiben, teilen. Und warum eine änderbare URL jede feste vCard schlägt."
 ogTitle: "Die digitale Visitenkarte von NFC.cool einrichten"
 ogDescription: "So legst du deine digitale Visitenkarte in NFC.cool an, passt sie an und teilst sie."
-image: "/assets/images/Blog/business-card-service.webp"
+image: "/assets/images/Blog/covers/business-card-service.webp"
+imageAlt: "Eine blaue NFC.cool Karte auf einem Podest neben einem iPhone mit einer dunklen digitalen Visitenkarte"
 ---
 Eine Visitenkarte aus Papier ist eine Momentaufnahme. Sobald sich dein Jobtitel ändert, du eine neue Telefonnummer bekommst oder die Agentur wechselst, steht in jedem Portemonnaie, in dem eine deiner Karten steckt, etwas Falsches über dich.
 

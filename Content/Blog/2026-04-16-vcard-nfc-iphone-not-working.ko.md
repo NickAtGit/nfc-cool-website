@@ -4,8 +4,8 @@ title: "vCard NFC 태그가 iPhone에서 안 되는 이유 (그리고 실제로 
 date: 2026-04-16
 tags: ["nfc-tags", "business-cards", "guides", "iphone"]
 summary: "vCard NFC 명함이 Android에서는 되는데 iPhone에서는 안 되나요? iOS가 vCard 데이터를 무시하는 이유와 모든 휴대폰에서 통하는 간단한 해결책을 알려 드려요."
-image: "/assets/images/Blog/vcard-nfc-iphone-not-working.webp"
-imageAlt: "vCard NFC 명함 문제를 해결하는 iPhone과 해결 단계"
+image: "/assets/images/Blog/covers/vcard-nfc-iphone-not-working.webp"
+imageAlt: "파란색 NFC 카드와 흰색 NFC 태그, 디지털 명함을 보여 주는 iPhone"
 metaTitle: "vCard NFC 태그가 iPhone에서 안 되는 이유 | NFC.cool"
 metaDescription: "vCard NFC 명함이 iPhone에서만 안 되나요? iOS가 태그의 vCard를 조용히 무시하는 이유와 모든 휴대폰에서 통하는 해결책을 정리했어요."
 ogTitle: "vCard NFC 태그가 iPhone에서 안 되는 이유"

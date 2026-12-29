@@ -4,8 +4,8 @@ title: "스프레드시트로 NFC 태그 일괄 쓰기"
 date: 2026-09-05
 tags: ["guides", "nfc-tags", "iphone"]
 summary: "저는 콘퍼런스와 밋업에서 App Store 프로모션 코드를 담은 NFC 태그를 나눠 줘요. 지금까지 수백 개를 나눠 줬죠. 그 태그를 쓰는 방법이고, 어떤 목록에든 똑같이 통해요. 스프레드시트로 목록을 만들고, CSV로 내보내고, 파일을 휴대폰으로 옮긴 다음, NFC.cool Tools가 태그를 하나씩 연달아 쓰게 하면 돼요."
-image: "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp"
-imageAlt: "스프레드시트 파일을 화면에 띄운 iPhone이 스프레드시트의 행을 NFC 태그 여러 개에 차례로 쓰는 모습"
+image: "/assets/images/Blog/covers/batch-write-nfc-tags-csv.webp"
+imageAlt: "흰색 계단에 놓인 알록달록한 NFC 태그 9개와 한꺼번에 쓸 준비가 된 iPhone"
 author: "Nicolo Stanciu"
 metaTitle: "iPhone과 Android에서 CSV 파일로 NFC 태그 일괄 쓰기"
 metaDescription: "스프레드시트 하나로 NFC 태그 수백 개를 쓰세요. 목록을 만들고, CSV로 내보내 휴대폰에 옮기면 NFC.cool Tools가 태그를 차례로 써요."

@@ -5,8 +5,8 @@ date: 2026-02-02
 lastModified: "2026-12-02"
 tags: ["business-cards", "networking", "privacy"]
 summary: "NFC.cool Business Card'ı ben geliştiriyorum ve bu karşılaştırma bunu en baştan söylüyor. Wave, Blinq, HiHello, Popl, Mobilo, V1CE ve NFC.cool: alan kişiye göre ayrılmış, fiyatları 5 Kasım 2026'da kontrol edilmiş."
-image: "/assets/images/Blog/best-digital-business-card-apps-2026.webp"
-imageAlt: "NFC kart vurgularıyla dijital kartvizit uygulaması seçeneklerini karşılaştıran akıllı telefon"
+image: "/assets/images/Blog/covers/best-digital-business-card-apps-2026.webp"
+imageAlt: "Yan yana üç telefon, her birinde farklı tarzda bir dijital kartvizit"
 author: "Nicolo Stanciu"
 metaTitle: "2026'nın en iyi dijital kartvizit uygulamaları - dürüst karşılaştırma"
 metaDescription: "Wave, Blinq, HiHello, Popl, Mobilo, V1CE ve NFC.cool'u alan kişiye göre karşılaştır. Ekip fiyatları 5 Kasım 2026'da kontrol edildi. Yazan: NFC.cool'un geliştiricisi."

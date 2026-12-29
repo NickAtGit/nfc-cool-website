@@ -4,8 +4,8 @@ title: "NFC로 Philips Sonicare 칫솔모 카운터 확인하고 초기화하는
 date: 2026-04-21
 tags: ["nfc-tags", "guides", "automation"]
 summary: "Sonicare 칫솔모에는 하나하나 NFC 칩이 들어 있어서 교체할 때까지 남은 시간을 세요. 칩이 실제로 무엇을 기록하는지, 그리고 NFC.cool Tools로 사용량을 확인하고 카운터를 초기화하는 법을 알려 드려요."
-image: "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp"
-imageAlt: "휴대폰으로 전동 칫솔모의 NFC 태그를 초기화하는 모습"
+image: "/assets/images/Blog/covers/reset-sonicare-brush-head-nfc.webp"
+imageAlt: "전동 칫솔과 칫솔모, 마모 정도와 초기화 버튼을 보여 주는 iPhone"
 metaTitle: "NFC로 Philips Sonicare 칫솔모 카운터 확인과 초기화(2026)"
 metaDescription: "Sonicare 칫솔모 속 NFC 칩은 양치 시간을 기록해요. NFC.cool Tools로 남은 수명을 확인하고 카운터를 초기화하세요."
 ogTitle: "Sonicare 칫솔모 카운터 확인하고 초기화하는 법"

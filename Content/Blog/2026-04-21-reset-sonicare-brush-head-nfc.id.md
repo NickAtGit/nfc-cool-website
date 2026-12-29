@@ -4,8 +4,8 @@ title: "Cara memeriksa dan mereset penghitung kepala sikat Philips Sonicare deng
 date: 2026-04-21
 tags: ["nfc-tags", "guides", "automation"]
 summary: "Sikat gigi Sonicare Anda memiliki chip NFC di setiap kepala sikat yang menghitung mundur hingga Anda membeli pengganti. Ini adalah apa yang sebenarnya dilacaknya, dan cara memeriksa penggunaan atau mereset penghitung dengan NFC.cool Tools."
-image: "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp"
-imageAlt: "Tag NFC kepala sikat gigi elektrik yang direset dengan ponsel"
+image: "/assets/images/Blog/covers/reset-sonicare-brush-head-nfc.webp"
+imageAlt: "Sikat gigi elektrik dan kepala sikatnya di samping iPhone yang menampilkan tingkat keausan dan tombol reset"
 metaTitle: "Periksa dan reset penghitung kepala sikat Philips Sonicare dengan NFC (2026)"
 metaDescription: "Kepala sikat Sonicare Anda memiliki chip NFC yang melacak berapa lama Anda menyikat gigi. Lihat sisa masa pakainya dan reset penghitung dengan NFC.cool Tools."
 ogTitle: "Cara memeriksa dan mereset penghitung kepala sikat Sonicare Anda"

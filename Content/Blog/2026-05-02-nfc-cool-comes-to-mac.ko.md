@@ -4,8 +4,8 @@ title: "NFC.cool, 이제 Mac에서도: 모든 스캔 기록을 어느 화면에�
 date: 2026-05-02
 tags: ["announcements", "iphone", "qr-codes"]
 summary: "NFC.cool iOS·iPadOS 앱이 이제 Mac에서도 돌아가요. 스캔한 NFC 태그, QR 코드, 바코드, 문서, 3D 모델, 방 스캔을 iCloud로 동기화해서 Mac에서 둘러보세요. Mac 카메라를 QR 코드와 바코드 스캐너로 쓸 수도 있어요."
-image: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
-imageAlt: "NFC 작업과 QR 작업용 NFC.cool 앱 화면을 띄운 Mac과 iPhone"
+image: "/assets/images/Blog/covers/nfc-cool-comes-to-mac.webp"
+imageAlt: "NFC.cool을 열고 USB NFC 리더기를 연결한 MacBook과 같은 NFC 메시지를 보여 주는 iPhone"
 metaTitle: "NFC.cool, 이제 Mac에서도 실행돼요: 모든 기기에서 보는 NFC 기록"
 metaDescription: "NFC.cool 앱이 Mac에서도 돌아가요. 스캔한 태그, 코드, 문서, 3D 모델을 iCloud로 동기화해 보고, Mac 카메라로 QR 코드와 바코드도 스캔하세요."
 ogTitle: "NFC.cool, 이제 Mac에서도"

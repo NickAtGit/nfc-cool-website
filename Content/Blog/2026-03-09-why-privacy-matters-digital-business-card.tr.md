@@ -5,8 +5,8 @@ date: 2026-03-09
 lastModified: "2026-11-05"
 tags: ["business-cards", "privacy"]
 summary: "Dijital kartvizitinde adın, e-postan, telefon numaran ve dahası var; yine de çoğu kişi o verinin gerçekte nereye gittiğini hiç düşünmüyor. Gizliliğin neden bir numaralı ölçütün olması gerektiği burada."
-image: "/assets/images/Blog/why-privacy-matters-digital-business-card.webp"
-imageAlt: "Gizlilik denetimleri, kalkan ve NFC motifleriyle korunan dijital kartvizit"
+image: "/assets/images/Blog/covers/why-privacy-matters-digital-business-card.webp"
+imageAlt: "Dijital kartvizitin gizlilik ayarlarını gösteren iPhone ve yanında pirinç asma kilit"
 metaTitle: "Dijital kartvizitinde gizlilik neden önemli (2026 rehberi)"
 metaDescription: "Dijital kartvizitler en kişisel mesleki verini işliyor. Hangi gizlilik risklerine dikkat edeceğini, hangi soruları soracağını ve kişilerini nasıl koruyacağını öğren."
 ogTitle: "Dijital kartvizitinde gizlilik neden önemli"

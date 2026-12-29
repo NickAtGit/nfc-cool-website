@@ -8,7 +8,8 @@ metaTitle: "Apa yang bisa dibawa kode QR: melampaui sekadar URL"
 metaDescription: "Kode QR bisa mengodekan kredensial Wi-Fi, kontak, acara kalender, lokasi, dan lainnya - tidak hanya URL. Panduan praktis untuk setiap jenis payload QR."
 ogTitle: "Tap, pindai, berkembang: apa yang bisa dibawa kode QR selain URL"
 ogDescription: "Kode QR bisa mengodekan Wi-Fi, kontak, kalender, lokasi - tidak hanya URL."
-image: "/assets/images/Blog/tap-scan-thrive.webp"
+image: "/assets/images/Blog/covers/tap-scan-thrive.webp"
+imageAlt: "Papan meja dengan kode QR di samping iPhone yang memindainya, di kafe dengan rak penuh cangkir"
 ---
 Kode QR hanyalah wadah byte. URL sejauh ini adalah payload yang paling umum, tapi spesifikasinya tidak peduli - Anda bisa mengodekan kredensial Wi-Fi, acara kalender, pin peta, kartu kontak, teks biasa, atau payload kustom apa pun yang diketahui cara mendekodenya oleh sebuah aplikasi.
 

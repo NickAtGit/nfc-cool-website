@@ -5,8 +5,8 @@ date: "2026-05-03"
 tags: ["nfc-tags", "privacy"]
 summary: "에폭시로 코팅한 NFC 태그에 256비트 AES 암호화. 종이 백업은 타고, 클라우드 백업은 멈춰요. NFC 태그는 그렇지 않아요."
 metaDescription: "NFC 금고는 시드 문구, 비밀번호, 복구 코드를 256비트 AES로 암호화해 NFC 태그에 저장해요. 클라우드도 계정도 없이 태그와 비밀번호만 있으면 돼요."
-image: "/assets/images/Blog/nfc-safe-encrypted-secrets.webp"
-imageAlt: "암호화된 NFC 비밀 정보를 나타내는 휴대폰, NFC 카드, 방패, 자물쇠"
+image: "/assets/images/Blog/covers/nfc-safe-encrypted-secrets.webp"
+imageAlt: "NFC 태그가 기대어 있는 강철 금고와 비밀 메시지를 암호화하는 iPhone"
 author: "Nicolo Stanciu"
 ---
 

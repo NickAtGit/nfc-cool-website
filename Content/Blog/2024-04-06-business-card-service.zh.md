@@ -9,7 +9,8 @@ metaTitle: "如何设置你的 NFC.cool 电子名片"
 metaDescription: "一步步设置 NFC.cool 电子名片：创建名片、挑选公开字段、定制 Logo、写入 NFC 标签，再预览和分享。还会讲讲为什么可以随时编辑的链接胜过一次性的 vCard 二维码：信息改一次，每枚标签打开的都是最新内容。"
 ogTitle: "设置 NFC.cool 电子名片"
 ogDescription: "手把手教你构建、定制并分享你的 NFC.cool 电子名片。"
-image: "/assets/images/Blog/business-card-service.webp"
+image: "/assets/images/Blog/covers/business-card-service.webp"
+imageAlt: "底座上的一张蓝色 NFC.cool 卡片，旁边的 iPhone 显示着一张深色数字名片"
 ---
 纸质名片是一件被冻结的物品。从你的职位变动、电话号码更换，或者跳槽到别家公司的那一刻起，别人钱包里的每一张名片，都成了关于你的错误信息。
 

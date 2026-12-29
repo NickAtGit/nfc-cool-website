@@ -4,8 +4,8 @@ title: "NFC 标签详解：完整入门指南"
 date: 2026-02-23
 tags: ["nfc-tags", "guides", "automation"]
 summary: "NFC 标签是微小的、无需供电的芯片，轻触一下就能在你手机上触发操作。本文讲清楚你需要知道的一切：它们是什么、如何工作、该买哪种类型，以及 15 种以上的实用玩法。"
-image: "/assets/images/Blog/nfc-tags-beginners-guide.webp"
-imageAlt: "一部手机和几枚 NFC 标签，配有入门工作流图标"
+image: "/assets/images/Blog/covers/nfc-tags-beginners-guide.webp"
+imageAlt: "一部打开 NFC.cool App 的 iPhone，旁边是蓝色 NFC 贴纸、绿色钥匙扣和白色 NFC 标签"
 metaTitle: "NFC 标签详解：完整入门指南（2026）"
 metaDescription: "了解 NFC 标签是什么、如何工作、不同的类型（NTAG213、215、216）以及该买哪一种，还有如何读取、写入和锁定标签。这份完整入门指南附上 15 种以上的实用玩法，从智能家居自动化到电子名片，再到 iPhone 快捷指令。"
 ogTitle: "NFC 标签详解：完整入门指南"

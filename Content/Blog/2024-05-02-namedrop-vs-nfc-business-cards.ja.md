@@ -6,8 +6,8 @@ tags: ["business-cards", "iphone", "networking"]
 summary: "NameDropは美しい。けれどiOS専用です。本気のネットワーキングでNFC名刺がクロスプラットフォームの王者であり続ける理由を解説します。"
 metaDescription: "NameDropは美しいけれど、使えるのはiPhone同士だけ。それでも本気のネットワーキングでNFC名刺が勝つ理由を解説します。相手の端末を選ばず、Androidでもウェブでも、アプリがなくても誰にでも渡せるのがNFC名刺の強みです。"
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/namedrop.webp"
-imageAlt: "NFC名刺の横で連絡先を交換する2台のiPhone"
+image: "/assets/images/Blog/covers/namedrop-vs-nfc-business-cards.webp"
+imageAlt: "異なるデジタル名刺を表示して並ぶ2台のiPhoneと、その間に置かれた白いNFCタグ"
 ---
 
 iOS 17でNameDropが登場したとき、何人かの人から同じことを聞かれました。これでNFC名刺は終わりなのか、と。私はデジタル名刺アプリを開発しているので、私に向けるには妥当な質問でした。そして私はその質問を嫌だとは思いませんでした。NameDropは本当によくできているからです。

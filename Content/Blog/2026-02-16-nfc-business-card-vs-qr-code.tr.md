@@ -5,8 +5,8 @@ date: 2026-02-16
 lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "NFC okutması mı QR kod taraması mı? İletişim bilgini paylaşmanın hangisi daha iyi yolu? Karar verebilmen için hızı, uyumluluğu, maliyeti ve gerçek kullanım örneklerini ayrıştırıyorum."
-image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
-imageAlt: "Telefonlar ve onay işaretleriyle NFC kartı ile QR kod tarama karşılaştırması"
+image: "/assets/images/Blog/covers/nfc-business-card-vs-qr-code.webp"
+imageAlt: "Siyah NFC kartvizit ve yanında sarı Try Me rozetli QR kod gösteren iPhone"
 metaTitle: "NFC kartvizit mi QR kod mu: hangisi daha iyi? (2026 karşılaştırması)"
 metaDescription: "NFC kartvizit ile QR kodu karşılaştırıyorum: hız, uyumluluk, maliyet ve gerçek performans. 2026'da tanışmak için hangi paylaşım yönteminin kazandığını öğren."
 ogTitle: "NFC kartvizit mi QR kod mu: hangisi daha iyi?"

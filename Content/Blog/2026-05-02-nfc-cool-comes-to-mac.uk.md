@@ -4,8 +4,8 @@ title: "NFC.cool на Mac: уся бібліотека сканувань на �
 date: 2026-05-02
 tags: ["announcements", "iphone", "qr-codes"]
 summary: "Застосунок NFC.cool для iOS та iPadOS тепер сумісний з Mac. Переглядай зчитані NFC-мітки, QR-коди, штрихкоди, документи, 3D-моделі та сканування приміщень, і все це синхронізує iCloud. А ще камера Mac працює як сканер QR-кодів і штрихкодів."
-image: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
-imageAlt: "Mac та iPhone з панелями NFC.cool для роботи з NFC і QR-кодами"
+image: "/assets/images/Blog/covers/nfc-cool-comes-to-mac.webp"
+imageAlt: "MacBook з відкритим NFC.cool і під'єднаним USB-зчитувачем NFC, поруч iPhone з тими самими NFC-повідомленнями"
 metaTitle: "NFC.cool тепер працює на Mac: бібліотека NFC на всіх пристроях"
 metaDescription: "Застосунок NFC.cool став сумісним з Mac. Переглядай зчитані NFC-мітки, QR-коди, штрихкоди, документи, 3D-моделі та сканування приміщень, синхронізовані через iCloud. А камера Mac сканує QR-коди і штрихкоди."
 ogTitle: "NFC.cool приходить на Mac"

@@ -5,8 +5,8 @@ date: "2025-09-28"
 tags: ["nfc-tags", "automation", "iphone"]
 summary: "La réponse honnête à l'une des questions les plus fréquentes dans notre boîte mail : le NFC de votre iPhone ne peut pas dialoguer avec la carte RFID de votre immeuble, et Apple l'a voulu ainsi."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/iphone-rfid-doors.webp"
-imageAlt: "Un iPhone face à un lecteur de porte d'immeuble uniquement RFID"
+image: "/assets/images/Blog/covers/iphone-rfid-condo-doors.webp"
+imageAlt: "Une porte d'appartement avec un lecteur mural affichant un cadenas rouge, et à côté un iPhone au visage triste"
 ---
 
 J'ai passé des années à développer NFC.cool, une app pour lire et écrire des tags NFC, et il y a une question qui arrive dans ma boîte mail plus que presque toutes les autres : « Pourquoi mon iPhone n'ouvre-t-il pas la porte de mon immeuble ? » Quelqu'un approche son téléphone avec assurance du lecteur d'entrée de l'immeuble, s'attend à ce que la magie opère, et récolte à la place le silence froid et indifférent d'une porte verrouillée.

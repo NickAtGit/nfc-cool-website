@@ -8,7 +8,8 @@ metaTitle: "设计有个性的二维码：NFC.cool QR Studio"
 metaDescription: "用颜色、logo、表情符号和形状定制二维码，又不影响扫描。这份务实的指南讲清对比度这条硬规则，以及背景、中间图案和印刷尺寸该怎么选，再告诉你如何用 NFC.cool 的 QR Studio 设计出契合品牌的二维码。"
 ogTitle: "设计有个性的二维码：在不影响扫描的前提下做定制"
 ogDescription: "用颜色、logo 和表情符号定制二维码，同时保持它可被扫描。"
-image: "/assets/images/Blog/flair-qr-codes.webp"
+image: "/assets/images/Blog/covers/flair-qr-codes.webp"
+imageAlt: "画架上的画布绘有蓝金色二维码，旁边的 iPhone 打开了二维码设计界面"
 ---
 二维码不必都是朴素的黑白方块。二维码规范里的纠错能力足够宽容，你完全可以用颜色、logo 和小图片来装点它，它依然能稳定地被扫描。NFC.cool 的 **QR Studio** 正是围绕这个想法打造的：一款让二维码看起来像品牌一部分、而非临时凑数的设计工具。
 

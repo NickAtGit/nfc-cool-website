@@ -4,8 +4,8 @@ title: "Como gravar tags NFC em lote a partir de uma folha de cálculo"
 date: 2026-09-05
 tags: ["guides", "nfc-tags", "iphone"]
 summary: "Distribuo códigos promocionais da App Store em tags NFC em conferências e meetups, e a esta altura já vão centenas. É assim que as gravo, e o método serve para qualquer lista: faço a lista numa folha de cálculo, exporto um CSV, passo o ficheiro para o telemóvel e deixo a NFC.cool Tools gravar uma tag a seguir à outra."
-image: "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp"
-imageAlt: "Um iPhone com um ficheiro de folha de cálculo no ecrã a gravar as linhas dessa folha numa fila de tags NFC"
+image: "/assets/images/Blog/covers/batch-write-nfc-tags-csv.webp"
+imageAlt: "Nove tags NFC coloridas em degraus brancos ao lado de um iPhone pronto a gravá-las todas de uma vez"
 author: "Nicolo Stanciu"
 metaTitle: "Gravar tags NFC em lote com um CSV no iPhone e no Android"
 metaDescription: "Programe centenas de tags NFC a partir de uma só folha de cálculo: faça a lista, exporte um CSV, passe-o para o telemóvel e deixe a NFC.cool Tools gravar tag após tag."

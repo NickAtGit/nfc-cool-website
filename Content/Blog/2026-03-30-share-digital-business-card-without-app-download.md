@@ -5,8 +5,8 @@ date: 2026-03-30
 lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "Your digital business card should work instantly for the person receiving it, no downloads, no friction. Here's how App Clips and instant web profiles make that happen."
-image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
-imageAlt: "Two phones sharing a digital business card without an app download"
+image: "/assets/images/Blog/covers/share-digital-business-card-without-app-download.webp"
+imageAlt: "Two iPhones: one shows a QR code with a yellow Try Me badge, the other the digital business card it opens"
 metaTitle: "Share Your Digital Business Card Without Making Anyone Download an App"
 metaDescription: "No one wants to install an app just to see your contact info. Learn how NFC.cool uses App Clips on iOS and instant web profiles on Android for a seamless recipient experience."
 ogTitle: "Digital Business Cards Without App Downloads"

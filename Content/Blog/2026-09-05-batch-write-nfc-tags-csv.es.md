@@ -4,8 +4,8 @@ title: "Cómo escribir etiquetas NFC por lotes desde una hoja de cálculo"
 date: 2026-09-05
 tags: ["guides", "nfc-tags", "iphone"]
 summary: "Reparto códigos promocionales de la App Store en etiquetas NFC en conferencias y meetups, y a estas alturas ya van cientos. Así las escribo, y sirve para cualquier lista: prepárala en una hoja de cálculo, exporta un CSV, pasa el archivo al móvil y deja que NFC.cool Tools escriba una etiqueta tras otra."
-image: "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp"
-imageAlt: "Un iPhone con un archivo de hoja de cálculo en pantalla escribiendo las filas de la hoja en una hilera de etiquetas NFC"
+image: "/assets/images/Blog/covers/batch-write-nfc-tags-csv.webp"
+imageAlt: "Nueve etiquetas NFC de colores sobre escalones blancos junto a un iPhone listo para escribirlas todas de una vez"
 author: "Nicolo Stanciu"
 metaTitle: "Escribir etiquetas NFC por lotes desde CSV en iPhone y Android"
 metaDescription: "Programa cientos de etiquetas NFC desde una hoja de cálculo: haz la lista, expórtala como CSV, pásala al móvil y deja que NFC.cool Tools las escriba una tras otra."

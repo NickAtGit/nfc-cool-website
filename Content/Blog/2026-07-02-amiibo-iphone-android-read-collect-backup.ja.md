@@ -4,8 +4,8 @@ title: "iPhoneとAndroidでAmiiboを読み取り、集めて、バックアッ�
 date: "2026-07-02"
 tags: ["announcements", "iphone", "android"]
 summary: "NFC.coolをiPhoneとAndroidで最高のNFCアプリにしたくて、Amiiboに本格対応させました。フィギュアをスキャンして詳細を表示し、自分だけのコレクションを作り、空のNTAG215にバックアップできます。Amiiboが内部で実際にどう動いているのか、そしてなぜアプリに鍵を同梱しないのかを解説します。"
-image: "/assets/images/Blog/amiibo-iphone-android-read-collect-backup.webp"
-imageAlt: "架空のNFCコレクタブルフィギュアと、コレクション画面を表示したスマートフォン"
+image: "/assets/images/Blog/covers/amiibo-iphone-android-read-collect-backup.webp"
+imageAlt: "フィギュアのコレクション画面を表示したiPhoneと、台に載ったオレンジ色の恐竜フィギュア"
 author: "Nicolo Stanciu"
 metaTitle: "iPhoneとAndroidでAmiibo: 読み取り・コレクション・バックアップ"
 metaDescription: "NFC.coolはiPhoneとAndroidでAmiiboを読み取り、コレクションを保存し、空のNTAG215タグにバックアップします。フィギュアの詳細表示から、Amiiboの内部の仕組み、アプリに鍵を同梱しない理由、正直な制限までを解説します。"

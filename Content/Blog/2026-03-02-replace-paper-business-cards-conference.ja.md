@@ -5,8 +5,8 @@ date: 2026-03-02
 lastModified: "2026-11-05"
 tags: ["business-cards", "networking"]
 summary: "カンファレンスは紙の名刺が最もうまく機能しない場所です。イベント前・当日・後の完全なデジタル化プランを紹介します。もう名刺を探し回ることはありません。"
-image: "/assets/images/Blog/replace-paper-business-cards-conference.webp"
-imageAlt: "紙の名刺をデジタルNFC名刺に置き換えるカンファレンスのネットワーキング場面"
+image: "/assets/images/Blog/covers/replace-paper-business-cards-conference.webp"
+imageAlt: "カンファレンスの名札と紙の名刺、黄色いTry Meバッジ付きのQRコードを表示したiPhone"
 metaTitle: "次のカンファレンスで紙の名刺を卒業する方法（2026年）"
 metaDescription: "カンファレンスで紙の名刺をやめるためのステップバイステップガイドです。NFC、QRコード、共有リンクを使ったデジタル名刺の準備から当日の共有、イベント後のフォローアップまで、デジタル化の手順を段階ごとに解説します。"
 ogTitle: "次のカンファレンスで紙の名刺を卒業する方法"

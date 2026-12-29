@@ -9,7 +9,8 @@ metaTitle: "Contexto inteligente: la mejora de memoria para tarjetas de visita d
 metaDescription: "Las tarjetas de visita digitales resuelven el papel, no el olvido. La pestaña Networking de NFC.cool Business Card guarda dónde, cuándo y por qué con cada contacto."
 ogTitle: "No recuerdo a nadie de los que conozco. Así que añadí esto a la app de tarjetas de visita."
 ogDescription: "Por qué las tarjetas de visita digitales necesitaban más que datos de contacto - y la capa de contexto inteligente que lo soluciona."
-image: "/assets/images/Blog/smart-context-remember-everyone.webp"
+image: "/assets/images/Blog/covers/smart-context-remember-everyone.webp"
+imageAlt: "Un iPhone con contactos nuevos y el evento donde se conoció a cada uno, junto a una tarjeta de papel y una taza amarilla"
 ---
 Tras años desarrollando software de tarjetas de visita digitales, había un problema que no dejaba de molestarme: habíamos resuelto la mitad equivocada.
 

@@ -8,7 +8,8 @@ metaTitle: "NFC.cool Tools - Google Playで公開"
 metaDescription: "iPhoneでおなじみのNFC.cool Toolsが、Google Playに登場しました。AndroidでもNFCタグの読み書きができ、URL、vCard、Wi-Fi、プレーンテキスト、カスタムMIMEレコードを、iPhoneと同じように扱えます。"
 ogTitle: "NFC.coolがPlayストアに登場"
 ogDescription: "NFC.cool ToolsがGoogle Playで公開 - AndroidでのNFCスキャンとタグの書き込み。"
-image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
+image: "/assets/images/Blog/covers/nfc-cool-on-play-store.webp"
+imageAlt: "NFC.coolアプリを開いたAndroidスマートフォンと、青いNFC.coolカード、2枚のNFCタグ"
 ---
 > **2026年8月の追記**：[NFC.cool Business Card](/ja/business-card/)はAndroidでも専用アプリになりました - [Google Playで入手](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-ja)。NFC.cool Tools内の既存のカードはそのまま使えますが、新しいカードは専用アプリで作成します。その後QRコードとバーコードのスキャナーもAndroidに来たので、下で挙げる機能のうちiOS専用のまま残っているのは3Dスキャナー、Room Scanner、書類スキャナーだけです。
 

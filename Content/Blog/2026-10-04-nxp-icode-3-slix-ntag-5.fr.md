@@ -4,8 +4,8 @@ title: "ICODE 3, SLIX, ICODE DNA et NTAG 5 fonctionnent désormais dans NFC.cool
 date: "2026-10-04"
 tags: ["announcements", "nfc-tags", "iphone"]
 summary: "NFC.cool Tools 7.1.0 parle désormais le NXP ICODE : l'app lit, vérifie et gère les tags ICODE 3, la famille SLIX, ICODE DNA et NTAG 5 sur iPhone, ainsi que sur iPad et Mac avec un lecteur externe. Voici ce que savent faire ces puces des bibliothèques et des magasins, et la bizarrerie d'iOS qui a bien failli me faire croire que mon propre code était cassé."
-image: "/assets/images/Blog/nxp-icode-3-slix-ntag-5.webp"
-imageAlt: "Un livre de bibliothèque avec une étiquette RFID collée à l'intérieur de la couverture, à côté d'un iPhone affichant les détails d'un tag NFC"
+image: "/assets/images/Blog/covers/nxp-icode-3-slix-ntag-5.webp"
+imageAlt: "Un livre de bibliothèque ouvert avec une étiquette NFC à l'intérieur de la couverture, à côté d'un iPhone affichant les détails de sa puce ICODE 3"
 author: "Nicolo Stanciu"
 metaTitle: "Tags NXP ICODE 3 et SLIX sur iPhone : lire et gérer"
 metaDescription: "NFC.cool lit et gère désormais les tags NXP ICODE 3, SLIX, SLIX2, ICODE DNA et NTAG 5 sur iPhone : mots de passe, compteur de lectures, antivol, mode privé et plus."

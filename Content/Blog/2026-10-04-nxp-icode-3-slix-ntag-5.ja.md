@@ -4,8 +4,8 @@ title: "iPhoneのNFC.coolがICODE 3、SLIX、ICODE DNA、NTAG 5に対応しま�
 date: "2026-10-04"
 tags: ["announcements", "nfc-tags", "iphone"]
 summary: "NFC.cool Tools 7.1.0がNXPのICODEに対応しました。ICODE 3、SLIXファミリー、ICODE DNA、NTAG 5のタグを、iPhoneで、そして外付けリーダーがあればiPadやMacでも、読み取り、検証し、管理できます。図書館やお店で使われているこれらのチップに何ができるのか、そして自分のコードが壊れているのかと思いかけたiOSのクセについてお話しします。"
-image: "/assets/images/Blog/nxp-icode-3-slix-ntag-5.webp"
-imageAlt: "表紙の内側にRFIDラベルが貼られた図書館の本と、NFCタグの詳細を表示しているiPhone"
+image: "/assets/images/Blog/covers/nxp-icode-3-slix-ntag-5.webp"
+imageAlt: "表紙の内側にNFCラベルを貼った図書館の本と、そのICODE 3チップの詳細を表示したiPhone"
 author: "Nicolo Stanciu"
 metaTitle: "NXP ICODE 3とSLIXタグをiPhoneで読み取り・管理"
 metaDescription: "NFC.coolがNXPのICODE 3、SLIX、SLIX2、ICODE DNA、NTAG 5タグの読み取りと管理に対応。iPhoneでパスワード、タップカウンター、盗難防止フラグ、プライバシーモードなどを扱えます。"

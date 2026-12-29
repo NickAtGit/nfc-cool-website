@@ -4,8 +4,8 @@ title: "iPhone과 Android용 NFC 알람: 태그를 스캔해야 꺼지는 알람
 date: "2026-09-24"
 tags: ["iphone", "android", "nfc-tags"]
 summary: "밤늦게까지 코딩하다 보니 매번 다시 알림 버튼에 졌어요. 그래서 NFC.cool Tools에 NFC 알람을 넣었어요. 집 안에 붙인 NFC 태그를 차례로 찾아가 스캔해야만 조용해지는 iPhone과 Android용 알람이에요. 어떻게 작동하는지, 그리고 Apple이 모든 알람에 붙이는 중단 버튼을 어떻게 피해 갔는지 이야기할게요."
-image: "/assets/images/Blog/nfc-alarm-clock.webp"
-imageAlt: "3개 중 2개를 스캔한 알람 링이 뜬 iPhone과 NFC 스티커가 붙은 커피 머신, 그리고 복도 선반을 지나 침대까지 점선으로 이어진 NFC 태그"
+image: "/assets/images/Blog/covers/nfc-alarm-clock.webp"
+imageAlt: "다음 NFC 태그를 기다리는 알람을 띄운 iPhone과 옆면에 NFC 태그를 붙인 커피 머신"
 author: "Nicolo Stanciu"
 metaTitle: "iPhone과 Android용 NFC 알람: 태그를 스캔해야 꺼져요"
 metaDescription: "NFC 태그를 순서대로 스캔해야만 꺼지는 iPhone과 Android용 알람. AlarmKit으로 NFC 알람을 만든 과정과 잠금 화면 중단 버튼을 피해 간 방법."

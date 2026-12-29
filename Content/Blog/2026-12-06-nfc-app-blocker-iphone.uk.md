@@ -4,8 +4,8 @@ title: "Я заблокував соцмережі, і відмикає їх т�
 date: "2026-12-06"
 tags: ["iphone", "nfc-tags", "announcements"]
 summary: "NFC-блокувальник програм у NFC.cool Tools ховає вибрані застосунки за екраном блокування Екранного часу Apple, і відмикає їх тільки сканування твоєї NFC-мітки. Моя лежить у гаражі. Розповідаю, як це працює і як налаштувати все на iPhone."
-image: "/assets/images/Blog/nfc-app-blocker-iphone.webp"
-imageAlt: "iPhone з екраном блокування заблокованої соцмережі поруч із NFC-міткою на полиці в гаражі"
+image: "/assets/images/Blog/covers/nfc-app-blocker-iphone.webp"
+imageAlt: "Латунний навісний замок і NFC-мітка поруч з iPhone, на якому соцмережі заблоковано"
 author: "Nicolo Stanciu"
 metaTitle: "NFC-блокувальник програм для iPhone: будь-яка мітка як ключ"
 metaDescription: "Заблокуй соцмережі та інші застосунки, що відволікають, на iPhone, доки не відскануєш NFC-мітку. Підійде будь-яка мітка, налаштування займає хвилину, а NFC.cool не бачить твоїх застосунків."

@@ -5,8 +5,8 @@ date: "2026-05-03"
 tags: ["nfc-tags", "privacy"]
 summary: "Epoksi kaplı NFC tag'lerde 256 bit AES. Kağıt yedekler yanar. Bulut yedekler çöker. NFC tag'ler çökmez."
 metaDescription: "NFC Safe sırlarını (kurtarma ifadeleri, parolalar, kurtarma kodları) 256 bit AES ile NFC tag'e şifreler. Bulut yok, hesap yok, yalnızca tag ve parolan."
-image: "/assets/images/Blog/nfc-safe-encrypted-secrets.webp"
-imageAlt: "Şifreli NFC sırlarını temsil eden telefon, NFC kartı, kalkan ve kilit"
+image: "/assets/images/Blog/covers/nfc-safe-encrypted-secrets.webp"
+imageAlt: "Önüne NFC tag yaslanmış çelik kasa ve yanında gizli mesajı şifreleyen iPhone"
 author: "Nicolo Stanciu"
 ---
 

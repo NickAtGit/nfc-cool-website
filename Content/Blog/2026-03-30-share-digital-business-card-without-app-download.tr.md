@@ -5,8 +5,8 @@ date: 2026-03-30
 lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "Dijital kartvizitin, onu alan kişi için anında çalışmalı: indirme yok, sürtünme yok. App Clip'lerin ve anında açılan web profillerinin bunu nasıl sağladığı burada."
-image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
-imageAlt: "Uygulama indirmeden dijital kartvizit paylaşan iki telefon"
+image: "/assets/images/Blog/covers/share-digital-business-card-without-app-download.webp"
+imageAlt: "İki iPhone: birinde sarı Try Me rozetli QR kod, diğerinde o kodun açtığı dijital kartvizit"
 metaTitle: "Dijital kartvizitini kimseye uygulama indirtmeden paylaş"
 metaDescription: "Kimse yalnızca iletişim bilgini görmek için uygulama kurmak istemez. NFC.cool'un iOS'ta App Clip'leri, Android'de anında web profillerini nasıl kullandığını öğren."
 ogTitle: "Uygulama indirmeden dijital kartvizit"

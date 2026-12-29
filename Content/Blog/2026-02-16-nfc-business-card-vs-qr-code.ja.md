@@ -5,8 +5,8 @@ date: 2026-02-16
 lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "NFCタップとQRコードスキャン - 連絡先を共有するのに最適な方法はどちらでしょうか？スピード、互換性、コスト、実際の使用シーンを比較して、あなたに合った方法を見つけましょう。"
-image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
-imageAlt: "スマートフォンとチェックマークで示すNFC名刺とQRコードスキャンの比較"
+image: "/assets/images/Blog/covers/nfc-business-card-vs-qr-code.webp"
+imageAlt: "黒いNFC名刺と、黄色いTry Meバッジ付きのQRコードを表示したiPhone"
 metaTitle: "NFCデジタル名刺 vs QRコード：どちらが優れている？（2026年比較）"
 metaDescription: "NFCデジタル名刺とQRコードを、スピード、互換性、コスト、実際の使用シーンで比較します。連絡先を共有するならどちらが最適なのか、ベストな答えが「両方使う」かもしれない理由まで、2026年のネットワーキングに合わせて解説します。"
 ogTitle: "NFCデジタル名刺 vs QRコード：どちらが優れている？"

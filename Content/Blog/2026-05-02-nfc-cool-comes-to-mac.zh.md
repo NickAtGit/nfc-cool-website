@@ -4,8 +4,8 @@ title: "NFC.cool 登陆 Mac：你的整个扫描库，出现在每一块屏幕�
 date: 2026-05-02
 tags: ["announcements", "iphone", "qr-codes"]
 summary: "NFC.cool 的 iOS 和 iPadOS App 现已兼容 Mac。浏览你扫描过的 NFC 标签、二维码、条形码、文档、3D 模型和房间扫描，全部通过 iCloud 同步。另外：把你的 Mac 摄像头当作二维码和条形码扫描器来用。"
-image: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
-imageAlt: "Mac 和 iPhone 展示 NFC.cool App 的 NFC 与二维码工作流面板"
+image: "/assets/images/Blog/covers/nfc-cool-comes-to-mac.webp"
+imageAlt: "一台打开 NFC.cool 并连接 USB NFC 读卡器的 MacBook，旁边的 iPhone 显示着相同的 NFC 消息"
 metaTitle: "NFC.cool 现已在 Mac 上运行：你的 NFC 库覆盖每一台设备"
 metaDescription: "NFC.cool App 现已兼容 Mac。浏览你扫描过的 NFC 标签、二维码、条形码、文档、3D 模型和房间扫描，全部通过 iCloud 同步。另外：把你的 Mac 摄像头当作二维码和条形码扫描器来用。"
 ogTitle: "NFC.cool 登陆 Mac"

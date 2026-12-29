@@ -5,8 +5,8 @@ date: 2026-02-16
 lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "Дотик NFC чи сканування QR-коду: який спосіб поділитися контактами кращий? Розбираю швидкість, сумісність, ціну і живі сценарії, щоб вибір став очевидним."
-image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
-imageAlt: "Порівняння NFC-картки і сканування QR-коду з телефонами й галочками"
+image: "/assets/images/Blog/covers/nfc-business-card-vs-qr-code.webp"
+imageAlt: "Чорна NFC-візитка поруч з iPhone, на якому QR-код із жовтим значком Try Me"
 metaTitle: "NFC-візитівка чи QR-код: що краще? Порівняння 2026 року"
 metaDescription: "NFC-візитівка проти QR-коду: порівнюю швидкість, сумісність, ціну і поведінку в реальних умовах. Дізнайся, який спосіб виграє для ділових знайомств у 2026 році."
 ogTitle: "NFC-візитівка чи QR-код: що краще?"

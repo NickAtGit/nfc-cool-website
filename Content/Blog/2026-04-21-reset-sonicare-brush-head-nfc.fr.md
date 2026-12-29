@@ -4,8 +4,8 @@ title: "Comment vérifier et réinitialiser le compteur de tête de brosse Phili
 date: 2026-04-21
 tags: ["nfc-tags", "guides", "automation"]
 summary: "Votre brosse à dents Sonicare cache une puce NFC dans chaque tête de brosse, qui décompte jusqu'à ce que vous en rachetiez une. Voici ce qu'elle mesure réellement, et comment vérifier votre utilisation ou réinitialiser le compteur avec NFC.cool Tools."
-image: "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp"
-imageAlt: "Le tag NFC d'une tête de brosse à dents électrique en cours de réinitialisation avec un téléphone"
+image: "/assets/images/Blog/covers/reset-sonicare-brush-head-nfc.webp"
+imageAlt: "Une brosse à dents électrique et sa tête à côté d'un iPhone affichant l'usure et un bouton de réinitialisation"
 metaTitle: "Vérifier et réinitialiser le compteur de tête de brosse Philips Sonicare avec le NFC (2026)"
 metaDescription: "La tête de brosse de votre Sonicare contient une puce NFC qui mesure depuis combien de temps vous vous brossez les dents. Voyez combien de vie il lui reste et réinitialisez le compteur avec NFC.cool Tools."
 ogTitle: "Comment vérifier et réinitialiser le compteur de votre tête de brosse Sonicare"

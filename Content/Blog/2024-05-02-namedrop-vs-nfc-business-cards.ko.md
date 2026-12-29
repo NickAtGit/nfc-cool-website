@@ -6,8 +6,8 @@ tags: ["business-cards", "iphone", "networking"]
 summary: "NameDrop은 멋지지만 iOS에서만 돼요. 본격적인 네트워킹에서 NFC 명함이 여전히 크로스 플랫폼 승자인 이유를 정리했어요."
 metaDescription: "NameDrop은 멋지지만 iPhone끼리만 돼요. Android와 웹, 그 밖의 모든 사람에게 닿는 NFC 명함이 네트워킹에서 여전히 이기는 이유예요."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/namedrop.webp"
-imageAlt: "NFC 명함 옆에서 연락처를 주고받는 iPhone 두 대"
+image: "/assets/images/Blog/covers/namedrop-vs-nfc-business-cards.webp"
+imageAlt: "서로 다른 디지털 명함을 보여 주는 iPhone 2대와 그 사이의 흰색 NFC 태그"
 ---
 
 iOS 17에 NameDrop이 나왔을 때 몇몇 분이 저에게 똑같은 질문을 했어요. 이제 NFC 명함은 끝난 거냐고요. 디지털 명함 앱을 만드는 사람에게 던질 만한 질문이었고, 저도 싫지 않았어요. NameDrop은 정말 잘 만든 기능이거든요.

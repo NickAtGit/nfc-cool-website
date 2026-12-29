@@ -4,8 +4,8 @@ title: "Ich habe meine Social-Media-Apps hinter einem NFC-Tag in der Garage wegg
 date: "2026-12-06"
 tags: ["iphone", "nfc-tags", "announcements"]
 summary: "Der NFC-App-Blocker in NFC.cool Tools sperrt die Apps deiner Wahl hinter die Sperrseite von Apples Bildschirmzeit, und nur ein Scan deines NFC-Tags gibt sie wieder frei. Meiner liegt in der Garage. Hier erkläre ich, wie das funktioniert und wie du es auf deinem iPhone einrichtest."
-image: "/assets/images/Blog/nfc-app-blocker-iphone.webp"
-imageAlt: "Ein iPhone zeigt die Sperrseite einer gesperrten Social-Media-App, daneben ein NFC-Tag auf einem Regal in der Garage"
+image: "/assets/images/Blog/covers/nfc-app-blocker-iphone.webp"
+imageAlt: "Ein Vorhängeschloss aus Messing und ein NFC-Tag neben einem iPhone, auf dem Social Media gesperrt ist"
 author: "Nicolo Stanciu"
 metaTitle: "NFC-App-Blocker fürs iPhone: Apps mit jedem NFC-Tag sperren"
 metaDescription: "Sperre Social-Media-Apps und andere Ablenkungen auf dem iPhone, bis du einen NFC-Tag scannst. Jeder Tag geht, die Einrichtung dauert eine Minute, und NFC.cool sieht deine Apps nie."

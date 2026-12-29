@@ -4,8 +4,8 @@ title: "Mengapa tag NFC vCard tidak berfungsi di iPhone (dan apa yang sebenarnya
 date: 2026-04-16
 tags: ["nfc-tags", "business-cards", "guides", "iphone"]
 summary: "Kartu nama NFC vCard Anda berfungsi di Android tapi tidak di iPhone? Inilah alasan iOS mengabaikan data vCard - dan solusi sederhana yang berfungsi di setiap ponsel."
-image: "/assets/images/Blog/vcard-nfc-iphone-not-working.webp"
-imageAlt: "iPhone memecahkan masalah kartu nama NFC vCard dengan langkah-langkah perbaikan"
+image: "/assets/images/Blog/covers/vcard-nfc-iphone-not-working.webp"
+imageAlt: "Kartu NFC biru dan tag NFC putih di samping iPhone yang menampilkan kartu nama digital"
 metaTitle: "Mengapa tag NFC vCard tidak berfungsi di iPhone | NFC.cool"
 metaDescription: "Kartu nama NFC vCard Anda berfungsi di Android tapi tidak di iPhone? Inilah alasan iOS mengabaikan data vCard - dan solusi sederhana yang berfungsi di setiap ponsel."
 ogTitle: "Mengapa tag NFC vCard tidak berfungsi di iPhone"

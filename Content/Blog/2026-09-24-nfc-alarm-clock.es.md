@@ -4,8 +4,8 @@ title: "Despertador NFC para iPhone y Android: escanea tus etiquetas para apagar
 date: "2026-09-24"
 tags: ["iphone", "android", "nfc-tags"]
 summary: "Las noches programando hasta tarde siempre acababan perdiendo contra el botón de posponer, así que metí Alarma NFC en NFC.cool Tools: una alarma para iPhone y Android que no se calla hasta que recorres un camino de etiquetas NFC por tu casa. Te cuento cómo funciona y cómo me las apañé con el botón Detener que Apple pone en todas las alarmas."
-image: "/assets/images/Blog/nfc-alarm-clock.webp"
-imageAlt: "Un iPhone con el anillo de escaneo de una alarma en 2 de 3 junto a una cafetera con una pegatina NFC, y un rastro punteado de etiquetas NFC que vuelve por una estantería del pasillo hasta la cama"
+image: "/assets/images/Blog/covers/nfc-alarm-clock.webp"
+imageAlt: "Un iPhone con una alarma que espera la siguiente etiqueta NFC, junto a una cafetera con una etiqueta NFC en el lateral"
 author: "Nicolo Stanciu"
 metaTitle: "Despertador NFC para iPhone y Android: escanea para apagarlo"
 metaDescription: "Una alarma para iPhone y Android que solo se apaga cuando escaneas tus etiquetas NFC en orden. Cómo hice Alarma NFC con AlarmKit y cómo esquiva el botón Detener."

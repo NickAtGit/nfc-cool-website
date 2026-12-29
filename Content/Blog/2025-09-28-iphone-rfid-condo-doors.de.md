@@ -5,8 +5,8 @@ date: "2025-09-28"
 tags: ["nfc-tags", "automation", "iphone"]
 summary: "Eine der häufigsten Fragen in meinem Posteingang, ehrlich beantwortet: Dein iPhone kann per NFC nicht mit der RFID-Schlüsselkarte deiner Wohnanlage reden - und Apple will das genau so."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/iphone-rfid-doors.webp"
-imageAlt: "Ein iPhone vor dem RFID-Lesegerät an der Haustür einer Wohnanlage"
+image: "/assets/images/Blog/covers/iphone-rfid-condo-doors.webp"
+imageAlt: "Eine Wohnungstür mit einem Wandleser, der ein rotes Schloss anzeigt, daneben ein iPhone mit traurigem Gesicht"
 ---
 
 Ich baue seit Jahren an NFC.cool, einer App zum Lesen und Schreiben von NFC-Tags, und eine Frage landet häufiger in meinem Posteingang als fast jede andere: „Warum öffnet mein iPhone die Haustür nicht?“ Da hält jemand ganz selbstverständlich sein Handy an das Lesegerät am Hauseingang, wartet auf den kleinen Zaubermoment - und bekommt stattdessen nur das kalte, gleichgültige Schweigen einer verschlossenen Tür.

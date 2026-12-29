@@ -4,8 +4,8 @@ title: "Чому NFC-мітки з vCard не працюють на iPhone (і �
 date: 2026-04-16
 tags: ["nfc-tags", "business-cards", "guides", "iphone"]
 summary: "NFC-візитівка з vCard читається на Android, але не на iPhone? Ось чому iOS мовчки пропускає дані vCard і яке просте рішення працює на будь-якому телефоні."
-image: "/assets/images/Blog/vcard-nfc-iphone-not-working.webp"
-imageAlt: "iPhone і NFC-візитівка з vCard: розбір проблеми та кроки до виправлення"
+image: "/assets/images/Blog/covers/vcard-nfc-iphone-not-working.webp"
+imageAlt: "Синя NFC-картка і біла NFC-мітка поруч з iPhone, на якому відкрито цифрову візитку"
 metaTitle: "Чому NFC-мітки з vCard не працюють на iPhone | NFC.cool"
 metaDescription: "NFC-візитівка з vCard читається на Android, але не на iPhone? Ось чому iOS мовчки пропускає дані vCard на мітці і яке просте рішення працює на будь-якому телефоні."
 ogTitle: "Чому NFC-мітки з vCard не працюють на iPhone"

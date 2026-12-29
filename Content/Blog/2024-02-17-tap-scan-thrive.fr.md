@@ -8,7 +8,8 @@ metaTitle: "Ce qu'un QR code peut transporter : bien au-delà des URL"
 metaDescription: "Un QR code peut encoder des identifiants Wi-Fi, des contacts, des événements d'agenda, des lieux et plus encore - pas seulement des URL. Un guide concret de chaque type de contenu QR et du moment où l'utiliser."
 ogTitle: "Approcher, scanner, prospérer : ce qu'un QR code peut transporter au-delà d'une URL"
 ogDescription: "Un QR code peut encoder du Wi-Fi, des contacts, des agendas, des lieux - pas seulement des URL."
-image: "/assets/images/Blog/tap-scan-thrive.webp"
+image: "/assets/images/Blog/covers/tap-scan-thrive.webp"
+imageAlt: "Un panneau de table avec un QR code à côté d'un iPhone qui le scanne, dans un café aux étagères garnies de tasses"
 ---
 Un QR code n'est qu'un seau d'octets. Les URL sont de loin le contenu le plus courant, mais la spécification s'en moque - vous pouvez y encoder des identifiants Wi-Fi, un événement d'agenda, un point sur une carte, une fiche de contact, du texte brut, ou n'importe quel contenu personnalisé qu'une app sait décoder.
 

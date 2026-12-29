@@ -8,7 +8,8 @@ metaTitle: "NFC.cool Tools - já disponível na Google Play"
 metaDescription: "O NFC.cool Tools está na Google Play. Leia e grave tags NFC no Android: URLs, vCards, Wi-Fi, texto simples e registos MIME personalizados, tal como no iPhone."
 ogTitle: "O NFC.cool já está na Play Store"
 ogDescription: "O NFC.cool Tools já está disponível na Google Play - leitura de NFC e gravação de tags no Android."
-image: "/assets/images/Blog/nfc-cool-on-play-store.webp"
+image: "/assets/images/Blog/covers/nfc-cool-on-play-store.webp"
+imageAlt: "Um telemóvel Android com a app NFC.cool aberta ao lado de um cartão NFC.cool azul e de duas tags NFC"
 ---
 > **Atualização, agosto de 2026:** a [NFC.cool Business Card](/pt/business-card/) é agora também uma app dedicada no Android - [obtenha-a no Google Play](https://play.google.com/store/apps/details?id=cool.nfc.businesscard&referrer=utm_source%3Dnfc.cool%26utm_medium%3Dblog%26utm_campaign%3Dblog-nfc-cool-on-play-store-pt). Os cartões que já existem dentro da NFC.cool Tools continuam a funcionar; os novos começam na app dedicada. Entretanto, o leitor de códigos QR e de barras também chegou ao Android, por isso, das funcionalidades abaixo, apenas a digitalização 3D, de divisões e de documentos continua exclusiva do iOS.
 

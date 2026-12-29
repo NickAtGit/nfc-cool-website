@@ -5,8 +5,8 @@ date: 2026-03-16
 lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "Votre iPhone peut faire plus que lire des tags NFC - il peut aussi les écrire. Voici un guide pas à pas pour programmer des tags NFC avec votre iPhone, du choix des bons tags à l'écriture d'URL, d'identifiants Wi-Fi, de fiches de contact et d'automatisations."
-image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
-imageAlt: "iPhone écrivant des données sur des tags NFC vierges avec des icônes de progression et de validation"
+image: "/assets/images/Blog/covers/write-nfc-tags-iphone.webp"
+imageAlt: "Un iPhone avec la liste des contenus à écrire sur un tag, à côté d'une carte NFC blanche et d'une pile de tags ronds"
 metaTitle: "Comment écrire des tags NFC avec votre iPhone : guide pas à pas (2026)"
 metaDescription: "Apprenez à écrire des tags NFC avec votre iPhone. Instructions pas à pas pour programmer des URL, du Wi-Fi, des contacts et des automatisations avec NFC.cool Tools et les Raccourcis iOS."
 ogTitle: "Comment écrire des tags NFC avec votre iPhone"

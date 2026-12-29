@@ -4,8 +4,8 @@ title: "I tag NFC spiegati: la guida completa per chi inizia"
 date: 2026-02-23
 tags: ["nfc-tags", "guides", "automation"]
 summary: "I tag NFC sono chip minuscoli e senza batteria che avviano azioni sul telefono con un semplice avvicinamento. Ecco tutto quello che serve sapere: che cosa sono, come funzionano, quali comprare e più di 15 modi concreti per usarli."
-image: "/assets/images/Blog/nfc-tags-beginners-guide.webp"
-imageAlt: "Un telefono e diversi tag NFC con le icone dei primi flussi di lavoro"
+image: "/assets/images/Blog/covers/nfc-tags-beginners-guide.webp"
+imageAlt: "Un iPhone con l'app NFC.cool aperta accanto a un adesivo NFC blu, un portachiavi verde e un tag NFC bianco"
 metaTitle: "I tag NFC spiegati: la guida completa per chi inizia (2026)"
 metaDescription: "Che cosa sono i tag NFC, come funzionano, i vari tipi (NTAG213, 215, 216) e più di 15 usi concreti, dalla casa intelligente ai biglietti da visita digitali."
 ogTitle: "I tag NFC spiegati: la guida completa per chi inizia"

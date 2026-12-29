@@ -4,8 +4,8 @@ title: "EU 디지털 제품 여권: 2026년에 꼭 알아야 할 것"
 date: 2026-02-09
 tags: ["nfc-tags", "automation"]
 summary: "EU 디지털 제품 여권이 시작됐어요. 배터리는 이미 대상이고, 섬유와 전자제품이 그 뒤를 이어요. DPP가 기업과 소비자에게 어떤 의미인지, 그리고 왜 NFC가 그 중심에 있는지 정리했어요."
-image: "/assets/images/Blog/eu-digital-product-passport-2026.webp"
-imageAlt: "NFC 태그가 붙은 제품 포장을 휴대폰으로 읽어 디지털 제품 여권을 여는 모습"
+image: "/assets/images/Blog/covers/eu-digital-product-passport-2026.webp"
+imageAlt: "NFC 행택이 달린 파란색 울 재킷과 그 디지털 제품 여권을 보여 주는 iPhone"
 metaTitle: "EU 디지털 제품 여권 2026: 개념, 적용 대상, NFC의 역할"
 metaDescription: "2026년 EU 디지털 제품 여권(DPP) 총정리: 의무화 일정, 필수 데이터, NFC와 QR 접근 방식, 기업이 지금 준비할 일."
 ogTitle: "EU 디지털 제품 여권: 2026년에 꼭 알아야 할 것"

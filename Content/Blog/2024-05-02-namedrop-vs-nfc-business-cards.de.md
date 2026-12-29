@@ -6,8 +6,8 @@ tags: ["business-cards", "iphone", "networking"]
 summary: "NameDrop ist wirklich schön gemacht, funktioniert aber nur zwischen iPhones. Warum ich fürs Networking trotzdem bei der NFC-Visitenkarte bleibe: Sie erreicht jedes Handy."
 metaDescription: "NameDrop ist schön gemacht, funktioniert aber nur von iPhone zu iPhone. Warum NFC-Visitenkarten beim Networking trotzdem die bessere Wahl sind: Sie erreichen auch Android."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/namedrop.webp"
-imageAlt: "Zwei iPhones tauschen Kontaktdaten aus, daneben liegt eine NFC-Visitenkarte"
+image: "/assets/images/Blog/covers/namedrop-vs-nfc-business-cards.webp"
+imageAlt: "Zwei iPhones nebeneinander mit unterschiedlichen digitalen Visitenkarten, dazwischen ein weißer NFC-Tag"
 ---
 
 Als NameDrop mit iOS 17 kam, haben mich gleich mehrere Leute dasselbe gefragt: Braucht jetzt überhaupt noch jemand eine NFC-Visitenkarte? Ich entwickle selbst eine App für digitale Visitenkarten, die Frage war also durchaus berechtigt. Übel genommen habe ich sie niemandem, denn NameDrop ist wirklich schön gemacht.

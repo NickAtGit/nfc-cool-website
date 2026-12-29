@@ -8,7 +8,8 @@ metaTitle: "QR 코드에 담을 수 있는 것: URL 그 너머"
 metaDescription: "QR 코드에는 URL 말고도 Wi-Fi 정보, 연락처, 캘린더 일정, 위치를 담을 수 있어요. 데이터 종류별로 언제 쓰면 좋은지 정리한 실전 가이드예요."
 ogTitle: "URL만이 아니에요: QR 코드에 담을 수 있는 것들"
 ogDescription: "QR 코드에는 URL 말고도 Wi-Fi, 연락처, 캘린더, 위치를 담을 수 있어요."
-image: "/assets/images/Blog/tap-scan-thrive.webp"
+image: "/assets/images/Blog/covers/tap-scan-thrive.webp"
+imageAlt: "컵이 놓인 선반이 있는 카페에서 탁자 위 QR 코드를 스캔하는 iPhone"
 ---
 QR 코드는 결국 바이트를 담는 그릇이에요. 가장 흔히 담는 건 단연 URL이지만, 규격은 무엇을 담든 신경 쓰지 않아요. Wi-Fi 정보, 캘린더 일정, 지도 위치, 연락처 카드, 일반 텍스트는 물론, 앱이 해석할 줄 아는 사용자 지정 데이터까지 다 들어가요.
 

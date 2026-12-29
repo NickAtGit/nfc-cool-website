@@ -6,8 +6,8 @@ tags: ["nfc-tags", "guides", "iphone"]
 summary: "Type 1からType 5まで、誰が作っているのか、そしてなぜiPhone向けのプロジェクトにはNTAGシリーズ（Type 2）が一番無難なのかを解説します。"
 metaDescription: "NFCタグの種類を整理して解説します。Type 1からType 5までの違い、それぞれのチップのメーカー、そしてNTAGシリーズ（Type 2）がiPhoneのタグ用途で最も無難で、対応の幅も広い選択肢である理由がわかります。"
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/nfc-tag-types.webp"
-imageAlt: "iPhoneの隣に並べられた各種NFCタグ"
+image: "/assets/images/Blog/covers/nfc-tag-types-for-iphones.webp"
+imageAlt: "白い段に並んだ7種類のNFCタグ。カード、キーホルダー、丸いステッカー、コイルが見えるタグ、リストバンド"
 ---
 
 NFCタグは、スマートフォンなどのNFC対応デバイスで読み取れる情報を格納する小さな集積回路です。ただ、もっと早く知っておきたかったことがあります。それは、すべてのNFCタグが同じではない、ということです。メーカーごとにさまざまな種類があり、それぞれにクセがあります。だからこそ、iPhone向けに適切なタグを選ぶのは意外と面倒なのです。

@@ -6,8 +6,8 @@ tags: ["business-cards", "iphone", "networking"]
 summary: "NameDrop зроблено красиво, але працює він тільки на iOS. Чому NFC-візитівки й далі виграють там, де знайомства щось важать."
 metaDescription: "NameDrop зроблено красиво, але працює він тільки між двома iPhone. Чому NFC-візитівки й далі виграють на серйозних знайомствах: вони дістають і до Android, і до вебу, і до всіх інших."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/namedrop.webp"
-imageAlt: "Два iPhone обмінюються контактами поруч з NFC-візитівкою"
+image: "/assets/images/Blog/covers/namedrop-vs-nfc-business-cards.webp"
+imageAlt: "Два iPhone поруч із різними цифровими візитками, між ними біла NFC-мітка"
 ---
 
 Коли в iOS 17 з'явився NameDrop, кілька людей запитали мене про одне й те саме: чи не вбиває він NFC-візитівку? Я роблю застосунок цифрової візитівки, тож питання цілком доречне саме до мене, і я нічого не мав проти, бо NameDrop справді гарний.

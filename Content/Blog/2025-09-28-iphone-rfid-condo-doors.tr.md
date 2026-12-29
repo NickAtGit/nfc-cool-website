@@ -5,8 +5,8 @@ date: "2025-09-28"
 tags: ["nfc-tags", "automation", "iphone"]
 summary: "Gelen kutumdaki en sık sorulardan birinin dürüst yanıtı: iPhone'unun NFC'si sitenin RFID kartıyla konuşamıyor ve Apple bunu bilerek böyle yapıyor."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/iphone-rfid-doors.webp"
-imageAlt: "Yalnızca RFID okuyan site kapısıyla karşılaşan bir iPhone"
+image: "/assets/images/Blog/covers/iphone-rfid-condo-doors.webp"
+imageAlt: "Kırmızı kilit gösteren duvar okuyuculu daire kapısı ve yanında üzgün yüz gösteren iPhone"
 ---
 
 Yıllardır NFC tag okuyup yazan bir uygulama olan NFC.cool'u geliştiriyorum ve gelen kutuma neredeyse hepsinden çok düşen tek bir soru var: "iPhone'um neden site kapımı açmıyor?" Kişi telefonunu binanın giriş okuyucusuna kendinden emin biçimde dayıyor, sihrin gerçekleşmesini bekliyor ve karşılığında kilitli kapının soğuk, kayıtsız sessizliğini alıyor.

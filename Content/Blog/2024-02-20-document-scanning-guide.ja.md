@@ -8,7 +8,8 @@ metaTitle: "NFC.cool Toolsでのドキュメントスキャン - 実践ガイド
 metaDescription: "NFC.cool Toolsでドキュメントをスキャンする実践ガイドです。シャープに撮るための照明とコーナー検出のコツ、後処理が重要な理由、OCRで検索可能なテキストにする方法、検索可能なPDFへの書き出しまでを順に解説します。"
 ogTitle: "ポケットで使えるドキュメントスキャン - NFC.cool Tools実践ガイド"
 ogDescription: "NFC.cool Toolsでドキュメントをスキャン、OCRを実行、検索可能なPDFにエクスポートする方法。"
-image: "/assets/images/Blog/document-scanning-guide.webp"
+image: "/assets/images/Blog/covers/document-scanning-guide.webp"
+imageAlt: "木のテーブルに置かれた署名入りの書類と、そのページの端を検出しているiPhone"
 ---
 最新のiPhoneは、カメラと処理性能が十分にあるので「ドキュメントをスキャンする」のはもはやプリンターの機能ではなく、タップの操作です。NFC.cool ToolsのドキュメントスキャナーはAppleのVisionフレームワーク上に構築されており、高速な撮影、自動エッジ検出、完全オンデバイスのOCRが手に入ります。
 

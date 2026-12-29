@@ -4,8 +4,8 @@ title: "Comment écrire des tags NFC par lots depuis un tableur"
 date: 2026-09-05
 tags: ["guides", "nfc-tags", "iphone"]
 summary: "Je distribue des codes promo App Store sur des tags NFC dans les conférences et les meetups, plusieurs centaines à ce jour. Voici comment je les écris, et la méthode vaut pour n'importe quelle liste : on la prépare dans un tableur, on exporte un CSV, on envoie le fichier sur le téléphone et NFC.cool Tools écrit les tags l'un après l'autre."
-image: "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp"
-imageAlt: "Un iPhone affichant un fichier tableur, en train d'écrire ses lignes sur une rangée de tags NFC"
+image: "/assets/images/Blog/covers/batch-write-nfc-tags-csv.webp"
+imageAlt: "Neuf tags NFC colorés sur des marches blanches à côté d'un iPhone prêt à les écrire en une seule série"
 author: "Nicolo Stanciu"
 metaTitle: "Écrire des tags NFC par lots depuis un CSV sur iPhone et Android"
 metaDescription: "Des centaines de tags NFC depuis un seul tableur : préparez la liste, exportez un CSV, envoyez-le sur votre téléphone et laissez NFC.cool Tools écrire tag après tag."

@@ -4,8 +4,8 @@ title: "iOSショートカットでNFCタップカウンターのデータを取
 date: "2026-05-22"
 tags: ["nfc-tags", "automation", "iphone"]
 summary: "NFCタップカウンターのタグIDとカウントを取り出す、すぐ使えるiOSショートカットを2つ用意しました - 再利用できるパーサーと、それを使うタグアラートのデモです。"
-image: "/assets/images/Blog/ios-shortcuts-nfc-tap-counter.webp"
-imageAlt: "NFCステッカーをタップしたあと、タグIDとスキャン回数を表示するアラートが出ているiPhone"
+image: "/assets/images/Blog/covers/ios-shortcuts-nfc-tap-counter.webp"
+imageAlt: "NFCタップカウンターの設定を開いたiPhoneと、ショートカットのマーク、白いNFCタグ"
 author: "Nicolo Stanciu"
 metaTitle: "iOSショートカットでNFCタップカウンターのデータを取り出す"
 metaDescription: "NFCタップカウンターのペイロードからタグIDとスキャン回数を取り出す、再利用可能なiOSショートカットと、それを使ったタグアラートのデモを用意しました。iCloudリンクから入れてすぐ使えるので、自分のショートカットにも組み込めます。"

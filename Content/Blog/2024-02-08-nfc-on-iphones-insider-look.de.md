@@ -8,7 +8,8 @@ metaTitle: "NFC auf dem iPhone erklärt: Ein Blick hinter die Kulissen"
 metaDescription: "So funktioniert NFC auf dem iPhone: das Protokoll, das Secure Element hinter Apple Pay, Tag-Lesen mit Core NFC und warum kurze Reichweite ein Sicherheitsfeature ist."
 ogTitle: "NFC auf dem iPhone: Ein Blick hinter die Kulissen"
 ogDescription: "Wie NFC auf dem iPhone wirklich funktioniert - Protokoll, Secure Element, Core NFC und die iOS-Geschichte."
-image: "/assets/images/Blog/nfc-on-iphones-insider-look.webp"
+image: "/assets/images/Blog/covers/nfc-on-iphones-insider-look.webp"
+imageAlt: "Ein geöffnetes iPhone mit leuchtender NFC-Spule an der Oberkante, daneben ein iPhone mit einem Kontakt, der von einem Tag gelesen wurde"
 ---
 Viel von der Technik, die wir jeden Tag benutzen, fällt gar nicht mehr auf. Wir halten das Handy irgendwo dran, um zu bezahlen, zu entsperren, zu scannen oder etwas zu teilen - und denken keine Sekunde an das Protokoll darunter. NFC gehört zu dieser stillen Infrastruktur, und nach Jahren Arbeit an NFC.cool, meiner App zum Lesen und Schreiben von NFC-Tags, habe ich mehr Zeit in diesem Maschinenraum verbracht, als die meisten Menschen je verbringen werden. Hier zeige ich dir, wie das auf deinem iPhone wirklich abläuft - so, wie ich es einem neugierigen Freund erklären würde.
 

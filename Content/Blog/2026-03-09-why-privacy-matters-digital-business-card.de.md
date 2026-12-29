@@ -5,8 +5,8 @@ date: 2026-03-09
 lastModified: "2026-11-05"
 tags: ["business-cards", "privacy"]
 summary: "Auf deiner digitalen Visitenkarte stehen dein Name, deine E-Mail-Adresse, deine Telefonnummer und mehr - und trotzdem machen sich die wenigsten Gedanken darüber, wo diese Daten eigentlich landen. Warum Datenschutz dein wichtigstes Kriterium sein sollte."
-image: "/assets/images/Blog/why-privacy-matters-digital-business-card.webp"
-imageAlt: "Digitale Visitenkarte, umgeben von Datenschutz-Symbolen, einem Schild und NFC-Motiven"
+image: "/assets/images/Blog/covers/why-privacy-matters-digital-business-card.webp"
+imageAlt: "Ein iPhone mit den Privatsphäre-Einstellungen einer digitalen Visitenkarte neben einem Vorhängeschloss aus Messing"
 metaTitle: "Datenschutz bei digitalen Visitenkarten (Guide 2026)"
 metaDescription: "Digitale Visitenkarten verarbeiten deine persönlichsten beruflichen Daten. Welche Risiken es gibt, worauf du achten solltest und wie du deine Kontakte schützt."
 ogTitle: "Warum Datenschutz bei deiner digitalen Visitenkarte so wichtig ist"

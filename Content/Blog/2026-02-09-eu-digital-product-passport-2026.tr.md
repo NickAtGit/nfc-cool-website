@@ -4,8 +4,8 @@ title: "AB Dijital Ürün Pasaportu: 2026'da bilmen gerekenler"
 date: 2026-02-09
 tags: ["nfc-tags", "automation"]
 summary: "AB Dijital Ürün Pasaportu geldi. Piller çoktan kapsamda, sırada tekstil ve elektronik var. DPP'nin işletmeler ve tüketiciler için ne anlama geldiği ve NFC teknolojisinin neden tam merkezde durduğu."
-image: "/assets/images/Blog/eu-digital-product-passport-2026.webp"
-imageAlt: "NFC tag'li dijital ürün pasaportu için telefonla taranan ürün ambalajı"
+image: "/assets/images/Blog/covers/eu-digital-product-passport-2026.webp"
+imageAlt: "NFC etiketli mavi yün ceket ve yanında ceketin dijital ürün pasaportunu gösteren iPhone"
 metaTitle: "AB Dijital Ürün Pasaportu 2026 - nedir, kimi etkiliyor ve NFC'nin rolü"
 metaDescription: "AB Dijital Ürün Pasaportu (DPP) hakkında 2026'da bilmen gereken her şey: zorunlu takvimler, veri gereksinimleri, NFC ve QR erişimi ve işletmeni nasıl hazırlarsın."
 ogTitle: "AB Dijital Ürün Pasaportu: 2026'da bilmen gerekenler"

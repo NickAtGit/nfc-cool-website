@@ -4,8 +4,8 @@ title: "وسوم ICODE 3 وSLIX وICODE DNA وNTAG 5 تعمل الآن في NFC.
 date: "2026-10-04"
 tags: ["announcements", "nfc-tags", "iphone"]
 summary: "صار NFC.cool Tools 7.1.0 يتحدّث لغة NXP ICODE: يقرأ وسوم ICODE 3 وعائلة SLIX وICODE DNA وNTAG 5 ويتحقق منها ويديرها على iPhone، وعلى iPad وMac عبر قارئ خارجي. إليك ما تستطيع فعله هذه الرقائق المنتشرة في المكتبات والمتاجر، وقصة سلوك غريب في iOS كاد يقنعني بأن الخلل في الكود الذي كتبته بنفسي."
-image: "/assets/images/Blog/nxp-icode-3-slix-ntag-5.webp"
-imageAlt: "كتاب مستعار من مكتبة بداخل غلافه ملصق RFID، بجانب iPhone يعرض تفاصيل وسم NFC"
+image: "/assets/images/Blog/covers/nxp-icode-3-slix-ntag-5.webp"
+imageAlt: "كتاب مكتبة مفتوح داخل غلافه ملصق NFC، بجانب iPhone يعرض تفاصيل شريحة ICODE 3"
 author: "Nicolo Stanciu"
 metaTitle: "وسوم NXP ICODE 3 وSLIX على iPhone: قراءتها وإدارتها"
 metaDescription: "صار NFC.cool يقرأ ويدير وسوم NXP ICODE 3 وSLIX وSLIX2 وICODE DNA وNTAG 5 على iPhone: كلمات المرور، وعدّاد اللمسات، وعلَم مكافحة السرقة، ووضع الخصوصية، وغير ذلك."

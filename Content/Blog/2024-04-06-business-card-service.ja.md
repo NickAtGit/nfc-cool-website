@@ -9,7 +9,8 @@ metaTitle: "NFC.coolデジタル名刺のセットアップ方法"
 metaDescription: "NFC.coolデジタル名刺のセットアップ手順をステップごとに解説します。カードの作成、公開する項目の選択、NFCタグへの書き込み、共有まで。本格的なネットワーキングで、編集可能なURLが固定のvCard QRに勝る理由もお話しします。"
 ogTitle: "NFC.coolデジタル名刺のセットアップ"
 ogDescription: "NFC.coolデジタル名刺の構築、カスタマイズ、共有の手順を解説。"
-image: "/assets/images/Blog/business-card-service.webp"
+image: "/assets/images/Blog/covers/business-card-service.webp"
+imageAlt: "台に載った青いNFC.coolカードと、暗い色のデジタル名刺を表示したiPhone"
 ---
 紙の名刺は凍結されたアーティファクトです。あなたの肩書きが変わった瞬間、電話番号が変わった瞬間、代理店を移った瞬間に、誰かの財布の中の全ての名刺はあなたについての誤った情報になります。
 

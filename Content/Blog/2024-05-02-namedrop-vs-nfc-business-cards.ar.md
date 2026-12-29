@@ -6,8 +6,8 @@ tags: ["business-cards", "iphone", "networking"]
 summary: "NameDrop رائعة الجمال - لكنها تعمل على iOS فقط. لماذا تظلّ بطاقات NFC هي الفائز عبر المنصّات في التواصل المهني الجادّ."
 metaDescription: "NameDrop رائعة الجمال، لكنها تعمل من iPhone إلى iPhone فقط. لماذا تظلّ بطاقات NFC هي الفائز في التواصل المهني الجادّ - فهي تصل أيضًا إلى Android، والويب، وكل الآخرين."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/namedrop.webp"
-imageAlt: "هاتفا iPhone يتبادلان معلومات الاتصال بجوار بطاقة عمل NFC"
+image: "/assets/images/Blog/covers/namedrop-vs-nfc-business-cards.webp"
+imageAlt: "جهازا iPhone جنبًا إلى جنب يعرضان بطاقتي عمل رقميتين مختلفتين وبينهما وسم NFC أبيض"
 ---
 
 حين وصلت NameDrop في iOS 17، سألني بضعة أشخاص السؤال نفسه: هل يقضي هذا على بطاقة NFC؟ أنا أبني تطبيق بطاقة عمل رقمية، لذا كان سؤالًا وجيهًا أن يُطرح عليّ - ولم أمانع فيه، لأن NameDrop لطيفة حقًّا.

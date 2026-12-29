@@ -5,8 +5,8 @@ date: 2026-02-16
 lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "NFC로 갖다 댈까요, QR 코드로 스캔할까요? 연락처를 건네는 더 나은 방법을 고를 수 있게 속도, 호환성, 비용, 실제 사용 상황을 하나씩 비교했어요."
-image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
-imageAlt: "휴대폰과 체크 표시로 비교한 NFC 명함과 QR 코드 스캔"
+image: "/assets/images/Blog/covers/nfc-business-card-vs-qr-code.webp"
+imageAlt: "검은색 NFC 명함과 노란색 Try Me 배지가 붙은 QR 코드를 보여 주는 iPhone"
 metaTitle: "NFC 명함과 QR 코드, 어느 쪽이 나을까요? (2026 비교)"
 metaDescription: "NFC 명함과 QR 코드를 속도, 호환성, 비용, 실제 성능으로 비교했어요. 2026년 네트워킹에 맞는 공유 방법을 알아보세요."
 ogTitle: "NFC 명함과 QR 코드, 어느 쪽이 나을까요?"

@@ -8,7 +8,8 @@ metaTitle: "Desenhar Códigos QR com Estilo - QR Studio da NFC.cool"
 metaDescription: "Personalize códigos QR com cor, logótipos, emojis e formas - sem comprometer a leitura. Um guia prático para desenhar códigos QR à imagem da sua marca."
 ogTitle: "Desenhar códigos QR com estilo: personalização sem comprometer a leitura"
 ogDescription: "Personalize códigos QR com cor, logótipos e emojis - mantendo-os legíveis."
-image: "/assets/images/Blog/flair-qr-codes.webp"
+image: "/assets/images/Blog/covers/flair-qr-codes.webp"
+imageAlt: "Um código QR azul e dourado pintado numa tela num cavalete, ao lado de um iPhone com o editor de códigos QR"
 ---
 Os códigos QR não têm de ser simples quadrados a preto e branco. A correção de erros na especificação QR é suficientemente tolerante para que possa decorar o código com cor, logótipos e pequenas imagens, e ele continuará a ser lido de forma fiável. O **QR Studio** da NFC.cool foi construído em torno dessa ideia - um editor de códigos QR que ficam a parecer parte da sua marca em vez de uma reflexão tardia.
 

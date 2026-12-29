@@ -9,7 +9,8 @@ metaTitle: "Smart Context：デジタル名刺の記憶アップグレード"
 metaDescription: "デジタル名刺は紙の問題を解決しますが、人を忘れる問題は解決しません。NFC.cool Business Cardのネットワーキングタブなら、どこで、いつ、なぜ出会ったのかを連絡先ごとに残せます。リマインダーや予定の追加もその場でできます。"
 ogTitle: "出会った人を覚えられない。だから名刺アプリにこの機能を入れた。"
 ogDescription: "デジタル名刺になぜ連絡先情報以上が必要だったのか - そしてそれを解決するSmart Contextレイヤー。"
-image: "/assets/images/Blog/smart-context-remember-everyone.webp"
+image: "/assets/images/Blog/covers/smart-context-remember-everyone.webp"
+imageAlt: "新しい連絡先と出会ったイベントを一覧表示したiPhoneと、紙の名刺、黄色いマグカップ"
 ---
 何年もデジタル名刺ソフトウェアを作ってきて、ずっと気になっていた問題がありました：私たちは間違った半分を解いていたのです。
 

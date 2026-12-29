@@ -5,8 +5,8 @@ date: 2026-02-16
 lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "Toque NFC o escaneo de código QR - ¿cuál es la mejor forma de compartir tus datos de contacto? Analizo velocidad, compatibilidad, coste y casos de uso reales para ayudarte a decidir."
-image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
-imageAlt: "Comparación de escaneo de tarjeta NFC y código QR con móviles y marcas de verificación"
+image: "/assets/images/Blog/covers/nfc-business-card-vs-qr-code.webp"
+imageAlt: "Una tarjeta de visita NFC negra junto a un iPhone que muestra un código QR con una insignia amarilla Try Me"
 metaTitle: "Tarjeta de visita NFC vs código QR: ¿cuál es mejor? (Comparación 2026)"
 metaDescription: "Tarjeta de visita NFC vs código QR - comparo velocidad, compatibilidad, coste y rendimiento real. Descubre qué método de compartir gana para el networking en 2026."
 ogTitle: "Tarjeta de visita NFC vs código QR: ¿cuál es mejor?"

@@ -4,8 +4,8 @@ title: "Philips Sonicare fırça başlığı sayacını NFC ile nasıl görür v
 date: 2026-04-21
 tags: ["nfc-tags", "guides", "automation"]
 summary: "Sonicare diş fırçanın her başlığında, yenisini almana kadar geri sayan bir NFC çipi var. Aslında neyi tuttuğunu ve NFC.cool Tools ile kullanımını nasıl görüp sayacı nasıl sıfırlayacağını anlatıyorum."
-image: "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp"
-imageAlt: "Telefonla sıfırlanan elektrikli diş fırçası başlığı NFC tag'i"
+image: "/assets/images/Blog/covers/reset-sonicare-brush-head-nfc.webp"
+imageAlt: "Elektrikli diş fırçası ve başlığı, yanında aşınmayı ve sıfırlama düğmesini gösteren iPhone"
 metaTitle: "Philips Sonicare fırça başlığı sayacını NFC ile görme ve sıfırlama (2026)"
 metaDescription: "Sonicare fırça başlığında ne kadar süredir fırçaladığını izleyen bir NFC çipi var. Ne kadar ömür kaldığını gör ve sayacı NFC.cool Tools ile sıfırla."
 ogTitle: "Sonicare fırça başlığı sayacını nasıl görür ve sıfırlarsın"

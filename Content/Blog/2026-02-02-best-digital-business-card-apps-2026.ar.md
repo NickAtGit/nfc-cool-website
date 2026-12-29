@@ -5,8 +5,8 @@ date: 2026-02-02
 lastModified: "2026-12-02"
 tags: ["business-cards", "networking", "privacy"]
 summary: "أنا من يطوّر NFC.cool Business Card، وهذه المقارنة تقول ذلك من أول سطر. Wave وBlinq وHiHello وPopl وMobilo وV1CE وNFC.cool، مصنّفة بحسب من يشتري، بأسعار راجعتُها في ٥ نوفمبر ٢٠٢٦."
-image: "/assets/images/Blog/best-digital-business-card-apps-2026.webp"
-imageAlt: "هاتف ذكي يقارن بين خيارات تطبيقات بطاقة العمل الرقمية مع لمسات من بطاقات NFC"
+image: "/assets/images/Blog/covers/best-digital-business-card-apps-2026.webp"
+imageAlt: "ثلاثة هواتف جنبًا إلى جنب، يعرض كل منها بطاقة عمل رقمية بأسلوب مختلف"
 author: "Nicolo Stanciu"
 metaTitle: "أفضل تطبيقات بطاقة العمل الرقمية ٢٠٢٦ - مقارنة صادقة"
 metaDescription: "قارن بين Wave وBlinq وHiHello وPopl وMobilo وV1CE وNFC.cool بحسب من يشتري، مع أسعار الفرق كما راجعتُها في ٥ نوفمبر ٢٠٢٦. بقلم صانع NFC.cool."

@@ -5,8 +5,8 @@ date: 2026-03-16
 lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "iPhoneはNFCタグを読み取るだけでなく、書き込むこともできます。適切なタグの選び方から、URL、Wi-Fi認証情報、連絡先カード、オートメーションの書き込みまで、ステップバイステップで解説します。"
-image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
-imageAlt: "進捗とチェックアイコンとともに空のNFCタグへ書き込むiPhone"
+image: "/assets/images/Blog/covers/write-nfc-tags-iphone.webp"
+imageAlt: "タグに書き込める内容の一覧を表示したiPhoneと、無地の白いNFCカード、重ねた丸いタグ"
 metaTitle: "iPhoneでNFCタグに書き込む方法：ステップバイステップガイド（2026年版）"
 metaDescription: "iPhoneでNFCタグに書き込む方法をステップバイステップで解説します。適切なタグの選び方から、NFC.cool ToolsとiOSショートカットを使ってURL、Wi-Fi、連絡先、オートメーションを書き込む手順まで。特別な機器は不要です。"
 ogTitle: "iPhoneでNFCタグに書き込む方法"

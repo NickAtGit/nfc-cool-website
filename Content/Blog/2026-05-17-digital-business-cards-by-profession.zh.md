@@ -5,8 +5,8 @@ date: 2026-05-17
 lastModified: "2026-11-05"
 tags: ["business-cards", "industry", "guides"]
 summary: "纸质名片辜负了每一种职业，但它辜负每一种的方式各不相同。一份面向房地产经纪人、医疗从业者和顾问的电子名片实用指南：该分享什么、该看重什么，以及如何挑选一款 App。"
-image: "/assets/images/Blog/digital-business-cards-consultants-freelancers.webp"
-imageAlt: "一位专业人士正从手机上分享一张电子名片"
+image: "/assets/images/Blog/covers/digital-business-cards-by-profession.webp"
+imageAlt: "木桌上的三部手机，分别显示律师、电工和户外公司的数字名片"
 author: "Nicolo Stanciu"
 metaTitle: "按职业分类的电子名片：2026 指南"
 metaDescription: "纸质名片辜负每种职业的方式各不相同。这份指南写给房地产经纪人、医疗从业者和顾问：纸质名片带来的痛点、你的名片上该放些什么，以及如何挑选一款 NFC 电子名片 App，还回答了关于二维码、多张名片和费用的常见问题。"

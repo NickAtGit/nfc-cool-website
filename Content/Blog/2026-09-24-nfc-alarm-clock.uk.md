@@ -4,8 +4,8 @@ title: "NFC-будильник для iPhone та Android: вимикаєтьс�
 date: "2026-09-24"
 tags: ["iphone", "android", "nfc-tags"]
 summary: "Нічне програмування раз у раз програвало кнопці «ще п'ять хвилин», тож я вбудував у NFC.cool Tools NFC-будильник для iPhone та Android: він замовкає тільки тоді, коли пройдеш квартирою маршрут із NFC-міток. Розповідаю, як це працює і як я обійшов кнопку «Зупинити», яку Apple додає до кожного будильника."
-image: "/assets/images/Blog/nfc-alarm-clock.webp"
-imageAlt: "iPhone з кільцем сканування будильника на позначці 2 з 3 біля кавоварки з NFC-наліпкою, а пунктирний слід із NFC-міток тягнеться повз полицю в коридорі назад до ліжка"
+image: "/assets/images/Blog/covers/nfc-alarm-clock.webp"
+imageAlt: "iPhone з будильником, який чекає на наступну NFC-мітку, поруч кавомашина з NFC-міткою збоку"
 author: "Nicolo Stanciu"
 metaTitle: "NFC-будильник для iPhone та Android: вимикається скануванням міток"
 metaDescription: "Будильник для iPhone та Android, який замовкає лише тоді, коли відскануєш NFC-мітки по черзі. Як я зробив NFC-будильник на AlarmKit і обійшов кнопку «Зупинити»."

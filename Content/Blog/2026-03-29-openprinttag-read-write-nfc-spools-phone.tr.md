@@ -4,8 +4,8 @@ title: "OpenPrintTag: akıllı 3B baskı makaralarını telefonunla nasıl okur 
 date: 2026-03-29
 tags: ["nfc-tags", "automation"]
 summary: "OpenPrintTag, akıllı filament makaraları için açık standart. Nasıl çalıştığını, hangi verileri sakladığını ve OpenPrintTag NFC tag'lerini yalnızca telefonunla nasıl okuyup yazacağını öğren."
-image: "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp"
-imageAlt: "Telefonla okunan, NFC tag'i olan 3B baskı makarası"
+image: "/assets/images/Blog/covers/openprinttag-read-write-nfc-spools-phone.webp"
+imageAlt: "NFC tag'li turuncu 3B baskı filamenti makarası ve yanında malzeme bilgilerini gösteren iPhone"
 metaTitle: "OpenPrintTag: akıllı 3B baskı makaralarını telefonunla oku ve yaz"
 metaDescription: "3B baskı filament makaralarını NFC ile yönetmek için OpenPrintTag'i nasıl kullanacağını öğren. iPhone ya da Android'den malzeme verisini oku, yaz ve izle; özel uygulama gerekmiyor."
 ogTitle: "OpenPrintTag: NFC ile akıllı 3B baskı makaraları"

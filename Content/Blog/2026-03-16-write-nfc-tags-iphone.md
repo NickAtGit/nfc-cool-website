@@ -5,8 +5,8 @@ date: 2026-03-16
 lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "Your iPhone can do more than read NFC tags - it can write them too. Here's a step-by-step guide to programming NFC tags with your iPhone, from choosing the right tags to writing URLs, Wi-Fi credentials, contact cards, and automations."
-image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
-imageAlt: "iPhone writing data to blank NFC tags with progress and check icons"
+image: "/assets/images/Blog/covers/write-nfc-tags-iphone.webp"
+imageAlt: "An iPhone with the list of things to write to a tag, beside a blank white NFC card and a stack of round tags"
 metaTitle: "How to Write NFC Tags with Your iPhone: Step-by-Step Guide (2026)"
 metaDescription: "Learn how to write NFC tags with your iPhone. Step-by-step instructions for programming URLs, Wi-Fi, contacts, and automations using NFC.cool Tools and iOS Shortcuts."
 ogTitle: "How to Write NFC Tags with Your iPhone"

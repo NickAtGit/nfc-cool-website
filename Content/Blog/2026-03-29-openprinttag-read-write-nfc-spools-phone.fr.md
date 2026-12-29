@@ -4,8 +4,8 @@ title: "OpenPrintTag : comment lire et écrire des bobines de filament 3D intell
 date: 2026-03-29
 tags: ["nfc-tags", "automation"]
 summary: "OpenPrintTag est la norme ouverte pour les bobines de filament intelligentes. Découvrez comment ça fonctionne, quelles données sont stockées, et comment lire et écrire des tags NFC OpenPrintTag avec votre seul téléphone."
-image: "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp"
-imageAlt: "Bobine de filament 3D avec un tag NFC en cours de lecture par un téléphone"
+image: "/assets/images/Blog/covers/openprinttag-read-write-nfc-spools-phone.webp"
+imageAlt: "Une bobine de filament orange pour impression 3D avec un tag NFC, à côté d'un iPhone affichant les données du matériau"
 metaTitle: "OpenPrintTag : lire et écrire des bobines de filament 3D intelligentes avec votre téléphone"
 metaDescription: "Apprenez à utiliser OpenPrintTag pour gérer vos bobines de filament d'impression 3D avec le NFC. Lisez, écrivez et suivez les données de matériau depuis votre iPhone ou Android, sans app propriétaire."
 ogTitle: "OpenPrintTag : des bobines de filament 3D intelligentes avec le NFC"

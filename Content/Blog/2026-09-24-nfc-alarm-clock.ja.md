@@ -4,8 +4,8 @@ title: "iPhoneとAndroidのNFC目覚まし：タグを順番にスキャンし�
 date: "2026-09-24"
 tags: ["iphone", "android", "nfc-tags"]
 summary: "夜ふかしでコードを書いては、毎朝スヌーズボタンに負け続けていました。そこでNFC.cool Toolsに「NFCアラーム」を作りました。家の中に貼ったNFCタグを順番にたどらないと鳴りやまない、iPhoneとAndroidの目覚ましです。その仕組みと、Appleがすべてのアラームに付けている「停止」ボタンをどう攻略したかを紹介します。"
-image: "/assets/images/Blog/nfc-alarm-clock.webp"
-imageAlt: "3つ中2つ目のスキャンが完了したアラーム画面のiPhoneと、NFCステッカーを貼ったコーヒーメーカー。点線でつながったNFCタグが、廊下の棚を通ってベッドまで続いている"
+image: "/assets/images/Blog/covers/nfc-alarm-clock.webp"
+imageAlt: "次のNFCタグを待つアラームを表示したiPhoneと、側面にNFCタグを貼ったコーヒーマシン"
 author: "Nicolo Stanciu"
 metaTitle: "iPhoneとAndroidのNFC目覚まし：タグをスキャンしないと止まらないアラーム"
 metaDescription: "NFCタグを決めた順番でスキャンしないと止まらない、iPhoneとAndroidの目覚まし「NFCアラーム」を作りました。毎朝スヌーズに負けていた私が、AlarmKitでの作り方と、ロック画面の「停止」ボタンへの対策を解説します。"

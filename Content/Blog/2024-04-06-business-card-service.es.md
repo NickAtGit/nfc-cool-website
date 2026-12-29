@@ -9,7 +9,8 @@ metaTitle: "Cómo configurar tu tarjeta de visita digital NFC.cool"
 metaDescription: "Configuración paso a paso de la tarjeta de visita digital NFC.cool - créala, escríbela en NFC, compártela. Por qué una URL editable supera a un vCard congelado."
 ogTitle: "Cómo configurar tu tarjeta de visita digital NFC.cool"
 ogDescription: "Una guía para crear, personalizar y compartir tu tarjeta de visita digital NFC.cool."
-image: "/assets/images/Blog/business-card-service.webp"
+image: "/assets/images/Blog/covers/business-card-service.webp"
+imageAlt: "Una tarjeta azul de NFC.cool sobre una base junto a un iPhone con una tarjeta de visita digital oscura"
 ---
 Una tarjeta de visita de papel es un artefacto congelado. En el momento en que cambia tu cargo, tu número de teléfono o cambias de empresa, cada tarjeta en el bolsillo de alguien se convierte en información errónea sobre ti.
 

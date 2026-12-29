@@ -5,8 +5,8 @@ date: 2026-03-30
 lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "Цифрова візитівка має спрацьовувати миттєво для того, хто її отримує: без завантажень і зайвих кроків. Ось як цього досягають App Clip і миттєві вебпрофілі."
-image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
-imageAlt: "Два телефони передають цифрову візитівку без встановлення застосунку"
+image: "/assets/images/Blog/covers/share-digital-business-card-without-app-download.webp"
+imageAlt: "Два iPhone: на одному QR-код із жовтим значком Try Me, на іншому цифрова візитка, яку він відкриває"
 metaTitle: "Як поділитися цифровою візитівкою, не змушуючи нікого нічого встановлювати"
 metaDescription: "Ніхто не хоче ставити застосунок лише заради чужих контактів. Дивись, як NFC.cool використовує App Clip на iOS і миттєві вебпрофілі на Android, щоб отримувачу було легко."
 ogTitle: "Цифрові візитівки без встановлення застосунків"

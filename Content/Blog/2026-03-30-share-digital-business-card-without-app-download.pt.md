@@ -5,8 +5,8 @@ date: 2026-03-30
 lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "O seu cartão de visita digital deve funcionar de imediato para quem o recebe, sem descargas, sem atrito. Eis como os App Clips e os perfis web instantâneos tornam isso possível."
-image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
-imageAlt: "Dois telemóveis a partilhar um cartão de visita digital sem descarregar uma app"
+image: "/assets/images/Blog/covers/share-digital-business-card-without-app-download.webp"
+imageAlt: "Dois iPhones: um mostra um código QR com um selo amarelo Try Me, o outro o cartão de visita digital que ele abre"
 metaTitle: "Partilhe o seu cartão de visita digital sem obrigar ninguém a descarregar uma app"
 metaDescription: "Ninguém quer instalar uma app só para ver os seus dados de contacto. Saiba como a NFC.cool usa App Clips no iOS e perfis web instantâneos no Android para uma experiência impecável de quem recebe."
 ogTitle: "Cartões de visita digitais sem descarregar apps"

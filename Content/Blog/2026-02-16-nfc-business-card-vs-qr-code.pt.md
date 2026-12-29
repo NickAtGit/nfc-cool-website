@@ -5,8 +5,8 @@ date: 2026-02-16
 lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "Toque NFC ou leitura de código QR - qual é a melhor forma de partilhar os seus contactos? Analiso velocidade, compatibilidade, custo e casos de uso reais para o ajudar a decidir."
-image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
-imageAlt: "Comparação entre leitura de cartão NFC e código QR com telemóveis e marcas de verificação"
+image: "/assets/images/Blog/covers/nfc-business-card-vs-qr-code.webp"
+imageAlt: "Um cartão de visita NFC preto ao lado de um iPhone que mostra um código QR com um selo amarelo Try Me"
 metaTitle: "Cartão de visita NFC vs código QR: qual é melhor? (comparação 2026)"
 metaDescription: "Cartão de visita NFC vs código QR - comparo velocidade, compatibilidade, custo e desempenho real. Descubra que método de partilha vence no networking em 2026."
 ogTitle: "Cartão de visita NFC vs código QR: qual é melhor?"

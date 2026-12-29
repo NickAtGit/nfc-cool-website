@@ -8,7 +8,8 @@ metaTitle: "iPhone에서 NFC는 어떻게 작동할까: 개발자의 시선"
 metaDescription: "iPhone NFC를 쉽게 풀어 봤어요. 프로토콜 원리, Apple Pay 보안 요소, Core NFC 태그 읽기, 짧은 거리가 보안 장치인 이유까지."
 ogTitle: "iPhone NFC 깊이 들여다보기: 개발자가 본 작동 원리"
 ogDescription: "iPhone에서 NFC가 실제로 작동하는 방식. 프로토콜, 보안 요소, Core NFC 태그 읽기, 그리고 iOS의 역사."
-image: "/assets/images/Blog/nfc-on-iphones-insider-look.webp"
+image: "/assets/images/Blog/covers/nfc-on-iphones-insider-look.webp"
+imageAlt: "위쪽 가장자리의 NFC 코일이 빛나는 분해된 iPhone과 태그에서 읽은 연락처를 보여 주는 iPhone"
 ---
 매일 쓰는 기술 중에는 눈에 띄지 않게 뒤로 숨어 버리는 것이 많아요. 결제하고, 잠금을 풀고, 스캔하고, 공유하면서 그 밑에 있는 프로토콜은 생각해 본 적이 없죠. NFC도 그렇게 조용히 일하는 배관 같은 기술이에요. 저는 NFC 태그를 읽고 쓰는 앱 NFC.cool을 몇 년째 만들면서 대부분의 사람보다 그 배관 속에서 훨씬 오래 지냈어요. 그래서 궁금해하는 친구에게 설명하듯, iPhone에서 NFC가 실제로 어떻게 작동하는지 풀어 볼게요.
 

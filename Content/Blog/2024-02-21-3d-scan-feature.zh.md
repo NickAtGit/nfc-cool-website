@@ -8,7 +8,8 @@ metaTitle: "用 NFC.cool Tools 在 iPhone 上做 3D 扫描"
 metaDescription: "NFC.cool Tools 的 3D 扫描功能如何运作：摄影测量、LiDAR，以及 Apple 的 Object Capture API。可导出 .stl、.obj、.ply、.usdz，用于 3D 打印和 AR。"
 ogTitle: "在 iPhone 上做 3D 扫描：摄影测量与 LiDAR 在你口袋里能做什么"
 ogDescription: "NFC.cool Tools 的 3D 扫描功能如何运作：摄影测量、LiDAR，以及导出为 .stl、.obj、.usdz。"
-image: "/assets/images/Blog/3d-scan-feature.webp"
+image: "/assets/images/Blog/covers/3d-scan-feature.webp"
+imageAlt: "圆形底座上的一台老式收音机，旁边的 iPhone 显示着它的 3D 扫描成品"
 ---
 几年前，3D 扫描意味着一台微波炉大小的专用扫描仪，外加一套比硬件还贵的软件。今天，一部带 LiDAR 传感器的 iPhone 配上 Apple 的 Object Capture API，就能用寥寥几张照片生成一个可用的 3D 模型。
 

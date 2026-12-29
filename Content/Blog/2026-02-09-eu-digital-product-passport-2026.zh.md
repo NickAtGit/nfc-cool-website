@@ -4,8 +4,8 @@ title: "欧盟数字产品护照：2026 年你需要了解的一切"
 date: 2026-02-09
 tags: ["nfc-tags", "automation"]
 summary: "欧盟数字产品护照已经来了：电池已被纳入，纺织品和电子产品紧随其后。本文讲清楚 DPP 对企业和消费者意味着什么，以及为什么 NFC 技术正处在这一切的核心。"
-image: "/assets/images/Blog/eu-digital-product-passport-2026.webp"
-imageAlt: "手机扫描带 NFC 标签的产品包装，获取其数字产品护照"
+image: "/assets/images/Blog/covers/eu-digital-product-passport-2026.webp"
+imageAlt: "一件挂着 NFC 吊牌的蓝色羊毛外套，旁边的 iPhone 显示着它的数字产品护照"
 metaTitle: "2026 年欧盟数字产品护照：它是什么、谁受影响以及 NFC 的角色"
 metaDescription: "关于 2026 年欧盟数字产品护照（DPP）你需要了解的一切：强制时间表、数据要求、NFC 与二维码访问方式，以及如何为你的企业做好准备。电池已经纳入，纺织品和电子产品紧随其后，这篇用通俗的语言讲清它对你的影响。"
 ogTitle: "欧盟数字产品护照：2026 年你需要了解的一切"

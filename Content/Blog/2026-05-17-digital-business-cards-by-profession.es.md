@@ -5,8 +5,8 @@ date: 2026-05-17
 lastModified: "2026-11-05"
 tags: ["business-cards", "industry", "guides"]
 summary: "Las tarjetas de visita en papel fallan a todas las profesiones, pero a cada una de una manera distinta. Una guía práctica sobre tarjetas de visita digitales para agentes inmobiliarios, profesionales sanitarios y consultores - qué compartir, qué buscar y cómo elegir una app."
-image: "/assets/images/Blog/digital-business-cards-consultants-freelancers.webp"
-imageAlt: "Un profesional compartiendo una tarjeta de visita digital desde un móvil"
+image: "/assets/images/Blog/covers/digital-business-cards-by-profession.webp"
+imageAlt: "Tres móviles sobre una mesa de madera con las tarjetas de visita digitales de una abogada, un electricista y una empresa de aire libre"
 author: "Nicolo Stanciu"
 metaTitle: "Tarjetas de visita digitales por profesión: guía 2026"
 metaDescription: "Cómo usan las tarjetas de visita digitales los agentes inmobiliarios, médicos y consultores - los problemas que genera el papel en cada profesión, qué poner en tu tarjeta y cómo elegir una app de tarjeta de visita NFC."

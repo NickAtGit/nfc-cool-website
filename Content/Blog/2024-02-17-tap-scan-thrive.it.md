@@ -8,7 +8,8 @@ metaTitle: "Cosa può contenere un codice QR oltre a un indirizzo web"
 metaDescription: "Un codice QR non contiene solo indirizzi web: anche credenziali Wi-Fi, contatti, eventi del calendario e posizioni. Guida pratica a ogni tipo di contenuto."
 ogTitle: "Inquadra e vai: cosa può contenere un codice QR oltre a un indirizzo web"
 ogDescription: "Dentro un codice QR ci stanno Wi-Fi, contatti, calendari e posizioni, non soltanto indirizzi web."
-image: "/assets/images/Blog/tap-scan-thrive.webp"
+image: "/assets/images/Blog/covers/tap-scan-thrive.webp"
+imageAlt: "Un cartello da tavolo con un codice QR accanto a un iPhone che lo scansiona, in un bar con scaffali di tazze"
 ---
 Un codice QR è solo un contenitore di byte. Gli indirizzi web sono di gran lunga il contenuto più diffuso, ma allo standard non interessa: dentro ci finiscono credenziali Wi-Fi, un evento del calendario, un punto sulla mappa, una scheda contatto, del testo semplice o qualsiasi altro contenuto che un'app sappia interpretare.
 

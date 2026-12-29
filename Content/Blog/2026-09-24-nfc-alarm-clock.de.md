@@ -4,8 +4,8 @@ title: "NFC-Wecker für iPhone und Android: Erst die Tags scannen, dann ist Ruhe
 date: "2026-09-24"
 tags: ["iphone", "android", "nfc-tags"]
 summary: "Nach langen Programmiernächten hat morgens regelmäßig die Schlummertaste gewonnen. Also habe ich den NFC-Wecker in NFC.cool Tools eingebaut: einen Wecker für iPhone und Android, der erst Ruhe gibt, wenn du eine Route aus NFC-Tags durch deine Wohnung abgelaufen bist. Hier erkläre ich, wie er funktioniert und wie ich die Stoppen-Taste austrickse, die Apple auf jeden Wecker setzt."
-image: "/assets/images/Blog/nfc-alarm-clock.webp"
-imageAlt: "Ein iPhone zeigt einen Scan-Ring bei 2 von 3 neben einer Kaffeemaschine mit NFC-Sticker, dahinter führt eine gepunktete Spur aus NFC-Tags an einem Regal im Flur vorbei zurück zum Bett"
+image: "/assets/images/Blog/covers/nfc-alarm-clock.webp"
+imageAlt: "Ein iPhone mit einem Wecker, der auf den nächsten NFC-Tag wartet, neben einer Kaffeemaschine mit NFC-Tag an der Seite"
 author: "Nicolo Stanciu"
 metaTitle: "NFC-Wecker für iPhone und Android: per NFC-Tag ausschalten"
 metaDescription: "Ein Wecker für iPhone und Android, der erst verstummt, wenn du deine NFC-Tags der Reihe nach scannst. So habe ich ihn mit AlarmKit gebaut und die Stoppen-Taste ausgetrickst."

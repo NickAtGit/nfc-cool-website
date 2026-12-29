@@ -4,8 +4,8 @@ title: "Come scrivere tanti tag NFC partendo da un foglio di calcolo"
 date: 2026-09-05
 tags: ["guides", "nfc-tags", "iphone"]
 summary: "Alle conferenze e ai meetup regalo codici promozionali dell'App Store scritti su tag NFC, ormai a centinaia. Ecco come li preparo, e il metodo vale per qualsiasi elenco: costruiscilo in un foglio di calcolo, esportalo in CSV, porta il file sul telefono e lascia che NFC.cool Tools scriva un tag dopo l'altro."
-image: "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp"
-imageAlt: "iPhone con un foglio di calcolo sullo schermo che scrive le righe del foglio su una fila di tag NFC"
+image: "/assets/images/Blog/covers/batch-write-nfc-tags-csv.webp"
+imageAlt: "Nove tag NFC colorati su gradini bianchi accanto a un iPhone pronto a scriverli tutti in serie"
 author: "Nicolo Stanciu"
 metaTitle: "Scrivere tag NFC in serie da un file CSV su iPhone e Android"
 metaDescription: "Programma centinaia di tag NFC da un solo foglio di calcolo: prepara l'elenco, esportalo in CSV, portalo sul telefono e lascia scrivere NFC.cool Tools."

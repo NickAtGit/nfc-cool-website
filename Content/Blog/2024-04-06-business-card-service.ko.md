@@ -9,7 +9,8 @@ metaTitle: "NFC.cool 디지털 명함 설정 방법"
 metaDescription: "NFC.cool 디지털 명함 설정을 단계별로 알려 드려요. 프로필을 만들고, NFC 태그에 쓰고, 공유하세요. 고칠 수 있는 URL이 굳어 버린 vCard보다 나은 이유도요."
 ogTitle: "NFC.cool 디지털 명함 설정하기"
 ogDescription: "NFC.cool 디지털 명함을 만들고, 꾸미고, 공유하는 과정을 따라가 봐요."
-image: "/assets/images/Blog/business-card-service.webp"
+image: "/assets/images/Blog/covers/business-card-service.webp"
+imageAlt: "받침대 위의 파란색 NFC.cool 카드와 어두운 디지털 명함을 보여 주는 iPhone"
 ---
 종이 명함은 인쇄하는 순간 굳어 버려요. 직함이 바뀌거나, 전화번호가 바뀌거나, 회사를 옮기는 순간 누군가의 지갑에 든 명함은 전부 틀린 정보가 돼요.
 

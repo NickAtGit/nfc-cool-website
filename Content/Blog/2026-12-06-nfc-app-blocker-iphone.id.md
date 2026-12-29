@@ -4,8 +4,8 @@ title: "Aplikasi media sosial saya kini hanya bisa dibuka dengan tag NFC di gara
 date: "2026-12-06"
 tags: ["iphone", "nfc-tags", "announcements"]
 summary: "Pemblokir App NFC di NFC.cool Tools mengunci aplikasi pilihan Anda di balik layar blokir Durasi Layar dari Apple, dan hanya memindai tag NFC Anda yang bisa membukanya. Tag saya ada di garasi. Begini cara kerjanya dan cara menyiapkannya di iPhone Anda."
-image: "/assets/images/Blog/nfc-app-blocker-iphone.webp"
-imageAlt: "iPhone yang menampilkan layar blokir untuk aplikasi media sosial yang terkunci, di samping tag NFC di rak garasi"
+image: "/assets/images/Blog/covers/nfc-app-blocker-iphone.webp"
+imageAlt: "Gembok kuningan dan tag NFC di samping iPhone yang menunjukkan media sosial sedang terkunci"
 author: "Nicolo Stanciu"
 metaTitle: "Pemblokir App NFC di iPhone: kunci aplikasi dengan tag NFC apa pun"
 metaDescription: "Kunci media sosial dan aplikasi lain yang menyita perhatian di iPhone sampai Anda memindai tag NFC. Tag apa pun bisa, siap dalam semenit, dan NFC.cool tidak pernah melihat aplikasi Anda."

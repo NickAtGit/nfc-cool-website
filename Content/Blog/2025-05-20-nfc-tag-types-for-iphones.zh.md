@@ -6,8 +6,8 @@ tags: ["nfc-tags", "guides", "iphone"]
 summary: "从 Type 1 到 Type 5，它们由谁生产，以及为什么 NTAG 系列（Type 2）是 iPhone 项目最稳妥的选择。"
 metaDescription: "讲清 NFC 标签的类型：从 Type 1 到 Type 5、谁在生产这些芯片，以及为什么 NTAG 系列（Type 2）是 iPhone 标签项目最安全、兼容性最好的选择。“该给 iPhone 买哪种标签？”是我被问得最多的问题之一，这篇就是我的答案。"
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/nfc-tag-types.webp"
-imageAlt: "各种类型的 NFC 标签摆在 iPhone 旁边"
+image: "/assets/images/Blog/covers/nfc-tag-types-for-iphones.webp"
+imageAlt: "白色台阶上的七种 NFC 标签：卡片、钥匙扣、圆形贴纸、线圈外露的标签和手环"
 ---
 
 NFC 标签是一种小型集成电路，用来存储信息，任何支持 NFC 的设备（比如你的手机）都能读取。但有一件事我真希望早点有人告诉我：并非所有 NFC 标签都一样。市面上有来自不同厂商的一大堆类型，各有各的脾气，这让你为 iPhone 挑选合适的标签变得意外地麻烦。

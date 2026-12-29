@@ -5,8 +5,8 @@ date: "2025-09-28"
 tags: ["nfc-tags", "automation", "iphone"]
 summary: "The honest answer to one of the most common questions in our inbox: your iPhone's NFC can't talk to your condo's RFID card, and Apple's intentional about that."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/iphone-rfid-doors.webp"
-imageAlt: "An iPhone meeting an RFID-only condo door reader"
+image: "/assets/images/Blog/covers/iphone-rfid-condo-doors.webp"
+imageAlt: "An apartment door with a wall reader showing a red lock, and an iPhone with a sad face held next to it"
 ---
 
 I've spent years building NFC.cool, an app for reading and writing NFC tags, and there's one question that lands in my inbox more than almost any other: "Why won't my iPhone open my condo door?" Someone confidently taps their phone on the building's entry reader, expects the magic to happen, and gets the cold, indifferent silence of a locked door instead.

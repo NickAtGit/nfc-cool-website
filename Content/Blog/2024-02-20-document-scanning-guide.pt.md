@@ -8,7 +8,8 @@ metaTitle: "Digitalização de Documentos com a NFC.cool Tools - Um Guia Prátic
 metaDescription: "Como digitalizar documentos com a NFC.cool Tools - captar, pós-processar, executar OCR e exportar como PDFs pesquisáveis. Com dicas sobre iluminação e deteção de cantos."
 ogTitle: "Digitalização de documentos sempre à mão com a NFC.cool Tools"
 ogDescription: "Como digitalizar documentos, executar OCR e exportar PDFs pesquisáveis com a NFC.cool Tools."
-image: "/assets/images/Blog/document-scanning-guide.webp"
+image: "/assets/images/Blog/covers/document-scanning-guide.webp"
+imageAlt: "Um documento assinado numa mesa de madeira enquanto um iPhone ao lado deteta as margens da página"
 ---
 Um iPhone moderno tem câmara e poder de processamento suficientes para que "digitalizar um documento" já não seja uma funcionalidade da impressora - é um toque. O digitalizador de documentos da NFC.cool Tools assenta na framework Vision da Apple, o que significa que tem captura rápida, deteção automática de margens e OCR que corre inteiramente no dispositivo.
 

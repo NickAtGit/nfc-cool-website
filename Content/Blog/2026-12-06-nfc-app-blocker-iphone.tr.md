@@ -4,8 +4,8 @@ title: "Sosyal medya uygulamalarımı kilitledim: anahtarı garajdaki bir NFC ta
 date: "2026-12-06"
 tags: ["iphone", "nfc-tags", "announcements"]
 summary: "NFC.cool Tools'taki NFC Uygulama Engelleyici, seçtiğin uygulamaları Apple'ın Ekran Süresi engelleme ekranının arkasına kilitliyor ve kilidi yalnızca NFC tag'ini okutmak açıyor. Benimki garajda duruyor. Nasıl çalıştığını ve iPhone'unda nasıl kuracağını anlatıyorum."
-image: "/assets/images/Blog/nfc-app-blocker-iphone.webp"
-imageAlt: "Kilitli bir sosyal medya uygulamasının engelleme ekranını gösteren iPhone ve garaj rafında duran NFC tag"
+image: "/assets/images/Blog/covers/nfc-app-blocker-iphone.webp"
+imageAlt: "Pirinç asma kilit ve NFC tag, yanında sosyal medyanın kilitli olduğunu gösteren iPhone"
 author: "Nicolo Stanciu"
 metaTitle: "iPhone için NFC Uygulama Engelleyici: uygulamaları tag'le kilitle"
 metaDescription: "iPhone'undaki sosyal medya ve dikkat dağıtan diğer uygulamaları NFC tag okutana kadar kilitle. Her tag işe yarar, kurulum bir dakika sürer, NFC.cool uygulamalarını hiç görmez."

@@ -5,8 +5,8 @@ date: 2026-03-02
 lastModified: "2026-11-05"
 tags: ["business-cards", "networking"]
 summary: "Kağıt kartvizitlerin en çok çuvalladığı yer konferanslar. Bir daha kart aramak zorunda kalmayasın diye, etkinliğinden önce, sırasında ve sonrasında tamamen dijitale geçmenin adım adım planı."
-image: "/assets/images/Blog/replace-paper-business-cards-conference.webp"
-imageAlt: "Kağıt kartların yerini dijital NFC kartların aldığı konferans tanışma sahnesi"
+image: "/assets/images/Blog/covers/replace-paper-business-cards-conference.webp"
+imageAlt: "Konferans yaka kartı ve kâğıt kartvizit, yanında sarı Try Me rozetli QR kod gösteren iPhone"
 metaTitle: "Bir sonraki konferansında kağıt kartvizitlerden nasıl kurtulursun (2026)"
 metaDescription: "Konferanslarda kağıt kartvizitleri bırakmak için adım adım rehber. NFC, QR kod ve paylaşılabilir bağlantılarla dijital kartvizitleri nasıl kuracağını, paylaşacağını ve takip edeceğini öğren."
 ogTitle: "Bir sonraki konferansında kağıt kartvizitlerden nasıl kurtulursun"

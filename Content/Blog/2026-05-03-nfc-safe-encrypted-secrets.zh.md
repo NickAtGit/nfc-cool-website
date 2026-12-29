@@ -5,8 +5,8 @@ date: "2026-05-03"
 tags: ["nfc-tags", "privacy"]
 summary: "在环氧树脂封装的 NFC 标签上用 256 位 AES 加密。纸质备份会被烧毁，云端备份会宕机，NFC 标签不会。"
 metaDescription: "NFC Safe 用 256 位 AES 把你的助记词、密码、恢复码等机密加密写入 NFC 标签。无需云端，无需账户，只需要这枚实体标签和你的密码短语。这篇还讲讲冗余策略、安全提示，以及为什么选 NFC 而不是 USB 或 SD 卡。"
-image: "/assets/images/Blog/nfc-safe-encrypted-secrets.webp"
-imageAlt: "手机、NFC 卡片、盾牌和锁，代表加密的 NFC 机密信息"
+image: "/assets/images/Blog/covers/nfc-safe-encrypted-secrets.webp"
+imageAlt: "一个靠着 NFC 标签的钢制保险箱，旁边的 iPhone 正在加密一条秘密消息"
 author: "Nicolo Stanciu"
 ---
 

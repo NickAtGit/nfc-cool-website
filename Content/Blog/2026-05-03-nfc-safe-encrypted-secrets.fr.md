@@ -5,8 +5,8 @@ date: "2026-05-03"
 tags: ["nfc-tags", "privacy"]
 summary: "De l'AES 256 bits sur des tags NFC enrobés de résine époxy. Les sauvegardes papier brûlent. Les sauvegardes cloud tombent en panne. Pas les tags NFC."
 metaDescription: "NFC Safe chiffre vos secrets - phrases de récupération, mots de passe, codes de secours - sur un tag NFC en AES 256 bits. Pas de cloud, pas de compte, juste le tag et votre phrase secrète."
-image: "/assets/images/Blog/nfc-safe-encrypted-secrets.webp"
-imageAlt: "Un téléphone, une carte NFC, un bouclier et un cadenas représentant des secrets NFC chiffrés"
+image: "/assets/images/Blog/covers/nfc-safe-encrypted-secrets.webp"
+imageAlt: "Un coffre-fort en acier avec un tag NFC posé contre lui, à côté d'un iPhone qui chiffre un message secret"
 author: "Nicolo Stanciu"
 ---
 

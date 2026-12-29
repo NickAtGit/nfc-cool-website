@@ -8,7 +8,8 @@ metaTitle: "NFC.cool Tools 문서 스캔 실전 가이드"
 metaDescription: "NFC.cool Tools로 문서를 스캔하고, 후처리하고, OCR을 돌려 검색 가능한 PDF로 내보내는 법. 조명과 모서리 인식 요령도 담았어요."
 ogTitle: "주머니 속 문서 스캐너, NFC.cool Tools"
 ogDescription: "NFC.cool Tools로 문서를 스캔하고 OCR을 돌려 검색 가능한 PDF로 내보내는 법."
-image: "/assets/images/Blog/document-scanning-guide.webp"
+image: "/assets/images/Blog/covers/document-scanning-guide.webp"
+imageAlt: "나무 탁자 위의 서명된 문서와 그 옆에서 페이지 가장자리를 인식하는 iPhone"
 ---
 요즘 iPhone은 카메라와 처리 성능이 충분해서, 문서 스캔은 더 이상 프린터에 딸린 기능이 아니에요. 탭 한 번이면 끝나죠. NFC.cool Tools의 문서 스캐너는 Apple의 Vision 프레임워크로 만들었어요. 그래서 촬영이 빠르고, 가장자리를 자동으로 찾아 주고, OCR도 전부 기기 안에서 돌아가요.
 
