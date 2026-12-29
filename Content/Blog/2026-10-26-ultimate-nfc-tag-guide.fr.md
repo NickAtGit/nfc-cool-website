@@ -2,6 +2,7 @@
 id: "ultimate-nfc-tag-guide-2026-09"
 title: "Le guide ultime des tags NFC : chaque puce, son usage et ce qui la lit"
 date: "2026-10-26"
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides"]
 summary: "Toutes les puces NFC que vous pouvez acheter, du NTAG210 de 48 octets au DESFire EV3, avec les vrais chiffres : mémoire, protection, endurance, ce qu'un iPhone et un téléphone Android savent en faire, et l'usage pour lequel chacune est réellement conçue."
 image: "/assets/images/Blog/ultimate-nfc-tag-guide.webp"
@@ -12,6 +13,8 @@ metaDescription: "Toutes les puces NFC au même endroit : NTAG, MIFARE, DESFire,
 ogTitle: "Toutes les puces NFC, un seul guide"
 ogDescription: "Mémoire, sécurité, endurance, compatibilité téléphone et le vrai usage de chaque puce NFC du marché. Fiches techniques, tableau de décision et catalogue complet."
 ---
+
+**En bref :** Prenez un NTAG213 (144 octets) pour un lien, un NTAG215 (504 octets) pour les Amiibo et un NTAG216 (888 octets) pour une fiche de contact ou si vous préférez ne pas vous poser de questions. Les iPhone et les téléphones Android lisent et écrivent les trois.
 
 Vous ouvrez l'annonce d'un lot de tags NFC. Elle dit « NFC 213 », ou « compatible NTAG215 », ou simplement « carte NFC 1K, compatible tous téléphones ». Vous ne voulez savoir qu'une chose : est-ce que ça fera ce que j'ai en tête ? Et l'annonce ne peut pas vous répondre, parce que la personne qui l'a rédigée n'en sait rien non plus.
 

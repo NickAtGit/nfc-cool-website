@@ -2,6 +2,7 @@
 id: "google-review-nfc-stand-2026-10"
 title: "Cara membuat stand ulasan Google sendiri dengan NFC"
 date: "2026-10-15"
+lastModified: "2026-12-28"
 tags: ["guides", "nfc-tags", "business-cards"]
 ctaApps: "tools, businessCard"
 summary: "Stand ulasan Google kecil yang sering terlihat di meja kafe sebenarnya hanya tag NFC dan kode QR yang mengarah ke sebuah tautan. Saya tunjukkan cara membuatnya sendiri, dan kenapa stand di meja-meja Piano Negro memuat seluruh NFC.cool Business Card mereka, bukan cuma tautan ulasannya."
@@ -13,6 +14,8 @@ metaDescription: "Stand ulasan Google sebenarnya hanya tag NFC dan kode QR. Begi
 ogTitle: "Buat sendiri stand ulasan Google"
 ogDescription: "Tag NFC, kode QR, dan display akrilik. Cara saya menaruh menu, media sosial, dan tautan ulasan Google sebuah bar di setiap mejanya."
 ---
+
+**Singkatnya:** Buat tautan ulasan Google untuk bisnis Anda, tulis ke tag NFC biasa dengan aplikasi seperti NFC.cool Tools, lalu tambahkan kode QR dengan tautan yang sama untuk orang yang tidak menempelkan ponsel. Anda tidak butuh chip khusus dari Google.
 
 Dalam beberapa tahun terakhir, saya melihatnya muncul di mana-mana: stand akrilik kecil di samping kasir, di meja restoran, di meja depan salon. "Beri kami ulasan di Google", lima bintang, kode QR, dan biasanya simbol NFC kecil. Dekatkan ponsel, dan halaman ulasan pun terbuka.
 

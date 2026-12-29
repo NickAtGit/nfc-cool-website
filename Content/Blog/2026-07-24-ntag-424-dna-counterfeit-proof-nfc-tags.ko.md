@@ -2,6 +2,7 @@
 id: "ntag-424-dna-2026-07"
 title: "NTAG 424 DNA: 가짜가 아님을 스스로 증명하는 NFC 태그"
 date: "2026-07-24"
+lastModified: "2026-12-28"
 tags: ["announcements", "nfc-tags", "industry"]
 summary: "명품 브랜드가 정품 인증에 NTAG 424 DNA 태그를 쓴다길래 AliExpress에서 한 묶음 사서 직접 뜯어봤어요. 알고 보니 탭 카운터에 암호화 계층을 얹은 태그였어요. 이제 NFC.cool Tools는 iPhone과 Android에서 이 태그를 읽고, 검증하고, 모든 키와 파일 권한, 칩 자체 설정까지 전부 설정할 수 있어요."
 image: "/assets/images/Blog/ntag-424-dna-counterfeit-proof-nfc-tags.webp"
@@ -12,6 +13,8 @@ metaDescription: "브랜드가 정품을 증명하는 방법이 궁금해 NTAG 4
 ogTitle: "가짜가 아님을 스스로 증명하는 NFC 태그"
 ogDescription: "NTAG 424 DNA 태그가 복제품을 잡아내는 원리, 그리고 NFC.cool로 iPhone과 Android에서 읽고, 검증하고, 설정하는 법."
 ---
+
+**짧게 말하면:** NTAG 424 DNA 태그를 설정하려면 링크를 쓰고, 태그할 때마다 서명이 붙도록 SUN을 켠 다음, 공장 출고 키를 내 키로 바꾸세요. NFC.cool Tools는 iPhone과 Android에서 이 세 가지를 모두 해요.
 
 한동안 같은 이야기를 여기저기서 지나가듯 읽었어요. 명품 브랜드가 제품에 NFC 칩을 넣어서, 가방이나 운동화에 휴대폰을 갖다 대기만 하면 가품이 아닌 진품인지 알 수 있게 한다는 거예요. 기사마다 똑같이 그럴듯한 문장만 있었고, *어떻게* 그게 되는지는 어디에도 없었어요. 위조범이 핸드백과 함께 칩까지 복사하면 그만 아닐까요?
 

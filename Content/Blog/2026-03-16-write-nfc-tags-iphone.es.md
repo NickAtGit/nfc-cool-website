@@ -2,6 +2,7 @@
 id: nfc-blog-010
 title: "Cómo grabar etiquetas NFC con tu iPhone"
 date: 2026-03-16
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "Tu iPhone puede hacer más que leer etiquetas NFC - también puede grabarlas. Aquí tienes una guía paso a paso para programar etiquetas NFC con tu iPhone, desde elegir las etiquetas correctas hasta grabar URLs, credenciales de Wi-Fi, tarjetas de contacto y automatizaciones."
 image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
@@ -11,6 +12,9 @@ metaDescription: "Aprende a grabar etiquetas NFC con tu iPhone. Instrucciones pa
 ogTitle: "Cómo grabar etiquetas NFC con tu iPhone"
 ogDescription: "Guía paso a paso para grabar etiquetas NFC con tu iPhone - URLs, Wi-Fi, contactos y automatizaciones. Sin necesidad de equipamiento especial."
 ---
+
+**En resumen:** Abre una app de NFC como NFC.cool Tools, elige qué va en la etiqueta (un enlace, el Wi-Fi, un contacto), toca escribir y acerca el borde superior del iPhone a una etiqueta en blanco. Necesitas una app porque iOS no puede grabar etiquetas por sí solo.
+
 La mayoría de la gente sabe que su iPhone puede *leer* etiquetas NFC - tocar para pagar, escanear una tarjeta de transporte, abrir un enlace. Pero lo que siempre tengo que convencer a la gente es de que tu iPhone también puede *grabar* en etiquetas NFC, convirtiendo etiquetas en blanco en activadores inteligentes para prácticamente cualquier cosa.
 
 Llevo años desarrollando NFC.cool, una app para leer y grabar etiquetas NFC, y grabar es genuinamente la parte de la que nunca me canso. ¿Quieres una etiqueta en tu mesita de noche que silencie el móvil y configure una alarma? ¿Una etiqueta en tu escritorio que abra tu lista de reproducción del trabajo? ¿Una etiqueta en la puerta que comparta tu contraseña de Wi-Fi con los invitados? Tu iPhone puede programar todo eso, y una vez que lo hayas hecho una vez te preguntarás por qué esperaste tanto.

@@ -2,6 +2,7 @@
 id: "google-review-nfc-stand-2026-10"
 title: "How to Build Your Own Google Review Stand with NFC"
 date: "2026-10-15"
+lastModified: "2026-12-28"
 tags: ["guides", "nfc-tags", "business-cards"]
 ctaApps: "tools, businessCard"
 summary: "Those little Google review stands on café counters are just an NFC tag and a QR code pointing at a link. I'll show you how to build your own, and why the stands on Piano Negro's tables carry their whole NFC.cool Business Card instead of just the review link."
@@ -13,6 +14,8 @@ metaDescription: "A Google review stand is just an NFC tag and a QR code. How to
 ogTitle: "Build Your Own Google Review Stand"
 ogDescription: "An NFC tag, a QR code and a slide-in display. How I put a bar's menu, socials and Google review link on every table."
 ---
+
+**In short:** Create a Google review link for your business, write it to an ordinary NFC tag with an app like NFC.cool Tools, and add a QR code with the same link for people who don't tap. You don't need a special chip from Google.
 
 Over the last couple of years I've watched them pop up everywhere: small acrylic stands next to the till, on restaurant tables, at the hairdresser's front desk. "Leave us a Google review", five stars, a QR code and usually a little NFC symbol. Hold your phone close and a review page opens.
 

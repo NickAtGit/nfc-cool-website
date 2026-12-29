@@ -2,6 +2,7 @@
 id: "ultimate-nfc-tag-guide-2026-09"
 title: "O guia definitivo das tags NFC: cada chip, para que serve e o que o lê"
 date: "2026-10-26"
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides"]
 summary: "Todos os chips NFC que pode comprar, de um NTAG210 de 48 bytes a um DESFire EV3, com os números reais: memória, proteção, resistência, o que um iPhone e um telemóvel Android conseguem fazer com eles e para que trabalho foram realmente concebidos."
 image: "/assets/images/Blog/ultimate-nfc-tag-guide.webp"
@@ -12,6 +13,8 @@ metaDescription: "Todos os chips NFC num só sítio: NTAG, MIFARE, DESFire, ICOD
 ogTitle: "Todos os chips NFC num só guia"
 ogDescription: "Memória, segurança, resistência, suporte nos telemóveis e o trabalho honesto de cada chip NFC que pode comprar. Tabelas de especificações, uma tabela de decisão e um catálogo completo."
 ---
+
+**Em resumo:** Compre uma NTAG213 (144 bytes) para um link, uma NTAG215 (504 bytes) para Amiibo e uma NTAG216 (888 bytes) para um cartão de contacto ou se preferir não pensar no assunto. Os iPhones e os telemóveis Android leem e gravam as três.
 
 Abre o anúncio de um pacote de tags NFC. Diz "NFC 213", ou "compatível com NTAG215", ou apenas "cartão NFC 1K, funciona com todos os telemóveis". Só quer saber uma coisa: isto serve para o que tenho em mente? E o anúncio não lhe consegue responder, porque quem o escreveu também não sabe.
 

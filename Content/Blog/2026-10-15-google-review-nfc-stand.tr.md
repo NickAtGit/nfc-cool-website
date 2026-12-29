@@ -2,6 +2,7 @@
 id: "google-review-nfc-stand-2026-10"
 title: "NFC ile kendi Google yorum standını nasıl yaparsın"
 date: "2026-10-15"
+lastModified: "2026-12-28"
 tags: ["guides", "nfc-tags", "business-cards"]
 ctaApps: "tools, businessCard"
 summary: "Kafe tezgâhlarındaki o küçük Google yorum stantları, bir bağlantıya giden bir NFC tag ve bir QR koddan ibaret. Kendininkini nasıl yapacağını ve Piano Negro'nun masalarındaki stantların neden yalnızca yorum bağlantısını değil, barın NFC.cool Business Card ile hazırlanmış kartının tamamını taşıdığını anlatıyorum."
@@ -13,6 +14,8 @@ metaDescription: "Google yorum standı bir NFC tag ve bir QR koddan ibaret. Kend
 ogTitle: "Kendi Google yorum standını yap"
 ogDescription: "Bir NFC tag, bir QR kod ve şeffaf bir menülük. Bir barın menüsünü, sosyal medyasını ve Google yorum bağlantısını her masaya nasıl koyduğumu anlatıyorum."
 ---
+
+**Kısaca:** İşletmen için bir Google yorum bağlantısı oluştur, NFC.cool Tools gibi bir uygulamayla sıradan bir NFC tag'e yaz ve telefonunu yaklaştırmayanlar için aynı bağlantıyı içeren bir QR kod ekle. Google'dan özel bir çip gerekmiyor.
 
 Son birkaç yılda her yerde çoğaldıklarını gördüm: kasanın yanında, restoran masalarında, kuaförün girişindeki tezgâhta duran küçük akrilik stantlar. Üzerlerinde "Bizi Google'da değerlendirin" yazar, beş yıldız, bir QR kod ve çoğu zaman küçük bir NFC simgesi olur. Telefonunu yaklaştırırsın, bir yorum sayfası açılır.
 

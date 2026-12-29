@@ -2,6 +2,7 @@
 id: "ntag-424-dna-2026-07"
 title: "NTAG 424 DNA: tag NFC yang membuktikan dirinya bukan palsu"
 date: "2026-07-24"
+lastModified: "2026-12-28"
 tags: ["announcements", "nfc-tags", "industry"]
 summary: "Saya mendengar merek-merek mewah menggunakan tag NTAG 424 DNA untuk membuktikan sebuah produk asli, jadi saya membeli satu kumpulan dari AliExpress untuk melihat apa fungsinya sebenarnya. Ternyata tag itu tak lebih dari NFC Tap Counter dengan lapisan kriptografis yang dipasang di atasnya, dan NFC.cool Tools kini membaca, memverifikasi, dan mengonfigurasinya sepenuhnya di iPhone dan Android - setiap kunci, izin setiap file, dan pengaturan chip itu sendiri."
 image: "/assets/images/Blog/ntag-424-dna-counterfeit-proof-nfc-tags.webp"
@@ -12,6 +13,8 @@ metaDescription: "Saya membeli tag NTAG 424 DNA untuk melihat bagaimana merek me
 ogTitle: "Tag NFC yang membuktikan dirinya bukan palsu"
 ogDescription: "Bagaimana tag NTAG 424 DNA menangkap tiruan, dan bagaimana NFC.cool membaca, memverifikasi, dan mengonfigurasinya di iPhone dan Android."
 ---
+
+**Singkatnya:** Untuk memprogram tag NTAG 424 DNA, tulis tautan Anda, aktifkan SUN agar setiap pembacaan ditandatangani, lalu ganti kunci bawaan pabrik dengan kunci Anda sendiri. NFC.cool Tools melakukan ketiganya di iPhone dan Android.
 
 Beberapa waktu lalu saya berulang kali menjumpai klaim yang sama secara sepintas: merek-merek mewah memasang chip NFC pada produk mereka sehingga Anda bisa mengetuk sebuah tas atau sepasang sepatu sneaker dengan ponsel dan tahu bahwa itu barang asli, bukan tiruan. Setiap artikel melontarkan kalimat manis yang sama dan tidak satu pun menjelaskan *bagaimana*. Apa sebenarnya yang membuat pemalsu tidak bisa sekalian menyalin chip itu bersama tas tangannya?
 

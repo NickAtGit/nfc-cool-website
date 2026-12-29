@@ -2,6 +2,7 @@
 id: nfc-blog-010
 title: "NFC-Tags mit dem iPhone beschreiben: So geht's"
 date: 2026-03-16
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "Dein iPhone kann NFC-Tags nicht nur lesen, sondern auch beschreiben. Hier zeige ich dir Schritt für Schritt, wie du NFC-Tags mit dem iPhone programmierst: von der Wahl der passenden Tags bis zu URLs, WLAN-Zugang, Kontaktkarten und Automatisierungen."
 image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
@@ -11,6 +12,9 @@ metaDescription: "So beschreibst du NFC-Tags mit dem iPhone: Schritt-für-Schrit
 ogTitle: "NFC-Tags mit dem iPhone beschreiben"
 ogDescription: "Schritt für Schritt: NFC-Tags mit dem iPhone beschreiben - URLs, WLAN, Kontakte und Automatisierungen. Ganz ohne Spezialausrüstung."
 ---
+
+**Kurz gesagt:** Öffne eine NFC-App wie NFC.cool Tools, wähle aus, was auf den Tag soll (ein Link, WLAN, ein Kontakt), tippe auf Schreiben und halte die Oberkante deines iPhones an einen leeren Tag. Eine App brauchst du, weil iOS von sich aus keine Tags beschreiben kann.
+
 Dass ihr iPhone NFC-Tags *lesen* kann, wissen die meisten: zum Bezahlen ans Terminal halten, eine Fahrkarte scannen, einen Link öffnen. Was ich dagegen immer wieder erklären muss: Dein iPhone kann NFC-Tags auch *beschreiben*. Aus einem leeren Tag wird so ein Auslöser für so ziemlich alles, was du dir ausdenken kannst.
 
 Ich arbeite seit Jahren an NFC.cool, einer App zum Lesen und Beschreiben von NFC-Tags, und das Beschreiben ist ehrlich gesagt der Teil, der mir bis heute nicht langweilig geworden ist. Ein Tag auf dem Nachttisch, der das Handy stumm schaltet und den Wecker stellt? Einer auf dem Schreibtisch, der deine Arbeits-Playlist startet? Einer an der Haustür, über den Gäste ins WLAN kommen? All das kannst du mit dem iPhone selbst programmieren. Und wenn du es einmal gemacht hast, fragst du dich, warum du nicht schon viel früher damit angefangen hast.

@@ -2,6 +2,7 @@
 id: "google-review-nfc-stand-2026-10"
 title: "NFCでGoogleクチコミスタンドを自作する方法"
 date: "2026-10-15"
+lastModified: "2026-12-28"
 tags: ["guides", "nfc-tags", "business-cards"]
 ctaApps: "tools, businessCard"
 summary: "カフェのレジ横でよく見かける、Googleクチコミ用の小さなスタンド。中身は、リンクを書き込んだNFCタグとQRコードだけです。自作の方法と、Piano Negroのテーブルに置いたスタンドに、クチコミのリンクだけでなくお店のNFC.cool Business Cardを丸ごと載せた理由をお話しします。"
@@ -13,6 +14,8 @@ metaDescription: "Googleクチコミスタンドの正体は、NFCタグとQRコ
 ogTitle: "Googleクチコミスタンドは自作できる"
 ogDescription: "NFCタグとQRコード、それに差し込み式のアクリルスタンド。バーのメニューとSNS、Googleクチコミのリンクを、すべてのテーブルに置いた方法です。"
 ---
+
+**結論**：お店のGoogleクチコミ用リンクを作り、NFC.cool Toolsのようなアプリで普通のNFCタグに書き込みます。スマホをかざさない人のために、同じリンクのQRコードも添えましょう。Google専用のチップは必要ありません。
 
 ここ数年で、あちこちで見かけるようになりました。レジ横や飲食店のテーブル、美容院の受付に置かれた、小さなアクリルのスタンドです。「Googleクチコミにご協力ください」の文字に星が5つ、QRコード、そしてたいていは小さなNFCマーク。スマホをかざすと、クチコミのページが開きます。
 

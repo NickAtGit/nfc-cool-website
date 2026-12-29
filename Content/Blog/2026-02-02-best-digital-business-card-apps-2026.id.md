@@ -2,7 +2,7 @@
 id: nfc-blog-002
 title: "Aplikasi kartu nama digital terbaik 2026: perbandingan jujur"
 date: 2026-02-02
-lastModified: "2026-11-05"
+lastModified: "2026-12-02"
 tags: ["business-cards", "networking", "privacy"]
 summary: "Saya membangun NFC.cool Business Card, dan perbandingan ini mengatakannya sejak awal. Wave, Blinq, HiHello, Popl, Mobilo, V1CE, dan NFC.cool, dipilah menurut siapa pembelinya, dengan harga yang diperiksa pada 5 November 2026."
 image: "/assets/images/Blog/best-digital-business-card-apps-2026.webp"

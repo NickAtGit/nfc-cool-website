@@ -2,7 +2,7 @@
 id: nfc-blog-012
 title: "Condividi il tuo biglietto da visita digitale senza far scaricare un'app a nessuno"
 date: 2026-03-30
-lastModified: "2026-11-05"
+lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "Il tuo biglietto da visita digitale deve funzionare subito per chi lo riceve, senza download e senza attriti. Ecco come ci riescono le App Clip e i profili web immediati."
 image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
@@ -12,6 +12,9 @@ metaDescription: "Nessuno vuole installare un'app solo per vedere i tuoi contatt
 ogTitle: "Biglietti da visita digitali senza scaricare app"
 ogDescription: "Come le App Clip e i profili web fanno arrivare il tuo biglietto da visita digitale in un istante: niente download, niente attriti, niente pubblicità."
 ---
+
+**In breve:** All'altra persona non serve nessuna app. Con NFC.cool Business Card il biglietto si apre in un'App Clip su iPhone e nel browser su Android, e da lì si salva il contatto.
+
 Avvicini la tua tessera NFC al telefono di un'altra persona, oppure è lei a inquadrare il tuo codice QR. Quello che succede nei secondi successivi decide se salverà davvero il tuo contatto o se si limiterà a salutarti.
 
 Il miglior biglietto da visita digitale del mondo non serve a niente se chi lo riceve fa un'esperienza scadente. Eppure quasi tutto il discorso sui biglietti da visita digitali ruota attorno a chi li invia: quanti campi posso aggiungere? Come personalizzo il biglietto? Con quale CRM si integra?

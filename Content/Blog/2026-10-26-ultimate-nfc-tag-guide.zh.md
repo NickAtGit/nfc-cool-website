@@ -2,6 +2,7 @@
 id: "ultimate-nfc-tag-guide-2026-09"
 title: "NFC 标签终极指南：每一款芯片、它适合做什么、什么设备能读它"
 date: "2026-10-26"
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides"]
 summary: "你能买到的每一款 NFC 芯片，从 48 字节的 NTAG210 到 DESFire EV3，全部给出真实数据：内存、保护机制、擦写寿命、iPhone 和 Android 手机分别能拿它做什么，以及它真正为哪种用途而生。"
 image: "/assets/images/Blog/ultimate-nfc-tag-guide.webp"
@@ -12,6 +13,8 @@ metaDescription: "所有 NFC 芯片一次讲全：NTAG、MIFARE、DESFire、ICOD
 ogTitle: "所有 NFC 芯片，一篇讲全"
 ogDescription: "你能买到的每一款 NFC 芯片：内存、安全性、擦写寿命、手机支持情况，以及它真正适合的用途。含规格表、选型决策表和完整芯片目录。"
 ---
+
+**简单来说**：存链接买 NTAG213（144 字节），做 Amiibo 买 NTAG215（504 字节），存联系人名片买 NTAG216（888 字节）。如果不想纠结，也直接选 NTAG216。iPhone 和 Android 手机都能读写这三种标签。
 
 你点开一个 NFC 标签的商品链接。上面写着“NFC 213”，或者“兼容 NTAG215”，又或者只有一句“1K NFC 卡，所有手机通用”。你只想知道一件事：它能不能干我想让它干的活？而商品页回答不了你，因为写商品页的人自己也不知道。
 

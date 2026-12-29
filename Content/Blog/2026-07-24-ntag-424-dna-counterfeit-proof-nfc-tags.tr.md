@@ -2,6 +2,7 @@
 id: "ntag-424-dna-2026-07"
 title: "NTAG 424 DNA: sahte olmadığını kanıtlayan NFC tag'ler"
 date: "2026-07-24"
+lastModified: "2026-12-28"
 tags: ["announcements", "nfc-tags", "industry"]
 summary: "Lüks markaların bir ürünün gerçek olduğunu kanıtlamak için NTAG 424 DNA tag kullandığını duydum, ben de ne yaptıklarını görmek için AliExpress'ten bir parti aldım. Meğer bunlar, üstüne kriptografik bir katman eklenmiş NFC okutma sayacıymış. NFC.cool Tools artık onları iPhone ve Android'de okuyor, doğruluyor ve baştan sona ayarlıyor: her anahtar, her dosyanın izinleri ve çipin kendi ayarları."
 image: "/assets/images/Blog/ntag-424-dna-counterfeit-proof-nfc-tags.webp"
@@ -12,6 +13,8 @@ metaDescription: "Markaların bir ürünün gerçek olduğunu nasıl kanıtladı
 ogTitle: "Sahte olmadığını kanıtlayan NFC tag'ler"
 ogDescription: "NTAG 424 DNA tag'ler kopyaları nasıl yakalıyor ve NFC.cool onları iPhone ile Android'de nasıl okuyup doğruluyor ve ayarlıyor."
 ---
+
+**Kısaca:** NTAG 424 DNA tag'ini programlamak için bağlantını yaz, her okutma imzalansın diye SUN'ı aç ve fabrika anahtarını kendi anahtarınla değiştir. NFC.cool Tools üçünü de iPhone ve Android'de yapıyor.
 
 Bir süre önce aynı iddiayı geçerken defalarca okudum: lüks markalar ürünlerine NFC çipi koyuyormuş, sen de çantaya ya da spor ayakkabıya telefonunu okutup gerçek mi sahte mi anlıyormuşsun. Her yazı aynı parlak cümleyi kuruyor ve hiçbiri *nasıl* olduğunu söylemiyordu. Bir sahteciyi, çantayla birlikte çipi de kopyalamaktan alıkoyan şey tam olarak neydi?
 

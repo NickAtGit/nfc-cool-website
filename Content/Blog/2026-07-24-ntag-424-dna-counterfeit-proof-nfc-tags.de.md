@@ -2,6 +2,7 @@
 id: "ntag-424-dna-2026-07"
 title: "NTAG 424 DNA: Die NFC-Tags, die beweisen, dass sie echt sind"
 date: "2026-07-24"
+lastModified: "2026-12-28"
 tags: ["announcements", "nfc-tags", "industry"]
 summary: "Ich hatte gelesen, dass Luxusmarken mit NTAG 424 DNA Tags die Echtheit ihrer Produkte belegen, also habe ich mir bei AliExpress einen Schwung bestellt und nachgeschaut, was die Tags wirklich tun. Herausgekommen ist: im Kern der NFC-Tap-Zähler, nur mit einer Kryptoschicht obendrauf. NFC.cool Tools liest, prüft und konfiguriert sie jetzt komplett auf iPhone und Android - jeden Schlüssel, die Rechte jeder Datei und die Einstellungen des Chips selbst."
 image: "/assets/images/Blog/ntag-424-dna-counterfeit-proof-nfc-tags.webp"
@@ -12,6 +13,8 @@ metaDescription: "Ich habe NTAG 424 DNA Tags gekauft, um zu sehen, wie Marken Ec
 ogTitle: "Die NFC-Tags, die beweisen, dass sie echt sind"
 ogDescription: "Wie NTAG 424 DNA Tags Klone auffliegen lassen und wie NFC.cool sie auf iPhone und Android liest, prüft und konfiguriert."
 ---
+
+**Kurz gesagt:** Um einen NTAG 424 DNA zu programmieren, schreibst du deinen Link darauf, schaltest SUN ein, damit jeder Tap signiert wird, und ersetzt den Werksschlüssel durch deinen eigenen. NFC.cool Tools erledigt alle drei Schritte auf iPhone und Android.
 
 Vor einer Weile ist mir immer wieder dieselbe Behauptung über den Weg gelaufen: Luxusmarken bauen NFC-Chips in ihre Produkte ein, damit du dein Handy an eine Tasche oder ein Paar Sneaker hältst und sofort weißt, ob du das Original vor dir hast oder eine Fälschung. In jedem Artikel stand derselbe schöne Satz, und in keinem stand, *wie* das gehen soll. Was hindert einen Fälscher denn daran, den Chip einfach mitzukopieren, zusammen mit der Handtasche?
 

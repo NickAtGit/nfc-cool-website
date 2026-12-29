@@ -2,6 +2,7 @@
 id: "ultimate-nfc-tag-guide-2026-09"
 title: "Der große NFC-Tag-Guide: jeder Chip, wofür er gedacht ist und was ihn liest"
 date: "2026-10-26"
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides"]
 summary: "Jeder NFC-Chip, den du kaufen kannst, vom NTAG210 mit 48 Byte bis zum DESFire EV3, mit den echten Zahlen: Speicher, Schutz, Haltbarkeit, was iPhone und Android-Handy damit anfangen können und für welche Aufgabe er wirklich gebaut ist."
 image: "/assets/images/Blog/ultimate-nfc-tag-guide.webp"
@@ -12,6 +13,8 @@ metaDescription: "Alle NFC-Chips an einem Ort: NTAG, MIFARE, DESFire, ICODE, ST2
 ogTitle: "Jeder NFC-Chip in einem Guide"
 ogDescription: "Speicher, Sicherheit, Haltbarkeit, Handy-Support und die ehrliche Einsatzempfehlung für jeden NFC-Chip, den du kaufen kannst. Datentabellen, eine Entscheidungshilfe und ein kompletter Katalog."
 ---
+
+**Kurz gesagt:** Nimm einen NTAG213 (144 Byte) für einen Link, einen NTAG215 (504 Byte) für Amiibo und einen NTAG216 (888 Byte) für eine Kontaktkarte oder wenn du nicht lange überlegen willst. iPhones und Android-Handys lesen und beschreiben alle drei.
 
 Du klickst auf ein Angebot für ein Pack NFC-Tags. Da steht „NFC 213“ oder „NTAG215-kompatibel“ oder einfach nur „1K NFC-Karte, funktioniert mit allen Handys“. Du willst nur eins wissen: Taugt das für das, was ich vorhabe? Und genau das verrät dir das Angebot nicht, weil es derjenige, der es geschrieben hat, selbst nicht weiß.
 

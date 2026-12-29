@@ -13,3 +13,6 @@ __pycache__/
 
 # /fidget: Blender renders, playblasts, scratch output
 Scripts/fidget/out/
+
+# /search skill (Google AI Radar): reports, snapshots and optional API keys
+google-ai-radar/

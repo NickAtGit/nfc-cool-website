@@ -19,6 +19,11 @@ import SiteKit
 /// - Links already under a language prefix, and `?noredirect` links, which mean English on purpose.
 /// - Everything that is not an `<a>` in the HTML: `<link>` tags (canonical, hreflang), and whatever
 ///   `<script>`, `<style>`, `<textarea>` or a comment happens to quote.
+///
+/// The other way round, SiteKit's footer prefixes `/privacy/` and `/terms/` although they exist in
+/// English only, so `/fr/privacy/` would send the reader through a bridge page. Such a link gets the
+/// bridge's own target, `/privacy/?noredirect=1`: without the query, a reader with a stored language
+/// would be sent straight back to the bridge.
 struct LocalizedLinksProcessor: OutputProcessor {
    func process(outputDirectory: URL, projectDirectory: URL, themeConfig: ThemeConfig?) throws {
       let config = try SiteConfig.load(from: projectDirectory)
@@ -36,11 +41,18 @@ struct LocalizedLinksProcessor: OutputProcessor {
          let root = outputDirectory.appendingPathComponent(language)
          var pages: [(url: URL, html: String)] = []
          var emitted: Set<String> = []
+         var englishOnly: [String: String] = [:]
 
          for path in FileManager.default.subpaths(atPath: root.path) ?? [] where path.hasSuffix(".html") {
             let url = root.appendingPathComponent(path)
             guard let html = try? String(contentsOf: url, encoding: .utf8) else { continue }
-            guard !html.contains(#"http-equiv="refresh""#) else { continue }
+            guard !html.contains(#"http-equiv="refresh""#) else {
+               if path.hasSuffix("/index.html"), let bridge = html.firstMatch(of: /http-equiv="refresh" content="0; url=([^"?]*)([^"]*)"/) {
+                  let page = "/" + path.dropLast("index.html".count)
+                  if bridge.output.1 == page { englishOnly[page] = String(bridge.output.1 + bridge.output.2) }
+               }
+               continue
+            }
             pages.append((url, html))
             if path == "index.html" {
                emitted.insert("/")
@@ -54,7 +66,7 @@ struct LocalizedLinksProcessor: OutputProcessor {
             var cursor = page.html.startIndex
             for match in regex.matches(in: page.html, range: NSRange(page.html.startIndex..., in: page.html)) {
                guard let href = Range(match.range(at: 3), in: page.html),
-                     let localized = self.localized(String(page.html[href]), language: language, emitted: emitted, prefixes: prefixes, baseURL: config.baseURL)
+                     let localized = self.localized(String(page.html[href]), language: language, emitted: emitted, englishOnly: englishOnly, prefixes: prefixes, baseURL: config.baseURL)
                else { continue }
                rewritten += page.html[cursor..<href.lowerBound]
                rewritten += localized
@@ -67,13 +79,17 @@ struct LocalizedLinksProcessor: OutputProcessor {
       }
    }
 
-   /// The `href` under `/<language>/`, or nil when it stays as it is.
-   private func localized(_ href: String, language: String, emitted: Set<String>, prefixes: Set<String>, baseURL: String) -> String? {
+   /// The `href` under `/<language>/`, the English page behind a bridge, or nil when it stays as it is.
+   private func localized(_ href: String, language: String, emitted: Set<String>, englishOnly: [String: String], prefixes: Set<String>, baseURL: String) -> String? {
       let origin = href.hasPrefix(baseURL) ? baseURL : ""
       let target = href.dropFirst(origin.count)
       guard !target.hasPrefix("//") else { return nil }
       let pathEnd = target.firstIndex { $0 == "?" || $0 == "#" } ?? target.endIndex
       let path = target[..<pathEnd]
+      if pathEnd == target.endIndex, path.hasPrefix("/\(language)/"),
+         let english = englishOnly[String(path.dropFirst(language.count + 1))] {
+         return origin + english
+      }
       guard !prefixes.contains(String(path.dropFirst().prefix { $0 != "/" })),
             !target[pathEnd...].contains("noredirect"),
             emitted.contains(path.hasSuffix("/") ? String(path) : path + "/")

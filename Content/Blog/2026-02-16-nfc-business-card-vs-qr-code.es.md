@@ -2,7 +2,7 @@
 id: nfc-blog-003
 title: "Tarjeta de visita NFC vs código QR: ¿cuál es mejor para hacer networking?"
 date: 2026-02-16
-lastModified: "2026-11-05"
+lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "Toque NFC o escaneo de código QR - ¿cuál es la mejor forma de compartir tus datos de contacto? Analizo velocidad, compatibilidad, coste y casos de uso reales para ayudarte a decidir."
 image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
@@ -12,11 +12,14 @@ metaDescription: "Tarjeta de visita NFC vs código QR - comparo velocidad, compa
 ogTitle: "Tarjeta de visita NFC vs código QR: ¿cuál es mejor?"
 ogDescription: "Velocidad vs universalidad. Analizo las tarjetas de visita NFC y de código QR en todas las métricas que importan - y explico por qué la mejor respuesta puede ser ambas."
 ---
+
+**En resumen:** Usa las dos cosas. El NFC es más rápido en persona, mientras que un código QR funciona con la cámara de cualquier móvil y desde más lejos.
+
 Estás en una conferencia. Acabas de tener una gran conversación y quieres intercambiar datos de contacto. ¿Sacas el móvil y muestras un código QR? ¿O acercas una tarjeta NFC al móvil de la otra persona?
 
 Es una pregunta que surge mucho en el mundo de la tarjeta de visita digital - y la mayoría de los artículos que la responden están escritos por empresas que venden una cosa u otra. Voy a intentar ser más honesto que eso.
 
-La respuesta corta: **las dos tecnologías son buenas en cosas distintas.** La verdadera pregunta es cuál encaja con *tu* estilo de networking - y si siquiera necesitas elegir.
+**Las dos tecnologías son buenas en cosas distintas.** La verdadera pregunta es cuál encaja con *tu* estilo de networking - y si siquiera necesitas elegir.
 
 ---
 

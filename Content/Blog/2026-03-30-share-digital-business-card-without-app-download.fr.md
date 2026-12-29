@@ -2,7 +2,7 @@
 id: nfc-blog-012
 title: "Partagez votre carte de visite numérique sans obliger qui que ce soit à télécharger une app"
 date: 2026-03-30
-lastModified: "2026-11-05"
+lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "Votre carte de visite numérique devrait fonctionner instantanément pour la personne qui la reçoit, sans téléchargement, sans friction. Voici comment les App Clips et les profils web instantanés rendent cela possible."
 image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
@@ -12,6 +12,9 @@ metaDescription: "Personne n'a envie d'installer une app juste pour voir vos coo
 ogTitle: "Des cartes de visite numériques sans téléchargement d'app"
 ogDescription: "Comment les App Clips et les profils web permettent à quiconque de recevoir votre carte de visite numérique instantanément, sans téléchargement, sans friction, sans publicité."
 ---
+
+**En bref :** Votre interlocuteur n'a pas besoin d'app. Avec NFC.cool Business Card, votre carte s'ouvre dans un App Clip sur iPhone et dans le navigateur sur Android, et il peut enregistrer votre contact depuis cette page.
+
 Vous approchez votre carte NFC du téléphone de quelqu'un, ou cette personne scanne votre QR code. Ce qui se passe ensuite détermine si elle enregistre vraiment votre contact ou si elle passe simplement son chemin.
 
 La meilleure carte de visite numérique au monde ne sert à rien si la personne en face vit une mauvaise expérience. Et pourtant, l'essentiel des discussions autour des cartes de visite numériques se concentre sur l'expéditeur : combien de champs puis-je ajouter ? Comment personnaliser ma carte ? Avec quel CRM s'intègre-t-elle ?

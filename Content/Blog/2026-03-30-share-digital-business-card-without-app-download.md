@@ -2,7 +2,7 @@
 id: nfc-blog-012
 title: "Share Your Digital Business Card Without Making Anyone Download an App"
 date: 2026-03-30
-lastModified: "2026-11-05"
+lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "Your digital business card should work instantly for the person receiving it, no downloads, no friction. Here's how App Clips and instant web profiles make that happen."
 image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
@@ -12,6 +12,9 @@ metaDescription: "No one wants to install an app just to see your contact info. 
 ogTitle: "Digital Business Cards Without App Downloads"
 ogDescription: "How App Clips and web profiles let anyone receive your digital business card instantly, no downloads, no friction, no ads."
 ---
+
+**In short:** The other person doesn't need an app. With NFC.cool Business Card, your card opens in an App Clip on iPhone and in the browser on Android, and they can save your contact from there.
+
 You tap your NFC card against someone's phone, or they scan your QR code. What happens next determines whether they actually save your contact or just walk away.
 
 The best digital business card in the world is useless if the person on the other end has a bad experience. And yet, most of the conversation around digital business cards focuses on the sender: how many fields can I add? How do I customize my card? What CRM does it integrate with?

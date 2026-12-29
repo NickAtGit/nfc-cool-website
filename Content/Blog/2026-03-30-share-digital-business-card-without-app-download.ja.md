@@ -2,7 +2,7 @@
 id: nfc-blog-012
 title: "アプリをダウンロードさせずにデジタル名刺を共有する方法"
 date: 2026-03-30
-lastModified: "2026-11-05"
+lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "デジタル名刺は、受け取る側にとってもスムーズに機能するべきです。ダウンロード不要、煩わしさゼロ。App Clipとインスタントウェブプロフィールがそれを実現する仕組みを解説します。"
 image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
@@ -12,6 +12,9 @@ metaDescription: "連絡先を見るためだけにアプリをインストー�
 ogTitle: "アプリ不要のデジタル名刺共有"
 ogDescription: "App Clipとウェブプロフィールで、誰でもあなたのデジタル名刺を即座に受け取れます。ダウンロード不要、煩わしさゼロ、広告なし。"
 ---
+
+**結論**：相手にアプリは必要ありません。NFC.cool Business Cardなら、名刺がiPhoneではApp Clip、Androidではブラウザで開き、そのまま連絡先を保存できます。
+
 NFCカードを相手のスマートフォンにタップする、またはQRコードをスキャンしてもらう。その次に何が起きるかが、相手があなたの連絡先を実際に保存するか、そのまま立ち去るかを決めます。
 
 世界最高のデジタル名刺も、受け取る側の体験が悪ければ意味がありません。しかし、デジタル名刺に関する議論のほとんどは送り手側に焦点を当てています：どんなフィールドを追加できるか？カスタマイズはどこまで？どのCRMと連携する？

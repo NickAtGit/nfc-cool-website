@@ -2,7 +2,7 @@
 id: nfc-blog-002
 title: "Les meilleures apps de carte de visite numérique en 2026 : un comparatif honnête"
 date: 2026-02-02
-lastModified: "2026-11-05"
+lastModified: "2026-12-02"
 tags: ["business-cards", "networking", "privacy"]
 summary: "Je développe NFC.cool Business Card, et ce comparatif le dit d'emblée. Wave, Blinq, HiHello, Popl, Mobilo, V1CE et NFC.cool, présentées selon le profil de l'acheteur, avec des prix vérifiés le 5 novembre 2026."
 image: "/assets/images/Blog/best-digital-business-card-apps-2026.webp"

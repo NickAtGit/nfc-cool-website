@@ -2,7 +2,7 @@
 id: nfc-blog-003
 title: "NFC kartvizit mi QR kod mu: tanışmak için hangisi daha iyi?"
 date: 2026-02-16
-lastModified: "2026-11-05"
+lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "NFC okutması mı QR kod taraması mı? İletişim bilgini paylaşmanın hangisi daha iyi yolu? Karar verebilmen için hızı, uyumluluğu, maliyeti ve gerçek kullanım örneklerini ayrıştırıyorum."
 image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
@@ -12,11 +12,14 @@ metaDescription: "NFC kartvizit ile QR kodu karşılaştırıyorum: hız, uyumlu
 ogTitle: "NFC kartvizit mi QR kod mu: hangisi daha iyi?"
 ogDescription: "Hıza karşı evrensellik. NFC ve QR kod kartvizitleri önemli olan her ölçütte ayrıştırıyorum ve en iyi yanıtın neden ikisi birden olabileceğini anlatıyorum."
 ---
+
+**Kısaca:** İkisini de kullan. Yüz yüzeyken NFC daha hızlı; QR kod ise her telefonun kamerasıyla ve daha uzaktan çalışıyor.
+
 Bir konferanstasın. Az önce harika bir sohbet ettin ve iletişim bilgisi alışverişi yapmak istiyorsun. Telefonunu çıkarıp QR kod mu gösterirsin? Yoksa NFC kartını karşındakinin telefonuna mı okutursun?
 
 Dijital kartvizit dünyasında sık karşılaşılan bir soru ve bunu yanıtlayan yazıların çoğu, ikisinden birini satan şirketlerce yazılıyor. Ben bundan daha dürüst olmaya çalışacağım.
 
-Kısa yanıt: **iki teknoloji de farklı şeylerde iyi.** Asıl soru hangisinin *senin* tanışma tarzına uyduğu ve seçmek zorunda olup olmadığın.
+**Iki teknoloji de farklı şeylerde iyi.** Asıl soru hangisinin *senin* tanışma tarzına uyduğu ve seçmek zorunda olup olmadığın.
 
 ---
 

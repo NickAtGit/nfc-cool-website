@@ -2,6 +2,7 @@
 id: "ultimate-nfc-tag-guide-2026-09"
 title: "NFCタグ大全：すべてのチップの用途と、何で読めるか"
 date: "2026-10-26"
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides"]
 summary: "48バイトのNTAG210からDESFire EV3まで、手に入るすべてのNFCチップを実際の数値で解説します。メモリ、保護機能、書き換え耐性、iPhoneとAndroidでできること、そしてそれぞれが本当に向いている用途です。"
 image: "/assets/images/Blog/ultimate-nfc-tag-guide.webp"
@@ -12,6 +13,8 @@ metaDescription: "NTAG、MIFARE、DESFire、ICODE、ST25、FeliCa、Topaz、そ�
 ogTitle: "すべてのNFCチップを、一つのガイドで"
 ogDescription: "手に入るすべてのNFCチップについて、メモリ、セキュリティ、耐久性、スマホの対応、そして本当の用途をまとめました。仕様表、選択表、完全なカタログ付き。"
 ---
+
+**結論**：リンクならNTAG213（144バイト）、AmiiboならNTAG215（504バイト）、連絡先カードならNTAG216（888バイト）を選びます。迷いたくないときもNTAG216で大丈夫です。iPhoneもAndroidも、3種類すべてを読み書きできます。
 
 NFCタグのパック商品のページを開くと、「NFC 213」とか「NTAG215互換」とか、あるいは単に「1K NFCカード、全スマホ対応」と書いてあります。知りたいことは一つだけです。これは自分が考えている用途に使えるのか、ということ。ところが商品ページはそれに答えてくれません。書いた本人も知らないからです。
 

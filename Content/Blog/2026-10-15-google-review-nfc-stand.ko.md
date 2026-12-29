@@ -2,6 +2,7 @@
 id: "google-review-nfc-stand-2026-10"
 title: "NFC로 Google 리뷰 스탠드 직접 만드는 법"
 date: "2026-10-15"
+lastModified: "2026-12-28"
 tags: ["guides", "nfc-tags", "business-cards"]
 ctaApps: "tools, businessCard"
 summary: "카페 계산대에 놓인 작은 Google 리뷰 스탠드는 사실 NFC 태그와 QR 코드가 링크 하나를 가리키는 게 전부예요. 직접 만드는 법과, Piano Negro 테이블의 스탠드에는 왜 리뷰 링크 대신 NFC.cool Business Card를 통째로 넣었는지 알려 드릴게요."
@@ -13,6 +14,8 @@ metaDescription: "Google 리뷰 스탠드는 NFC 태그와 QR 코드일 뿐이�
 ogTitle: "Google 리뷰 스탠드 직접 만들기"
 ogDescription: "NFC 태그, QR 코드, 카드를 끼우는 스탠드. 바 테이블마다 메뉴, SNS, Google 리뷰 링크를 담은 방법을 소개해요."
 ---
+
+**짧게 말하면:** 가게의 Google 리뷰 링크를 만들고, NFC.cool Tools 같은 앱으로 평범한 NFC 태그에 쓰세요. 휴대폰을 갖다 대지 않는 손님을 위해 같은 링크가 담긴 QR 코드도 함께 두면 돼요. Google 전용 칩은 필요 없어요.
 
 지난 몇 년 사이 이런 게 여기저기 생기는 걸 봤어요. 계산대 옆, 식당 테이블 위, 미용실 안내 데스크에 놓인 작은 아크릴 스탠드요. “Google 리뷰를 남겨 주세요”라는 문구, 별 다섯 개, QR 코드, 그리고 대개 작은 NFC 기호가 있죠. 휴대폰을 가까이 대면 리뷰 페이지가 열려요.
 

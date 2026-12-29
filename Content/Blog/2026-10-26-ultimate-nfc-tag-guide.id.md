@@ -2,6 +2,7 @@
 id: "ultimate-nfc-tag-guide-2026-09"
 title: "Panduan lengkap tag NFC: setiap chip, kegunaannya, dan apa yang bisa membacanya"
 date: "2026-10-26"
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides"]
 summary: "Setiap chip NFC yang bisa Anda beli, dari NTAG210 berkapasitas 48 byte hingga DESFire EV3, dengan angka yang sebenarnya: memori, perlindungan, ketahanan tulis, apa yang bisa dilakukan iPhone dan ponsel Android dengannya, dan pekerjaan apa yang memang menjadi tujuan pembuatannya."
 image: "/assets/images/Blog/ultimate-nfc-tag-guide.webp"
@@ -12,6 +13,8 @@ metaDescription: "Semua chip NFC di satu tempat: NTAG, MIFARE, DESFire, ICODE, S
 ogTitle: "Setiap chip NFC dalam satu panduan"
 ogDescription: "Memori, keamanan, ketahanan, dukungan ponsel, dan kegunaan yang jujur untuk setiap chip NFC yang bisa Anda beli. Tabel spesifikasi, tabel keputusan, dan katalog lengkap."
 ---
+
+**Singkatnya:** Beli NTAG213 (144 byte) untuk tautan, NTAG215 (504 byte) untuk Amiibo, dan NTAG216 (888 byte) untuk kartu kontak atau kalau Anda tidak mau pusing memilih. iPhone dan ponsel Android bisa membaca dan menulis ketiganya.
 
 Anda membuka halaman produk untuk satu paket tag NFC. Tertulis "NFC 213", atau "kompatibel NTAG215", atau sekadar "kartu NFC 1K, bisa untuk semua ponsel". Anda hanya ingin tahu satu hal: apakah ini bisa melakukan pekerjaan yang saya rencanakan? Dan halaman itu tidak bisa menjawabnya, karena orang yang menulisnya juga tidak tahu.
 

@@ -142,3 +142,50 @@ the vs pages and the roundups as of 2026-12-13; re-check prices before pasting.
    with `<site>` set to `producthunt`.
 5. Product Hunt's "Alternatives" pages fill in from topics and from people's mentions, so nothing
    else to submit there.
+
+## HubSpot Marketplace (ecosystem.hubspot.com/marketplace)
+
+**Action:** check the listing rules first, then submit. Popl, Wave, Tapni, Kado and HiHello are
+listed there; no NFC.cool listing was found on December 28, 2026.
+
+1. [CHECK] Read HubSpot's current app listing requirements in its developer documentation, above all
+   how the app has to connect to HubSpot and how many active installs it needs. Submit only if the
+   Teams connection meets them.
+2. Name: **NFC.cool Business Card**. Tagline: "Digital business cards for teams, connected to
+   HubSpot".
+3. Description: use the Business Card copy above. Before you submit, compare what it says about
+   HubSpot with what the connection does today.
+4. Links: https://nfc.cool/business-card/teams/ and the store links above, with `<site>` set to
+   `hubspot`.
+
+## Hackceleration's HubSpot Card Comparison
+
+**Action:** send one email. The page
+(https://hackceleration.com/labs/for/hubspot/digital-business-cards) invites missing tools to write to
+hello@hackceleration.com.
+
+> **Subject:** A digital business card for your HubSpot comparison
+>
+> Hi,
+>
+> I build NFC.cool Business Card, and I'd like to suggest it for your comparison of digital business
+> cards that work with HubSpot.
+>
+> Teams connects to HubSpot, starts at two seats and costs $50 per person a year. People share
+> their card by NFC tap, QR code or link, and the other person doesn't need an app.
+>
+> The details are here: https://nfc.cool/business-card/teams/
+>
+> If you'd like to try it, I'm happy to set up a team for you.
+>
+> Best,
+> Nico
+
+## blog.nfc.cool (not a listing, but old links depend on it)
+
+**Done on December 29, 2026.** At lima-city, under Webseiten, `blog.nfc.cool` is a permanent (301)
+forward to `https://nfc.cool/$1`. The `$1` keeps the path, so old post links open the same post on
+nfc.cool. lima-city issued the Let's Encrypt certificate by itself.
+
+To test it: `curl -I https://blog.nfc.cool/blog/write-nfc-tags-iphone/` should show `301` and the
+matching nfc.cool address.

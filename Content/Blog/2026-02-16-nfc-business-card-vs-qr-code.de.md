@@ -2,7 +2,7 @@
 id: nfc-blog-003
 title: "NFC-Visitenkarte oder QR-Code: Was ist besser zum Netzwerken?"
 date: 2026-02-16
-lastModified: "2026-11-05"
+lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "Kontaktdaten per NFC oder per QR-Code teilen - was ist der bessere Weg? Ich vergleiche Geschwindigkeit, Kompatibilität, Kosten und den Alltag auf Events, damit du dich entscheiden kannst."
 image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
@@ -12,11 +12,14 @@ metaDescription: "NFC-Visitenkarte oder QR-Code? Ich vergleiche Geschwindigkeit,
 ogTitle: "NFC-Visitenkarte oder QR-Code: Was ist besser?"
 ogDescription: "Schnell oder überall nutzbar? Ich vergleiche NFC- und QR-Code-Visitenkarten Punkt für Punkt - und erkläre, warum die beste Antwort oft beides heißt."
 ---
+
+**Kurz gesagt:** Nimm beides. NFC ist schneller, wenn man sich gegenübersteht. Ein QR-Code funktioniert mit jeder Handykamera und auch aus größerer Entfernung.
+
 Du bist auf einer Konferenz, hast gerade ein richtig gutes Gespräch geführt und willst jetzt Kontaktdaten austauschen. Ziehst du dein Handy und zeigst einen QR-Code? Oder hältst du deine NFC-Karte an das Handy deines Gegenübers?
 
 In der Welt der digitalen Visitenkarten taucht diese Frage ständig auf - und die meisten Artikel, die sie beantworten, stammen von Firmen, die das eine oder das andere verkaufen. Ich versuche, ehrlicher zu sein.
 
-Die kurze Antwort: **Beide Techniken sind für unterschiedliche Dinge gut.** Die eigentliche Frage ist, welche zu *deiner* Art zu netzwerken passt - und ob du dich überhaupt entscheiden musst.
+**Beide Techniken sind für unterschiedliche Dinge gut.** Die eigentliche Frage ist, welche zu *deiner* Art zu netzwerken passt - und ob du dich überhaupt entscheiden musst.
 
 ---
 

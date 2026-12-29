@@ -2,6 +2,7 @@
 id: "ultimate-nfc-tag-guide-2026-09"
 title: "NFC 태그 완벽 가이드: 모든 칩의 용도와 읽을 수 있는 기기"
 date: "2026-10-26"
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides"]
 summary: "48바이트 NTAG210부터 DESFire EV3까지, 살 수 있는 NFC 칩을 실제 수치로 모두 정리했어요. 메모리, 보안, 쓰기 내구성, iPhone과 Android 폰으로 할 수 있는 일, 그리고 각 칩이 원래 어떤 용도로 만들어졌는지까지요."
 image: "/assets/images/Blog/ultimate-nfc-tag-guide.webp"
@@ -12,6 +13,8 @@ metaDescription: "NTAG, MIFARE, DESFire, ICODE, ST25, FeliCa, Topaz와 클론 �
 ogTitle: "모든 NFC 칩을 한 가이드에"
 ogDescription: "살 수 있는 모든 NFC 칩의 메모리, 보안, 내구성, 휴대폰 지원, 그리고 솔직한 용도. 사양표, 선택표, 전체 카탈로그까지 담았어요."
 ---
+
+**짧게 말하면:** 링크에는 NTAG213(144바이트), Amiibo에는 NTAG215(504바이트), 연락처 카드에는 NTAG216(888바이트)을 사세요. 고민하기 싫을 때도 NTAG216이면 돼요. iPhone과 Android 휴대폰 모두 세 가지를 읽고 쓸 수 있어요.
 
 NFC 태그 묶음 상품 페이지를 열어 봐요. “NFC 213”이라고 적혀 있거나, “NTAG215 호환”이라고 적혀 있거나, 그냥 “1K NFC 카드, 모든 폰 지원”이라고만 적혀 있어요. 알고 싶은 건 하나예요. 생각해 둔 용도에 이게 맞을까? 그런데 상품 페이지는 답을 주지 못해요. 쓴 사람도 모르니까요.
 

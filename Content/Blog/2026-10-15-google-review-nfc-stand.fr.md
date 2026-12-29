@@ -2,6 +2,7 @@
 id: "google-review-nfc-stand-2026-10"
 title: "Comment fabriquer votre propre présentoir NFC pour les avis Google"
 date: "2026-10-15"
+lastModified: "2026-12-28"
 tags: ["guides", "nfc-tags", "business-cards"]
 ctaApps: "tools, businessCard"
 summary: "Les petits présentoirs d'avis Google posés sur les comptoirs des cafés ne sont qu'un tag NFC et un QR code qui pointent vers un lien. Je vous montre comment fabriquer le vôtre, et pourquoi les présentoirs posés sur les tables du Piano Negro portent toute la NFC.cool Business Card du bar plutôt qu'un simple lien d'avis."
@@ -13,6 +14,8 @@ metaDescription: "Un présentoir d'avis Google, ce n'est qu'un tag NFC et un QR 
 ogTitle: "Fabriquez votre propre présentoir d'avis Google"
 ogDescription: "Un tag NFC, un QR code et un présentoir en plexiglas. Comment j'ai mis le menu, les réseaux sociaux et le lien d'avis Google d'un bar sur chaque table."
 ---
+
+**En bref :** Créez un lien d'avis Google pour votre établissement, écrivez-le sur un tag NFC ordinaire avec une app comme NFC.cool Tools et ajoutez un QR code avec le même lien pour ceux qui n'approchent pas leur téléphone. Aucune puce spéciale de Google n'est nécessaire.
 
 Ces deux dernières années, je les ai vus fleurir partout : de petits présentoirs en plexiglas à côté de la caisse, sur les tables des restaurants, à l'accueil du salon de coiffure. « Laissez-nous un avis Google », cinq étoiles, un QR code et, la plupart du temps, un petit symbole NFC. Approchez votre téléphone, et une page d'avis s'ouvre.
 

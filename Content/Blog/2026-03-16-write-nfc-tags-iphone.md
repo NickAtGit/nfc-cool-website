@@ -2,6 +2,7 @@
 id: nfc-blog-010
 title: "How to Write NFC Tags with Your iPhone"
 date: 2026-03-16
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "Your iPhone can do more than read NFC tags - it can write them too. Here's a step-by-step guide to programming NFC tags with your iPhone, from choosing the right tags to writing URLs, Wi-Fi credentials, contact cards, and automations."
 image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
@@ -11,6 +12,9 @@ metaDescription: "Learn how to write NFC tags with your iPhone. Step-by-step ins
 ogTitle: "How to Write NFC Tags with Your iPhone"
 ogDescription: "Step-by-step guide to writing NFC tags with your iPhone - URLs, Wi-Fi, contacts, and automations. No special equipment needed."
 ---
+
+**In short:** Open an NFC app like NFC.cool Tools, choose what goes on the tag (a link, Wi-Fi, a contact), tap write and hold the top edge of your iPhone to a blank tag. You need an app because iOS can't write tags on its own.
+
 Most people know their iPhone can *read* NFC tags - tap to pay, scan a transit card, open a link. But the thing I keep having to convince people of is that your iPhone can also *write* to NFC tags, turning blank tags into smart triggers for just about anything.
 
 I've spent years building NFC.cool, an app for reading and writing NFC tags, and writing is genuinely the part I never get tired of. Want a tag on your nightstand that silences your phone and sets an alarm? A tag on your desk that opens your work playlist? A tag at your front door that shares your Wi-Fi password with guests? Your iPhone can program all of these, and once you've done it once you'll wonder why you waited.

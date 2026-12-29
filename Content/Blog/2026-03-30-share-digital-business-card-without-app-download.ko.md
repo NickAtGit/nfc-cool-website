@@ -2,7 +2,7 @@
 id: nfc-blog-012
 title: "아무에게도 앱 설치를 요구하지 않고 디지털 명함 공유하기"
 date: 2026-03-30
-lastModified: "2026-11-05"
+lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "디지털 명함은 받는 사람에게 다운로드도, 번거로움도 없이 바로 열려야 해요. App Clip과 즉시 열리는 웹 프로필이 이걸 어떻게 가능하게 하는지 알려 드려요."
 image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
@@ -12,6 +12,9 @@ metaDescription: "연락처 하나 보려고 앱을 설치하고 싶은 사람�
 ogTitle: "앱 설치 없이 주고받는 디지털 명함"
 ogDescription: "App Clip과 웹 프로필 덕분에 누구나 다운로드도, 번거로움도, 광고도 없이 디지털 명함을 바로 받아요."
 ---
+
+**짧게 말하면:** 상대방은 앱이 필요 없어요. NFC.cool Business Card를 쓰면 명함이 iPhone에서는 App Clip으로, Android에서는 브라우저로 열리고, 거기서 바로 연락처를 저장할 수 있어요.
+
 NFC 명함을 상대 휴대폰에 갖다 대거나, 상대가 QR 코드를 스캔해요. 그다음에 벌어지는 일에 따라 상대가 연락처를 저장할지, 그냥 지나칠지가 갈려요.
 
 세상에서 가장 좋은 디지털 명함도 받는 쪽 경험이 나쁘면 쓸모가 없어요. 그런데 디지털 명함 이야기는 대부분 보내는 사람에게만 쏠려 있어요. 항목을 몇 개나 넣을 수 있는지, 명함을 어떻게 꾸미는지, 어떤 CRM과 연동되는지 같은 것들이요.

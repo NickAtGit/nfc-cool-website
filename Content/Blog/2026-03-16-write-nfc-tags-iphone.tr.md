@@ -2,6 +2,7 @@
 id: nfc-blog-010
 title: "iPhone'unla NFC tag nasıl yazılır"
 date: 2026-03-16
+lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "iPhone'un NFC tag okumaktan fazlasını yapabiliyor: yazabiliyor da. Doğru tag'i seçmekten adres, Wi-Fi bilgisi, kişi kartı ve otomasyon yazmaya kadar iPhone'la NFC tag programlamanın adım adım rehberi."
 image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
@@ -11,6 +12,9 @@ metaDescription: "iPhone'unla NFC tag yazmayı öğren. NFC.cool Tools ve iOS Ke
 ogTitle: "iPhone'unla NFC tag nasıl yazılır"
 ogDescription: "iPhone'unla NFC tag yazmak için adım adım rehber: adresler, Wi-Fi, kişiler ve otomasyonlar. Özel donanım gerekmiyor."
 ---
+
+**Kısaca:** NFC.cool Tools gibi bir NFC uygulaması aç, tag'e ne yazacağını seç (bağlantı, Wi-Fi, kişi bilgisi), yazma düğmesine dokun ve iPhone'un üst kenarını boş bir tag'e yaklaştır. Uygulama gerekiyor, çünkü iOS tek başına tag yazamıyor.
+
 Çoğu kişi iPhone'unun NFC tag *okuyabildiğini* biliyor: okutup ödemek, ulaşım kartı taramak, bağlantı açmak. Ama insanları ikna etmek zorunda kaldığım şey şu: iPhone'un NFC tag'lere *yazabiliyor* da; boş tag'leri neredeyse her şeyi tetikleyen akıllı düğmelere çeviriyor.
 
 NFC tag okuyup yazan bir uygulama olan NFC.cool'u yıllardır geliştiriyorum ve yazma kısmı gerçekten hiç bıkmadığım bölüm. Komodinde, telefonu susturup alarm kuran bir tag ister misin? Masanda çalışma listeni açan bir tag? Kapının yanında misafirlere Wi-Fi parolanı veren bir tag? iPhone'un bunların hepsini programlayabiliyor ve bir kez yaptığında neden beklediğine şaşıracaksın.
