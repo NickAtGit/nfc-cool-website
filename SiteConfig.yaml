@@ -860,9 +860,8 @@ apps:
     ratingValue: 4.52
     ratingCount: 73500
   toolsAndroid:
-    # US Google Play listing, 2026-12-28 (averages differ by country).
-    ratingValue: 3.94
-    ratingCount: 1537
+    ratingValue: 4.60
+    ratingCount: 1400
   businessCardIOS:
     ratingValue: 4.80
     ratingCount: 664
