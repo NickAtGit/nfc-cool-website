@@ -5,8 +5,8 @@ date: 2026-02-16
 lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "Approcher une carte NFC ou scanner un QR code - quelle est la meilleure façon de partager ses coordonnées ? Je décortique la vitesse, la compatibilité, le coût et les cas d'usage concrets pour vous aider à décider."
-image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
-imageAlt: "Comparaison entre une carte NFC et le scan d'un QR code avec des téléphones et des coches"
+image: "/assets/images/Blog/covers/nfc-business-card-vs-qr-code.webp"
+imageAlt: "Une carte de visite NFC noire à côté d'un iPhone affichant un QR code avec un badge jaune Try Me"
 metaTitle: "Carte de visite NFC ou QR code : lequel est le meilleur ? (comparatif 2026)"
 metaDescription: "Carte de visite NFC ou QR code - je compare la vitesse, la compatibilité, le coût et les performances réelles. Découvrez quelle méthode de partage l'emporte pour le réseautage en 2026."
 ogTitle: "Carte de visite NFC ou QR code : lequel est le meilleur ?"

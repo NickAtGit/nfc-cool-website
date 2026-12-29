@@ -5,8 +5,8 @@ date: 2026-02-02
 lastModified: "2026-12-02"
 tags: ["business-cards", "networking", "privacy"]
 summary: "저는 NFC.cool Business Card를 만드는 사람이고, 이 비교 글은 그 사실부터 밝혀요. Wave, Blinq, HiHello, Popl, Mobilo, V1CE, NFC.cool을 누가 사느냐에 따라 나누고, 가격은 2026년 11월 5일에 확인했어요."
-image: "/assets/images/Blog/best-digital-business-card-apps-2026.webp"
-imageAlt: "NFC 명함 장식과 함께 디지털 명함 앱을 비교하는 스마트폰"
+image: "/assets/images/Blog/covers/best-digital-business-card-apps-2026.webp"
+imageAlt: "서로 다른 스타일의 디지털 명함을 띄운 채 나란히 선 휴대폰 3대"
 author: "Nicolo Stanciu"
 metaTitle: "2026 디지털 명함 앱 추천: 솔직한 비교"
 metaDescription: "Wave, Blinq, HiHello, Popl, Mobilo, V1CE, NFC.cool을 누가 사느냐에 따라 비교했어요. 팀 가격은 2026년 11월 5일 기준. NFC.cool 개발자가 썼어요."

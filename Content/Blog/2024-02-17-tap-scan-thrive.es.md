@@ -8,7 +8,8 @@ metaTitle: "Qué pueden llevar los códigos QR: más allá de simples URLs"
 metaDescription: "Los códigos QR pueden codificar credenciales Wi-Fi, contactos, eventos de calendario, ubicaciones y más - no solo URLs. Una guía práctica de cada tipo de contenido QR."
 ogTitle: "Toca, escanea, aprovecha: qué pueden llevar los códigos QR más allá de una URL"
 ogDescription: "Los códigos QR pueden codificar Wi-Fi, contactos, calendarios, ubicaciones - no solo URLs."
-image: "/assets/images/Blog/tap-scan-thrive.webp"
+image: "/assets/images/Blog/covers/tap-scan-thrive.webp"
+imageAlt: "Un cartel de mesa con un código QR junto a un iPhone que lo escanea, en una cafetería con estantes de tazas"
 ---
 Un código QR es simplemente un conjunto de bytes. Las URLs son con diferencia el contenido más habitual, pero la especificación no se limita a eso - puedes codificar credenciales Wi-Fi, un evento de calendario, un marcador en el mapa, una tarjeta de contacto, texto plano o cualquier contenido personalizado que una app sepa descodificar.
 

@@ -5,8 +5,8 @@ date: 2026-03-09
 lastModified: "2026-11-05"
 tags: ["business-cards", "privacy"]
 summary: "O seu cartão de visita digital contém o seu nome, e-mail, número de telefone e mais - e, ainda assim, a maioria das pessoas nunca pensa para onde esses dados vão realmente. Aqui fica porque a privacidade deve ser o seu critério n.º 1."
-image: "/assets/images/Blog/why-privacy-matters-digital-business-card.webp"
-imageAlt: "Cartão de visita digital protegido por controlos de privacidade, escudo e motivos de NFC"
+image: "/assets/images/Blog/covers/why-privacy-matters-digital-business-card.webp"
+imageAlt: "Um iPhone com as definições de privacidade de um cartão de visita digital ao lado de um cadeado de latão"
 metaTitle: "Porque é que a privacidade importa no seu cartão de visita digital (guia 2026)"
 metaDescription: "Os cartões de visita digitais lidam com os seus dados profissionais mais pessoais. Saiba que riscos de privacidade vigiar, que perguntas fazer e como proteger os seus contactos."
 ogTitle: "Porque é que a privacidade importa no seu cartão de visita digital"

@@ -4,8 +4,8 @@ title: "How to Batch Write NFC Tags from a Spreadsheet"
 date: 2026-09-05
 tags: ["guides", "nfc-tags", "iphone"]
 summary: "I hand out App Store promo codes on NFC tags at conferences and meetups, hundreds of them by now. This is how I write them, and it works for any list: build it in a spreadsheet, export a CSV, move the file to the phone and let NFC.cool Tools write one tag after the other."
-image: "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp"
-imageAlt: "iPhone with a spreadsheet file on screen writing rows from a spreadsheet onto a row of NFC tags"
+image: "/assets/images/Blog/covers/batch-write-nfc-tags-csv.webp"
+imageAlt: "Nine colorful NFC tags on white steps beside an iPhone ready to write them all in one batch"
 author: "Nicolo Stanciu"
 metaTitle: "Batch Write NFC Tags from a CSV File on iPhone and Android"
 metaDescription: "Program hundreds of NFC tags from one spreadsheet: build the list, export a CSV, move it to your phone, and let NFC.cool Tools write tag after tag."

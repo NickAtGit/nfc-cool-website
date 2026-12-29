@@ -4,8 +4,8 @@ title: "Sonicare-Bürstenkopf: Zähler per NFC auslesen und zurücksetzen"
 date: 2026-04-21
 tags: ["nfc-tags", "guides", "automation"]
 summary: "In jedem Sonicare-Bürstenkopf steckt ein NFC-Chip, der runterzählt, bis du einen neuen kaufen sollst. Was er wirklich misst, wie du nachschaust, wie viel dein Kopf schon hinter sich hat, und wie du den Zähler mit NFC.cool Tools zurücksetzt."
-image: "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp"
-imageAlt: "NFC-Tag im Kopf einer elektrischen Zahnbürste wird mit dem Handy zurückgesetzt"
+image: "/assets/images/Blog/covers/reset-sonicare-brush-head-nfc.webp"
+imageAlt: "Eine elektrische Zahnbürste und ihr Bürstenkopf neben einem iPhone, das die Abnutzung und einen Knopf zum Zurücksetzen zeigt"
 metaTitle: "Sonicare-Bürstenkopf-Zähler per NFC prüfen & zurücksetzen (2026)"
 metaDescription: "In jedem Sonicare-Bürstenkopf steckt ein NFC-Chip, der deine Putzzeit mitzählt. So liest du ihn aus und setzt den Zähler mit NFC.cool Tools zurück."
 ogTitle: "Sonicare-Bürstenkopf-Zähler auslesen und zurücksetzen"

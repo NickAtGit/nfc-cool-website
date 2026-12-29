@@ -5,8 +5,8 @@ date: "2026-05-03"
 tags: ["nfc-tags", "privacy"]
 summary: "エポキシ加工のNFCタグに256-bit AES。紙は燃える。クラウドは落ちる。NFCタグは違います。"
 metaDescription: "NFC Safeは、シードフレーズやパスワード、リカバリーコードなどの秘密を256ビットAESで暗号化し、耐久性のあるNFCタグに書き込みます。クラウドもアカウントも不要で、必要なのはエポキシ加工のタグとパスフレーズだけです。"
-image: "/assets/images/Blog/nfc-safe-encrypted-secrets.webp"
-imageAlt: "暗号化されたNFCシークレットを表すスマートフォン、NFCカード、盾、鍵"
+image: "/assets/images/Blog/covers/nfc-safe-encrypted-secrets.webp"
+imageAlt: "NFCタグが立てかけられた鋼鉄の金庫と、秘密のメッセージを暗号化しているiPhone"
 author: "Nicolo Stanciu"
 ---
 

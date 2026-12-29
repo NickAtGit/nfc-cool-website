@@ -5,8 +5,8 @@ date: 2026-02-02
 lastModified: "2026-12-02"
 tags: ["business-cards", "networking", "privacy"]
 summary: "NFC.cool Business Card 是我做的，这篇对比一开头就先说明这一点。Wave、Blinq、HiHello、Popl、Mobilo、V1CE 和 NFC.cool，按买的人是谁来分类，价格核对于 2026 年 11 月 5 日。"
-image: "/assets/images/Blog/best-digital-business-card-apps-2026.webp"
-imageAlt: "智能手机正在对比各款电子名片应用，画面中点缀着 NFC 卡片"
+image: "/assets/images/Blog/covers/best-digital-business-card-apps-2026.webp"
+imageAlt: "三部手机并排而立，各自显示一张不同风格的数字名片"
 author: "Nicolo Stanciu"
 metaTitle: "2026 年最佳电子名片 App：诚实对比"
 metaDescription: "按买的人是谁，对比 Wave、Blinq、HiHello、Popl、Mobilo、V1CE 和 NFC.cool，团队价格均核对于 2026 年 11 月 5 日。作者是 NFC.cool 的开发者，还比较了免费方案、NFC 标签、CRM 同步、语言和隐私。"

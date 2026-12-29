@@ -8,7 +8,8 @@ metaTitle: "Concevoir des QR codes avec du style - QR Studio de NFC.cool"
 metaDescription: "Personnalisez vos QR codes avec de la couleur, des logos, des emojis et des formes sans casser le scan - un guide concret pour concevoir des QR codes à votre image qui se lisent à chaque fois."
 ogTitle: "Concevoir des QR codes avec du style : la personnalisation sans casser le scan"
 ogDescription: "Personnalisez vos QR codes avec de la couleur, des logos et des emojis - tout en les gardant scannables."
-image: "/assets/images/Blog/flair-qr-codes.webp"
+image: "/assets/images/Blog/covers/flair-qr-codes.webp"
+imageAlt: "Un QR code bleu et or peint sur une toile posée sur un chevalet, à côté d'un iPhone avec l'éditeur de QR codes"
 ---
 Les QR codes ne sont pas condamnés à être de simples carrés noir et blanc. La correction d'erreurs prévue dans la spécification QR est assez tolérante pour que vous puissiez décorer le code avec de la couleur, des logos et de petites images, sans qu'il cesse de se lire de façon fiable. Le **QR Studio** de NFC.cool est bâti autour de cette idée - un outil de conception de QR codes qui ont l'air de faire partie de votre marque plutôt que d'être ajoutés après coup.
 

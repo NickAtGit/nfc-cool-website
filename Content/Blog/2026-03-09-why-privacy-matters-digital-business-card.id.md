@@ -5,8 +5,8 @@ date: 2026-03-09
 lastModified: "2026-11-05"
 tags: ["business-cards", "privacy"]
 summary: "Kartu nama digital Anda berisi nama, email, nomor telepon, dan lainnya - namun kebanyakan orang tidak pernah memikirkan ke mana data itu sebenarnya pergi. Inilah mengapa privasi seharusnya menjadi kriteria utama Anda."
-image: "/assets/images/Blog/why-privacy-matters-digital-business-card.webp"
-imageAlt: "Kartu nama digital yang dilindungi kontrol privasi, perisai, dan motif NFC"
+image: "/assets/images/Blog/covers/why-privacy-matters-digital-business-card.webp"
+imageAlt: "iPhone dengan pengaturan privasi kartu nama digital di samping gembok kuningan"
 metaTitle: "Mengapa privasi penting untuk kartu nama digital Anda (panduan 2026)"
 metaDescription: "Kartu nama digital menangani data profesional paling pribadi Anda. Pelajari risiko privasi apa yang perlu diwaspadai, pertanyaan apa yang perlu diajukan, dan cara melindungi kontak Anda."
 ogTitle: "Mengapa privasi penting untuk kartu nama digital Anda"

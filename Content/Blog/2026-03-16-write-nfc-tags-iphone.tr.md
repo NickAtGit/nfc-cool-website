@@ -5,8 +5,8 @@ date: 2026-03-16
 lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "iPhone'un NFC tag okumaktan fazlasını yapabiliyor: yazabiliyor da. Doğru tag'i seçmekten adres, Wi-Fi bilgisi, kişi kartı ve otomasyon yazmaya kadar iPhone'la NFC tag programlamanın adım adım rehberi."
-image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
-imageAlt: "İlerleme ve onay simgeleriyle boş NFC tag'lere veri yazan iPhone"
+image: "/assets/images/Blog/covers/write-nfc-tags-iphone.webp"
+imageAlt: "Tag'e yazılabilecek içeriklerin listesini gösteren iPhone, yanında boş beyaz NFC kart ve üst üste yuvarlak tag'ler"
 metaTitle: "iPhone'unla NFC tag nasıl yazılır: adım adım rehber (2026)"
 metaDescription: "iPhone'unla NFC tag yazmayı öğren. NFC.cool Tools ve iOS Kestirmeler ile adres, Wi-Fi, kişi ve otomasyon programlamak için adım adım yönergeler."
 ogTitle: "iPhone'unla NFC tag nasıl yazılır"

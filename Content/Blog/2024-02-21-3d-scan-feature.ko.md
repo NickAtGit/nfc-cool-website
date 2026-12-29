@@ -8,7 +8,8 @@ metaTitle: "NFC.cool Tools로 iPhone에서 3D 스캔하기"
 metaDescription: "NFC.cool Tools 3D 스캐너의 작동 원리. 사진 측량, LiDAR, Apple Object Capture API를 쓰고 .stl, .obj, .ply, .usdz로 내보내요."
 ogTitle: "iPhone으로 3D 스캔하기: 사진 측량과 LiDAR가 주머니 속에서 해내는 일"
 ogDescription: "NFC.cool Tools 3D 스캐너의 작동 원리. 사진 측량, LiDAR, 그리고 .stl, .obj, .usdz 내보내기."
-image: "/assets/images/Blog/3d-scan-feature.webp"
+image: "/assets/images/Blog/covers/3d-scan-feature.webp"
+imageAlt: "둥근 받침대 위의 오래된 라디오와 그 3D 스캔 결과를 보여 주는 iPhone"
 ---
 몇 년 전만 해도 3D 스캔을 하려면 전자레인지만 한 전용 스캐너가 필요했고, 소프트웨어는 하드웨어보다 비쌌어요. 지금은 LiDAR 센서가 달린 iPhone과 Apple의 Object Capture API만 있으면 사진 몇 장으로 쓸 만한 3D 모델이 나와요.
 

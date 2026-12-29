@@ -8,7 +8,8 @@ metaTitle: "개성 있는 QR 코드 디자인 - NFC.cool QR 스튜디오"
 metaDescription: "색, 로고, 이모지, 모양으로 QR 코드를 꾸미면서도 스캔은 확실하게. 브랜드 QR 코드를 디자인하는 실전 가이드예요."
 ogTitle: "개성 있는 QR 코드 디자인: 스캔은 그대로, 꾸미기는 마음껏"
 ogDescription: "색, 로고, 이모지로 QR 코드를 꾸미면서도 스캔은 확실하게 되게 하세요."
-image: "/assets/images/Blog/flair-qr-codes.webp"
+image: "/assets/images/Blog/covers/flair-qr-codes.webp"
+imageAlt: "이젤 위 캔버스에 그려진 파란색과 금색 QR 코드와 QR 코드 디자인 화면을 연 iPhone"
 ---
 QR 코드가 꼭 흑백 사각형일 필요는 없어요. QR 규격에 들어 있는 오류 정정 기능은 꽤 너그러워서, 색과 로고, 작은 그림으로 꾸며도 스캔은 안정적으로 돼요. NFC.cool의 **QR 스튜디오**는 바로 이 점에서 출발했어요. 나중에 대충 붙인 티가 나는 코드가 아니라 브랜드의 일부처럼 보이는 QR 코드를 만드는 디자인 도구예요.
 

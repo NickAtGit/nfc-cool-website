@@ -8,7 +8,8 @@ metaTitle: "QR kodlar ne taşıyabilir: adreslerin ötesinde"
 metaDescription: "QR kodlar yalnızca adres değil, Wi-Fi bilgisi, kişi, takvim etkinliği, konum ve daha fazlasını kodlayabilir. Her QR içerik türü ve nerede kullanılacağı için uygulamalı rehber."
 ogTitle: "Okut, tara, kazan: QR kodlar adresten başka ne taşıyabilir"
 ogDescription: "QR kodlar Wi-Fi, kişi, takvim ve konum kodlayabilir, yalnızca adres değil."
-image: "/assets/images/Blog/tap-scan-thrive.webp"
+image: "/assets/images/Blog/covers/tap-scan-thrive.webp"
+imageAlt: "Rafları fincan dolu kafede QR kodlu masa tabelası ve yanında kodu tarayan iPhone"
 ---
 QR kod, aslında bir kova dolusu bayt. Adresler açık ara en yaygın içerik ama belirtim buna aldırmıyor: Wi-Fi bilgisi, takvim etkinliği, harita imi, kişi kartı, düz metin ya da bir uygulamanın çözmeyi bildiği özel bir içerik de kodlayabilirsin.
 

@@ -5,8 +5,8 @@ date: 2026-05-17
 lastModified: "2026-11-05"
 tags: ["business-cards", "industry", "guides"]
 summary: "Papier-Visitenkarten funktionieren in keinem Beruf richtig, aber sie scheitern überall an etwas anderem. Ein praktischer Leitfaden zu digitalen Visitenkarten für Immobilienmakler, Ärztinnen und Ärzte sowie Berater: was auf die Karte gehört, worauf du achten solltest und wie du die passende App findest."
-image: "/assets/images/Blog/digital-business-cards-consultants-freelancers.webp"
-imageAlt: "Eine Person teilt ihre digitale Visitenkarte über das Smartphone"
+image: "/assets/images/Blog/covers/digital-business-cards-by-profession.webp"
+imageAlt: "Drei Handys auf einem Holztisch mit den digitalen Visitenkarten einer Anwältin, eines Elektrikers und einer Outdoor-Firma"
 author: "Nicolo Stanciu"
 metaTitle: "Digitale Visitenkarten nach Beruf: Leitfaden 2026"
 metaDescription: "Digitale Visitenkarten für Makler, Ärzte und Berater: woran Papier in jedem Beruf scheitert, was auf die Karte gehört und wie du die passende NFC-App findest."

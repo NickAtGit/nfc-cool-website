@@ -5,8 +5,8 @@ date: 2026-02-16
 lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "Avvicinare un tag NFC o scansionare un codice QR: quale dei due conviene per passare i propri contatti? Metto a confronto velocità, compatibilità, costi e situazioni reali per aiutarti a decidere."
-image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
-imageAlt: "Confronto tra una tessera NFC e la scansione di un codice QR, con telefoni e segni di spunta"
+image: "/assets/images/Blog/covers/nfc-business-card-vs-qr-code.webp"
+imageAlt: "Un biglietto da visita NFC nero accanto a un iPhone che mostra un codice QR con un bollino giallo Try Me"
 metaTitle: "Biglietto da visita NFC o codice QR: quale conviene? (2026)"
 metaDescription: "Biglietto da visita NFC o codice QR: confronto velocità, compatibilità, costi e resa sul campo, per capire quale conviene davvero agli eventi nel 2026."
 ogTitle: "Biglietto da visita NFC o codice QR: quale conviene?"

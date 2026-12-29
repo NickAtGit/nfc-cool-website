@@ -8,7 +8,8 @@ metaTitle: "Pemindaian 3D di iPhone dengan NFC.cool Tools"
 metaDescription: "Cara kerja pemindai 3D di NFC.cool Tools - fotogrametri, LiDAR, dan Object Capture API Apple. Ekspor hasil ke .stl, .obj, .ply, dan .usdz untuk pencetakan 3D dan AR."
 ogTitle: "Pemindaian 3D di iPhone: apa yang bisa dilakukan fotogrametri dan LiDAR di saku Anda"
 ogDescription: "Cara kerja pemindai 3D NFC.cool Tools - fotogrametri, LiDAR, dan ekspor ke .stl, .obj, .usdz."
-image: "/assets/images/Blog/3d-scan-feature.webp"
+image: "/assets/images/Blog/covers/3d-scan-feature.webp"
+imageAlt: "Radio kuno di atas alas bundar di samping iPhone yang menampilkan hasil pemindaian 3D-nya"
 ---
 Beberapa tahun lalu, pemindaian 3D berarti pemindai khusus seukuran microwave, ditambah perangkat lunak yang harganya lebih mahal dari perangkat kerasnya. Hari ini iPhone dengan sensor LiDAR dan Object Capture API Apple dapat menghasilkan model 3D yang berguna dari segelintir foto.
 

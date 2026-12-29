@@ -5,8 +5,8 @@ date: 2026-05-17
 lastModified: "2026-11-05"
 tags: ["business-cards", "industry", "guides"]
 summary: "Les cartes de visite papier échouent dans tous les métiers, mais elles échouent différemment dans chacun. Un guide pratique des cartes de visite numériques pour les agents immobiliers, les professionnels de santé et les consultants - quoi partager, quoi surveiller et comment choisir une app."
-image: "/assets/images/Blog/digital-business-cards-consultants-freelancers.webp"
-imageAlt: "Un professionnel partage une carte de visite numérique depuis un téléphone"
+image: "/assets/images/Blog/covers/digital-business-cards-by-profession.webp"
+imageAlt: "Trois téléphones sur une table en bois avec les cartes de visite numériques d'une avocate, d'un électricien et d'une entreprise de plein air"
 author: "Nicolo Stanciu"
 metaTitle: "Cartes de visite numériques par métier : guide 2026"
 metaDescription: "Comment les agents immobiliers, les médecins et les consultants utilisent les cartes de visite numériques - les problèmes que le papier crée pour chaque métier, quoi mettre sur votre carte et comment choisir une app de carte de visite NFC."

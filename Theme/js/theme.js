@@ -451,10 +451,11 @@ function siteIcon(path) {
 
 document.addEventListener('DOMContentLoaded', function() {
    // Business Card pages: click a tile and its scene (or its theme video, .theme-video) zooms up
-   // to 80% of the screen.
+   // to 80% of the screen. A blog post's phone figure zooms the same way when its phone is clicked: its phone
+   // (.phone-figure-device, Scripts/scenes/phone-figures.mjs) moves into the panel, live.
    (function sceneZoom() {
-      const MEDIA = 'img[data-scene^="bc/"], canvas[data-scene^="bc/"], .theme-video';
-      const tiles = Array.from(document.querySelectorAll('.page-card, .feature-subsection')).filter(function(tile) { return tile.querySelector(MEDIA); });
+      const MEDIA = 'img[data-scene^="bc/"], canvas[data-scene^="bc/"], .theme-video, .phone-figure-device';
+      const tiles = Array.from(document.querySelectorAll('.page-card, .feature-subsection, figure.phone-figure')).filter(function(tile) { return tile.querySelector(MEDIA); });
       if (!tiles.length || typeof HTMLDialogElement === 'undefined') return;
       const dialog = document.createElement('dialog');
       dialog.className = 'scene-zoom';
@@ -489,11 +490,23 @@ document.addEventListener('DOMContentLoaded', function() {
          media.before(holder);
          media.style.width = '100%';
          media.style.height = 'auto';
-         const described = media.matches('img, canvas') ? media : media.querySelector('img[alt]:not([alt=""])');
+         const phone = media.classList.contains('phone-figure-device');
+         const described = media.matches('img, canvas') ? media : (phone && media.querySelector('.phone-figure-shot.is-active')) || media.querySelector('img[alt]:not([alt=""])');
          dialog.setAttribute('aria-label', (described && (described.getAttribute('alt') || described.getAttribute('aria-label'))) || '');
-         // A 16:9 video gets a 16:9 panel; the scenes keep their 5:4 one.
+         // A 16:9 video gets a 16:9 panel and a phone figure its device's own shape; the scenes keep their 5:4 one.
          dialog.classList.toggle('is-wide', media.classList.contains('theme-video'));
-         dialog.prepend(media);
+         dialog.classList.toggle('is-tall', phone);
+         dialog.style.setProperty('--zoom-ratio', phone ? String(rect.width / rect.height) : '');
+         if (phone) {
+            // The phone's styles hang off its figure (and its data-device), so it zooms inside a bare one.
+            const frame = document.createElement('div');
+            frame.className = 'phone-figure scene-zoom-figure';
+            if (tile.dataset.device) frame.dataset.device = tile.dataset.device;
+            frame.appendChild(media);
+            dialog.prepend(frame);
+         } else {
+            dialog.prepend(media);
+         }
          opener = tile;
          byKeys = !!keys;
          dialog.showModal();
@@ -506,11 +519,14 @@ document.addEventListener('DOMContentLoaded', function() {
          busy = true;
          const finish = function() {
             const media = dialog.querySelector(MEDIA);
+            const frame = dialog.querySelector('.scene-zoom-figure');
             dialog.close();
             if (media && holder) {
-               media.style.width = '100%';
+               // A phone's size comes from its figure's CSS, so it gets that back rather than the scenes' 100%.
+               if (frame) { media.style.width = ''; media.style.height = ''; } else media.style.width = '100%';
                holder.replaceWith(media);
             }
+            if (frame) frame.remove();
             holder = null;
             busy = false;
             // Only keyboard users get focus (and its ring) back on the tile; after a click or tap it stays clear.
@@ -524,7 +540,11 @@ document.addEventListener('DOMContentLoaded', function() {
       tiles.forEach(function(tile) {
          tile.setAttribute('data-scene-zoom', '');
          tile.tabIndex = 0;
-         tile.addEventListener('click', function(event) { if (!event.target.closest('a, button')) open(tile); });
+         tile.addEventListener('click', function(event) { if (event.target.closest('a, button')) return;
+            // A phone figure is mostly text beside its phone: only the phone itself opens.
+            if (tile.matches('.phone-figure') && !event.target.closest('.phone-figure-device')) return;
+            open(tile);
+         });
          tile.addEventListener('keydown', function(event) {
             if (event.target === tile && (event.key === 'Enter' || event.key === ' ')) { event.preventDefault(); open(tile, true); }
          });

@@ -4,8 +4,8 @@ title: "Hackeé mi funda de tinta electrónica para que mi iPhone pueda escribir
 date: "2026-10-12"
 tags: ["announcements", "iphone", "nfc-tags"]
 summary: "Tengo una de esas fundas NFC con pantalla de tinta electrónica que funcionan sin batería, y la app que venía con ella no me convencía. Así que averigüé cómo se comunica, y NFC.cool Tools 7.2.0 ya puede poner fotos, códigos QR, tu próximo evento, la agenda del día y tus recordatorios en las fundas que usan la app DeerPhoneCase, KAZAVA, Novixand o TYOHINN. Desde la versión 7.3.0 también puede dibujar en las fundas más grandes que usan AI Cast Assistant."
-image: "/assets/images/Blog/nfc-e-ink-phone-case-iphone.webp"
-imageAlt: "Un iPhone con una funda negra que lleva en la parte trasera una pantalla de tinta electrónica con un sol rojo y amarillo sobre colinas negras, junto a un segundo iPhone que le envía la misma imagen por NFC"
+image: "/assets/images/Blog/covers/nfc-e-ink-phone-case-iphone.webp"
+imageAlt: "Una funda naranja de iPhone con un atardecer en su pantalla de tinta electrónica, junto a un iPhone con la misma imagen en la app"
 author: "Nicolo Stanciu"
 metaTitle: "Funda NFC de tinta electrónica en iPhone: fotos, agenda y QR"
 metaDescription: "Pon fotos, códigos QR, tu agenda y tus recordatorios en una funda NFC de tinta electrónica sin batería desde el iPhone. Para fundas DeerPhoneCase, KAZAVA y AI Cast Assistant."

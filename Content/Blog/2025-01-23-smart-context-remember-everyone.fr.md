@@ -9,7 +9,8 @@ metaTitle: "Smart Context : la mise à niveau mémoire des cartes de visite num�
 metaDescription: "Les cartes de visite numériques règlent le problème du papier. Elles ne règlent pas celui d'oublier les gens. L'onglet Réseautage de NFC.cool Business Card garde le où, le quand et le pourquoi avec chaque contact."
 ogTitle: "Je n'arrive pas à me souvenir des gens que je rencontre. Alors j'ai intégré la solution à l'app de carte de visite."
 ogDescription: "Pourquoi les cartes de visite numériques avaient besoin de plus que des coordonnées - et la couche Smart Context qui règle le problème."
-image: "/assets/images/Blog/smart-context-remember-everyone.webp"
+image: "/assets/images/Blog/covers/smart-context-remember-everyone.webp"
+imageAlt: "Un iPhone listant de nouveaux contacts avec l'événement de chaque rencontre, à côté d'une carte de visite en papier et d'une tasse jaune"
 ---
 Après des années à développer des logiciels de carte de visite numérique, il y avait un problème qui n'arrêtait pas de me tracasser : nous avions résolu la mauvaise moitié.
 

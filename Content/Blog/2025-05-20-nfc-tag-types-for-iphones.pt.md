@@ -6,8 +6,8 @@ tags: ["nfc-tags", "guides", "iphone"]
 summary: "Do Tipo 1 ao Tipo 5, quem os fabrica e porque é que a série NTAG (Tipo 2) é a aposta mais segura para projetos com iPhone."
 metaDescription: "Tipos de tags NFC explicados - do Tipo 1 ao Tipo 5, quem fabrica os chips e porque a série NTAG (Tipo 2) é a escolha mais segura e compatível para projetos com iPhone."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/nfc-tag-types.webp"
-imageAlt: "Tipos de tags NFC alinhados ao lado de um iPhone"
+image: "/assets/images/Blog/covers/nfc-tag-types-for-iphones.webp"
+imageAlt: "Sete tipos de tags NFC em degraus brancos: cartão, porta-chaves, autocolantes redondos, uma tag com a bobina à vista e uma pulseira"
 ---
 
 As tags NFC são pequenos circuitos integrados que armazenam informação que qualquer dispositivo com NFC, como o seu telemóvel, consegue ler. Mas há uma coisa que gostava que alguém me tivesse dito mais cedo: nem todas as tags NFC são iguais. Existe todo um zoo de tipos de diferentes fabricantes, cada um com as suas particularidades, e isso torna a escolha do tipo certo para o seu iPhone surpreendentemente complicada.

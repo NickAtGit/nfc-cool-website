@@ -4,8 +4,8 @@ title: "Я заблокировал соцсети на iPhone, и открыт�
 date: "2026-12-06"
 tags: ["iphone", "nfc-tags", "announcements"]
 summary: "NFC-блокировщик приложений в NFC.cool Tools закрывает выбранные приложения экраном блокировки Экранного времени от Apple, и снять его может только твоя NFC-метка. Моя лежит в гараже. Рассказываю, как он работает и как настроить его на iPhone."
-image: "/assets/images/Blog/nfc-app-blocker-iphone.webp"
-imageAlt: "iPhone с экраном блокировки заблокированной соцсети, а рядом NFC-метка на полке в гараже"
+image: "/assets/images/Blog/covers/nfc-app-blocker-iphone.webp"
+imageAlt: "Латунный навесной замок и NFC-метка рядом с iPhone, на котором соцсети заблокированы"
 author: "Nicolo Stanciu"
 metaTitle: "NFC-блокировщик приложений для iPhone: подойдёт любая метка"
 metaDescription: "Заблокируй соцсети и другие отвлекающие приложения на iPhone, пока не отсканируешь NFC-метку. Подойдёт любая метка, настройка займёт минуту, а NFC.cool не видит твоих приложений."

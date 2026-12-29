@@ -4,8 +4,8 @@ title: "Saya mengoprek casing ponsel e-ink saya supaya iPhone bisa menulis ke la
 date: "2026-10-12"
 tags: ["announcements", "iphone", "nfc-tags"]
 summary: "Saya punya salah satu casing ponsel e-ink NFC tanpa baterai itu, dan saya kurang suka aplikasi bawaannya. Jadi saya membongkar cara casing itu berkomunikasi, dan kini NFC.cool Tools 7.2.0 bisa menampilkan foto, kode QR, acara berikutnya, agenda hari ini, dan pengingat Anda di casing yang memakai aplikasi DeerPhoneCase, KAZAVA, Novixand, atau TYOHINN. Sejak versi 7.3.0, aplikasi ini juga bisa menggambar di casing berukuran lebih besar yang memakai aplikasi AI Cast Assistant."
-image: "/assets/images/Blog/nfc-e-ink-phone-case-iphone.webp"
-imageAlt: "iPhone dalam casing hitam dengan layar e-ink di bagian belakangnya yang menampilkan matahari merah-kuning di atas perbukitan hitam, di samping iPhone kedua yang mengirim gambar yang sama lewat NFC"
+image: "/assets/images/Blog/covers/nfc-e-ink-phone-case-iphone.webp"
+imageAlt: "Casing iPhone oranye dengan gambar matahari terbenam di layar e-ink, di samping iPhone dengan gambar yang sama di aplikasi"
 author: "Nicolo Stanciu"
 metaTitle: "Casing ponsel e-ink NFC di iPhone: foto, kalender, kode QR"
 metaDescription: "Tampilkan foto, kode QR, agenda, dan pengingat di casing ponsel e-ink NFC tanpa baterai langsung dari iPhone. Mendukung casing DeerPhoneCase, KAZAVA, dan AI Cast Assistant."

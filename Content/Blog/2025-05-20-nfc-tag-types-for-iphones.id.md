@@ -6,8 +6,8 @@ tags: ["nfc-tags", "guides", "iphone"]
 summary: "Tipe 1 hingga Tipe 5, siapa yang membuatnya, dan mengapa seri NTAG (Tipe 2) adalah pilihan paling aman untuk proyek iPhone."
 metaDescription: "Jenis tag NFC dijelaskan - Type 1 hingga Type 5, siapa pembuat chipnya, dan kenapa seri NTAG (Type 2) jadi pilihan teraman dan paling didukung untuk proyek iPhone."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/nfc-tag-types.webp"
-imageAlt: "Berbagai jenis tag NFC berjejer di samping iPhone"
+image: "/assets/images/Blog/covers/nfc-tag-types-for-iphones.webp"
+imageAlt: "Tujuh jenis tag NFC di atas undakan putih: kartu, gantungan kunci, stiker bundar, tag kumparan terbuka, dan gelang"
 ---
 
 Tag NFC adalah sirkuit terintegrasi kecil yang menyimpan informasi yang dapat dibaca oleh perangkat berkemampuan NFC, seperti ponsel Anda. Tapi begini hal yang saya harap seseorang beritahu saya lebih awal: tidak semua tag NFC diciptakan sama. Ada banyak sekali jenis dari berbagai produsen, masing-masing dengan keunikannya sendiri, dan itu membuat pemilihan yang tepat untuk iPhone Anda menjadi cukup rumit.

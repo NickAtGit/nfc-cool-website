@@ -4,8 +4,8 @@ title: "Я взломал чехол с экраном E-ink, чтобы iPhone 
 date: "2026-10-12"
 tags: ["announcements", "iphone", "nfc-tags"]
 summary: "У меня есть один из тех NFC-чехлов с экраном E-ink, которым не нужна батарейка, и родное приложение к нему мне не понравилось. Поэтому я разобрался, как чехол общается с телефоном, и теперь NFC.cool Tools 7.2.0 выводит фото, QR-коды, следующее событие, план на сегодня и напоминания на чехлы, которые работают с приложениями DeerPhoneCase, KAZAVA, Novixand или TYOHINN. А начиная с версии 7.3.0 приложение рисует и на чехлах покрупнее, которые работают с AI Cast Assistant."
-image: "/assets/images/Blog/nfc-e-ink-phone-case-iphone.webp"
-imageAlt: "iPhone в чёрном чехле, на задней стороне которого экран E-ink показывает красно-жёлтое солнце над чёрными холмами, а рядом второй iPhone передаёт ту же картинку по NFC"
+image: "/assets/images/Blog/covers/nfc-e-ink-phone-case-iphone.webp"
+imageAlt: "Оранжевый чехол для iPhone с закатом на экране E-ink, рядом iPhone с той же картинкой в приложении"
 author: "Nicolo Stanciu"
 metaTitle: "Приложение для NFC-чехла с E-ink на iPhone: фото, календарь, QR"
 metaDescription: "Фото, QR-коды, план на день и напоминания на NFC-чехле с экраном E-ink без батарейки, прямо с iPhone. Подходит для чехлов DeerPhoneCase, KAZAVA и AI Cast Assistant."

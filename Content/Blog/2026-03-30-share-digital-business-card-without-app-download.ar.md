@@ -5,8 +5,8 @@ date: 2026-03-30
 lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "بطاقة العمل الرقمية يجب أن تعمل فورًا لمن يستقبلها، دون تنزيلات ودون أي عوائق. إليك كيف يحقق ذلك App Clips والملفات الشخصية الفورية على الويب."
-image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
-imageAlt: "هاتفان يتشاركان بطاقة عمل رقمية دون تنزيل أي تطبيق"
+image: "/assets/images/Blog/covers/share-digital-business-card-without-app-download.webp"
+imageAlt: "جهازا iPhone: يعرض أحدهما رمز QR مع شارة صفراء مكتوب عليها Try Me، والآخر بطاقة العمل الرقمية التي يفتحها"
 metaTitle: "شارك بطاقة العمل الرقمية دون أن تُجبر أحدًا على تنزيل تطبيق"
 metaDescription: "لا أحد يرغب في تثبيت تطبيق لمجرد الاطلاع على معلومات التواصل الخاصة بك. تعرّف على كيفية استخدام NFC.cool لتقنية App Clips على iOS وللملفات الشخصية الفورية على الويب على Android من أجل تجربة سلسة للمُستقبِل."
 ogTitle: "بطاقات العمل الرقمية دون تنزيل تطبيقات"

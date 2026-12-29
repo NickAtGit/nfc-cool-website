@@ -6,8 +6,8 @@ tags: ["business-cards", "iphone", "networking"]
 summary: "NameDrop is gorgeous - but it's iOS-only. Why NFC business cards remain the cross-platform winner for serious networking."
 metaDescription: "NameDrop is gorgeous, but it only works iPhone to iPhone. Why NFC business cards still win for serious networking - they also reach Android, the web, and everyone else."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/namedrop.webp"
-imageAlt: "Two iPhones exchanging contact info next to an NFC business card"
+image: "/assets/images/Blog/covers/namedrop-vs-nfc-business-cards.webp"
+imageAlt: "Two iPhones side by side showing different digital business cards, with a white NFC tag between them"
 ---
 
 When NameDrop arrived in iOS 17, a few people asked me the same thing: does this kill the NFC business card? I build a digital business card app, so it was a fair question to put to me - and I didn't mind it, because NameDrop genuinely is lovely.

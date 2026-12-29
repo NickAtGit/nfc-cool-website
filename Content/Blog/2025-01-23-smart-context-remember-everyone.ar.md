@@ -9,7 +9,8 @@ metaTitle: "Smart Context: ترقية الذاكرة لبطاقات العمل �
 metaDescription: "بطاقات العمل الرقمية تحلّ مشكلة الورق. لكنها لا تحلّ مشكلة نسيان الناس. يحفظ تبويب «التواصل المهني» في NFC.cool Business Card الأين والمتى واللماذا مع كل جهة اتصال."
 ogTitle: "لا أستطيع تذكّر أيّ شخص أقابله. لذا بنيتُ هذه الميزة في تطبيق بطاقة العمل."
 ogDescription: "لماذا احتاجت بطاقات العمل الرقمية إلى أكثر من مجرّد معلومات الاتصال - وطبقة Smart Context التي تعالج ذلك."
-image: "/assets/images/Blog/smart-context-remember-everyone.webp"
+image: "/assets/images/Blog/covers/smart-context-remember-everyone.webp"
+imageAlt: "iPhone يعرض جهات اتصال جديدة والفعالية التي جرى فيها كل لقاء، بجانب بطاقة عمل ورقية وكوب أصفر"
 ---
 بعد سنوات من بناء برامج بطاقات العمل الرقمية، ظلّت مشكلة واحدة تؤرّقني: لقد حللنا النصف الخطأ.
 

@@ -5,8 +5,8 @@ date: "2025-09-28"
 tags: ["nfc-tags", "automation", "iphone"]
 summary: "الإجابة الصادقة عن أحد أكثر الأسئلة شيوعًا في بريدنا: لا تستطيع تقنية NFC في جهاز iPhone التخاطب مع بطاقة RFID الخاصة بمبناك، وApple متعمّدة في ذلك."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/iphone-rfid-doors.webp"
-imageAlt: "جهاز iPhone أمام قارئ باب مبنى سكني يعمل بـRFID فقط"
+image: "/assets/images/Blog/covers/iphone-rfid-condo-doors.webp"
+imageAlt: "باب شقة وقارئ على الحائط يعرض قفلًا أحمر، وبجانبه iPhone يعرض وجهًا حزينًا"
 ---
 
 أمضيتُ سنوات في بناء NFC.cool، وهو تطبيق لقراءة وسوم NFC وكتابتها، وهناك سؤال يصل إلى بريدي أكثر من أيّ سؤال آخر تقريبًا: «لماذا لا يفتح جهاز iPhone باب مبناي؟» يلمس أحدهم بثقة هاتفه على قارئ مدخل المبنى، متوقّعًا أن يحدث السحر، فيقابله بدلًا من ذلك صمت الباب المقفل البارد اللامبالي.

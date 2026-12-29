@@ -4,8 +4,8 @@ title: "NFC.cool на iPhone тепер працює з ICODE 3, SLIX, ICODE DNA
 date: "2026-10-04"
 tags: ["announcements", "nfc-tags", "iphone"]
 summary: "NFC.cool Tools 7.1.0 розуміє NXP ICODE: зчитує, перевіряє й налаштовує мітки ICODE 3, сімейства SLIX, ICODE DNA та NTAG 5 на iPhone, а на iPad і Mac через зовнішній зчитувач. Розповідаю, що вміють ці чипи з бібліотек і магазинів, і про особливість iOS, через яку я мало не повірив, що зламався мій власний код."
-image: "/assets/images/Blog/nxp-icode-3-slix-ntag-5.webp"
-imageAlt: "Бібліотечна книжка з RFID-етикеткою під обкладинкою поруч з iPhone, на екрані якого відомості про NFC-мітку"
+image: "/assets/images/Blog/covers/nxp-icode-3-slix-ntag-5.webp"
+imageAlt: "Розгорнута бібліотечна книга з NFC-міткою на внутрішньому боці обкладинки, поруч iPhone з даними її чипа ICODE 3"
 author: "Nicolo Stanciu"
 metaTitle: "Мітки NXP ICODE 3 і SLIX на iPhone: зчитати й налаштувати"
 metaDescription: "NFC.cool тепер зчитує й налаштовує мітки NXP ICODE 3, SLIX, SLIX2, ICODE DNA та NTAG 5 на iPhone: паролі, лічильник дотиків, захист від крадіжок, режим конфіденційності та інше."

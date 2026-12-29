@@ -4,8 +4,8 @@ title: "Philips SonicareブラシヘッドのカウンターをNFCで確認・�
 date: 2026-04-21
 tags: ["nfc-tags", "guides", "automation"]
 summary: "Sonicareの電動歯ブラシは、すべてのブラシヘッドの中にNFCチップを内蔵し、交換購入を促すまでカウントダウンしています。実際に何を記録しているのか、そしてNFC.cool Toolsで使用状況を確認してカウンターをリセットする方法を解説します。"
-image: "/assets/images/Blog/reset-sonicare-brush-head-nfc.webp"
-imageAlt: "スマートフォンでリセットされる電動歯ブラシヘッドのNFCタグ"
+image: "/assets/images/Blog/covers/reset-sonicare-brush-head-nfc.webp"
+imageAlt: "電動歯ブラシと替えブラシ、その消耗度とリセットボタンを表示したiPhone"
 metaTitle: "Philips Sonicareブラシヘッドのカウンター確認・NFCリセット方法（2026年）"
 metaDescription: "SonicareブラシヘッドのNFCチップは、あなたが歯磨きをした時間を記録し、交換時期までカウントダウンしています。実際に何が記録されているのか、残りの寿命の確認方法、NFC.cool Toolsでカウンターをリセットする方法を紹介します。"
 ogTitle: "Sonicareブラシヘッドのカウンターを確認・リセットする方法"

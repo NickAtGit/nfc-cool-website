@@ -5,8 +5,8 @@ date: 2026-03-16
 lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "Dein iPhone kann NFC-Tags nicht nur lesen, sondern auch beschreiben. Hier zeige ich dir Schritt für Schritt, wie du NFC-Tags mit dem iPhone programmierst: von der Wahl der passenden Tags bis zu URLs, WLAN-Zugang, Kontaktkarten und Automatisierungen."
-image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
-imageAlt: "iPhone beschreibt leere NFC-Tags, mit Fortschritts- und Häkchensymbolen"
+image: "/assets/images/Blog/covers/write-nfc-tags-iphone.webp"
+imageAlt: "Ein iPhone mit der Liste der Inhalte, die auf einen Tag passen, neben einer weißen NFC-Karte und einem Stapel runder Tags"
 metaTitle: "NFC-Tags mit dem iPhone beschreiben: Anleitung (2026)"
 metaDescription: "So beschreibst du NFC-Tags mit dem iPhone: Schritt-für-Schritt-Anleitung für URLs, WLAN, Kontakte und Automatisierungen mit NFC.cool Tools und iOS-Kurzbefehlen."
 ogTitle: "NFC-Tags mit dem iPhone beschreiben"

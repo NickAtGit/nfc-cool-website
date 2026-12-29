@@ -5,8 +5,8 @@ date: 2026-03-09
 lastModified: "2026-11-05"
 tags: ["business-cards", "privacy"]
 summary: "Tu tarjeta de visita digital contiene tu nombre, correo, número de teléfono y más - y aun así la mayoría de la gente nunca piensa adónde van esos datos realmente. Aquí tienes por qué la privacidad debería ser tu criterio número 1."
-image: "/assets/images/Blog/why-privacy-matters-digital-business-card.webp"
-imageAlt: "Tarjeta de visita digital protegida por controles de privacidad, escudo y motivos de NFC"
+image: "/assets/images/Blog/covers/why-privacy-matters-digital-business-card.webp"
+imageAlt: "Un iPhone con los ajustes de privacidad de una tarjeta de visita digital junto a un candado de latón"
 metaTitle: "Por qué la privacidad importa en tu tarjeta de visita digital (guía 2026)"
 metaDescription: "Las tarjetas de visita digitales gestionan tus datos profesionales más personales. Aprende qué riesgos de privacidad vigilar, qué preguntas hacer y cómo proteger tus contactos."
 ogTitle: "Por qué la privacidad importa en tu tarjeta de visita digital"

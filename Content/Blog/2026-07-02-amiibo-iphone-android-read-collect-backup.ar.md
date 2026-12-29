@@ -4,8 +4,8 @@ title: "اقرأ Amiibo واجمعها وانسخها احتياطيًا على 
 date: "2026-07-02"
 tags: ["announcements", "iphone", "android"]
 summary: "أريد أن يكون NFC.cool أفضل تطبيق NFC على iPhone وAndroid، لذلك منحته دعمًا كاملًا لـAmiibo: امسح مجسّمًا لترى تفاصيله، وابنِ مجموعة شخصية، وانسخ أحدها احتياطيًا إلى وسم NTAG215 فارغ. إليك كيف تعمل Amiibo فعلًا في العمق - ولماذا لا يتضمّن التطبيق أي مفاتيح."
-image: "/assets/images/Blog/amiibo-iphone-android-read-collect-backup.webp"
-imageAlt: "مجسّم NFC تجميعي متخيَّل بجوار هاتف يعرض شاشة مجموعة خاصة"
+image: "/assets/images/Blog/covers/amiibo-iphone-android-read-collect-backup.webp"
+imageAlt: "iPhone يعرض مجموعة مجسّمات خاصة بجانب مجسّم ديناصور برتقالي على قاعدة"
 author: "Nicolo Stanciu"
 metaTitle: "Amiibo على iPhone وAndroid: القراءة والجمع والنسخ الاحتياطي"
 metaDescription: "يقرأ NFC.cool مجسّمات Amiibo على iPhone وAndroid، ويحتفظ بمجموعة، وينسخها احتياطيًا إلى وسوم NTAG215 فارغة. كيف تعمل Amiibo في العمق، وحدودها الصريحة."

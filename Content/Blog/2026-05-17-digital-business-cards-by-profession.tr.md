@@ -5,8 +5,8 @@ date: 2026-05-17
 lastModified: "2026-11-05"
 tags: ["business-cards", "industry", "guides"]
 summary: "Kağıt kartvizitler her meslekte çuvallıyor ama her birinde farklı biçimde. Emlakçılar, sağlık çalışanları ve danışmanlar için dijital kartvizit rehberi: neyi paylaşmalı, neye bakmalı ve uygulama nasıl seçilmeli."
-image: "/assets/images/Blog/digital-business-cards-consultants-freelancers.webp"
-imageAlt: "Telefonundan dijital kartvizit paylaşan bir profesyonel"
+image: "/assets/images/Blog/covers/digital-business-cards-by-profession.webp"
+imageAlt: "Ahşap masada avukat, elektrikçi ve doğa sporları şirketinin dijital kartvizitlerini gösteren üç telefon"
 author: "Nicolo Stanciu"
 metaTitle: "Mesleklere göre dijital kartvizitler: 2026 rehberi"
 metaDescription: "Emlakçılar, doktorlar ve danışmanlar dijital kartvizitleri nasıl kullanıyor: kağıdın her meslekte yarattığı sorunlar, kartına ne koymalısın ve NFC kartvizit uygulamasını nasıl seçersin."

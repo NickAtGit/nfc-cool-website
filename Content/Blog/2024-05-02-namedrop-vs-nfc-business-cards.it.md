@@ -6,8 +6,8 @@ tags: ["business-cards", "iphone", "networking"]
 summary: "NameDrop è bellissimo, ma funziona solo tra iPhone. Perché, quando fai sul serio, il biglietto da visita NFC resta la scelta che va d'accordo con tutti."
 metaDescription: "NameDrop è bellissimo, ma funziona solo da iPhone a iPhone. Perché il biglietto da visita NFC vince ancora: raggiunge anche Android, il web e tutti gli altri."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/namedrop.webp"
-imageAlt: "Due iPhone che si scambiano i contatti accanto a un biglietto da visita NFC"
+image: "/assets/images/Blog/covers/namedrop-vs-nfc-business-cards.webp"
+imageAlt: "Due iPhone affiancati con biglietti da visita digitali diversi e un tag NFC bianco in mezzo"
 ---
 
 Quando NameDrop è arrivato con iOS 17, in diversi mi hanno fatto la stessa domanda: è la fine del biglietto da visita NFC? Sviluppo un'app per biglietti da visita digitali, quindi era una domanda legittima da girare proprio a me, e non mi ha dato fastidio, perché NameDrop è davvero una bella cosa.

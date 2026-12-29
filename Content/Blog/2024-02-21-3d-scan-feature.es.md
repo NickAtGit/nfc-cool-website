@@ -8,7 +8,8 @@ metaTitle: "Escaneo 3D en el iPhone con NFC.cool Tools"
 metaDescription: "Cómo funciona el escáner 3D de NFC.cool Tools - fotogrametría, LiDAR y la API Object Capture de Apple. Exporta a .stl, .obj, .ply, .usdz para impresión 3D y RA."
 ogTitle: "Escaneo 3D en el iPhone: lo que la fotogrametría y LiDAR pueden hacer en tu bolsillo"
 ogDescription: "Cómo funciona el escáner 3D de NFC.cool Tools - fotogrametría, LiDAR y exportación a .stl, .obj, .usdz."
-image: "/assets/images/Blog/3d-scan-feature.webp"
+image: "/assets/images/Blog/covers/3d-scan-feature.webp"
+imageAlt: "Una radio antigua sobre una base redonda junto a un iPhone que muestra su escaneo 3D terminado"
 ---
 Hace unos años, el escaneo 3D implicaba un escáner dedicado del tamaño de un microondas, más un software que costaba más que el hardware. Hoy, un iPhone con sensor LiDAR y la API Object Capture de Apple puede producir un modelo 3D utilizable a partir de un puñado de fotos.
 

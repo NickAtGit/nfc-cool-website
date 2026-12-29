@@ -4,8 +4,8 @@ title: "Tag NFC dijelaskan: panduan lengkap untuk pemula"
 date: 2026-02-23
 tags: ["nfc-tags", "guides", "automation"]
 summary: "Tag NFC adalah chip kecil tanpa daya yang dapat memicu tindakan di ponsel Anda hanya dengan satu ketukan. Berikut semua yang perlu Anda ketahui - apa itu, cara kerjanya, jenis mana yang perlu dibeli, dan 15+ cara penggunaan praktis."
-image: "/assets/images/Blog/nfc-tags-beginners-guide.webp"
-imageAlt: "Ponsel dan beberapa tag NFC dengan ikon alur kerja untuk pemula"
+image: "/assets/images/Blog/covers/nfc-tags-beginners-guide.webp"
+imageAlt: "iPhone dengan aplikasi NFC.cool terbuka di samping stiker NFC biru, gantungan kunci hijau, dan tag NFC putih"
 metaTitle: "Tag NFC dijelaskan: panduan lengkap untuk pemula (2026)"
 metaDescription: "Pelajari apa itu tag NFC, cara kerjanya, berbagai jenisnya (NTAG213, 215, 216), dan 15+ penggunaan praktis - dari otomasi rumah pintar hingga kartu nama digital."
 ogTitle: "Tag NFC dijelaskan: panduan lengkap untuk pemula"

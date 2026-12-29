@@ -5,8 +5,8 @@ date: 2026-03-09
 lastModified: "2026-11-05"
 tags: ["business-cards", "privacy"]
 summary: "디지털 명함에는 이름, 이메일, 전화번호 등이 들어 있지만, 그 데이터가 실제로 어디로 가는지 생각해 보는 사람은 드물어요. 개인정보 보호가 첫 번째 기준이어야 하는 이유를 정리했어요."
-image: "/assets/images/Blog/why-privacy-matters-digital-business-card.webp"
-imageAlt: "개인정보 보호 설정, 방패, NFC 모티프로 보호받는 디지털 명함"
+image: "/assets/images/Blog/covers/why-privacy-matters-digital-business-card.webp"
+imageAlt: "디지털 명함의 개인정보 보호 설정을 연 iPhone과 황동 자물쇠"
 metaTitle: "디지털 명함에서 개인정보 보호가 중요한 이유 (2026 가이드)"
 metaDescription: "디지털 명함은 가장 민감한 업무 정보를 다뤄요. 주의할 개인정보 위험, 확인할 질문, 연락처를 지키는 방법을 알려 드려요."
 ogTitle: "디지털 명함에서 개인정보 보호가 중요한 이유"

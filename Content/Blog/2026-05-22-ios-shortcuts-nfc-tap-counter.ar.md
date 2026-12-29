@@ -4,8 +4,8 @@ title: "تحليل بيانات NFC Tap Counter باستخدام اختصارا�
 date: "2026-05-22"
 tags: ["nfc-tags", "automation", "iphone"]
 summary: "اختصارات iOS جاهزة للاستخدام تحلّل معرّف الوسم وعدّاد المسح من NFC Tap Counter - محلّل قابل لإعادة الاستخدام، وعرض توضيحي لتنبيه الوسم يستخدمه."
-image: "/assets/images/Blog/ios-shortcuts-nfc-tap-counter.webp"
-imageAlt: "هاتف iPhone يعرض تنبيهًا يحمل معرّف وسم وعدّاد مسح بعد لمس ملصق NFC"
+image: "/assets/images/Blog/covers/ios-shortcuts-nfc-tap-counter.webp"
+imageAlt: "iPhone يعرض إعدادات عدّاد مسح NFC بجانب رمز تطبيق الاختصارات ووسم NFC أبيض"
 author: "Nicolo Stanciu"
 metaTitle: "تحليل بيانات NFC Tap Counter باستخدام اختصارات iOS"
 metaDescription: "اختصار iOS قابل لإعادة الاستخدام يحلّل حمولات NFC Tap Counter - معرّف الوسم إضافةً إلى عدّاد المسح - مع عرض توضيحي لتنبيه الوسم. روابط iCloud جاهزة، دون إعداد، ومهيّأة للتخصيص."

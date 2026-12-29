@@ -5,8 +5,8 @@ date: 2026-03-30
 lastModified: "2026-12-28"
 tags: ["business-cards", "networking", "iphone"]
 summary: "Deine digitale Visitenkarte muss beim Gegenüber sofort funktionieren: kein Download, keine Hürde. So klappt das mit App Clips und einem Web-Profil, das direkt im Browser aufgeht."
-image: "/assets/images/Blog/share-digital-business-card-without-app-download.webp"
-imageAlt: "Zwei Smartphones tauschen eine digitale Visitenkarte aus, ohne dass eine App installiert wird"
+image: "/assets/images/Blog/covers/share-digital-business-card-without-app-download.webp"
+imageAlt: "Zwei iPhones: Eines zeigt einen QR-Code mit gelber Try-Me-Plakette, das andere die digitale Visitenkarte dahinter"
 metaTitle: "Digitale Visitenkarte teilen ohne App-Download"
 metaDescription: "Niemand installiert eine App, nur um deine Kontaktdaten zu sehen. So löst NFC.cool das: mit App Clips auf dem iPhone und einem Web-Profil auf Android."
 ogTitle: "Digitale Visitenkarten ohne App-Download"

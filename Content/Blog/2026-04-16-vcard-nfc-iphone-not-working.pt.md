@@ -4,8 +4,8 @@ title: "Porque é que as tags NFC com vCard não funcionam no iPhone (e o que re
 date: 2026-04-16
 tags: ["nfc-tags", "business-cards", "guides", "iphone"]
 summary: "O seu cartão de visita NFC com vCard funciona no Android mas não no iPhone? Eis porque o iOS ignora os dados vCard - e a solução simples que funciona em todos os telemóveis."
-image: "/assets/images/Blog/vcard-nfc-iphone-not-working.webp"
-imageAlt: "iPhone a resolver problemas de um cartão de visita NFC com vCard, com passos de correção"
+image: "/assets/images/Blog/covers/vcard-nfc-iphone-not-working.webp"
+imageAlt: "Um cartão NFC azul e uma tag NFC branca ao lado de um iPhone que mostra um cartão de visita digital"
 metaTitle: "Porque é que as tags NFC com vCard não funcionam no iPhone | NFC.cool"
 metaDescription: "O seu cartão de visita NFC com vCard funciona no Android mas não no iPhone? Eis porque o iOS ignora os dados vCard - e a solução simples que funciona em todos os telemóveis."
 ogTitle: "Porque é que as tags NFC com vCard não funcionam no iPhone"

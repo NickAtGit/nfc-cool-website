@@ -5,8 +5,8 @@ date: 2026-02-16
 lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "Касание NFC или сканирование QR-кода: как лучше передавать контакты? Разбираю скорость, совместимость, цену и реальные сценарии, чтобы было проще решить."
-image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
-imageAlt: "Сравнение NFC-карточки и сканирования QR-кода с телефонами и галочками"
+image: "/assets/images/Blog/covers/nfc-business-card-vs-qr-code.webp"
+imageAlt: "Чёрная NFC-визитка рядом с iPhone, на котором QR-код с жёлтым значком Try Me"
 metaTitle: "NFC-визитка или QR-код: что лучше? (сравнение 2026)"
 metaDescription: "NFC-визитка против QR-кода: сравниваю скорость, совместимость, цену и поведение в реальной жизни. Разбираемся, какой способ выигрывает для нетворкинга в 2026 году."
 ogTitle: "NFC-визитка или QR-код: что лучше?"

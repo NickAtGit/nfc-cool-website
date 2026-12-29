@@ -8,7 +8,8 @@ metaTitle: "NFC.cool Tools ile iPhone'da 3B tarama"
 metaDescription: "NFC.cool Tools'un 3B tarayıcısı nasıl çalışıyor: fotogrametri, LiDAR ve Apple'ın Object Capture arayüzü. 3B baskı ile AR için .stl, .obj, .ply, .usdz çıktısı."
 ogTitle: "iPhone'da 3B tarama: fotogrametri ve LiDAR cebinde neler yapabiliyor"
 ogDescription: "NFC.cool Tools'un 3B tarayıcısı nasıl çalışıyor: fotogrametri, LiDAR ve .stl, .obj, .usdz çıktısı."
-image: "/assets/images/Blog/3d-scan-feature.webp"
+image: "/assets/images/Blog/covers/3d-scan-feature.webp"
+imageAlt: "Yuvarlak kaide üzerinde eski bir radyo ve yanında onun tamamlanmış 3B taramasını gösteren iPhone"
 ---
 Birkaç yıl önce 3B tarama demek, mikrodalga boyunda özel bir tarayıcı ve donanımdan pahalı bir yazılım demekti. Bugün LiDAR algılayıcılı bir iPhone ile Apple'ın Object Capture arayüzü, avuç dolusu fotoğraftan kullanılabilir bir 3B model çıkarabiliyor.
 

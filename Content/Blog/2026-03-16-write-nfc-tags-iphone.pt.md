@@ -5,8 +5,8 @@ date: 2026-03-16
 lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "O seu iPhone faz mais do que ler tags NFC - também as consegue gravar. Aqui fica um guia passo a passo para programar tags NFC com o seu iPhone, desde escolher as tags certas até gravar URLs, credenciais de Wi-Fi, cartões de contacto e automações."
-image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
-imageAlt: "iPhone a gravar dados em tags NFC em branco com ícones de progresso e de verificação"
+image: "/assets/images/Blog/covers/write-nfc-tags-iphone.webp"
+imageAlt: "Um iPhone com a lista de conteúdos para gravar numa tag, ao lado de um cartão NFC branco e de uma pilha de tags redondas"
 metaTitle: "Como Gravar Tags NFC com o Seu iPhone: Guia Passo a Passo (2026)"
 metaDescription: "Saiba como gravar tags NFC com o seu iPhone. Instruções passo a passo para programar URLs, Wi-Fi, contactos e automações usando o NFC.cool Tools e os Atalhos do iOS."
 ogTitle: "Como Gravar Tags NFC com o Seu iPhone"

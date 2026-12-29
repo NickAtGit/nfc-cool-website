@@ -6,8 +6,8 @@ tags: ["business-cards", "iphone", "networking"]
 summary: "NameDrop est superbe - mais réservé à iOS. Pourquoi les cartes de visite NFC restent la solution multiplateforme gagnante pour du réseautage sérieux."
 metaDescription: "NameDrop est superbe, mais ne fonctionne que d'iPhone à iPhone. Pourquoi les cartes de visite NFC restent gagnantes pour du réseautage sérieux - elles atteignent aussi Android, le web et tout le monde."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/namedrop.webp"
-imageAlt: "Deux iPhone qui échangent des coordonnées à côté d'une carte de visite NFC"
+image: "/assets/images/Blog/covers/namedrop-vs-nfc-business-cards.webp"
+imageAlt: "Deux iPhone côte à côte avec des cartes de visite numériques différentes et un tag NFC blanc entre eux"
 ---
 
 Quand NameDrop est arrivé dans iOS 17, plusieurs personnes m'ont posé la même question : est-ce que ça signe la fin de la carte de visite NFC ? Je développe une app de carte de visite numérique, alors c'était une question légitime à me poser - et elle ne m'a pas dérangé, parce que NameDrop est vraiment très réussi.

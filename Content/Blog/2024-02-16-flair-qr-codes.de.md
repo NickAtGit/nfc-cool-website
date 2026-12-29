@@ -8,7 +8,8 @@ metaTitle: "QR-Codes mit Stil gestalten - NFC.cool QR Studio"
 metaDescription: "QR-Codes mit Farbe, Logo, Emoji und Form gestalten, ohne dass sie unlesbar werden. Ein Guide für QR-Codes, die zu deiner Marke passen und trotzdem lesbar bleiben."
 ogTitle: "QR-Codes mit Stil: Gestalten, ohne dass sie unlesbar werden"
 ogDescription: "QR-Codes einfärben, mit Logo und Emoji versehen - und trotzdem lesbar halten."
-image: "/assets/images/Blog/flair-qr-codes.webp"
+image: "/assets/images/Blog/covers/flair-qr-codes.webp"
+imageAlt: "Ein blau-goldener QR-Code auf einer Leinwand auf der Staffelei, daneben ein iPhone mit dem QR-Code-Designer"
 ---
 QR-Codes müssen keine schlichten Schwarz-Weiß-Quadrate sein. Die Fehlerkorrektur im QR-Standard ist so großzügig, dass du den Code mit Farbe, Logos und kleinen Bildern aufhübschen kannst und er trotzdem zuverlässig lesbar bleibt. Genau darauf baut das **QR Studio** in NFC.cool auf: ein Designer für QR-Codes, die aussehen, als gehörten sie zu deiner Marke, und nicht wie nachträglich draufgeklebt.
 

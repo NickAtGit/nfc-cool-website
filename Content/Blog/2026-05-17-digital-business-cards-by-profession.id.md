@@ -5,8 +5,8 @@ date: 2026-05-17
 lastModified: "2026-11-05"
 tags: ["business-cards", "industry", "guides"]
 summary: "Kartu nama kertas gagal untuk setiap profesi, tapi cara kegagalannya berbeda-beda. Panduan praktis kartu nama digital untuk agen properti, tenaga kesehatan, dan konsultan - apa yang perlu dibagikan, apa yang perlu diperhatikan, dan cara memilih aplikasi."
-image: "/assets/images/Blog/digital-business-cards-consultants-freelancers.webp"
-imageAlt: "Seorang profesional berbagi kartu nama digital dari ponselnya"
+image: "/assets/images/Blog/covers/digital-business-cards-by-profession.webp"
+imageAlt: "Tiga ponsel di meja kayu yang menampilkan kartu nama digital seorang pengacara, tukang listrik, dan perusahaan luar ruang"
 author: "Nicolo Stanciu"
 metaTitle: "Kartu nama digital berdasarkan profesi: panduan 2026"
 metaDescription: "Bagaimana agen properti, dokter, dan konsultan menggunakan kartu nama digital - masalah yang ditimbulkan kartu kertas bagi setiap profesi, apa yang perlu dicantumkan di kartu Anda, dan cara memilih aplikasi kartu nama NFC."

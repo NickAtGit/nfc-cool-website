@@ -4,8 +4,8 @@ title: "OpenPrintTag: cara membaca & menulis gulungan filamen 3D pintar dengan p
 date: 2026-03-29
 tags: ["nfc-tags", "automation"]
 summary: "OpenPrintTag adalah standar terbuka untuk gulungan filamen pintar. Pelajari cara kerjanya, data apa yang disimpan, dan cara membaca serta menulis tag NFC OpenPrintTag hanya menggunakan ponsel Anda."
-image: "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp"
-imageAlt: "Gulungan filamen cetak 3D dengan tag NFC yang sedang dibaca oleh ponsel"
+image: "/assets/images/Blog/covers/openprinttag-read-write-nfc-spools-phone.webp"
+imageAlt: "Gulungan filamen cetak 3D oranye dengan tag NFC, di samping iPhone yang menampilkan data materialnya"
 metaTitle: "OpenPrintTag: membaca & menulis gulungan cetak 3D pintar dengan ponsel Anda"
 metaDescription: "Pelajari cara menggunakan OpenPrintTag untuk mengelola gulungan filamen cetak 3D Anda dengan NFC. Baca, tulis, dan lacak data material dari iPhone atau Android, tanpa aplikasi proprietary."
 ogTitle: "OpenPrintTag: gulungan cetak 3D pintar dengan NFC"

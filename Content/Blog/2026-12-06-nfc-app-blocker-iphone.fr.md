@@ -4,8 +4,8 @@ title: "J'ai verrouillé mes réseaux sociaux derrière un tag NFC rangé au gar
 date: "2026-12-06"
 tags: ["iphone", "nfc-tags", "announcements"]
 summary: "Le Bloqueur d'apps NFC de NFC.cool Tools verrouille les apps de votre choix derrière l'écran de blocage de Temps d'écran, et seul le scan de votre tag NFC les libère. Le mien est au garage. Voici comment il fonctionne et comment le configurer sur votre iPhone."
-image: "/assets/images/Blog/nfc-app-blocker-iphone.webp"
-imageAlt: "Un iPhone affichant l'écran de blocage d'une app de réseau social verrouillée, à côté d'un tag NFC posé sur une étagère du garage"
+image: "/assets/images/Blog/covers/nfc-app-blocker-iphone.webp"
+imageAlt: "Un cadenas en laiton et un tag NFC à côté d'un iPhone indiquant que les réseaux sociaux sont verrouillés"
 author: "Nicolo Stanciu"
 metaTitle: "Bloqueur d'apps NFC sur iPhone : verrouillez vos apps avec un tag"
 metaDescription: "Verrouillez les réseaux sociaux et les autres apps qui vous distraient sur iPhone jusqu'au scan d'un tag NFC. N'importe quel tag convient, la configuration prend une minute, et NFC.cool ne voit jamais vos apps."

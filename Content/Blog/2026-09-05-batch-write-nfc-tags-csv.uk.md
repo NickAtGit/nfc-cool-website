@@ -4,8 +4,8 @@ title: "Як записати пачку NFC-міток із таблиці"
 date: 2026-09-05
 tags: ["guides", "nfc-tags", "iphone"]
 summary: "На конференціях і мітапах я роздаю промокоди App Store, записані на NFC-мітках, і їх набралися вже сотні. Ось як я їх записую, і так само спрацює будь-який список: збери його в таблиці, вивантаж CSV, перенеси файл на телефон і дай NFC.cool Tools записувати мітку за міткою."
-image: "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp"
-imageAlt: "iPhone із відкритим файлом таблиці записує її рядки на низку NFC-міток"
+image: "/assets/images/Blog/covers/batch-write-nfc-tags-csv.webp"
+imageAlt: "Дев'ять різнокольорових NFC-міток на білих сходинках поруч з iPhone, готовим записати їх усі за один раз"
 author: "Nicolo Stanciu"
 metaTitle: "Пакетний запис NFC-міток із файлу CSV на iPhone та Android"
 metaDescription: "Запрограмуй сотні NFC-міток з однієї таблиці: збери список, вивантаж CSV, перенеси його на телефон, і NFC.cool Tools запише мітку за міткою."

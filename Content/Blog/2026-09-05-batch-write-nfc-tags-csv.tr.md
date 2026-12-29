@@ -4,8 +4,8 @@ title: "E-tablodan NFC tag'lere toplu yazma"
 date: 2026-09-05
 tags: ["guides", "nfc-tags", "iphone"]
 summary: "Konferanslarda ve buluşmalarda NFC tag'lerin üstünde App Store promosyon kodu dağıtıyorum, şimdiye kadar yüzlercesini. Onları böyle yazıyorum ve bu yöntem her liste için işliyor: listeyi e-tabloda hazırla, CSV olarak dışa aktar, dosyayı telefona taşı ve NFC.cool Tools tag'leri birbiri ardına yazsın."
-image: "/assets/images/Features/nfc-reader-writer-csv-batch-write.webp"
-imageAlt: "Ekranında e-tablo dosyası olan, satırları bir dizi NFC tag'ine yazan iPhone"
+image: "/assets/images/Blog/covers/batch-write-nfc-tags-csv.webp"
+imageAlt: "Beyaz basamaklarda dokuz renkli NFC tag ve yanında hepsini tek seferde yazmaya hazır iPhone"
 author: "Nicolo Stanciu"
 metaTitle: "iPhone ve Android'de CSV dosyasından NFC tag'lere toplu yazma"
 metaDescription: "Tek bir e-tablodan yüzlerce NFC tag programla: listeyi hazırla, CSV olarak dışa aktar, telefonuna taşı ve NFC.cool Tools tag'leri sırayla yazsın."

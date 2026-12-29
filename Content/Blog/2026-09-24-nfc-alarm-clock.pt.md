@@ -4,8 +4,8 @@ title: "Despertador NFC para iPhone e Android: leia as suas tags para desligar o
 date: "2026-09-24"
 tags: ["iphone", "android", "nfc-tags"]
 summary: "As noitadas a programar perdiam sempre contra o botão de adiar, por isso construí o Alarme NFC na NFC.cool Tools: um despertador para iPhone e Android que só se cala depois de ler, pela ordem certa, um percurso de tags NFC espalhadas pela casa. Explico como funciona e como contornei o botão Parar que a Apple põe em todos os alarmes."
-image: "/assets/images/Blog/nfc-alarm-clock.webp"
-imageAlt: "Um iPhone com o anel de leitura do alarme em 2 de 3 ao lado de uma máquina do café com um autocolante NFC, e um rasto pontilhado de tags NFC que passa por uma prateleira do corredor e volta até à cama"
+image: "/assets/images/Blog/covers/nfc-alarm-clock.webp"
+imageAlt: "Um iPhone com um alarme à espera da próxima tag NFC, ao lado de uma máquina de café com uma tag NFC na lateral"
 author: "Nicolo Stanciu"
 metaTitle: "Despertador NFC para iPhone e Android: desligue-o com tags"
 metaDescription: "Um despertador para iPhone e Android que só para quando lê as suas tags NFC pela ordem certa. Como construí o Alarme NFC com o AlarmKit e contornei o botão Parar."

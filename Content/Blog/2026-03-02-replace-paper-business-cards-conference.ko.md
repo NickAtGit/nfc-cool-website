@@ -5,8 +5,8 @@ date: 2026-03-02
 lastModified: "2026-11-05"
 tags: ["business-cards", "networking"]
 summary: "종이 명함이 가장 크게 실패하는 곳이 콘퍼런스예요. 행사 전, 행사 중, 행사 후로 나눠 완전히 디지털로 넘어가는 계획을 단계별로 정리했어요. 이제 명함을 찾느라 허둥댈 일은 없어요."
-image: "/assets/images/Blog/replace-paper-business-cards-conference.webp"
-imageAlt: "종이 명함 대신 디지털 NFC 명함을 주고받는 콘퍼런스 네트워킹 장면"
+image: "/assets/images/Blog/covers/replace-paper-business-cards-conference.webp"
+imageAlt: "콘퍼런스 명찰과 종이 명함, 노란색 Try Me 배지가 붙은 QR 코드를 보여 주는 iPhone"
 metaTitle: "다음 콘퍼런스에서 종이 명함을 대신하는 방법 (2026)"
 metaDescription: "콘퍼런스에서 종이 명함을 졸업하는 단계별 가이드. NFC, QR 코드, 공유 링크로 디지털 명함을 준비하고, 건네고, 후속 연락까지 하는 법을 알려 드려요."
 ogTitle: "다음 콘퍼런스에서 종이 명함을 대신하는 방법"

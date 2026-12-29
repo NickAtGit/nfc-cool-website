@@ -5,8 +5,8 @@ date: "2026-05-03"
 tags: ["nfc-tags", "privacy"]
 summary: "256-бітний AES на NFC-мітках з епоксидним покриттям. Папір горить, хмара падає. А мітка тримається."
 metaDescription: "NFC Safe шифрує твої секрети: сід-фрази, паролі, коди відновлення. Усе лягає на NFC-мітку з 256-бітним AES. Ні хмари, ні облікового запису, лише мітка й пароль."
-image: "/assets/images/Blog/nfc-safe-encrypted-secrets.webp"
-imageAlt: "Телефон, NFC-картка, щит і замок як символи зашифрованих секретів на NFC"
+image: "/assets/images/Blog/covers/nfc-safe-encrypted-secrets.webp"
+imageAlt: "Сталевий сейф із притуленою NFC-міткою поруч з iPhone, який шифрує таємне повідомлення"
 author: "Nicolo Stanciu"
 ---
 

@@ -8,7 +8,8 @@ metaTitle: "Designing QR Codes with Flair - NFC.cool QR Studio"
 metaDescription: "Customise QR codes with colour, logos, emojis, and shapes without breaking the scan - a practical guide to designing branded QR codes that still read every time."
 ogTitle: "Designing QR codes with flair: customisation without breaking the scan"
 ogDescription: "Customise QR codes with colour, logos, and emojis - while keeping them scannable."
-image: "/assets/images/Blog/flair-qr-codes.webp"
+image: "/assets/images/Blog/covers/flair-qr-codes.webp"
+imageAlt: "A blue and gold QR code painted on a canvas on an easel, beside an iPhone with the QR code designer"
 ---
 QR codes don't have to be plain black-and-white squares. The error-correction in the QR spec is forgiving enough that you can decorate the code with colour, logos, and small images, and it'll still scan reliably. NFC.cool's **QR Studio** is built around that idea - a designer for QR codes that look like part of your brand instead of an afterthought.
 

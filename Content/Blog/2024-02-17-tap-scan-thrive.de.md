@@ -8,7 +8,8 @@ metaTitle: "Was in einen QR-Code passt: Mehr als nur URLs"
 metaDescription: "QR-Codes können WLAN-Zugangsdaten, Kontakte, Termine, Standorte und mehr enthalten - nicht nur URLs. Ein praktischer Guide zu jedem QR-Inhaltstyp."
 ogTitle: "Mehr als nur ein Link: Was alles in einen QR-Code passt"
 ogDescription: "QR-Codes können WLAN, Kontakte, Termine und Standorte enthalten - nicht nur URLs."
-image: "/assets/images/Blog/tap-scan-thrive.webp"
+image: "/assets/images/Blog/covers/tap-scan-thrive.webp"
+imageAlt: "Ein Tischschild mit QR-Code in einem Café mit Tassenregalen, daneben ein iPhone, das den Code scannt"
 ---
 Ein QR-Code ist im Grunde nur ein Behälter für Bytes. Meistens steckt eine URL drin, aber dem Standard ist das völlig egal: Genauso gut lassen sich WLAN-Zugangsdaten, ein Termin, ein Punkt auf der Karte, eine Kontaktkarte, einfacher Text oder beliebige eigene Nutzdaten kodieren, mit der irgendeine App etwas anfangen kann.
 

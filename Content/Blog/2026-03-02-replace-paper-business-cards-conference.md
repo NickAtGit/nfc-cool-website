@@ -5,8 +5,8 @@ date: 2026-03-02
 lastModified: "2026-11-05"
 tags: ["business-cards", "networking"]
 summary: "Conferences are where paper business cards fail the hardest. Here's a step-by-step plan to go fully digital - before, during, and after your next event - so you never scramble for a card again."
-image: "/assets/images/Blog/replace-paper-business-cards-conference.webp"
-imageAlt: "Conference networking scene replacing paper cards with digital NFC cards"
+image: "/assets/images/Blog/covers/replace-paper-business-cards-conference.webp"
+imageAlt: "A conference badge and a paper business card beside an iPhone showing a QR code with a yellow Try Me badge"
 metaTitle: "How to Replace Paper Business Cards at Your Next Conference (2026)"
 metaDescription: "A step-by-step guide to ditching paper business cards at conferences. Learn how to set up, share, and follow up with digital business cards using NFC, QR codes, and shareable links."
 ogTitle: "How to Replace Paper Business Cards at Your Next Conference"

@@ -4,8 +4,8 @@ title: "Réveil NFC pour iPhone et Android : scannez vos tags pour couper l'alar
 date: "2026-09-24"
 tags: ["iphone", "android", "nfc-tags"]
 summary: "À force de coder tard le soir, je perdais chaque matin mon duel contre le bouton Répéter. Alors j'ai intégré Alarme NFC à NFC.cool Tools : une alarme pour iPhone et Android qui ne se tait qu'une fois que vous avez fait le tour de vos tags NFC dans la maison. Voici comment elle fonctionne, et comment j'ai contourné le bouton Arrêter qu'Apple impose sur chaque alarme."
-image: "/assets/images/Blog/nfc-alarm-clock.webp"
-imageAlt: "Un iPhone affichant un anneau de scan d'alarme à 2 sur 3 à côté d'une machine à café munie d'un autocollant NFC, avec un chemin pointillé de tags NFC qui repasse par une étagère du couloir jusqu'au lit"
+image: "/assets/images/Blog/covers/nfc-alarm-clock.webp"
+imageAlt: "Un iPhone dont le réveil attend le prochain tag NFC, à côté d'une machine à café avec un tag NFC sur le côté"
 author: "Nicolo Stanciu"
 metaTitle: "Réveil NFC iPhone et Android : scannez vos tags pour l'arrêter"
 metaDescription: "Une alarme pour iPhone et Android qui ne s'arrête qu'une fois vos tags NFC scannés dans l'ordre. Comment j'ai créé Alarme NFC avec AlarmKit et déjoué le bouton Arrêter."

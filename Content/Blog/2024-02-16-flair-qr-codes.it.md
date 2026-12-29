@@ -8,7 +8,8 @@ metaTitle: "Codici QR personalizzati con lo Studio QR di NFC.cool"
 metaDescription: "Personalizza i codici QR con colori, loghi, emoji e forme senza comprometterne la lettura: la guida pratica ai codici QR in linea con il tuo marchio."
 ogTitle: "Codici QR con un po' di stile: personalizzarli senza rovinare la scansione"
 ogDescription: "Personalizza i codici QR con colori, loghi ed emoji, senza perdere la leggibilità."
-image: "/assets/images/Blog/flair-qr-codes.webp"
+image: "/assets/images/Blog/covers/flair-qr-codes.webp"
+imageAlt: "Un codice QR blu e oro dipinto su una tela sul cavalletto, accanto a un iPhone con l'editor dei codici QR"
 ---
 I codici QR non sono per forza dei quadrati in bianco e nero. La correzione d'errore prevista dallo standard QR è abbastanza generosa da lasciarti decorare il codice con colori, loghi e piccole immagini senza comprometterne la lettura. Lo **Studio QR** di NFC.cool nasce proprio da questa idea: uno strumento per disegnare codici QR che sembrino parte del tuo marchio e non un ripensamento dell'ultimo minuto.
 

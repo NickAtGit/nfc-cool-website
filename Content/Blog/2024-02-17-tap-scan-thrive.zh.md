@@ -8,7 +8,8 @@ metaTitle: "二维码能装什么：远不止 URL"
 metaDescription: "二维码可以编码 Wi-Fi 凭据、联系人、日历事件、位置等等，而不只是 URL。这份务实的指南覆盖每一种二维码数据类型，说明它们分别怎么用，以及为什么 vCard 二维码一旦印出来就无法更新，而指向在线名片的链接可以。"
 ogTitle: "轻触、扫描、玩出花样：二维码除了 URL 还能装什么"
 ogDescription: "二维码可以编码 Wi-Fi、联系人、日历、位置，而不只是 URL。"
-image: "/assets/images/Blog/tap-scan-thrive.webp"
+image: "/assets/images/Blog/covers/tap-scan-thrive.webp"
+imageAlt: "咖啡馆里杯架前的一块二维码桌牌，旁边的 iPhone 正在扫描它"
 ---
 一个二维码不过是一桶字节。URL 是迄今为止最常见的内容，但规范本身并不在意这些：你可以编码 Wi-Fi 凭据、一个日历事件、一个地图坐标、一张联系人名片、纯文本，或者任何某个 App 懂得如何解码的自定义数据。
 

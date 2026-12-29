@@ -4,8 +4,8 @@ title: "我把社交媒体 App 锁了起来，钥匙是车库里的一张 NFC �
 date: "2026-12-06"
 tags: ["iphone", "nfc-tags", "announcements"]
 summary: "NFC.cool Tools 里的 NFC 应用拦截器，会用 Apple 的屏幕使用时间屏蔽画面锁住你挑选的 App，只有扫描你的 NFC 标签才能解锁。我的标签放在车库里。这篇讲讲它是怎么运作的，以及怎样在 iPhone 上设置。"
-image: "/assets/images/Blog/nfc-app-blocker-iphone.webp"
-imageAlt: "一台 iPhone 显示着某个已锁定的社交媒体 App 的屏蔽画面，旁边是车库置物架上的一张 NFC 标签"
+image: "/assets/images/Blog/covers/nfc-app-blocker-iphone.webp"
+imageAlt: "一把黄铜挂锁和一枚 NFC 标签，旁边的 iPhone 显示社交媒体已锁定"
 author: "Nicolo Stanciu"
 metaTitle: "iPhone 上的 NFC 应用拦截器：用任意 NFC 标签锁住 App"
 metaDescription: "在 iPhone 上锁住社交媒体等让你分心的 App，直到你扫描一张 NFC 标签。任何标签都能用，一分钟就能设置好，NFC.cool 也永远看不到你锁了哪些 App。"

@@ -4,8 +4,8 @@ title: "NFC.cool يصل إلى Mac: مكتبة مسحك بالكامل، على 
 date: 2026-05-02
 tags: ["announcements", "iphone", "qr-codes"]
 summary: "أصبح تطبيق NFC.cool لنظامي iOS وiPadOS متوافقًا الآن مع Mac. تصفّح ما مسحته من وسوم NFC ورموز QR والباركود والمستندات والنماذج ثلاثية الأبعاد وعمليات مسح الغرف - كلها متزامنة عبر iCloud. إضافةً إلى ذلك: استخدم كاميرا Mac ماسحًا لرموز QR والباركود."
-image: "/assets/images/Blog/nfc-cool-comes-to-mac.webp"
-imageAlt: "جهازا Mac وiPhone يعرضان لوحات تطبيق NFC.cool لسير عمل NFC وQR"
+image: "/assets/images/Blog/covers/nfc-cool-comes-to-mac.webp"
+imageAlt: "جهاز MacBook يعرض NFC.cool وموصول به قارئ NFC عبر USB، بجانب iPhone يعرض رسائل NFC نفسها"
 metaTitle: "NFC.cool يعمل الآن على Mac - مكتبة NFC خاصتك على كل جهاز"
 metaDescription: "أصبح تطبيق NFC.cool متوافقًا الآن مع Mac. تصفّح ما مسحته من وسوم NFC ورموز QR والباركود والمستندات والنماذج ثلاثية الأبعاد وعمليات مسح الغرف - كلها متزامنة عبر iCloud. إضافةً إلى ذلك: استخدم كاميرا Mac ماسحًا لرموز QR والباركود."
 ogTitle: "NFC.cool يصل إلى Mac"

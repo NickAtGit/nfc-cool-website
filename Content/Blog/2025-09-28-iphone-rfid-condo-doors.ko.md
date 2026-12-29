@@ -5,8 +5,8 @@ date: "2025-09-28"
 tags: ["nfc-tags", "automation", "iphone"]
 summary: "문의 메일로 가장 자주 받는 질문 중 하나에 솔직하게 답할게요. iPhone의 NFC는 아파트 RFID 카드와 통신할 수 없고, Apple은 일부러 그렇게 만들었어요."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/iphone-rfid-doors.webp"
-imageAlt: "RFID 전용 아파트 출입문 리더기에 갖다 댄 iPhone"
+image: "/assets/images/Blog/covers/iphone-rfid-condo-doors.webp"
+imageAlt: "빨간 자물쇠가 켜진 벽면 리더기가 달린 아파트 현관문과 슬픈 얼굴을 띄운 iPhone"
 ---
 
 저는 NFC 태그를 읽고 쓰는 앱 NFC.cool을 몇 년째 만들고 있어요. 그동안 메일함에 거의 가장 자주 들어온 질문이 있어요. “왜 iPhone으로 우리 아파트 문이 안 열리죠?” 건물 출입문 리더기에 자신 있게 휴대폰을 갖다 댔는데, 기대한 마법 대신 꿈쩍도 않는 잠긴 문의 싸늘한 침묵만 돌아오는 거죠.

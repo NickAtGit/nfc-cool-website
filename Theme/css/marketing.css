@@ -772,6 +772,15 @@
    width: min(90vw, calc(85dvh * 16 / 9));
    aspect-ratio: 16 / 9;
 }
+/* A blog post's phone figure zooms into a panel of its device's own shape (--zoom-ratio,
+   set by the script: 5:8 for the phone, 7:10 for the iPad, 3:2 for the Mac). */
+.scene-zoom.is-tall {
+   width: min(80vw, calc(85vh * var(--zoom-ratio)));
+   width: min(80vw, calc(85dvh * var(--zoom-ratio)));
+   aspect-ratio: var(--zoom-ratio);
+}
+.scene-zoom .scene-zoom-figure { margin: 0; width: 100%; height: 100%; }
+.scene-zoom .scene-zoom-figure .phone-figure-device { width: 100%; max-width: none; margin: 0; }
 .scene-zoom::backdrop { background: rgba(10, 14, 20, 0.62); animation: scene-zoom-fade 0.3s ease; }
 @keyframes scene-zoom-fade { from { opacity: 0; } }
 .scene-zoom img,

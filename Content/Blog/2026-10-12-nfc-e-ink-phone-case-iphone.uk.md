@@ -4,8 +4,8 @@ title: "Я зламав протокол свого e-ink-чохла, щоб iPh
 date: "2026-10-12"
 tags: ["announcements", "iphone", "nfc-tags"]
 summary: "У мене є один із тих NFC-чохлів з e-ink-екраном, які працюють без батареї, і застосунок, що йшов у комплекті, мені не сподобався. Тож я розібрався, як чохол обмінюється даними з телефоном, і тепер NFC.cool Tools 7.2.0 виводить фото, QR-коди, найближчу подію, план на сьогодні й нагадування на чохли, які працюють із застосунком DeerPhoneCase, KAZAVA, Novixand або TYOHINN. А з версії 7.3.0 застосунок малює й на більших чохлах, які працюють з AI Cast Assistant."
-image: "/assets/images/Blog/nfc-e-ink-phone-case-iphone.webp"
-imageAlt: "iPhone у чорному чохлі з e-ink-екраном на задній панелі, де червоно-жовте сонце сходить над чорними пагорбами, а поруч другий iPhone надсилає ту саму картинку через NFC"
+image: "/assets/images/Blog/covers/nfc-e-ink-phone-case-iphone.webp"
+imageAlt: "Помаранчевий чохол для iPhone із заходом сонця на e-ink-екрані, поруч iPhone з тією самою картинкою в застосунку"
 author: "Nicolo Stanciu"
 metaTitle: "Застосунок для NFC-чохла з e-ink на iPhone: фото, календар, QR"
 metaDescription: "Фото, QR-коди, план на день і нагадування на NFC-чохлі з e-ink-екраном без батареї просто з iPhone. Працює з чохлами DeerPhoneCase, KAZAVA і AI Cast Assistant."

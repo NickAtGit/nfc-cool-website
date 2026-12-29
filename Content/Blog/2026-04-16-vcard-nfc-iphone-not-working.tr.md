@@ -4,8 +4,8 @@ title: "vCard NFC tag'ler iPhone'da neden çalışmıyor (ve gerçekte ne çalı
 date: 2026-04-16
 tags: ["nfc-tags", "business-cards", "guides", "iphone"]
 summary: "vCard'lı NFC kartvizitin Android'de çalışıyor ama iPhone'da çalışmıyor mu? iOS'un vCard verisini neden yok saydığı ve her telefonda işleyen basit çözüm burada."
-image: "/assets/images/Blog/vcard-nfc-iphone-not-working.webp"
-imageAlt: "Çözüm adımlarıyla vCard'lı NFC kartvizit sorununu gideren iPhone"
+image: "/assets/images/Blog/covers/vcard-nfc-iphone-not-working.webp"
+imageAlt: "Mavi NFC kart ve beyaz NFC tag, yanında dijital kartvizit gösteren iPhone"
 metaTitle: "vCard NFC tag'ler iPhone'da neden çalışmıyor | NFC.cool"
 metaDescription: "vCard'lı NFC kartvizitin Android'de çalışıyor ama iPhone'da çalışmıyor mu? iOS'un tag'deki vCard verisini neden sessizce yok saydığı ve her telefonda işleyen basit çözüm burada."
 ogTitle: "vCard NFC tag'ler iPhone'da neden çalışmıyor"

@@ -4,8 +4,8 @@ title: "iPhone 上的 NFC.cool 现已支持 ICODE 3、SLIX、ICODE DNA 和 NTAG 
 date: "2026-10-04"
 tags: ["announcements", "nfc-tags", "iphone"]
 summary: "NFC.cool Tools 7.1.0 学会了和 NXP ICODE 打交道：在 iPhone 上，以及接上外置读卡器的 iPad 和 Mac 上，它都能读取、验证并管理 ICODE 3、SLIX 系列、ICODE DNA 和 NTAG 5 标签。这篇讲讲这些常见于图书馆和商店的芯片能做什么，还有一个差点让我以为自己代码写坏了的 iOS 怪癖。"
-image: "/assets/images/Blog/nxp-icode-3-slix-ntag-5.webp"
-imageAlt: "一本图书馆藏书，封面内侧贴着 RFID 标签，旁边的 iPhone 正显示一枚 NFC 标签的详细信息"
+image: "/assets/images/Blog/covers/nxp-icode-3-slix-ntag-5.webp"
+imageAlt: "一本翻开的图书馆藏书，封面内侧贴着 NFC 标签，旁边的 iPhone 显示着 ICODE 3 芯片的详细信息"
 author: "Nicolo Stanciu"
 metaTitle: "在 iPhone 上读取和管理 NXP ICODE 3 与 SLIX 标签"
 metaDescription: "NFC.cool 现在能在 iPhone 上读取和管理 NXP ICODE 3、SLIX、SLIX2、ICODE DNA 和 NTAG 5 标签：密码、轻触计数器、防盗标志、隐私模式等等。这篇还讲讲这些芯片常见于哪里，以及一个 iOS 怪癖。"

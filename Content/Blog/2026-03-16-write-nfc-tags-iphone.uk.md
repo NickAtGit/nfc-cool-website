@@ -5,8 +5,8 @@ date: 2026-03-16
 lastModified: "2026-12-28"
 tags: ["nfc-tags", "guides", "iphone"]
 summary: "iPhone не лише зчитує NFC-мітки, а й записує їх. Ось покроковий посібник із запису міток на iPhone: від вибору чипа до посилань, даних Wi-Fi, контактних карток і автоматизацій."
-image: "/assets/images/Blog/write-nfc-tags-iphone.webp"
-imageAlt: "iPhone записує дані на чисті NFC-мітки, поруч значки прогресу та галочки"
+image: "/assets/images/Blog/covers/write-nfc-tags-iphone.webp"
+imageAlt: "iPhone зі списком того, що можна записати на мітку, поруч чиста біла NFC-картка і стос круглих міток"
 metaTitle: "Як записувати NFC-мітки на iPhone: покроковий посібник (2026)"
 metaDescription: "Дізнайся, як записувати NFC-мітки на iPhone. Покрокові інструкції для запису посилань, даних Wi-Fi, контактів і автоматизацій через NFC.cool Tools і Швидкі команди iOS."
 ogTitle: "Як записувати NFC-мітки на iPhone"

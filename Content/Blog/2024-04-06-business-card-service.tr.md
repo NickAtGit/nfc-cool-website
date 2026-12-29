@@ -9,7 +9,8 @@ metaTitle: "NFC.cool dijital kartvizitini nasıl kurarsın"
 metaDescription: "NFC.cool dijital kartvizitinin adım adım kurulumu: profilini hazırla, NFC tag'e yaz ve paylaş. Üstüne, düzenlenebilir adresin donmuş vCard'ı neden yendiği."
 ogTitle: "NFC.cool dijital kartvizitini kurmak"
 ogDescription: "NFC.cool dijital kartvizitini hazırlamanın, özelleştirmenin ve paylaşmanın adım adım anlatımı."
-image: "/assets/images/Blog/business-card-service.webp"
+image: "/assets/images/Blog/covers/business-card-service.webp"
+imageAlt: "Kaide üzerinde mavi NFC.cool kartı ve yanında koyu renkli dijital kartvizit gösteren iPhone"
 ---
 Kağıt kartvizit donmuş bir nesnedir. Unvanın değiştiği, telefonun değiştiği ya da ajans değiştirdiğin dakikada birinin cüzdanındaki her kart senin hakkında yanlış bilgiye dönüşür.
 

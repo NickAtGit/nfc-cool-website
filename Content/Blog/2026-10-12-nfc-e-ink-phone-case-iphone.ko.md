@@ -4,8 +4,8 @@ title: "E-ink 휴대폰 케이스를 해킹해서 iPhone으로 화면을 바꿨�
 date: "2026-10-12"
 tags: ["announcements", "iphone", "nfc-tags"]
 summary: "배터리 없는 NFC E-ink 휴대폰 케이스가 하나 있는데, 같이 딸려 온 앱이 마음에 들지 않았어요. 그래서 케이스가 통신하는 방식을 리버스 엔지니어링했고, 이제 NFC.cool Tools 7.2.0으로 DeerPhoneCase, KAZAVA, Novixand, TYOHINN 앱을 쓰는 케이스에 사진, QR 코드, 다음 일정, 오늘 일정, 미리 알림을 띄울 수 있어요. 7.3.0부터는 AI Cast Assistant를 쓰는 더 큰 케이스에도 그려요."
-image: "/assets/images/Blog/nfc-e-ink-phone-case-iphone.webp"
-imageAlt: "뒷면 E-ink 화면에 검은 언덕 위로 빨갛고 노란 해가 뜬 그림이 나오는 검은 케이스의 iPhone과, 그 옆에서 NFC로 같은 그림을 보내는 또 다른 iPhone"
+image: "/assets/images/Blog/covers/nfc-e-ink-phone-case-iphone.webp"
+imageAlt: "E-ink 화면에 노을이 나오는 주황색 iPhone 케이스와 앱에서 같은 그림을 보여 주는 iPhone"
 author: "Nicolo Stanciu"
 metaTitle: "iPhone용 NFC E-ink 휴대폰 케이스 앱: 사진, 캘린더, QR"
 metaDescription: "배터리 없는 NFC E-ink 휴대폰 케이스에 iPhone으로 사진, QR 코드, 일정, 미리 알림을 띄우세요. DeerPhoneCase, KAZAVA, AI Cast Assistant 케이스 지원."

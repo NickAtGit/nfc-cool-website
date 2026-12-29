@@ -4,8 +4,8 @@ title: "فككتُ شيفرة جراب هاتفي ذي شاشة الحبر ال�
 date: "2026-10-12"
 tags: ["announcements", "iphone", "nfc-tags"]
 summary: "أملك أحد جرابات الهاتف ذات شاشة الحبر الإلكتروني التي تعمل عبر NFC بلا بطارية، ولم يعجبني التطبيق الذي جاء معه. فاكتشفت بالهندسة العكسية كيف يتخاطب مع الهاتف، وصار NFC.cool Tools 7.2.0 قادرًا على أن يضع الصور ورموز QR وحدثك التالي وجدول يومك وتذكيراتك على الجرابات التي تستخدم تطبيق DeerPhoneCase أو KAZAVA أو Novixand أو TYOHINN. ومنذ الإصدار 7.3.0 صار يرسم أيضًا على الجرابات الأكبر التي تستخدم تطبيق AI Cast Assistant."
-image: "/assets/images/Blog/nfc-e-ink-phone-case-iphone.webp"
-imageAlt: "iPhone في جراب أسود على ظهره شاشة حبر إلكتروني تعرض شمسًا حمراء وصفراء فوق تلال سوداء، وبجانبه iPhone آخر يرسل الصورة نفسها عبر NFC"
+image: "/assets/images/Blog/covers/nfc-e-ink-phone-case-iphone.webp"
+imageAlt: "جراب iPhone برتقالي تعرض شاشة الحبر الإلكتروني فيه منظر غروب، بجانب iPhone يعرض الصورة نفسها في التطبيق"
 author: "Nicolo Stanciu"
 metaTitle: "جراب هاتف بشاشة حبر إلكتروني على iPhone: صور وتقويم ورموز QR"
 metaDescription: "ضع الصور ورموز QR وجدول يومك وتذكيراتك على جراب هاتف بشاشة حبر إلكتروني يعمل عبر NFC بلا بطارية، مباشرة من iPhone. يعمل مع جرابات DeerPhoneCase وKAZAVA وAI Cast Assistant."

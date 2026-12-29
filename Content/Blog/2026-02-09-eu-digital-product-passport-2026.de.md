@@ -4,8 +4,8 @@ title: "Digitaler Produktpass der EU: Was du 2026 wissen musst"
 date: 2026-02-09
 tags: ["nfc-tags", "automation"]
 summary: "Der digitale Produktpass der EU ist da - Batterien sind schon dran, Textilien und Elektronik folgen. Was der DPP für Unternehmen und Verbraucher bedeutet und warum NFC dabei eine zentrale Rolle spielt."
-image: "/assets/images/Blog/eu-digital-product-passport-2026.webp"
-imageAlt: "Smartphone scannt den NFC-Tag einer Produktverpackung für den digitalen Produktpass"
+image: "/assets/images/Blog/covers/eu-digital-product-passport-2026.webp"
+imageAlt: "Eine blaue Wolljacke mit NFC-Anhänger neben einem iPhone, das den digitalen Produktpass der Jacke zeigt"
 metaTitle: "Digitaler Produktpass 2026: Fristen, Pflichten, Rolle von NFC"
 metaDescription: "Alles, was du 2026 zum digitalen Produktpass der EU wissen musst: Fristen, Pflichtangaben, Zugang per NFC und QR und wie du dein Unternehmen vorbereitest."
 ogTitle: "Digitaler Produktpass der EU: Was du 2026 wissen musst"

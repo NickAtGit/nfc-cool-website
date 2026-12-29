@@ -5,8 +5,8 @@ date: "2025-09-28"
 tags: ["nfc-tags", "automation", "iphone"]
 summary: "Jawaban jujur untuk salah satu pertanyaan yang paling sering masuk ke kotak pesan saya: NFC iPhone Anda tidak bisa berkomunikasi dengan kartu RFID apartemen Anda, dan Apple memang sengaja seperti itu."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/iphone-rfid-doors.webp"
-imageAlt: "Sebuah iPhone bertemu dengan pembaca pintu apartemen yang hanya mendukung RFID"
+image: "/assets/images/Blog/covers/iphone-rfid-condo-doors.webp"
+imageAlt: "Pintu apartemen dengan pembaca dinding yang menampilkan gembok merah, dan iPhone berwajah sedih di sebelahnya"
 ---
 
 Saya telah bertahun-tahun membangun NFC.cool, aplikasi untuk membaca dan menulis tag NFC, dan ada satu pertanyaan yang masuk ke kotak pesan saya lebih sering dari hampir semua pertanyaan lainnya: "Mengapa iPhone saya tidak bisa membuka pintu apartemen saya?" Seseorang dengan percaya diri menempelkan ponsel ke pembaca pintu masuk gedung, mengharapkan keajaiban terjadi, dan mendapat keheningan dingin yang acuh tak acuh dari pintu yang tetap terkunci.

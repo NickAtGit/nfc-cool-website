@@ -4,8 +4,8 @@ title: "OpenPrintTag：如何用手机读写智能 3D 打印线轴"
 date: 2026-03-29
 tags: ["nfc-tags", "automation"]
 summary: "OpenPrintTag 是智能耗材线轴的开放标准。了解它的工作原理、它存储哪些数据，以及如何只用一部手机来读取和写入 OpenPrintTag NFC 标签。"
-image: "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp"
-imageAlt: "带有 NFC 标签的 3D 打印线轴正被一部手机读取"
+image: "/assets/images/Blog/covers/openprinttag-read-write-nfc-spools-phone.webp"
+imageAlt: "一卷带 NFC 标签的橙色 3D 打印耗材，旁边的 iPhone 显示着材料数据"
 metaTitle: "OpenPrintTag：用手机读写智能 3D 打印线轴"
 metaDescription: "学习如何用 OpenPrintTag 配合 NFC 来管理你的 3D 打印耗材线轴。在 iPhone 或 Android 上读取、写入并追踪材料数据，无需任何专有 App。这篇讲讲这项开放标准的原理、标签里存储哪些数据，以及它需要哪种标签。"
 ogTitle: "OpenPrintTag：基于 NFC 的智能 3D 打印线轴"

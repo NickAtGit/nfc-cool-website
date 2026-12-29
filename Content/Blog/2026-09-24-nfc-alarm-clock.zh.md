@@ -4,8 +4,8 @@ title: "iPhone 和 Android 上的 NFC 闹钟：把标签挨个扫一遍，闹钟
 date: "2026-09-24"
 tags: ["iphone", "android", "nfc-tags"]
 summary: "深夜写代码的我，总是败给贪睡按钮，于是我在 NFC.cool Tools 里做了 NFC 闹钟：一个 iPhone 和 Android 都能用的闹钟，只有你在家里沿着路线把几张 NFC 标签挨个扫一遍，它才肯安静下来。这篇讲讲它是怎么运作的，以及我是怎么绕过 Apple 给每个闹钟都配上的那个“停止”按钮的。"
-image: "/assets/images/Blog/nfc-alarm-clock.webp"
-imageAlt: "一台 iPhone 上的闹钟扫描进度环停在 3 张中的第 2 张，旁边是一台贴着 NFC 贴纸的咖啡机，一串虚线连起的 NFC 标签经过走廊的置物架，一路延伸回床边"
+image: "/assets/images/Blog/covers/nfc-alarm-clock.webp"
+imageAlt: "一部 iPhone 上的闹钟正等待下一枚 NFC 标签，旁边是侧面贴着 NFC 标签的咖啡机"
 author: "Nicolo Stanciu"
 metaTitle: "iPhone 和 Android 上的 NFC 闹钟：按顺序扫描标签才能关掉"
 metaDescription: "总是败给贪睡按钮？这是一个必须按顺序扫描 NFC 标签才能关掉的闹钟，iPhone 和 Android 都能用。我是怎么用 AlarmKit 做出 NFC 闹钟的，又是怎么绕开锁定屏幕上那个“停止”按钮的，这篇都讲清楚了。"

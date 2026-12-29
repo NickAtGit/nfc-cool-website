@@ -4,8 +4,8 @@ title: "OpenPrintTag: كيفية قراءة وكتابة بكرات الطباع
 date: 2026-03-29
 tags: ["nfc-tags", "automation"]
 summary: "OpenPrintTag هو المعيار المفتوح لبكرات الخيوط الذكية. تعرّف على كيف يعمل، وما البيانات التي يخزّنها، وكيفية قراءة وكتابة وسوم OpenPrintTag NFC باستخدام هاتفك فقط."
-image: "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp"
-imageAlt: "بكرة طباعة ثلاثية الأبعاد مزوّدة بوسم NFC يقرأه هاتف"
+image: "/assets/images/Blog/covers/openprinttag-read-write-nfc-spools-phone.webp"
+imageAlt: "بكرة خيوط برتقالية للطباعة ثلاثية الأبعاد عليها وسم NFC، بجانب iPhone يعرض بيانات المادة"
 metaTitle: "OpenPrintTag: قراءة وكتابة بكرات الطباعة ثلاثية الأبعاد الذكية بهاتفك"
 metaDescription: "تعرّف على كيفية استخدام OpenPrintTag لإدارة بكرات خيوط الطباعة ثلاثية الأبعاد عبر NFC. اقرأ بيانات المواد واكتبها وتتبّعها من iPhone أو Android، دون الحاجة إلى تطبيقات خاصة."
 ogTitle: "OpenPrintTag: بكرات طباعة ثلاثية الأبعاد ذكية عبر NFC"

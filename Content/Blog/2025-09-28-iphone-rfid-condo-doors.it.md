@@ -5,8 +5,8 @@ date: "2025-09-28"
 tags: ["nfc-tags", "automation", "iphone"]
 summary: "La risposta sincera a una delle domande che ricevo più spesso: l'NFC dell'iPhone non riesce a dialogare con il badge RFID del condominio, e Apple lo ha deciso apposta."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/iphone-rfid-doors.webp"
-imageAlt: "Un iPhone davanti al lettore di un portone condominiale che accetta solo RFID"
+image: "/assets/images/Blog/covers/iphone-rfid-condo-doors.webp"
+imageAlt: "La porta di un appartamento con un lettore a parete che mostra un lucchetto rosso, e accanto un iPhone con una faccina triste"
 ---
 
 Sviluppo NFC.cool da anni, un'app per leggere e scrivere tag NFC, e c'è una domanda che mi arriva più di quasi tutte le altre: "perché l'iPhone non mi apre il portone di casa?" C'è chi avvicina il telefono al lettore all'ingresso del palazzo con tutta la sicurezza di questo mondo, si aspetta la magia e riceve invece il silenzio freddo e indifferente di una porta che resta chiusa.

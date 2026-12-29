@@ -9,7 +9,8 @@ metaTitle: "Cara menyiapkan kartu nama digital NFC.cool"
 metaDescription: "Pengaturan langkah demi langkah kartu nama digital NFC.cool - buat, tulis ke NFC, bagikan. Mengapa URL yang bisa diedit mengalahkan vCard yang sudah beku."
 ogTitle: "Cara menyiapkan kartu nama digital NFC.cool"
 ogDescription: "Panduan membangun, menyesuaikan, dan berbagi kartu nama digital NFC.cool."
-image: "/assets/images/Blog/business-card-service.webp"
+image: "/assets/images/Blog/covers/business-card-service.webp"
+imageAlt: "Kartu NFC.cool biru di atas alas di samping iPhone yang menampilkan kartu nama digital bernuansa gelap"
 ---
 Kartu nama kertas adalah artefak yang beku. Begitu jabatan Anda berubah, nomor telepon berubah, atau Anda pindah agensi, setiap kartu di dompet seseorang menjadi informasi yang salah tentang Anda.
 

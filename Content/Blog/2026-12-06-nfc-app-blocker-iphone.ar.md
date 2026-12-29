@@ -4,8 +4,8 @@ title: "قفلت تطبيقات التواصل الاجتماعي على هات�
 date: "2026-12-06"
 tags: ["iphone", "nfc-tags", "announcements"]
 summary: "يقفل مانع تطبيقات NFC في NFC.cool Tools التطبيقات التي تختارها خلف شاشة الحظر التابعة لمدة استخدام الجهاز من Apple، ولا يفتحها إلا مسح وسم NFC الخاص بك. وسمي أنا في المرآب. إليك كيف يعمل وكيف تُعدّه على iPhone."
-image: "/assets/images/Blog/nfc-app-blocker-iphone.webp"
-imageAlt: "iPhone يعرض شاشة حظر لتطبيق تواصل اجتماعي مقفل، وبجانبه وسم NFC على رفّ في المرآب"
+image: "/assets/images/Blog/covers/nfc-app-blocker-iphone.webp"
+imageAlt: "قفل نحاسي ووسم NFC بجانب iPhone يعرض أن وسائل التواصل الاجتماعي مقفلة"
 author: "Nicolo Stanciu"
 metaTitle: "مانع تطبيقات NFC على iPhone: اقفل التطبيقات بأي وسم NFC"
 metaDescription: "اقفل تطبيقات التواصل الاجتماعي وغيرها من التطبيقات المشتّتة على iPhone حتى تمسح وسم NFC. أي وسم يصلح، والإعداد يستغرق دقيقة، ولا يرى NFC.cool تطبيقاتك أبدًا."

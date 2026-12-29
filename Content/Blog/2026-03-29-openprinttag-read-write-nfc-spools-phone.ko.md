@@ -4,8 +4,8 @@ title: "OpenPrintTag: 휴대폰으로 3D 프린팅 스마트 스풀 읽고 쓰�
 date: 2026-03-29
 tags: ["nfc-tags", "automation"]
 summary: "OpenPrintTag은 스마트 필라멘트 스풀을 위한 개방형 표준이에요. 작동 방식과 저장되는 데이터, 그리고 휴대폰 하나로 OpenPrintTag NFC 태그를 읽고 쓰는 법을 알아보세요."
-image: "/assets/images/Blog/openprinttag-read-write-nfc-spools-phone.webp"
-imageAlt: "NFC 태그가 붙은 3D 프린팅 스풀을 휴대폰으로 읽는 모습"
+image: "/assets/images/Blog/covers/openprinttag-read-write-nfc-spools-phone.webp"
+imageAlt: "NFC 태그가 붙은 주황색 3D 프린팅 필라멘트 스풀과 소재 정보를 보여 주는 iPhone"
 metaTitle: "OpenPrintTag: 휴대폰으로 3D 프린팅 스마트 스풀 읽고 쓰기"
 metaDescription: "OpenPrintTag과 NFC로 3D 프린팅 필라멘트 스풀을 관리하세요. 전용 앱 없이 iPhone이나 Android로 소재 데이터를 읽고, 쓰고, 추적해요."
 ogTitle: "OpenPrintTag: NFC로 만드는 3D 프린팅 스마트 스풀"

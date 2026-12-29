@@ -4,8 +4,8 @@ title: "منبه NFC على iPhone وAndroid: امسح وسومك كي يسكت 
 date: "2026-09-24"
 tags: ["iphone", "android", "nfc-tags"]
 summary: "كانت ليالي البرمجة الطويلة تنتهي دائمًا بانتصار زر الغفوة عليّ، فبنيت ميزة «منبه NFC» في NFC.cool Tools: منبه على iPhone وAndroid لا يسكت إلا بعد أن تمرّ على سلسلة من وسوم NFC موزّعة في أرجاء بيتك. إليك كيف يعمل، وكيف تحايلت على زر الإيقاف الذي تضعه Apple على كل منبه."
-image: "/assets/images/Blog/nfc-alarm-clock.webp"
-imageAlt: "iPhone يعرض حلقة مسح المنبه عند ٢ من ٣ بجانب آلة قهوة عليها ملصق NFC، ومسار منقّط من وسوم NFC يعود مرورًا برفّ في الممر حتى السرير"
+image: "/assets/images/Blog/covers/nfc-alarm-clock.webp"
+imageAlt: "iPhone يعرض منبّهًا ينتظر وسم NFC التالي، بجانب آلة قهوة على جانبها وسم NFC"
 author: "Nicolo Stanciu"
 metaTitle: "منبه NFC على iPhone وAndroid: امسح وسومك كي يتوقف"
 metaDescription: "منبه على iPhone وAndroid لا يتوقف إلا إذا مسحت وسوم NFC الموزّعة في بيتك بالترتيب. كيف بنيت منبه NFC باستخدام AlarmKit، وكيف يتجاوز زر الإيقاف على شاشة القفل."

@@ -4,8 +4,8 @@ title: "Hackeei a minha capa com ecrã e-ink para o iPhone conseguir escrever ne
 date: "2026-10-12"
 tags: ["announcements", "iphone", "nfc-tags"]
 summary: "Tenho uma daquelas capas de telemóvel com ecrã e-ink NFC, sem bateria, e não gostava da aplicação que vinha com ela. Por isso, descobri como é que ela comunica, e a NFC.cool Tools 7.2.0 já consegue pôr fotografias, códigos QR, o próximo evento, a agenda do dia e os seus lembretes nas capas que usam a aplicação DeerPhoneCase, KAZAVA, Novixand ou TYOHINN. Desde a versão 7.3.0, também consegue desenhar nas capas maiores que usam a aplicação AI Cast Assistant."
-image: "/assets/images/Blog/nfc-e-ink-phone-case-iphone.webp"
-imageAlt: "Um iPhone numa capa preta com um ecrã e-ink nas costas a mostrar um sol vermelho e amarelo sobre colinas pretas, ao lado de um segundo iPhone a enviar a mesma imagem por NFC"
+image: "/assets/images/Blog/covers/nfc-e-ink-phone-case-iphone.webp"
+imageAlt: "Uma capa laranja de iPhone com um pôr do sol no ecrã e-ink, ao lado de um iPhone com a mesma imagem na app"
 author: "Nicolo Stanciu"
 metaTitle: "Capa de telemóvel e-ink NFC no iPhone: fotos, agenda, QR"
 metaDescription: "Ponha fotografias, códigos QR, a agenda e lembretes numa capa e-ink NFC sem bateria a partir do iPhone. Funciona com capas DeerPhoneCase, KAZAVA e AI Cast Assistant."

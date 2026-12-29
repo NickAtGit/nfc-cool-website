@@ -8,7 +8,8 @@ metaTitle: "NFC.cool Tools ile belge tarama - uygulamalı rehber"
 metaDescription: "NFC.cool Tools ile belge nasıl taranır: çek, işle, OCR çalıştır ve aranabilir PDF olarak dışa aktar. Işık ve köşe algılama ipuçlarıyla birlikte."
 ogTitle: "NFC.cool Tools ile cebe sığan belge tarama"
 ogDescription: "NFC.cool Tools ile belge tarama, OCR çalıştırma ve aranabilir PDF üretme."
-image: "/assets/images/Blog/document-scanning-guide.webp"
+image: "/assets/images/Blog/covers/document-scanning-guide.webp"
+imageAlt: "Ahşap masada imzalı belge ve yanında sayfanın kenarlarını algılayan iPhone"
 ---
 Modern bir iPhone'un kamerası ve işlem gücü öyle bir noktaya geldi ki "belge taramak" artık yazıcı işlevi değil, tek dokunuş. NFC.cool Tools'un belge tarayıcısı Apple'ın Vision çerçevesi üzerine kurulu; yani hızlı çekim, kendiliğinden kenar algılama ve tamamen cihazda çalışan OCR elde ediyorsun.
 

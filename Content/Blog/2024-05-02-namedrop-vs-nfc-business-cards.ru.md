@@ -6,8 +6,8 @@ tags: ["business-cards", "iphone", "networking"]
 summary: "NameDrop сделан красиво, но работает только на iOS. Почему для серьёзного нетворкинга NFC-визитка остаётся кроссплатформенным победителем."
 metaDescription: "NameDrop сделан красиво, но работает только с iPhone на iPhone. Почему для серьёзного нетворкинга NFC-визитки всё равно выигрывают: они доходят и до Android, и до браузера, и до всех остальных."
 author: "Nicolo Stanciu"
-image: "/assets/images/Blog/namedrop.webp"
-imageAlt: "Два iPhone обмениваются контактами рядом с NFC-визиткой"
+image: "/assets/images/Blog/covers/namedrop-vs-nfc-business-cards.webp"
+imageAlt: "Два iPhone рядом с разными цифровыми визитками, между ними белая NFC-метка"
 ---
 
 Когда в iOS 17 появился NameDrop, несколько человек спросили меня об одном и том же: не убивает ли это NFC-визитку? Я делаю приложение для цифровых визиток, так что вопрос ко мне вполне справедливый, и он меня не задел: NameDrop действительно сделан хорошо.

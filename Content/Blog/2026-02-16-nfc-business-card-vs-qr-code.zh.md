@@ -5,8 +5,8 @@ date: 2026-02-16
 lastModified: "2026-12-28"
 tags: ["business-cards", "qr-codes", "networking"]
 summary: "NFC 轻触还是二维码扫描，分享联系方式哪种更好？我从速度、兼容性、成本和真实使用场景逐一拆解，帮你做出决定。"
-image: "/assets/images/Blog/nfc-business-card-vs-qr-code.webp"
-imageAlt: "NFC 卡片与二维码扫描对比，画面中有手机和对勾"
+image: "/assets/images/Blog/covers/nfc-business-card-vs-qr-code.webp"
+imageAlt: "一张黑色 NFC 名片，旁边的 iPhone 显示着带黄色 Try Me 徽章的二维码"
 metaTitle: "NFC 电子名片对比二维码：哪个更好？（2026 年对比）"
 metaDescription: "NFC 轻触还是二维码扫描，哪种方式更适合分享联系方式？我从速度、兼容性、成本、耐用性和真实使用场景逐一对比，讲清各自最适合什么情况，再告诉你挑选平台时该看什么，以及为什么 2026 年拓展人脉时，聪明的答案是两者兼用。"
 ogTitle: "NFC 电子名片对比二维码：哪个更好？"
