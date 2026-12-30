@@ -392,6 +392,15 @@
    "promoPartnerText": {
       "localizations": { "en": "Set up digital business cards and earn money for every team you bring.", "de": "Richte digitale Visitenkarten ein und verdiene an jedem Team mit, das du bringst.", "ja": "デジタル名刺を導入して、紹介したチームごとに報酬を受け取れます。", "pt": "Configure cartões de visita digitais e ganhe dinheiro com cada equipa que trouxer.", "zh": "帮企业部署电子名片，你带来的每个团队都能为你赚钱。", "id": "Siapkan kartu nama digital dan dapatkan uang dari setiap tim yang Anda bawa.", "es": "Configura tarjetas de visita digitales y gana dinero con cada equipo que traigas.", "fr": "Installez des cartes de visite numériques et gagnez de l'argent sur chaque équipe que vous apportez.", "ar": "جهّز بطاقات العمل الرقمية واربح المال من كل فريق تجلبه.", "it": "Configura biglietti da visita digitali e guadagna con ogni team che porti.", "tr": "Dijital kartvizit kur ve getirdiğin her ekipten para kazan.", "ru": "Настраивай цифровые визитки и зарабатывай на каждой команде, которую приводишь.", "uk": "Налаштовуй цифрові візитівки й заробляй на кожній команді, яку приводиш.", "ko": "디지털 명함을 구축하고 소개한 팀마다 수익을 받아요." }
    },
+   "taggyLabel": {
+      "localizations": { "en": "Taggy: NFC.cool on social media", "de": "Taggy: NFC.cool in den sozialen Medien", "ja": "Taggy：SNSのNFC.cool", "pt": "Taggy: NFC.cool nas redes sociais", "zh": "Taggy：NFC.cool 的社交媒体账号", "id": "Taggy: NFC.cool di media sosial", "es": "Taggy: NFC.cool en redes sociales", "fr": "Taggy : NFC.cool sur les réseaux sociaux", "ar": "Taggy: حسابات NFC.cool على وسائل التواصل", "it": "Taggy: NFC.cool sui social", "tr": "Taggy: Sosyal medyada NFC.cool", "ru": "Taggy: NFC.cool в соцсетях", "uk": "Taggy: NFC.cool у соцмережах", "ko": "Taggy: NFC.cool 소셜 미디어" }
+   },
+   "taggyLine": {
+      "localizations": { "en": "I make films now. Want to see?", "de": "Ich drehe jetzt Filme. Willst du sie sehen?", "ja": "動画を始めました。見てみませんか？", "pt": "Agora faço vídeos. Quer ver?", "zh": "我开始拍视频了，想看看吗？", "id": "Sekarang saya membuat film. Mau lihat?", "es": "Ahora hago vídeos. ¿Quieres verlos?", "fr": "Je fais des films maintenant. Vous voulez voir ?", "ar": "صرت أصنع أفلامًا. هل تريد مشاهدتها؟", "it": "Adesso giro dei video. Vuoi vederli?", "tr": "Artık film çekiyorum. İzlemek ister misin?", "ru": "Я теперь снимаю кино. Хочешь посмотреть?", "uk": "Я тепер знімаю кіно. Хочеш подивитися?", "ko": "요즘 영상을 만들고 있어요. 보실래요?" }
+   },
+   "taggyPick": {
+      "localizations": { "en": "Pick one!", "de": "Such dir was aus!", "ja": "どれにしますか？", "pt": "Escolha uma!", "zh": "选一个吧！", "id": "Pilih salah satu!", "es": "¡Elige una!", "fr": "Choisissez !", "ar": "اختر واحدًا!", "it": "Scegline uno!", "tr": "Birini seç!", "ru": "Выбирай!", "uk": "Обирай!", "ko": "하나 골라보세요!" }
+   },
    "demoButtonKicker": {
       "localizations": { "en": "No sign-up", "de": "Ohne Anmeldung", "ja": "登録不要", "pt": "Sem registo", "zh": "无需注册", "id": "Tanpa daftar", "es": "Sin registro", "fr": "Sans inscription", "ar": "دون تسجيل", "it": "Senza registrazione", "tr": "Kayıt gerekmez", "ru": "Без регистрации", "uk": "Без реєстрації", "ko": "가입 없이" }
    },

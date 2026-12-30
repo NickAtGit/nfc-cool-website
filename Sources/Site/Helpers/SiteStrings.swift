@@ -24,6 +24,7 @@ enum SiteStringKey: String, CaseIterable {
    case teamButtonKicker, teamButtonLabel
    case partnerButtonKicker, partnerButtonLabel, demoButtonKicker, demoButtonLabel
    case promoPartnerBadge, promoPartnerText
+   case taggyLabel, taggyLine, taggyPick
    case errorPageTitle, errorPageMessage
 }
 

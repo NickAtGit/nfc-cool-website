@@ -14,7 +14,7 @@ description: "How the NFC.cool website and the NFC.cool Tools app for iPhone, iP
 
 What personal data the NFC.cool website and the NFC.cool Tools app process, why, who receives it, how long it is kept, and the rights you have under the GDPR.
 
-<strong>Last modified: December 4, 2026</strong>
+<strong>Last modified: December 30, 2026</strong>
 
 </div>
 
@@ -480,9 +480,11 @@ You must be at least 16 to use the app. If you are under 18, you need a parent's
 <ul>
 <li><strong>theme:</strong> light or dark. On your first visit it stores your device's setting, and it changes when you switch the theme;</li>
 <li><strong>preferredLang:</strong> the language you picked in the language menu, if you picked one;</li>
+<li><strong>taggyCorner:</strong> the corner you moved Taggy, our floating card, into, if you moved him;</li>
+<li><strong>taggySpoke:</strong> that Taggy has already said his line, so he says it only once per visit;</li>
 </ul>
 
-On your first visit, the website can also take you to the version in your browser's language. The theme and language stay in your browser until you clear them, and neither is sent to us. They only show the website the way your device or your choice set it. None of these needs consent: each does only what you asked for, the page you opened or the link you followed.
+On your first visit, the website can also take you to the version in your browser's language. The theme, language and Taggy's corner stay in your browser until you clear them, and taggySpoke goes when you close the tab. None of them is sent to us. They only show the website the way your device or your choice set it. None of these needs consent: each does only what you asked for, the page you opened or the link you followed.
 
 <strong>A partner's link:</strong> when you open a partner's link, the partner's code travels in the page address. The website adds it to the links you follow from there, including Start a team and Log in. Nothing about it is stored in your browser. If you then sign up or sign in at business.nfc.cool, NFC.cool keeps that code with your account for 30 days, so the partner who sent you is credited (see the [Business Card privacy policy](/privacy/business-card/#partners)).
 
